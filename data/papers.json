@@ -2845,5 +2845,96 @@
     ],
     "summary": "Evaluates skills for constructing Pegasus scientific workflows through the gateway scientists use. Scripted users request projects, and a grader checks generated files and plans alongside a model judge. In repeated build tasks, DeepSeek-V4-Flash averaged 0.761 against Claude’s 0.820 on the judge rubric. A host configuration error affected build checks, and correcting the controls changed the example-removal result. The study stopped before workflow execution.",
     "status": "arXiv v1 first submitted 23 November 2026. The authors report submission to AGENT 2027. No linked proceedings record was verified."
+  },
+  {
+    "id": "research-entrance-exam",
+    "name": "REE: A Scientific Research Entrance Exam for AI Agents",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-11-25",
+    "checked": "2026-11-30",
+    "added_on": "2026-11-30",
+    "url": "https://arxiv.org/abs/2611.34646",
+    "code_url": "https://github.com/TokenWave-AI/REE",
+    "summary": "Evaluates four agents that iteratively improve starter programs on 100 scientific computing tasks. The authors rerun an established reference implementation for each task on the same held-out instances. Claude Opus 5.5 exceeded its reference on 86 tasks and GPT-6.1 Sol on 81. Each result comes from one run with a particular model and harness. The comparison measures improvement on specified objectives and does not establish methodological novelty or performance against scientists working live.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "scientific-computing",
+      "iterative-improvement",
+      "held-out-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2611.34646",
+      "https://arxiv.org/html/2611.34646v1",
+      "https://arxiv.org/pdf/2611.34646v1",
+      "https://github.com/TokenWave-AI/REE",
+      "https://github.com/TokenWave-AI/REE/blob/9c798525f333575f6fe073a90595eb546c2a1977/README.md",
+      "https://huggingface.co/datasets/Tokenwave-AI/REE/blob/45c5bed3b41e5db3a9255a2449d73dd737a954c9/README.md"
+    ],
+    "related": [
+      "ree-benchmark"
+    ],
+    "status": "arXiv v1, first submitted 25 November 2026. No journal or proceedings record verified. Evaluation results are author-reported."
+  },
+  {
+    "id": "hypoevolve",
+    "name": "HypoEvolve: Genetic Algorithms Enable Multi-Agent LLMs to Discover Scientific Hypotheses",
+    "kind": "paper",
+    "category": "hypothesis",
+    "year": 2026,
+    "date": "2026-09-14",
+    "url": "https://arxiv.org/abs/2609.15938",
+    "summary": "Uses model judgments to rank, combine and revise a population of literature-grounded hypotheses. In a cancer drug-repurposing study, selecting parents by fitness improved the average and weakest candidates on two retrospective measures of target relevance. The best candidate’s score showed no detectable gain in that comparison. A fixed drug scored better on one held-out measure, and prospective experiments would be needed to establish therapeutic effects.",
+    "evidence": "preprint",
+    "tags": [
+      "hypothesis-generation",
+      "evolutionary-search",
+      "multi-agent",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2609.15938",
+      "https://arxiv.org/html/2609.15938v1",
+      "https://arxiv.org/pdf/2609.15938v1"
+    ],
+    "status": "arXiv v1, submitted 14 September 2026. The paper supplies pseudocode and prompts. An author-linked implementation and a journal or proceedings record were not verified.",
+    "checked": "2026-11-30",
+    "added_on": "2026-11-30"
+  },
+  {
+    "id": "politnuggets",
+    "name": "PolitNuggets: Benchmarking Agentic Discovery of Long-Tail Political Facts",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-05-13",
+    "url": "https://aclanthology.org/2026.acl-long.2085/",
+    "summary": "Evaluates agents that construct political research data by searching multilingual sources, saving evidence passages and coding dated events. FactNet credits additional facts when a judge finds support in archived evidence. Across completed US cases in one setting, event F1 was 0.768 and detailed attribute F1 was 0.501. The pooled reference can omit facts missed by every system, and human audits cover a sample.",
+    "evidence": "peer-reviewed",
+    "tags": [
+      "political-science",
+      "research-data-construction",
+      "information-retrieval",
+      "multilingual-evaluation",
+      "evidence-grounding"
+    ],
+    "sources": [
+      "https://aclanthology.org/2026.acl-long.2085/",
+      "https://aclanthology.org/2026.acl-long.2085.pdf",
+      "https://arxiv.org/abs/2605.14002",
+      "https://github.com/yifeifrank/poli_searcher",
+      "https://github.com/yifeifrank/poli_searcher/blob/71bff1a7b93be42109fd01ed18f7eae7393b185b/README.md",
+      "https://huggingface.co/datasets/frankyifei/politnuggets",
+      "https://huggingface.co/datasets/frankyifei/politnuggets/blob/b6d4e793b83db1ea2f63c1e92e72f0bb0c6fa40e/README.md"
+    ],
+    "checked": "2026-11-30",
+    "added_on": "2026-11-30",
+    "code_url": "https://github.com/yifeifrank/poli_searcher",
+    "related": [
+      "politnuggets-benchmark"
+    ],
+    "status": "ACL 2026 long paper, July 2026, pp. 45012–45035, DOI 10.18653/v1/2026.acl-long.2085. The displayed date is the first arXiv submission. The public repository documents the search pipeline. The proceedings appendix specifies the separate scoring protocol."
   }
 ]

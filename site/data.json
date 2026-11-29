@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked": "2026-11-27",
+  "checked": "2026-11-30",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 106,
+    "paper": 109,
     "system": 20,
     "tool": 34,
-    "benchmark": 49
+    "benchmark": 51
   },
   "works": [
     {
@@ -36,6 +36,36 @@
       ],
       "has_code": false,
       "added_on": "2026-11-27"
+    },
+    {
+      "id": "research-entrance-exam",
+      "name": "REE: A Scientific Research Entrance Exam for AI Agents",
+      "date": "2026-11-25",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Evaluates four agents that iteratively improve starter programs on 100 scientific computing tasks. The authors rerun an established reference implementation for each task on the same held-out instances. Claude Opus 5.5 exceeded its reference on 86 tasks and GPT-6.1 Sol on 81. Each result comes from one run with a particular model and harness. The comparison measures improvement on specified objectives and does not establish methodological novelty or performance against scientists working live.",
+      "entry_ids": [
+        "research-entrance-exam",
+        "ree-benchmark"
+      ],
+      "themes": [
+        "held-out-evaluation",
+        "iterative-improvement",
+        "research-evaluation",
+        "scientific-computing"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-11-30"
     },
     {
       "id": "recurscibench",
@@ -2350,6 +2380,34 @@
       "added_on": "2026-10-22"
     },
     {
+      "id": "hypoevolve",
+      "name": "HypoEvolve: Genetic Algorithms Enable Multi-Agent LLMs to Discover Scientific Hypotheses",
+      "date": "2026-09-14",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Uses model judgments to rank, combine and revise a population of literature-grounded hypotheses. In a cancer drug-repurposing study, selecting parents by fitness improved the average and weakest candidates on two retrospective measures of target relevance. The best candidate’s score showed no detectable gain in that comparison. A fixed drug scored better on one held-out measure, and prospective experiments would be needed to establish therapeutic effects.",
+      "entry_ids": [
+        "hypoevolve"
+      ],
+      "themes": [
+        "evolutionary-search",
+        "hypothesis-generation",
+        "multi-agent",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "hypothesis"
+      ],
+      "has_code": false,
+      "added_on": "2026-11-30"
+    },
+    {
       "id": "ideaforecastbench",
       "name": "IdeaForecastBench",
       "date": "2026-09-01",
@@ -2669,6 +2727,37 @@
       ],
       "has_code": true,
       "added_on": "2026-10-22"
+    },
+    {
+      "id": "politnuggets",
+      "name": "PolitNuggets: Benchmarking Agentic Discovery of Long-Tail Political Facts",
+      "date": "2026-05-13",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Evaluates agents that construct political research data by searching multilingual sources, saving evidence passages and coding dated events. FactNet credits additional facts when a judge finds support in archived evidence. Across completed US cases in one setting, event F1 was 0.768 and detailed attribute F1 was 0.501. The pooled reference can omit facts missed by every system, and human audits cover a sample.",
+      "entry_ids": [
+        "politnuggets",
+        "politnuggets-benchmark"
+      ],
+      "themes": [
+        "evidence-grounding",
+        "information-retrieval",
+        "multilingual-evaluation",
+        "political-science",
+        "research-data-construction"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-11-30"
     },
     {
       "id": "nora-spatial-research",
@@ -4530,6 +4619,82 @@
       "work_id": "fig-mac",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#fig-mac",
       "code_links": []
+    },
+    {
+      "id": "research-entrance-exam",
+      "name": "REE: A Scientific Research Entrance Exam for AI Agents",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-11-25",
+      "checked": "2026-11-30",
+      "added_on": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.34646",
+      "code_url": "https://github.com/TokenWave-AI/REE",
+      "summary": "Evaluates four agents that iteratively improve starter programs on 100 scientific computing tasks. The authors rerun an established reference implementation for each task on the same held-out instances. Claude Opus 5.5 exceeded its reference on 86 tasks and GPT-6.1 Sol on 81. Each result comes from one run with a particular model and harness. The comparison measures improvement on specified objectives and does not establish methodological novelty or performance against scientists working live.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "scientific-computing",
+        "iterative-improvement",
+        "held-out-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.34646",
+        "https://arxiv.org/html/2611.34646v1",
+        "https://arxiv.org/pdf/2611.34646v1",
+        "https://github.com/TokenWave-AI/REE",
+        "https://github.com/TokenWave-AI/REE/blob/9c798525f333575f6fe073a90595eb546c2a1977/README.md",
+        "https://huggingface.co/datasets/Tokenwave-AI/REE/blob/45c5bed3b41e5db3a9255a2449d73dd737a954c9/README.md"
+      ],
+      "related": [
+        "ree-benchmark"
+      ],
+      "status": "arXiv v1, first submitted 25 November 2026. No journal or proceedings record verified. Evaluation results are author-reported.",
+      "work_id": "research-entrance-exam",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#research-entrance-exam",
+      "code_links": [
+        "https://github.com/TokenWave-AI/REE",
+        "https://github.com/TokenWave-AI/REE/blob/9c798525f333575f6fe073a90595eb546c2a1977/README.md"
+      ]
+    },
+    {
+      "id": "ree-benchmark",
+      "name": "Research Entrance Exam (REE)",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-11-25",
+      "checked": "2026-11-30",
+      "added_on": "2026-11-30",
+      "url": "https://huggingface.co/datasets/Tokenwave-AI/REE",
+      "paper_url": "https://arxiv.org/abs/2611.34646",
+      "code_url": "https://github.com/TokenWave-AI/REE",
+      "summary": "Provides 100 computational problems in 23 domains, each with a working starter, development feedback, an established reference solution and a grader. Final and intermediate programs are scored on held-out instances. Per-task normalization measures progress from the starter toward an upper bound, then compares it with the reference score. The public package includes evaluation instances and reference solutions, so the evaluation relies on keeping these separate from the agent.",
+      "evidence": "project",
+      "tags": [
+        "scientific-computing",
+        "research-evaluation",
+        "iterative-improvement"
+      ],
+      "sources": [
+        "https://huggingface.co/datasets/Tokenwave-AI/REE",
+        "https://huggingface.co/datasets/Tokenwave-AI/REE/blob/45c5bed3b41e5db3a9255a2449d73dd737a954c9/README.md",
+        "https://arxiv.org/abs/2611.34646",
+        "https://arxiv.org/html/2611.34646v1",
+        "https://github.com/TokenWave-AI/REE",
+        "https://github.com/TokenWave-AI/REE/blob/9c798525f333575f6fe073a90595eb546c2a1977/README.md"
+      ],
+      "related": [
+        "research-entrance-exam"
+      ],
+      "status": "Date records introduction in the preprint. Public task-packaging documentation and the separate configuration repository were verified. Task data and established algorithms retain source-specific licenses.",
+      "work_id": "research-entrance-exam",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#ree-benchmark",
+      "code_links": [
+        "https://github.com/TokenWave-AI/REE",
+        "https://github.com/TokenWave-AI/REE/blob/9c798525f333575f6fe073a90595eb546c2a1977/README.md"
+      ]
     },
     {
       "id": "recurscibench-benchmark",
@@ -7778,6 +7943,34 @@
       "code_links": []
     },
     {
+      "id": "hypoevolve",
+      "name": "HypoEvolve: Genetic Algorithms Enable Multi-Agent LLMs to Discover Scientific Hypotheses",
+      "kind": "paper",
+      "category": "hypothesis",
+      "year": 2026,
+      "date": "2026-09-14",
+      "url": "https://arxiv.org/abs/2609.15938",
+      "summary": "Uses model judgments to rank, combine and revise a population of literature-grounded hypotheses. In a cancer drug-repurposing study, selecting parents by fitness improved the average and weakest candidates on two retrospective measures of target relevance. The best candidate’s score showed no detectable gain in that comparison. A fixed drug scored better on one held-out measure, and prospective experiments would be needed to establish therapeutic effects.",
+      "evidence": "preprint",
+      "tags": [
+        "hypothesis-generation",
+        "evolutionary-search",
+        "multi-agent",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2609.15938",
+        "https://arxiv.org/html/2609.15938v1",
+        "https://arxiv.org/pdf/2609.15938v1"
+      ],
+      "status": "arXiv v1, submitted 14 September 2026. The paper supplies pseudocode and prompts. An author-linked implementation and a journal or proceedings record were not verified.",
+      "checked": "2026-11-30",
+      "added_on": "2026-11-30",
+      "work_id": "hypoevolve",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#hypoevolve",
+      "code_links": []
+    },
+    {
       "id": "ideaforecastbench",
       "name": "IdeaForecastBench",
       "kind": "benchmark",
@@ -8221,6 +8414,84 @@
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#robin",
       "code_links": [
         "https://github.com/Future-House/robin"
+      ]
+    },
+    {
+      "id": "politnuggets-benchmark",
+      "name": "PolitNuggets",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-05-13",
+      "url": "https://huggingface.co/datasets/frankyifei/politnuggets",
+      "paper_url": "https://aclanthology.org/2026.acl-long.2085/",
+      "summary": "Supports evaluation of evidence collection and structured extraction for political-science research. The author release describes pooled reference facts, cached webpages and fixed evidence collections for 400 public officials. The paper scores recovery of events absent from Wikipedia and their detailed attributes separately, tracking search effort. The groups cover different offices, and the published reference covers only facts the collection process surfaced.",
+      "evidence": "project",
+      "tags": [
+        "political-science",
+        "research-data-construction",
+        "multilingual-evaluation",
+        "information-retrieval"
+      ],
+      "sources": [
+        "https://huggingface.co/datasets/frankyifei/politnuggets",
+        "https://huggingface.co/datasets/frankyifei/politnuggets/blob/b6d4e793b83db1ea2f63c1e92e72f0bb0c6fa40e/README.md",
+        "https://aclanthology.org/2026.acl-long.2085/",
+        "https://aclanthology.org/2026.acl-long.2085.pdf",
+        "https://github.com/yifeifrank/poli_searcher",
+        "https://github.com/yifeifrank/poli_searcher/blob/71bff1a7b93be42109fd01ed18f7eae7393b185b/README.md"
+      ],
+      "checked": "2026-11-30",
+      "added_on": "2026-11-30",
+      "related": [
+        "politnuggets"
+      ],
+      "status": "Date identifies the benchmark in the first preprint. The ACL proceedings appeared in July 2026. The author’s public dataset card describes its contents and marks the dataset CC BY 4.0. Only release documentation and metadata were inspected.",
+      "work_id": "politnuggets",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#politnuggets-benchmark",
+      "code_links": [
+        "https://github.com/yifeifrank/poli_searcher",
+        "https://github.com/yifeifrank/poli_searcher/blob/71bff1a7b93be42109fd01ed18f7eae7393b185b/README.md"
+      ]
+    },
+    {
+      "id": "politnuggets",
+      "name": "PolitNuggets: Benchmarking Agentic Discovery of Long-Tail Political Facts",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-05-13",
+      "url": "https://aclanthology.org/2026.acl-long.2085/",
+      "summary": "Evaluates agents that construct political research data by searching multilingual sources, saving evidence passages and coding dated events. FactNet credits additional facts when a judge finds support in archived evidence. Across completed US cases in one setting, event F1 was 0.768 and detailed attribute F1 was 0.501. The pooled reference can omit facts missed by every system, and human audits cover a sample.",
+      "evidence": "peer-reviewed",
+      "tags": [
+        "political-science",
+        "research-data-construction",
+        "information-retrieval",
+        "multilingual-evaluation",
+        "evidence-grounding"
+      ],
+      "sources": [
+        "https://aclanthology.org/2026.acl-long.2085/",
+        "https://aclanthology.org/2026.acl-long.2085.pdf",
+        "https://arxiv.org/abs/2605.14002",
+        "https://github.com/yifeifrank/poli_searcher",
+        "https://github.com/yifeifrank/poli_searcher/blob/71bff1a7b93be42109fd01ed18f7eae7393b185b/README.md",
+        "https://huggingface.co/datasets/frankyifei/politnuggets",
+        "https://huggingface.co/datasets/frankyifei/politnuggets/blob/b6d4e793b83db1ea2f63c1e92e72f0bb0c6fa40e/README.md"
+      ],
+      "checked": "2026-11-30",
+      "added_on": "2026-11-30",
+      "code_url": "https://github.com/yifeifrank/poli_searcher",
+      "related": [
+        "politnuggets-benchmark"
+      ],
+      "status": "ACL 2026 long paper, July 2026, pp. 45012–45035, DOI 10.18653/v1/2026.acl-long.2085. The displayed date is the first arXiv submission. The public repository documents the search pipeline. The proceedings appendix specifies the separate scoring protocol.",
+      "work_id": "politnuggets",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#politnuggets",
+      "code_links": [
+        "https://github.com/yifeifrank/poli_searcher",
+        "https://github.com/yifeifrank/poli_searcher/blob/71bff1a7b93be42109fd01ed18f7eae7393b185b/README.md"
       ]
     },
     {
@@ -11252,12 +11523,12 @@
     {
       "id": "hypothesis-generation",
       "label": "Hypothesis generation",
-      "count": 18
+      "count": 19
     },
     {
       "id": "multi-agent",
       "label": "Multi-agent systems",
-      "count": 16
+      "count": 17
     },
     {
       "id": "physics",
@@ -11270,6 +11541,11 @@
       "count": 14
     },
     {
+      "id": "research-evaluation",
+      "label": "Research evaluation",
+      "count": 14
+    },
+    {
       "id": "llm-judge",
       "label": "LLM evaluation",
       "count": 13
@@ -11278,11 +11554,6 @@
       "id": "multidisciplinary",
       "label": "Multidisciplinary",
       "count": 13
-    },
-    {
-      "id": "research-evaluation",
-      "label": "Research evaluation",
-      "count": 12
     },
     {
       "id": "evaluation",
@@ -11335,6 +11606,11 @@
       "count": 7
     },
     {
+      "id": "evolutionary-search",
+      "label": "Evolutionary search",
+      "count": 6
+    },
+    {
       "id": "laboratory-automation",
       "label": "Laboratory automation",
       "count": 6
@@ -11368,11 +11644,6 @@
       "id": "tool-use",
       "label": "Tool use",
       "count": 6
-    },
-    {
-      "id": "evolutionary-search",
-      "label": "Evolutionary search",
-      "count": 5
     },
     {
       "id": "experimental-design",
@@ -11460,6 +11731,11 @@
       "count": 3
     },
     {
+      "id": "scientific-computing",
+      "label": "Scientific computing",
+      "count": 3
+    },
+    {
       "id": "scientific-workflows",
       "label": "Scientific workflows",
       "count": 3
@@ -11542,6 +11818,11 @@
     {
       "id": "experiment-design",
       "label": "Experiment design",
+      "count": 2
+    },
+    {
+      "id": "held-out-evaluation",
+      "label": "Held out evaluation",
       "count": 2
     },
     {
@@ -11642,11 +11923,6 @@
     {
       "id": "runtime-intervention",
       "label": "Runtime intervention",
-      "count": 2
-    },
-    {
-      "id": "scientific-computing",
-      "label": "Scientific computing",
       "count": 2
     },
     {
@@ -11930,6 +12206,11 @@
       "count": 1
     },
     {
+      "id": "evidence-grounding",
+      "label": "Evidence grounding",
+      "count": 1
+    },
+    {
       "id": "execution",
       "label": "Execution",
       "count": 1
@@ -11995,11 +12276,6 @@
       "count": 1
     },
     {
-      "id": "held-out-evaluation",
-      "label": "Held out evaluation",
-      "count": 1
-    },
-    {
       "id": "hosted-evaluation",
       "label": "Hosted evaluation",
       "count": 1
@@ -12045,6 +12321,11 @@
       "count": 1
     },
     {
+      "id": "information-retrieval",
+      "label": "Information retrieval",
+      "count": 1
+    },
+    {
       "id": "information-seeking",
       "label": "Information seeking",
       "count": 1
@@ -12062,6 +12343,11 @@
     {
       "id": "interpretability",
       "label": "Interpretability",
+      "count": 1
+    },
+    {
+      "id": "iterative-improvement",
+      "label": "Iterative improvement",
       "count": 1
     },
     {
@@ -12175,6 +12461,11 @@
       "count": 1
     },
     {
+      "id": "multilingual-evaluation",
+      "label": "Multilingual evaluation",
+      "count": 1
+    },
+    {
       "id": "natural-language-processing",
       "label": "Natural language processing",
       "count": 1
@@ -12240,6 +12531,11 @@
       "count": 1
     },
     {
+      "id": "political-science",
+      "label": "Political science",
+      "count": 1
+    },
+    {
       "id": "preference-training",
       "label": "Preference training",
       "count": 1
@@ -12287,6 +12583,11 @@
     {
       "id": "research-competitions",
       "label": "Research competitions",
+      "count": 1
+    },
+    {
+      "id": "research-data-construction",
+      "label": "Research data construction",
       "count": 1
     },
     {

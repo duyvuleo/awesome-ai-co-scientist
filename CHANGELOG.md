@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-11-30
+
+- Added REE and its research benchmark, with the reference programs, time budgets and limits of one run per agent and task described in the reading notes.
+- Added HypoEvolve and its comparison of average, weakest and best proposals under alternative parent-selection rules.
+- Added the ACL paper PolitNuggets and its political-science benchmark. The review distinguishes finding an event from correctly recording its attributes.
+
 ## 2026-11-27
 
 - Added full-text appraisals of FIG-MAC, the Hypothesis Evolution Protocol and the Pegasus science gateway evaluation, plus the gateway’s workflow benchmark.

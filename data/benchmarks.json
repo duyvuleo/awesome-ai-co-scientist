@@ -1352,5 +1352,69 @@
     ],
     "summary": "Provides 12 workflow-building tasks and five judgment tasks for agents using PegasusAI Studio. The harness drives a chat session with scripted replies, checks generated workflow projects and requests a model-based rubric score. The release documents per-trial scores and replay outcomes. A fresh evaluation requires the gateway and model endpoints. The release omits transcripts, generated projects and the judge’s written evidence.",
     "status": "Date records introduction in the preprint. Verified the public repository inventory and documentation at c15427637640872a49d96a540a654b1530248196. The authors distinguish analysis of stored scores from running new trials."
+  },
+  {
+    "id": "ree-benchmark",
+    "name": "Research Entrance Exam (REE)",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-11-25",
+    "checked": "2026-11-30",
+    "added_on": "2026-11-30",
+    "url": "https://huggingface.co/datasets/Tokenwave-AI/REE",
+    "paper_url": "https://arxiv.org/abs/2611.34646",
+    "code_url": "https://github.com/TokenWave-AI/REE",
+    "summary": "Provides 100 computational problems in 23 domains, each with a working starter, development feedback, an established reference solution and a grader. Final and intermediate programs are scored on held-out instances. Per-task normalization measures progress from the starter toward an upper bound, then compares it with the reference score. The public package includes evaluation instances and reference solutions, so the evaluation relies on keeping these separate from the agent.",
+    "evidence": "project",
+    "tags": [
+      "scientific-computing",
+      "research-evaluation",
+      "iterative-improvement"
+    ],
+    "sources": [
+      "https://huggingface.co/datasets/Tokenwave-AI/REE",
+      "https://huggingface.co/datasets/Tokenwave-AI/REE/blob/45c5bed3b41e5db3a9255a2449d73dd737a954c9/README.md",
+      "https://arxiv.org/abs/2611.34646",
+      "https://arxiv.org/html/2611.34646v1",
+      "https://github.com/TokenWave-AI/REE",
+      "https://github.com/TokenWave-AI/REE/blob/9c798525f333575f6fe073a90595eb546c2a1977/README.md"
+    ],
+    "related": [
+      "research-entrance-exam"
+    ],
+    "status": "Date records introduction in the preprint. Public task-packaging documentation and the separate configuration repository were verified. Task data and established algorithms retain source-specific licenses."
+  },
+  {
+    "id": "politnuggets-benchmark",
+    "name": "PolitNuggets",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-05-13",
+    "url": "https://huggingface.co/datasets/frankyifei/politnuggets",
+    "paper_url": "https://aclanthology.org/2026.acl-long.2085/",
+    "summary": "Supports evaluation of evidence collection and structured extraction for political-science research. The author release describes pooled reference facts, cached webpages and fixed evidence collections for 400 public officials. The paper scores recovery of events absent from Wikipedia and their detailed attributes separately, tracking search effort. The groups cover different offices, and the published reference covers only facts the collection process surfaced.",
+    "evidence": "project",
+    "tags": [
+      "political-science",
+      "research-data-construction",
+      "multilingual-evaluation",
+      "information-retrieval"
+    ],
+    "sources": [
+      "https://huggingface.co/datasets/frankyifei/politnuggets",
+      "https://huggingface.co/datasets/frankyifei/politnuggets/blob/b6d4e793b83db1ea2f63c1e92e72f0bb0c6fa40e/README.md",
+      "https://aclanthology.org/2026.acl-long.2085/",
+      "https://aclanthology.org/2026.acl-long.2085.pdf",
+      "https://github.com/yifeifrank/poli_searcher",
+      "https://github.com/yifeifrank/poli_searcher/blob/71bff1a7b93be42109fd01ed18f7eae7393b185b/README.md"
+    ],
+    "checked": "2026-11-30",
+    "added_on": "2026-11-30",
+    "related": [
+      "politnuggets"
+    ],
+    "status": "Date identifies the benchmark in the first preprint. The ACL proceedings appeared in July 2026. The author’s public dataset card describes its contents and marks the dataset CC BY 4.0. Only release documentation and metadata were inspected."
   }
 ]

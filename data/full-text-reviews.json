@@ -1113,6 +1113,29 @@
         "pegasus-gateway-skills",
         "pegasus-gateway-prompt-lab"
       ]
+    },
+    {
+      "id": "research-entrance-exam",
+      "primary_source": "https://arxiv.org/abs/2611.34646",
+      "record_ids": [
+        "research-entrance-exam",
+        "ree-benchmark"
+      ]
+    },
+    {
+      "id": "hypoevolve",
+      "primary_source": "https://arxiv.org/abs/2609.15938",
+      "record_ids": [
+        "hypoevolve"
+      ]
+    },
+    {
+      "id": "politnuggets",
+      "primary_source": "https://aclanthology.org/2026.acl-long.2085/",
+      "record_ids": [
+        "politnuggets",
+        "politnuggets-benchmark"
+      ]
     }
   ],
   "reviews": [
@@ -5174,6 +5197,127 @@
           "url": "https://github.com/kthare10/prompt-lab-agent2027/blob/c15427637640872a49d96a540a654b1530248196/README.md",
           "label": "Pinned official evaluation repository README",
           "locator": "Contents, Runs, Trials columns, Tests and omitted artifacts"
+        }
+      ]
+    },
+    {
+      "id": "research-entrance-exam",
+      "primary_source": "https://arxiv.org/abs/2611.34646",
+      "record_ids": [
+        "research-entrance-exam",
+        "ree-benchmark"
+      ],
+      "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+      "version": "arXiv:2611.34646v1, 25 November 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-11-30",
+      "coverage": "Read the 22-page technical report, Sections 1–7 and Appendices A–I, including Figures 1–8 and Tables 1–7. Inspected pinned dataset and code repository documentation. No research tasks, held-out instances, expert solutions or run outputs were downloaded or executed.",
+      "methods": "The authors selected expert-reviewed problems with a quantitative objective, a usable reference program and automated held-out scoring. Each agent has up to 12 hours offline to modify the starter and consult a development checker. The grader later evaluates the final program and versions at one, two, four and eight hours. Scores are clipped to 0–100 between the starter and a task-specific upper bound. Of 100 upper bounds, 89 come from the metric’s definition, seven are computed for the task and four are estimates. Each task uses one established reference, rerun on the same held-out instances under comparable conditions. Sixty references are competition entries or methods published for that problem.",
+      "evaluation": "Four model–harness pairings each ran once on each of 100 tasks across five areas. The expert reference programs averaged 24.4 points. Claude Opus 5.5 in Claude Code averaged 39.6 and exceeded its reference on 86 tasks, while GPT-6.1 Sol in Codex averaged 38.2 and exceeded it on 81. Their margins exceeded five points on 72 and 69 tasks. Across the 60 tasks with competition or problem-specific published references, their win rates were 83% and 82%. Among runs eligible for the shared checkpoint comparison, both means exceed the reference at two hours, but only Claude’s interval excludes zero then. Both intervals exclude zero at four hours. In one language task, tuning and checking on the same data yielded development F1 of 0.996 and held-out F1 of 0.288, below the starter’s 0.319.",
+      "limitations": "Each task compares the submitted program with one adapted human-designed implementation. Its score can differ from the original publication. The study does not compare agents with people developing solutions in parallel. Task bootstrap intervals describe variation across tasks and leave repeat-run variability unmeasured. Harnesses differ, model inference is outside the local compute budget and the common time allowance permits different token use and stopping choices. The score floor conceals how far a solution falls below the starter. Reports of new method combinations rely on a web-enabled model judge tracing the better final method of two selected agents. The benchmark covers predefined, automatically graded problems and leaves problem formulation, experimental validation and new scientific data collection outside the evaluation.",
+      "availability": "The author-linked Hugging Face repository documents task packages with development and held-out data, starter and expert programs, graders and source-specific licenses. Its pinned card identifies two tasks with larger resource allocations than the general study settings. The companion GitHub README describes run configurations, reporting scripts and published scores. Availability was checked through public documentation and metadata.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34646",
+          "label": "arXiv submission history",
+          "locator": "v1 record, first submitted 25 November 2026 at 16:25 UTC and author-linked data resource"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34646v1",
+          "label": "Versioned primary article",
+          "locator": "Sections 3–6, particularly 3.3, 5.2, 5.3.2–5.3.4 and Limitations"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.34646v1",
+          "label": "Versioned 22-page PDF",
+          "locator": "Figures 1–8, Tables 1–7 and Appendices A–I on reference solutions, run settings, method tracing, checkpoint definitions and score distributions"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Tokenwave-AI/REE/blob/45c5bed3b41e5db3a9255a2449d73dd737a954c9/README.md",
+          "label": "Pinned author dataset card",
+          "locator": "Contents, Environment, Scoring, Expert solutions and Licensing"
+        },
+        {
+          "url": "https://github.com/TokenWave-AI/REE/blob/9c798525f333575f6fe073a90595eb546c2a1977/README.md",
+          "label": "Pinned author code repository README",
+          "locator": "Reported Results, Setup and description of run configurations and summary script"
+        }
+      ]
+    },
+    {
+      "id": "hypoevolve",
+      "primary_source": "https://arxiv.org/abs/2609.15938",
+      "record_ids": [
+        "hypoevolve"
+      ],
+      "title": "HypoEvolve: Genetic Algorithms Enable Multi-Agent LLMs to Discover Scientific Hypotheses",
+      "version": "arXiv:2609.15938v1, 14 September 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-11-30",
+      "coverage": "Read the 22-page primary article, including Sections 1–5 and Appendices A–D on scope, the algorithm, statistical comparisons, controls, case studies and prompts. Visually inspected Figures 1–8 and Tables 1–5. References were screened as citation leads.",
+      "methods": "Three roles use the same language model to propose literature-grounded hypotheses, compare pairs on evidence and testability, and revise or combine selected parents. A Bradley–Terry model converts comparisons into fitness rankings, and the system records each proposal’s parentage. Parents and offspring compete for the next population. The authors assessed one final hypothesis per run, after selection, using cancer-specific gene dependency in DepMap and target–disease association in Open Targets. The search was restricted to a list of 61 drugs with mapped targets.",
+      "evaluation": "Across 94 runs in 34 cancer contexts, HypoEvolve and six baselines shared the model, retrieval protocol, vocabulary and answer format. On the common panels, HypoEvolve scored 0.171 versus 0.115 for Tree of Thoughts on DepMap (26 cancer types, paired p=0.0113) and 0.426 versus 0.329 on Open Targets (29 types, p=0.126). The latter difference remained uncertain. Against single-pass generation, gains persisted on 24 held-out types for DepMap and 27 for Open Targets. Fitness-guided versus uniform parent selection held the operators and hypothesis count fixed. Average scores rose by 0.075 and 0.128 respectively, and minimum scores improved on both metrics, while neither population maximum changed detectably.",
+      "limitations": "The external metrics score the relevance of known targets to each cancer. They do not directly assess the generated explanation, novelty, drug response or prospective efficacy. Database evidence may overlap with literature available to retrieval or model training. A control that always chose one drug selected on development data averaged 0.483 on held-out Open Targets versus 0.429 for HypoEvolve, although HypoEvolve scored higher on DepMap. Comparisons of cancer-specific residual scores against four alternative methods did not survive multiple-testing adjustment. Some cancer labels share identical DepMap cell lines. Baseline token budgets differed. The paper reports 206 model calls per HypoEvolve run, including 167 pairwise comparisons, versus 31 for Tree of Thoughts. Configuration and operator ablations used eight cancer types, with one seed per configuration and type.",
+      "availability": "Appendices B and D give the algorithm and role prompts. The paper and arXiv record did not establish a public author-maintained code or benchmark release. A same-name repository describes a different architecture based on executable logic graphs. No software or externally scored scientific tasks were executed.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2609.15938",
+          "label": "arXiv record",
+          "locator": "Title, authors, submission history and manuscript scope"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.15938v1",
+          "label": "Versioned full article",
+          "locator": "Sections 3–4.4, Algorithms and Appendices A–D, including C.4 and C.5 controls"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2609.15938v1",
+          "label": "Complete 22-page PDF",
+          "locator": "Figures 1–8, Tables 1–5 and Algorithm 1. Table 3 reports paired baseline comparisons, Table 4 isolates parent selection, and Appendix C.4 gives the fixed-drug control."
+        }
+      ]
+    },
+    {
+      "id": "politnuggets",
+      "primary_source": "https://aclanthology.org/2026.acl-long.2085/",
+      "record_ids": [
+        "politnuggets",
+        "politnuggets-benchmark"
+      ],
+      "title": "PolitNuggets: Benchmarking Agentic Discovery of Long-Tail Political Facts",
+      "version": "ACL 2026 long-paper proceedings, July 2026, DOI 10.18653/v1/2026.acl-long.2085. Corresponding arXiv:2605.14002v1 first submitted 13 May 2026 at 18:09:03 UTC.",
+      "reading_status": "full-text",
+      "reviewed": "2026-11-30",
+      "coverage": "Read the 24-page ACL proceedings article, including the task, scoring protocol, limitations and ethics sections, appendices A.1–A.5, aggregate plots and Tables 1–4. The case-study appendix was reviewed for the relationship between search traces, candidates and reference entries. Reviewed the author’s code and dataset documentation. No personal records were extracted, no released data files were downloaded and no system was run.",
+      "methods": "A supervisor tracks outstanding questions while a searcher archives source-linked passages. A final coding step combines the report and passages into structured records. The 400-person sample draws US legislators and non-US cabinet members, with separate Wikipedia-seeded and cold-start conditions. FactNet pools supported candidate facts across runs, filters material already present in Wikipedia and asks GPT-5-mini to check additional candidates against their proposing run’s evidence. It scores recovery of events separately from detailed attributes such as official titles and month-level dates. Fixed-context comparisons use passages and full pages from Grok’s Wikipedia-seeded runs.",
+      "evaluation": "With Wikipedia, Grok-4-Fast achieved mean event and detailed-attribute F1 of 0.768 and 0.501 across 193 completed US cases, and 0.712 and 0.475 across 189 non-US cases. Gemini DeepResearch’s US event F1 was slightly higher at 0.778, with a different precision–recall tradeoff. Removing Wikipedia added 3.35 search steps on average across 372 paired Grok cases. Disabling the archive reduced event F1 by about 0.05 in the Grok ablation. Four student annotators rejudged scores across a sample of 40 officials, yielding a reported correlation of 0.87 with the automated judge. An additional search-based audit across 100 officials identified 23 false positives among 3,240 validated candidate facts.",
+      "limitations": "The precision audit cannot estimate facts missed by every system. The reference draws on the systems under evaluation and verification depends on the passages each run chose to retain. The judging prompt favors a likely-true verdict when evidence is ambiguous. Regional comparisons change office type as well as geography, and sample sizes vary with completion. Runs used a changing web at different calendar dates. The four-model capability plots support descriptive associations. Short and long fixed contexts vary in evidence selection as well as length. The evaluations measure production of structured research data. Effects on downstream political-science conclusions were untested.",
+      "availability": "The author provides the search-pipeline repository and a separate benchmark card for pooled references, cached pages and static-context inputs. Appendix A.1.1 describes reconstructing static baselines and FactNet scoring from the released artifacts and prompts. The repository documentation confirms the search package. A standalone scoring implementation was not established. The dataset card declares CC BY 4.0. Inspection covered public metadata and documentation only.",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.acl-long.2085/",
+          "label": "ACL Anthology proceedings record",
+          "locator": "ACL 2026 Volume 1, July 2026, pages 45012–45035 and DOI"
+        },
+        {
+          "url": "https://aclanthology.org/2026.acl-long.2085.pdf",
+          "label": "Published article and appendices",
+          "locator": "Sections 2–6 and 9–11. Figure 3, Tables 1–4, Appendix A.1.1 audit and ablation, A.2–A.3 contrasts and baselines, A.4–A.5 examples and evaluation prompts."
+        },
+        {
+          "url": "https://arxiv.org/abs/2605.14002",
+          "label": "arXiv submission and version",
+          "locator": "May 13, 2026 submission history for v1"
+        },
+        {
+          "url": "https://github.com/yifeifrank/poli_searcher/blob/71bff1a7b93be42109fd01ed18f7eae7393b185b/README.md",
+          "label": "Pinned author pipeline README",
+          "locator": "Included, quickstart, smoke run and search-package examples"
+        },
+        {
+          "url": "https://huggingface.co/datasets/frankyifei/politnuggets/blob/b6d4e793b83db1ea2f63c1e92e72f0bb0c6fa40e/README.md",
+          "label": "Pinned author dataset card",
+          "locator": "Consolidated Ground Truth, Cached webpages, LRM evaluation package, Companion code and license metadata"
         }
       ]
     }
