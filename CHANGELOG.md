@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-01
+
+- Added full-text reviews of AI-controlled quantum microscopy of magnetic minerals and AIRS-Bench, plus the AIRS-Bench benchmark record. The benchmark results are tied to arXiv v3. TMLR publication was verified separately.
+- Updated Biomni’s paper and linked system to the Science publication. The publisher restored an omitted supplementary section on 21 August. The journal appraisal documents the accessible evidence and remaining full-text gap.
+- Updated DefectSkills for its revised workflow and released validation guide. Clarified that a separate developer has published a HEP port while the original study implementation remains unverified.
+
 ## 2026-11-30
 
 - Added REE and its research benchmark, with the reference programs, time budgets and limits of one run per agent and task described in the reading notes.

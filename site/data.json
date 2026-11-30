@@ -1,14 +1,42 @@
 {
   "schema_version": 1,
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 109,
+    "paper": 111,
     "system": 20,
     "tool": 34,
-    "benchmark": 51
+    "benchmark": 52
   },
   "works": [
+    {
+      "id": "autonomous-quantum-mineral-microscopy",
+      "name": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
+      "date": "2026-11-26",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Agents calibrated a quantum diamond microscope and measured stray magnetic fields in a polished mine-tailings section. Researchers prepared the sample, set goals, checked calibration and reviewed interpretations. Combining field maps with existing electron microscopy, the agents fitted remanent magnetic moments per unit area for 70 grains and found a nearly tenfold spread. The strongest grains support a magnetite-like interpretation, while the mineral identity of weaker grains remains ambiguous.",
+      "entry_ids": [
+        "autonomous-quantum-mineral-microscopy"
+      ],
+      "themes": [
+        "geoscience",
+        "human-ai-collaboration",
+        "laboratory-automation",
+        "quantum-sensing"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-01"
+    },
     {
       "id": "fig-mac",
       "name": "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation",
@@ -888,7 +916,7 @@
       "date": "2026-11-03",
       "year": 2026,
       "kind": "paper",
-      "summary": "Packages expert defect-calculation protocols as reusable prompts for VASP setup, convergence checks, finite-size corrections, formation energies, and thermodynamic analysis. A BaCd2P2 demonstration covers seven defect species but requires researcher intervention on restart diagnosis, directory mapping, and substitution of a custom solver. The run informed prompt refinement; it does not establish held-out reliability or detailed defect-physics validation. Reference scripts and calculation data are linked.",
+      "summary": "Encodes expert guidance for agents running VASP point-defect calculations. The revised protocol records random seeds for interstitial screening and traces each static calculation to its converged structure before computing formation energies. In one BaCd2P2 demonstration, researchers corrected restart handling, directory mapping and an unapproved solver substitution. The same run informed prompt refinement and leaves reliability on new materials unmeasured.",
       "entry_ids": [
         "defectskills",
         "defectskills-tool"
@@ -2989,6 +3017,36 @@
       "added_on": "2026-10-22"
     },
     {
+      "id": "airs-bench-paper",
+      "name": "AIRS-Bench: A Suite of Tasks for Frontier AI Research Science Agents",
+      "date": "2026-02-06",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether agents can design, train and evaluate models for 20 machine-learning problems given a task description and data. The February preprint reports that at least one run exceeded the published reference score on four tasks. Invalid runs score zero, and the weakest observed run helps set the comparison scale. Results depend on the agent procedure, submission reliability and the chosen literature reference.",
+      "entry_ids": [
+        "airs-bench-paper",
+        "airs-bench"
+      ],
+      "themes": [
+        "experiment-design",
+        "ml-research",
+        "model-selection",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-01"
+    },
+    {
       "id": "fire-bench",
       "name": "FIRE-Bench",
       "date": "2026-02-02",
@@ -3350,11 +3408,11 @@
     },
     {
       "id": "biomni",
-      "name": "Biomni: A General-Purpose Biomedical AI Agent",
+      "name": "Autonomous biomedical research with an artificial intelligence agent",
       "date": "2025-06-02",
       "year": 2025,
       "kind": "paper",
-      "summary": "Combines retrieval-guided planning and executable code with an environment of biomedical tools, software, and databases. Evaluations span heterogeneous tasks, multimodal data analysis, and experimental protocol design. The reported breadth supports biomedical research assistance; benchmark performance and protocol case studies should not be treated as general clinical validation.",
+      "summary": "Biomni lets researchers pose a biomedical question, then plans analyses and selects tools using retrieved information. The authors report performance across ten task categories and case studies with expert involvement. These evaluations give evidence for particular research workflows. General clinical reliability and independent reproduction remain unestablished.",
       "entry_ids": [
         "biomni",
         "biomni-system"
@@ -4593,6 +4651,34 @@
     }
   ],
   "records": [
+    {
+      "id": "autonomous-quantum-mineral-microscopy",
+      "kind": "paper",
+      "name": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36672",
+      "evidence": "preprint",
+      "summary": "Agents calibrated a quantum diamond microscope and measured stray magnetic fields in a polished mine-tailings section. Researchers prepared the sample, set goals, checked calibration and reviewed interpretations. Combining field maps with existing electron microscopy, the agents fitted remanent magnetic moments per unit area for 70 grains and found a nearly tenfold spread. The strongest grains support a magnetite-like interpretation, while the mineral identity of weaker grains remains ambiguous.",
+      "tags": [
+        "quantum-sensing",
+        "geoscience",
+        "laboratory-automation",
+        "human-ai-collaboration"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.36672",
+        "https://arxiv.org/html/2611.36672v1",
+        "https://arxiv.org/pdf/2611.36672v1"
+      ],
+      "checked": "2026-12-01",
+      "added_on": "2026-12-01",
+      "status": "Preprint v1, first submitted 26 November 2026. No journal or proceedings record, public agent implementation or separate calibration-task release was verified.",
+      "work_id": "autonomous-quantum-mineral-microscopy",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#autonomous-quantum-mineral-microscopy",
+      "code_links": []
+    },
     {
       "id": "fig-mac",
       "name": "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation",
@@ -5910,7 +5996,7 @@
       "year": 2026,
       "date": "2026-11-03",
       "url": "https://arxiv.org/abs/2611.05654",
-      "summary": "Packages expert defect-calculation protocols as reusable prompts for VASP setup, convergence checks, finite-size corrections, formation energies, and thermodynamic analysis. A BaCd2P2 demonstration covers seven defect species but requires researcher intervention on restart diagnosis, directory mapping, and substitution of a custom solver. The run informed prompt refinement; it does not establish held-out reliability or detailed defect-physics validation. Reference scripts and calculation data are linked.",
+      "summary": "Encodes expert guidance for agents running VASP point-defect calculations. The revised protocol records random seeds for interstitial screening and traces each static calculation to its converged structure before computing formation energies. In one BaCd2P2 demonstration, researchers corrected restart handling, directory mapping and an unapproved solver substitution. The same run informed prompt refinement and leaves reliability on new materials unmeasured.",
       "evidence": "preprint",
       "tags": [
         "materials-science",
@@ -5921,14 +6007,18 @@
       "sources": [
         "https://arxiv.org/abs/2611.05654",
         "https://arxiv.org/html/2611.05654v1",
-        "https://github.com/zy75-prog/DefectSkills/blob/2590e2be35c17fae79a7f538e8c191dc20372b6c/README.md"
+        "https://github.com/zy75-prog/DefectSkills/blob/2590e2be35c17fae79a7f538e8c191dc20372b6c/README.md",
+        "https://arxiv.org/html/2611.05654v2",
+        "https://arxiv.org/pdf/2611.05654v2",
+        "https://doi.org/10.5281/zenodo.23930584"
       ],
-      "checked": "2026-11-09",
+      "checked": "2026-12-01",
       "added_on": "2026-11-07",
       "related": [
         "defectskills-tool"
       ],
       "code_url": "https://github.com/zy75-prog/DefectSkills",
+      "status": "Preprint first submitted 3 November 2026 and revised 8 November. Version 2 changes the calculation protocol and retains the original demonstration. No linked journal or proceedings record verified.",
       "work_id": "defectskills",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#defectskills",
       "code_links": [
@@ -8096,8 +8186,8 @@
         "https://arxiv.org/pdf/2607.09195v1",
         "https://nmdl-mizo.github.io/en/manuscript/"
       ],
-      "status": "Preprint v1, submitted 10 July 2026. The Mizoguchi Lab lists the manuscript as submitted. The paper describes code release upon publication. A public HEP implementation and a journal or proceedings record remain unverified.",
-      "checked": "2026-11-27",
+      "status": "Preprint v1, submitted 10 July 2026. The author lab lists the manuscript as submitted and the paper describes releasing the study code upon publication. A third party documents a JavaScript port of the protocol. The original study harness and a peer-reviewed venue record remain unverified.",
+      "checked": "2026-12-01",
       "added_on": "2026-11-27",
       "work_id": "hypothesis-evolution-protocol",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#hypothesis-evolution-protocol",
@@ -8747,6 +8837,83 @@
       "code_links": []
     },
     {
+      "id": "airs-bench",
+      "name": "AI Research Science Benchmark (AIRS-Bench)",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-02-06",
+      "checked": "2026-12-01",
+      "added_on": "2026-12-01",
+      "url": "https://github.com/facebookresearch/airs-bench",
+      "paper_url": "https://arxiv.org/abs/2602.06855",
+      "code_url": "https://github.com/facebookresearch/airs-bench",
+      "summary": "Packages 20 tasks in seven categories, drawn from 17 machine-learning papers and 16 datasets. Agents receive a scientific objective, data and an executable scoring specification. They construct a solution without baseline code. The benchmark reports valid submissions, normalized performance and pairwise ratings. The reference score comes from the literature. The authors document specifications for two frameworks and scripts for preparing the data.",
+      "evidence": "project",
+      "tags": [
+        "ml-research",
+        "research-evaluation",
+        "model-selection",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/facebookresearch/airs-bench",
+        "https://github.com/facebookresearch/airs-bench/blob/18e4f1d501069cf7d7e2740d81c2ca748c56a6a1/README.md",
+        "https://arxiv.org/abs/2602.06855",
+        "https://arxiv.org/html/2602.06855v3"
+      ],
+      "related": [
+        "airs-bench-paper"
+      ],
+      "status": "Date identifies introduction in the preprint. Public repository documentation verified at 18e4f1d501069cf7d7e2740d81c2ca748c56a6a1. No separate first public code-release date was established.",
+      "work_id": "airs-bench-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#airs-bench",
+      "code_links": [
+        "https://github.com/facebookresearch/airs-bench",
+        "https://github.com/facebookresearch/airs-bench/blob/18e4f1d501069cf7d7e2740d81c2ca748c56a6a1/README.md"
+      ]
+    },
+    {
+      "id": "airs-bench-paper",
+      "name": "AIRS-Bench: A Suite of Tasks for Frontier AI Research Science Agents",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-02-06",
+      "checked": "2026-12-01",
+      "added_on": "2026-12-01",
+      "url": "https://arxiv.org/abs/2602.06855",
+      "code_url": "https://github.com/facebookresearch/airs-bench",
+      "summary": "Tests whether agents can design, train and evaluate models for 20 machine-learning problems given a task description and data. The February preprint reports that at least one run exceeded the published reference score on four tasks. Invalid runs score zero, and the weakest observed run helps set the comparison scale. Results depend on the agent procedure, submission reliability and the chosen literature reference.",
+      "evidence": "peer-reviewed",
+      "tags": [
+        "ml-research",
+        "research-evaluation",
+        "experiment-design",
+        "code-available"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2602.06855",
+        "https://arxiv.org/html/2602.06855v3",
+        "https://arxiv.org/pdf/2602.06855v3",
+        "https://jmlr.org/tmlr/papers/",
+        "https://jmlr.org/tmlr/papers/bib/ELg8kRK9Wd.bib",
+        "https://openreview.net/forum?id=ELg8kRK9Wd",
+        "https://github.com/facebookresearch/airs-bench",
+        "https://github.com/facebookresearch/airs-bench/blob/18e4f1d501069cf7d7e2740d81c2ca748c56a6a1/README.md"
+      ],
+      "related": [
+        "airs-bench"
+      ],
+      "status": "First submitted 6 February 2026. The latest arXiv revision is v3, dated 16 February. TMLR lists the paper in October 2026. The full-text assessment covers arXiv v3. The final journal manuscript could not be retrieved for version comparison.",
+      "work_id": "airs-bench-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#airs-bench-paper",
+      "code_links": [
+        "https://github.com/facebookresearch/airs-bench",
+        "https://github.com/facebookresearch/airs-bench/blob/18e4f1d501069cf7d7e2740d81c2ca748c56a6a1/README.md"
+      ]
+    },
+    {
       "id": "fire-bench",
       "name": "FIRE-Bench",
       "kind": "benchmark",
@@ -9053,7 +9220,7 @@
       "date": "2026",
       "url": "https://github.com/zy75-prog/DefectSkills",
       "paper_url": "https://arxiv.org/abs/2611.05654",
-      "summary": "Provides reusable prompts, human decision points, and optional reference scripts for VASP-based point-defect calculations. The public release contains the workflow manuscript and supporting analysis files; running it requires a configured scientific-computing environment and appropriate VASP access. It is guidance for an agent, rather than a standalone autonomous engine, and the reported demonstration still required scientific and execution corrections.",
+      "summary": "Organizes point-defect calculations into twelve Markdown skills. A workflow graph shows which stages depend on prior outputs and where researchers make decisions. An optional guide helps users assess charge corrections, missing charge states, transition levels and possible metastable structures after calculating formation energies. It specifies how to document unresolved cases and request follow-up calculations. Running the workflow requires a configured VASP environment.",
       "evidence": "project",
       "tags": [
         "code-available",
@@ -9064,18 +9231,26 @@
       "sources": [
         "https://github.com/zy75-prog/DefectSkills",
         "https://github.com/zy75-prog/DefectSkills/blob/2590e2be35c17fae79a7f538e8c191dc20372b6c/README.md",
-        "https://arxiv.org/html/2611.05654v1"
+        "https://arxiv.org/html/2611.05654v1",
+        "https://arxiv.org/html/2611.05654v2",
+        "https://github.com/zy75-prog/DefectSkills/blob/90d2c09b2b987f5f22d4cee0578544d55440a293/README.md",
+        "https://github.com/zy75-prog/DefectSkills/blob/90d2c09b2b987f5f22d4cee0578544d55440a293/skills/README.md",
+        "https://github.com/zy75-prog/DefectSkills/blob/90d2c09b2b987f5f22d4cee0578544d55440a293/validation/defectskills_validation_section.tex"
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-12-01",
       "added_on": "2026-11-07",
       "related": [
         "defectskills"
       ],
+      "status": "The inspected repository at 90d2c09b2b987f5f22d4cee0578544d55440a293 contains the manuscript prompts, twelve Markdown skills, five optional scripts or templates and a separate validation guide. The guide describes proposed checks. GitHub listed no releases. A first public software-release day was not established.",
       "work_id": "defectskills",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#defectskills-tool",
       "code_links": [
         "https://github.com/zy75-prog/DefectSkills",
-        "https://github.com/zy75-prog/DefectSkills/blob/2590e2be35c17fae79a7f538e8c191dc20372b6c/README.md"
+        "https://github.com/zy75-prog/DefectSkills/blob/2590e2be35c17fae79a7f538e8c191dc20372b6c/README.md",
+        "https://github.com/zy75-prog/DefectSkills/blob/90d2c09b2b987f5f22d4cee0578544d55440a293/README.md",
+        "https://github.com/zy75-prog/DefectSkills/blob/90d2c09b2b987f5f22d4cee0578544d55440a293/skills/README.md",
+        "https://github.com/zy75-prog/DefectSkills/blob/90d2c09b2b987f5f22d4cee0578544d55440a293/validation/defectskills_validation_section.tex"
       ]
     },
     {
@@ -9926,15 +10101,15 @@
     },
     {
       "id": "biomni",
-      "name": "Biomni: A General-Purpose Biomedical AI Agent",
+      "name": "Autonomous biomedical research with an artificial intelligence agent",
       "kind": "paper",
       "category": "domain-science",
       "year": 2025,
       "date": "2025-06-02",
-      "url": "https://doi.org/10.1101/2025.05.30.656746",
+      "url": "https://doi.org/10.1126/science.adz4351",
       "code_url": "https://github.com/snap-stanford/Biomni",
-      "summary": "Combines retrieval-guided planning and executable code with an environment of biomedical tools, software, and databases. Evaluations span heterogeneous tasks, multimodal data analysis, and experimental protocol design. The reported breadth supports biomedical research assistance; benchmark performance and protocol case studies should not be treated as general clinical validation.",
-      "evidence": "preprint",
+      "summary": "Biomni lets researchers pose a biomedical question, then plans analyses and selects tools using retrieved information. The authors report performance across ten task categories and case studies with expert involvement. These evaluations give evidence for particular research workflows. General clinical reliability and independent reproduction remain unestablished.",
+      "evidence": "peer-reviewed",
       "tags": [
         "biomedicine",
         "code-execution",
@@ -9942,13 +10117,21 @@
       ],
       "sources": [
         "https://doi.org/10.1101/2025.05.30.656746",
-        "https://biomni.stanford.edu/paper.pdf"
+        "https://biomni.stanford.edu/paper.pdf",
+        "https://doi.org/10.1126/science.adz4351",
+        "https://www.science.org/doi/10.1126/science.adz4351",
+        "https://pubmed.ncbi.nlm.nih.gov/42424436/",
+        "https://phylo.bio/research",
+        "https://www.eurekalert.org/news-releases/1134718",
+        "https://api.crossref.org/works/10.1126/science.adz4351",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2025.05.30.656746"
       ],
-      "checked": "2026-10-22",
+      "checked": "2026-12-01",
       "related": [
         "biomni-system"
       ],
       "added_on": "2026-10-22",
+      "status": "Published in Science on 9 July 2026, in the issue dated 20 August. A 21 August publisher correction restored an omitted section of the supplementary materials. The catalog date preserves the first bioRxiv posting on 2 June 2025. Journal publication and correction verified. Full journal text and the corrected supplement remain unappraised.",
       "work_id": "biomni",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#biomni",
       "code_links": [
@@ -10444,9 +10627,9 @@
       "year": 2025,
       "date": "2025",
       "url": "https://github.com/snap-stanford/Biomni",
-      "paper_url": "https://doi.org/10.1101/2025.05.30.656746",
+      "paper_url": "https://doi.org/10.1126/science.adz4351",
       "summary": "A biomedical research agent that combines retrieval-guided planning with executable code and a broad scientific software environment. Its repository exposes the agent, environment setup, tutorials, and supported research workflows. It is useful for investigating tool-rich biological analysis; biomedical task demonstrations do not establish clinical safety or reliability across all research domains.",
-      "evidence": "preprint",
+      "evidence": "peer-reviewed",
       "tags": [
         "code-available",
         "biomedicine",
@@ -10455,13 +10638,16 @@
       ],
       "sources": [
         "https://github.com/snap-stanford/Biomni",
-        "https://doi.org/10.1101/2025.05.30.656746"
+        "https://doi.org/10.1101/2025.05.30.656746",
+        "https://doi.org/10.1126/science.adz4351",
+        "https://phylo.bio/research"
       ],
-      "checked": "2026-10-22",
+      "checked": "2026-12-01",
       "related": [
         "biomni"
       ],
       "added_on": "2026-10-22",
+      "status": "The linked research paper appeared in Science. The system’s software description retains the earlier source inspection. The publication-status update involved no new execution or capability test.",
       "work_id": "biomni",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#biomni-system",
       "code_links": [
@@ -11518,7 +11704,7 @@
     {
       "id": "human-ai-collaboration",
       "label": "Human–AI collaboration",
-      "count": 21
+      "count": 22
     },
     {
       "id": "hypothesis-generation",
@@ -11536,13 +11722,13 @@
       "count": 16
     },
     {
-      "id": "provenance",
-      "label": "Provenance",
-      "count": 14
-    },
-    {
       "id": "research-evaluation",
       "label": "Research evaluation",
+      "count": 15
+    },
+    {
+      "id": "provenance",
+      "label": "Provenance",
       "count": 14
     },
     {
@@ -11606,13 +11792,13 @@
       "count": 7
     },
     {
-      "id": "evolutionary-search",
-      "label": "Evolutionary search",
-      "count": 6
-    },
-    {
       "id": "laboratory-automation",
       "label": "Laboratory automation",
+      "count": 7
+    },
+    {
+      "id": "evolutionary-search",
+      "label": "Evolutionary search",
       "count": 6
     },
     {
@@ -11693,6 +11879,11 @@
     {
       "id": "evidence",
       "label": "Evidence",
+      "count": 3
+    },
+    {
+      "id": "experiment-design",
+      "label": "Experiment design",
       "count": 3
     },
     {
@@ -11816,8 +12007,8 @@
       "count": 2
     },
     {
-      "id": "experiment-design",
-      "label": "Experiment design",
+      "id": "geoscience",
+      "label": "Geoscience",
       "count": 2
     },
     {
@@ -12261,11 +12452,6 @@
       "count": 1
     },
     {
-      "id": "geoscience",
-      "label": "Geoscience",
-      "count": 1
-    },
-    {
       "id": "governance",
       "label": "Governance",
       "count": 1
@@ -12446,6 +12632,11 @@
       "count": 1
     },
     {
+      "id": "ml-research",
+      "label": "Ml research",
+      "count": 1
+    },
+    {
       "id": "model-development",
       "label": "Model development",
       "count": 1
@@ -12453,6 +12644,11 @@
     {
       "id": "model-discovery",
       "label": "Model discovery",
+      "count": 1
+    },
+    {
+      "id": "model-selection",
+      "label": "Model selection",
       "count": 1
     },
     {
@@ -12568,6 +12764,11 @@
     {
       "id": "quantum-physics",
       "label": "Quantum physics",
+      "count": 1
+    },
+    {
+      "id": "quantum-sensing",
+      "label": "Quantum sensing",
       "count": 1
     },
     {

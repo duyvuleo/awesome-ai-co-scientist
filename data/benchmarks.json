@@ -1416,5 +1416,36 @@
       "politnuggets"
     ],
     "status": "Date identifies the benchmark in the first preprint. The ACL proceedings appeared in July 2026. The author’s public dataset card describes its contents and marks the dataset CC BY 4.0. Only release documentation and metadata were inspected."
+  },
+  {
+    "id": "airs-bench",
+    "name": "AI Research Science Benchmark (AIRS-Bench)",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-02-06",
+    "checked": "2026-12-01",
+    "added_on": "2026-12-01",
+    "url": "https://github.com/facebookresearch/airs-bench",
+    "paper_url": "https://arxiv.org/abs/2602.06855",
+    "code_url": "https://github.com/facebookresearch/airs-bench",
+    "summary": "Packages 20 tasks in seven categories, drawn from 17 machine-learning papers and 16 datasets. Agents receive a scientific objective, data and an executable scoring specification. They construct a solution without baseline code. The benchmark reports valid submissions, normalized performance and pairwise ratings. The reference score comes from the literature. The authors document specifications for two frameworks and scripts for preparing the data.",
+    "evidence": "project",
+    "tags": [
+      "ml-research",
+      "research-evaluation",
+      "model-selection",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/facebookresearch/airs-bench",
+      "https://github.com/facebookresearch/airs-bench/blob/18e4f1d501069cf7d7e2740d81c2ca748c56a6a1/README.md",
+      "https://arxiv.org/abs/2602.06855",
+      "https://arxiv.org/html/2602.06855v3"
+    ],
+    "related": [
+      "airs-bench-paper"
+    ],
+    "status": "Date identifies introduction in the preprint. Public repository documentation verified at 18e4f1d501069cf7d7e2740d81c2ca748c56a6a1. No separate first public code-release date was established."
   }
 ]

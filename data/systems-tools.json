@@ -236,9 +236,9 @@
     "year": 2025,
     "date": "2025",
     "url": "https://github.com/snap-stanford/Biomni",
-    "paper_url": "https://doi.org/10.1101/2025.05.30.656746",
+    "paper_url": "https://doi.org/10.1126/science.adz4351",
     "summary": "A biomedical research agent that combines retrieval-guided planning with executable code and a broad scientific software environment. Its repository exposes the agent, environment setup, tutorials, and supported research workflows. It is useful for investigating tool-rich biological analysis; biomedical task demonstrations do not establish clinical safety or reliability across all research domains.",
-    "evidence": "preprint",
+    "evidence": "peer-reviewed",
     "tags": [
       "code-available",
       "biomedicine",
@@ -247,13 +247,16 @@
     ],
     "sources": [
       "https://github.com/snap-stanford/Biomni",
-      "https://doi.org/10.1101/2025.05.30.656746"
+      "https://doi.org/10.1101/2025.05.30.656746",
+      "https://doi.org/10.1126/science.adz4351",
+      "https://phylo.bio/research"
     ],
-    "checked": "2026-10-22",
+    "checked": "2026-12-01",
     "related": [
       "biomni"
     ],
-    "added_on": "2026-10-22"
+    "added_on": "2026-10-22",
+    "status": "The linked research paper appeared in Science. The system’s software description retains the earlier source inspection. The publication-status update involved no new execution or capability test."
   },
   {
     "id": "virtual-lab-system",
@@ -1126,7 +1129,7 @@
     "date": "2026",
     "url": "https://github.com/zy75-prog/DefectSkills",
     "paper_url": "https://arxiv.org/abs/2611.05654",
-    "summary": "Provides reusable prompts, human decision points, and optional reference scripts for VASP-based point-defect calculations. The public release contains the workflow manuscript and supporting analysis files; running it requires a configured scientific-computing environment and appropriate VASP access. It is guidance for an agent, rather than a standalone autonomous engine, and the reported demonstration still required scientific and execution corrections.",
+    "summary": "Organizes point-defect calculations into twelve Markdown skills. A workflow graph shows which stages depend on prior outputs and where researchers make decisions. An optional guide helps users assess charge corrections, missing charge states, transition levels and possible metastable structures after calculating formation energies. It specifies how to document unresolved cases and request follow-up calculations. Running the workflow requires a configured VASP environment.",
     "evidence": "project",
     "tags": [
       "code-available",
@@ -1137,13 +1140,18 @@
     "sources": [
       "https://github.com/zy75-prog/DefectSkills",
       "https://github.com/zy75-prog/DefectSkills/blob/2590e2be35c17fae79a7f538e8c191dc20372b6c/README.md",
-      "https://arxiv.org/html/2611.05654v1"
+      "https://arxiv.org/html/2611.05654v1",
+      "https://arxiv.org/html/2611.05654v2",
+      "https://github.com/zy75-prog/DefectSkills/blob/90d2c09b2b987f5f22d4cee0578544d55440a293/README.md",
+      "https://github.com/zy75-prog/DefectSkills/blob/90d2c09b2b987f5f22d4cee0578544d55440a293/skills/README.md",
+      "https://github.com/zy75-prog/DefectSkills/blob/90d2c09b2b987f5f22d4cee0578544d55440a293/validation/defectskills_validation_section.tex"
     ],
-    "checked": "2026-11-07",
+    "checked": "2026-12-01",
     "added_on": "2026-11-07",
     "related": [
       "defectskills"
-    ]
+    ],
+    "status": "The inspected repository at 90d2c09b2b987f5f22d4cee0578544d55440a293 contains the manuscript prompts, twelve Markdown skills, five optional scripts or templates and a separate validation guide. The guide describes proposed checks. GitHub listed no releases. A first public software-release day was not established."
   },
   {
     "id": "astrophysics-auto-research-system",

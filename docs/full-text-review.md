@@ -9,9 +9,9 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 145 |
-| Partial appraisal; access gaps | 7 |
-| Appraisal incomplete | 2 |
+| Full text appraised | 147 |
+| Partial appraisal; access gaps | 8 |
+| Appraisal incomplete | 1 |
 
 **Full text** covers the stated version’s methods, results, tables, figures, and substantive attached appendices. Coverage notes identify unavailable supplements, publication-version differences, and excluded raw artifacts. Reading is not execution or independent reproduction.
 
@@ -23,6 +23,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 
 | Catalog date | Work | Reading coverage |
 | --- | --- | --- |
+| 2026-11-26 | [An AI scientist for autonomous quantum microscopy of magnetic minerals](#autonomous-quantum-mineral-microscopy) | Full text |
 | 2026-11-25 | [FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation](#fig-mac) | Full text |
 | 2026-11-25 | [REE: A Scientific Research Entrance Exam for AI Agents](#research-entrance-exam) | Full text |
 | 2026-11-24 | [RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](#recurscibench) | Full text |
@@ -121,6 +122,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-03-11 | [RINoBench](#rinobench) | Full text |
 | 2026-03-09 | [EvoScientist: Towards Multi-Agent Evolving AI Scientists for End-to-End Scientific Discovery](#evoscientist) | Full text |
 | 2026-03-04 | [MOOSE-Star: Unlocking Tractable Training for Scientific Discovery by Breaking the Complexity Barrier](#moose-star) | Full text |
+| 2026-02-06 | [AIRS-Bench: A Suite of Tasks for Frontier AI Research Science Agents](#airs-bench-paper) | Full text |
 | 2026-02-02 | [FIRE-Bench](#fire-bench) | Full text |
 | 2026 | [Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap](#verification-gap-survey) | Full text |
 | 2026 | [PaperBanana](#paperbanana-tool) | Full text |
@@ -131,7 +133,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2025-07-29 | [The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies](#virtual-lab) | Incomplete |
 | 2025-06-25 | [The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas](#ideation-execution-gap) | Full text |
 | 2025-06-16 | [AlphaEvolve: A coding agent for scientific and algorithmic discovery](#alphaevolve) | Full text |
-| 2025-06-02 | [Biomni: A General-Purpose Biomedical AI Agent](#biomni) | Incomplete |
+| 2025-06-02 | [Autonomous biomedical research with an artificial intelligence agent](#biomni) | Partial |
 | 2025-05-26 | [ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows](#scienceboard) | Full text |
 | 2025-05-25 | [MOOSE-Chem2: Exploring LLM Limits in Fine-Grained Scientific Hypothesis Discovery via Hierarchical Search](#moose-chem2) | Full text |
 | 2025-05-24 | [AI-Researcher: Autonomous Scientific Innovation](#ai-researcher) | Full text |
@@ -177,6 +179,22 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2023-05-23 | [SciMON: Scientific Inspiration Machines Optimized for Novelty](#scimon) | Full text |
 | 2021 | [ASReview LAB](#asreview-tool) | Full text |
 | 2009-04-03 | [The Automation of Science (Robot Scientist Adam)](#robot-scientist-adam) | Partial |
+
+<a id="autonomous-quantum-mineral-microscopy"></a>
+
+## An AI scientist for autonomous quantum microscopy of magnetic minerals
+
+**Version:** arXiv:2611.36672v1, submitted 26 November 2026 at 21:49:20 UTC.. **Reading status:** Full text. **Recorded:** 2026-12-01. **Coverage:** Read all seven PDF pages, Sections I–IV, acknowledgments and references, and inspected every panel of Figures 1–4. The article has no tables or substantive appendices. The arXiv record identifies no ancillary supplement.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Researchers supplied the physical setup and polished tailings section, set the scientific goals, checked initial instrument operation and calibration, and retained safety responsibility. Between plan reviews the agents wrote control tools from instrument documentation, focused the microscope, calibrated three bias coils, selected subsequent measurements and recorded outputs. They acquired infrared images and optically detected magnetic resonance spectra, reconstructed stray-field maps and registered them against existing scanning electron microscopy and elemental maps. The agents fitted one effective remanent moment per unit area to each eligible bright, iron-rich grain to explain overlapping stray fields. |
+| Evaluation | Across 12 current settings withheld from calibration fitting, the median field-vector prediction error was 1.2 µT, compared with 1.9 µT photon shot noise per image bin. Eight models were separately scored on five tasks using saved calibration data. A mosaic of 36 infrared images provided a common coordinate system. Reducing the bias from 1.11 to 0.52 mT reduced stray-field amplitude by about 11%, and the dominant component retained its sign upon field reversal, supporting predominantly remanent magnetism. Restricting candidate sources to bright grains gave a smaller field residual than every one of 50 random sets matched on area, size distribution and degrees of freedom. The fitted moment per unit area spanned nearly a factor of ten across 70 resolvable grains of similar electron-image contrast. |
+| Interpretation and limits | The physical observations come from one microscope and one prepared section. The grain moments depend on source selection and an inverse model. The strongest estimates exceed the modeled hematite limit, but weaker signals remain compatible with either a hematite-dominated population or fine, high-coercivity magnetite. Electron images and elemental maps cannot uniquely identify those phases. The eight-model comparison reuses saved data and does not measure live hardware operation by each model. The paper gives no controlled labor-time comparison or detailed task-by-task grading protocol. Researchers reviewed plans and conclusions and managed physical changes to the apparatus. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2611.36672) — Single v1 entry and subject classifications · [Primary full-text article](https://arxiv.org/html/2611.36672v1) — Sections II–III and Figures 1–4 for human roles, calibration, physical imaging and mineral inference. Section IV for oversight and proposed extensions. · [Illustrated v1 PDF](https://arxiv.org/pdf/2611.36672v1) — pp. 2–5, Figures 1–4 including all calibration, imaging and random-source comparisons. Ref. 21 identifies the prior pulse-control work. · [Cited QORA pulse-control paper](https://arxiv.org/abs/2611.21765) — Title, authors, task and distinct arXiv submission identity.
+
+Catalog: [An AI scientist for autonomous quantum microscopy of magnetic minerals](papers.md#autonomous-quantum-mineral-microscopy).
 
 <a id="fig-mac"></a>
 
@@ -646,15 +664,15 @@ Catalog: [A semi-autonomous multi-agent pipeline for high-energy astrophysics re
 
 ## DefectSkills: Guiding AI agents through first-principles calculations for point defects in semiconductors and insulators
 
-**Version:** arXiv:2611.05654v1. **Reading status:** Full text. **Recorded:** 2026-11-09. **Coverage:** Entire inspected paper, all substantive attached appendices, methods, tables and figures read. Raw study artifacts and research code were not independently audited.
+**Version:** arXiv:2611.05654v2, revised 8 November 2026. First submitted 3 November 2026.. **Reading status:** Full text. **Recorded:** 2026-12-01. **Coverage:** Compared the full 12-page v1 and 13-page v2 articles, including all three figures in each, the setup instructions, twelve workflow stages, demonstration, availability statement and authors’ AI-use declaration. Neither version has a numbered results table or substantive appendix. Read the separately published workflow index and scientific-validation companion, and checked the Zenodo deposit metadata. No simulation archive was downloaded.
 
 | Aspect | Appraisal |
 | --- | --- |
-| Method | Expert defect-calculation protocols become reusable prompts for VASP setup, convergence checks, finite-size corrections, formation energies, and thermodynamic analysis. |
-| Evaluation | A BaCd2P2 demonstration covers seven defect species and 29 charge-state calculations. Researchers intervene in restart diagnosis, path mapping, and replacement of a custom solver that the agent initially treated as checked. |
-| Interpretation and limits | The demonstration informs prompt refinement rather than testing frozen prompts on held-out materials. Successful workflow execution does not independently validate every defect-physics interpretation. Linked scripts and calculation data support inspection but were not executed in this review. |
+| Method | Researchers choose the material, charge states, computational environment and scientific settings. The agent prepares and monitors host and defect calculations, validates their outputs, and estimates formation energies and concentrations. Version 2 revises the distance rule for random interstitial starting sites and records the seed and accepted coordinates. Its dedicated stage 9 traces static inputs to converged structures, checks copied files and charge-state assignments, and verifies energy and dielectric references before postprocessing. The v1 protocol already required an audit within the static-calculation step. |
+| Evaluation | The authors retain the same BaCd2P2 case in both versions. A single agent using VASP on NERSC Perlmutter produced a stability region from 26 completed candidate-phase calculations and formation-energy envelopes for seven defect species from 29 charge-state calculations in a 90-atom supercell. Researchers corrected an unstable restart, a misplaced static calculation and the agent’s substitution of a custom solver for the required package. The authors report qualitative agreement with their prior 240-atom calculation. |
+| Interpretation and limits | The demonstration helped refine the instructions. No repeat with the revised protocol, held-out material, comparison agent or controlled estimate of error reduction is reported. The earlier larger-supercell calculation and example outputs provide limited checks on physical interpretation. The optional follow-up guide was added to the repository after v2 and documents checks whose effects were not measured in the paper. |
 
-Sources: [Inspected full text](https://arxiv.org/html/2611.05654v1) — Sections II–IV, computational prompts 1–12; Figures 1–3.
+Sources: [arXiv version history](https://arxiv.org/abs/2611.05654) — v1 and v2 submission dates and author list · [Original full text](https://arxiv.org/html/2611.05654v1) — Sections II–IV, especially steps III.6, III.8 and the BaCd2P2 case · [Revised primary article](https://arxiv.org/html/2611.05654v2) — Sections II, III.1–12 and IV.1–3, including the dedicated stage III.9 audit and Figure 3 · [Revised PDF](https://arxiv.org/pdf/2611.05654v2) — Sections I–V, three figures on pp. 3, 4 and 11, and Data Availability on p. 12 · [Official repository README at inspected revision](https://github.com/zy75-prog/DefectSkills/blob/90d2c09b2b987f5f22d4cee0578544d55440a293/README.md) — Repository contents, How to use, and Scientific validation and follow-up · [Markdown module index at inspected revision](https://github.com/zy75-prog/DefectSkills/blob/90d2c09b2b987f5f22d4cee0578544d55440a293/skills/README.md) — Full workflow graph, task handoffs and list of twelve skills · [Scientific-validation companion at inspected revision](https://github.com/zy75-prog/DefectSkills/blob/90d2c09b2b987f5f22d4cee0578544d55440a293/validation/defectskills_validation_section.tex) — Scientific validation and follow-up, four physical checks and audit outcomes · [Archived demonstration metadata](https://doi.org/10.5281/zenodo.23930584) — Zenodo deposit 23930584 for the BaCd2P2 VASP demonstration; metadata inspected only.
 
 Catalog: [DefectSkills: Guiding AI agents through first-principles calculations for point defects in semiconductors and insulators](papers.md#defectskills) · [DefectSkills](tools.md#defectskills-tool).
 
@@ -1486,7 +1504,7 @@ Catalog: [Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing](papers
 | Evaluation | Three computational questions concern dioxide polymorphs, double-perovskite ordering and binary-compound prototypes under a fixed machine-learned interatomic potential. The illustrated runs produced 10–20 hypotheses and reached maximum lineage depths of 3–5. The authors checked final rules on previously unexamined compositions using the potential. On the dioxide task, a planning baseline and HEP shared the base model and computational tools, with three runs per condition. The baseline devoted 83% of classified loop steps to tests and 0% to explicit belief updates. In HEP the mean transition probability from evidence to belief update was 0.78. A separate three-model comparison on that task, with three runs per model, found mean lineage depths of 4.7 for GPT-5.5, 1.7 for GPT-5.4-mini and 0.7 for GPT-4.1. |
 | Interpretation and limits | One HEP attachment that changes a belief contributes both an evidence label and a belief-update label. HEP tool calls have deterministic labels while a model classifies free text. The baseline also uses different prompting and stopping rules. The trajectory results therefore measure how reasoning is recorded and cannot isolate a gain in scientific accuracy. The investigator judges its own evidence and elicits its own probabilities. Calibration, blinded human audit performance and independent physical validation were unmeasured. High-prior hypotheses above 0.7 all finished supported, which leaves the severity of tests against favored explanations unresolved. The materials results cover the chosen potential and three related question families. |
 
-Sources: [arXiv version record](https://arxiv.org/abs/2607.09195) — Authors, v1 date and submission history · [Versioned primary article](https://arxiv.org/html/2607.09195v1) — Results and Methods, including HEP implementation, agent setup and trajectory analysis · [Versioned PDF](https://arxiv.org/pdf/2607.09195v1) — Figures 1–4 on pp. 3, 6, 8 and 10, Table 1 on p. 9, Methods and Code Availability on pp. 12–13 · [Mizoguchi Lab publication list](https://nmdl-mizo.github.io/en/manuscript/) — Submitted manuscript listing under the paper title, linked to arXiv.
+Sources: [arXiv version record](https://arxiv.org/abs/2607.09195) — Authors, v1 date and submission history · [Versioned primary article](https://arxiv.org/html/2607.09195v1) — Results and Methods, including HEP implementation, agent setup and trajectory analysis · [Versioned PDF](https://arxiv.org/pdf/2607.09195v1) — Figures 1–4 on pp. 3, 6, 8 and 10, Table 1 on p. 9, Methods and Code Availability on pp. 12–13 · [Mizoguchi Lab publication list](https://nmdl-mizo.github.io/en/manuscript/) — Submitted manuscript listing under the paper title, linked to arXiv · [Independent port README at checked revision](https://github.com/14NGiestas/hep-protocol/blob/62e54c677fce0e2e96558e3734e5be025d461c96/README.md) — Opening description identifying the JS port of Takahara and Mizoguchi’s arXiv v1 paper. Only public release documentation and identity were inspected..
 
 Catalog: [Toward Auditable AI Scientists: A Hypothesis Evolution Protocol for LLM Agents](papers.md#hypothesis-evolution-protocol).
 
@@ -1748,6 +1766,22 @@ Sources: [Primary full text](https://arxiv.org/html/2603.03756v4) — Main theor
 
 Catalog: [MOOSE-Star: Unlocking Tractable Training for Scientific Discovery by Breaking the Complexity Barrier](papers.md#moose-star).
 
+<a id="airs-bench-paper"></a>
+
+## AIRS-Bench: A Suite of Tasks for Frontier AI Research Science Agents
+
+**Version:** arXiv:2602.06855v3, 16 February 2026. TMLR publication metadata verified for October 2026.. **Reading status:** Full text. **Recorded:** 2026-12-01. **Coverage:** Reviewed the 49-page arXiv v3 paper, including Sections 1–7, Appendices A–G, Figures 1–14 and Tables 1–10. The appendix includes task selection, alternative normalization, example task files, framework prompts, compute budgets, model inventories and task descriptions. Checked the public benchmark README and TMLR’s journal index and article-specific citation record. The final OpenReview manuscript was inaccessible, so the numerical results below refer to arXiv v3.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors constructed approximately 100 candidate tasks and selected 20 with a procedure designed to preserve category coverage and the mean performance and relative ranking of the agents used in selection. Agents write and evaluate prediction pipelines without baseline code or the target paper’s score. The study evaluated 14 model–scaffold pairs using one-shot generation, greedy tree search or sequential ReAct. Runs used one H200 GPU, a nominal 24-hour budget and at least ten trials per agent and task. Pretrained checkpoints were available. Test labels were withheld. Harnesses differed in validation splits, time allowed per solution and which generated solutions were scored on test data. |
+| Evaluation | The v3 results report four tasks where at least one run exceeded the reference performance reported in the literature. This counts tasks with any successful exceedance across the tested runs. For example, a stacked ensemble reached 93.1% on the SICK entailment task, compared with the published 90.5%. Figure 8 reports mean normalized scores of 0.402 and 0.400 for greedy gpt-oss-120b and gpt-oss-20b. The score maps the worst observed valid result to zero and the literature score to one after transforming distance to the metric optimum. Failed or invalid submissions also receive zero. The paper separately measures the fraction of valid submissions and fits pairwise Bradley–Terry ratings. Appendix B shows that changing the normalization changes the ranking of task difficulty. |
+| Interpretation and limits | The literature reference is a reported score and may have been obtained with a different training budget or procedure. The subset was tuned to the evaluated agents and contains multiple tasks from shared datasets. The scale’s lower anchor depends on which agents and runs were observed. Above-reference performance in a selected trial leaves typical performance and novelty unresolved. Differences in validation and execution conditions limit causal attribution to the scaffold alone. The tasks specify the objective, available data and metric, so open-ended problem formulation and independent scientific validation remain unmeasured. |
+
+Sources: [arXiv submission and version record](https://arxiv.org/abs/2602.06855) — v1 and v3 submission history · [Versioned February article](https://arxiv.org/html/2602.06855v3) — Sections 4–7, with the reported best-of-run comparison in section 6.2 · [Complete v3 PDF including appendices](https://arxiv.org/pdf/2602.06855v3) — Figures 1–14, Tables 1–10, Appendix A selection and Appendix C harness conditions · [Official TMLR published papers index](https://jmlr.org/tmlr/papers/) — October 2026 AIRS-Bench entry linked to ELg8kRK9Wd · [TMLR article-specific citation record](https://jmlr.org/tmlr/papers/bib/ELg8kRK9Wd.bib) — Article title, author list, journal, year and OpenReview forum identifier · [Pinned benchmark repository README](https://github.com/facebookresearch/airs-bench/blob/18e4f1d501069cf7d7e2740d81c2ca748c56a6a1/README.md) — Methods and leaderboard, task specifications, framework support and dataset preparation.
+
+Catalog: [AIRS-Bench: A Suite of Tasks for Frontier AI Research Science Agents](papers.md#airs-bench-paper) · [AI Research Science Benchmark (AIRS-Bench)](benchmarks.md#airs-bench).
+
 <a id="fire-bench"></a>
 
 ## FIRE-Bench
@@ -1910,19 +1944,19 @@ Catalog: [AlphaEvolve: A coding agent for scientific and algorithmic discovery](
 
 <a id="biomni"></a>
 
-## Biomni: A General-Purpose Biomedical AI Agent
+## Autonomous biomedical research with an artificial intelligence agent
 
-**Version:** Cataloged source; appraisal incomplete. **Reading status:** Incomplete. **Recorded:** 2026-11-09. **Coverage:** A completed full-text appraisal is not available. Catalog inclusion does not imply full-text review.
+**Version:** Science Version of Record, 9 July 2026 online, issue 393(6813), 20 August 2026. Publisher correction dated 21 August 2026. Original bioRxiv record first posted 2 June 2025.. **Reading status:** Partial. **Recorded:** 2026-12-01. **Coverage:** Verified the publisher’s publication metadata, structured abstract and dated correction notice against the AAAS announcement, PubMed and the team’s publication list. The direct publisher page returned HTTP 403 in this check, and Europe PMC listed subscription-only full text. The complete journal article and corrected supplement were not reviewed. The earlier bioRxiv reading record was incomplete.
 
 | Aspect | Appraisal |
 | --- | --- |
-| Method | The existing catalog annotation is retained; no completed methodological appraisal is claimed here. |
-| Evaluation | Evaluation details have not been appraised in full for this reading record. |
-| Interpretation and limits | No full-text or supplement-completeness claim is made. Consult the primary source and existing catalog evidence boundaries. |
+| Method | The published description combines retrieval-guided planning and execution in a biomedical software environment. The paper reports automated tasks and researcher-guided case studies. Assessment here is limited to the public journal summary. |
+| Evaluation | The journal’s structured abstract reports a 57% mean accuracy on a 443-question benchmark across ten task categories. It also describes selected expert comparisons. Detailed denominators for individual comparisons and sensitivity to experimental setup were not assessed in the full text. |
+| Interpretation and limits | The publisher corrected an omitted supplementary section on 21 August. This review establishes the existence and stated scope of that correction. No result-level reanalysis or independent validation was conducted. The earlier incomplete preprint appraisal does not establish journal-version coverage. |
 
-Sources: [Primary record](https://doi.org/10.1101/2025.05.30.656746) — Publication record; full-text appraisal incomplete.
+Sources: [Science Version of Record](https://doi.org/10.1126/science.adz4351) — Publication title, journal and article DOI · [Publisher article and editorial correction](https://www.science.org/doi/10.1126/science.adz4351) — Structured abstract and correction dated 21 August 2026. The originally omitted section O was restored in the updated supplementary materials. · [AAAS publication announcement](https://www.eurekalert.org/news-releases/1134718) — Journal of publication, named agent, DOI, and Article Publication Date, 9 July 2026 · [PubMed journal record](https://pubmed.ncbi.nlm.nih.gov/42424436/) — Huang and colleagues, Science 393(6813), article eadz4351 · [Crossref publisher-deposited metadata](https://api.crossref.org/works/10.1126/science.adz4351) — Article DOI, journal and issue dated 20 August 2026 · [Project team’s publication list](https://phylo.bio/research) — Biomni publication links to Science article and matching project repository · [Original bioRxiv preprint](https://doi.org/10.1101/2025.05.30.656746) — Original catalog identity and 2 June 2025 source date · [bioRxiv version metadata](https://api.biorxiv.org/details/biorxiv/10.1101/2025.05.30.656746) — Original author list, named system and version date.
 
-Catalog: [Biomni: A General-Purpose Biomedical AI Agent](papers.md#biomni) · [Biomni](systems.md#biomni-system).
+Catalog: [Autonomous biomedical research with an artificial intelligence agent](papers.md#biomni) · [Biomni](systems.md#biomni-system).
 
 <a id="scienceboard"></a>
 
