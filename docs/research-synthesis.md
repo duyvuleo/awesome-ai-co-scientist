@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Capability and evidence matrix](capability-matrix.md) · [Reproducibility reports](reproducibility.md)
 
-**Evidence reviewed: 1 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
+**Evidence reviewed: 2 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
 
 ## 1. Autonomy depends on where human work enters
 
@@ -147,6 +147,8 @@ PaperBench distinguishes code development, execution, and matching research resu
 **Additional evidence.** REE scores agent-written solutions and existing expert implementations on the same held-out instances. Two agents exceeded the reference on 86 and 81 of 100 tasks. On a language task, one agent reached development F1 of 0.996 after tuning and checking on the same data, then scored 0.288 on the held-out instances, below the starter’s 0.319. **Interpretation:** specify whether the comparator is a frozen expert program or a person given the same opportunity to iterate. Record where development feedback came from and evaluate the final selection on independent instances. [REE, sections 3 and 5](https://arxiv.org/html/2611.34646v1).
 
 **Additional evidence.** In AIRS-Bench v3, at least one run beat a published reference score on four of 20 tasks. Each agent and task had at least ten trials. REE reran reference programs on its held-out instances and evaluated each agent once per task. **Interpretation:** the first count describes what a collection of attempts achieved. The second describes what each agent achieved on a single attempt. Comparing the two requires specifying both the repeat budget and how the reference was measured. [AIRS-Bench v3, sections 5–6](https://arxiv.org/html/2602.06855v3) and [REE, sections 3–5](https://arxiv.org/html/2611.34646v1).
+
+**Additional evidence.** FrontierCS 2 compares agent patches with a reference implementation on multiple workloads and metrics. One video-processing patch ran faster on every clip and improved average image quality, yet missed the required quality band on two clips. More broadly, most runs with a better combined score than the reference still missed at least one required threshold. **Interpretation:** when a scientific or engineering claim requires several properties at once, report which conditions failed alongside the aggregate score. A favorable average can conceal a regression on a particular input. [FrontierCS 2, sections 4–5](https://arxiv.org/html/2610.29932v1).
 
 ## 6. Prospective laboratory evidence and bounded digital evidence are complementary
 

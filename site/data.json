@@ -1,14 +1,46 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 111,
+    "paper": 114,
     "system": 20,
-    "tool": 34,
-    "benchmark": 52
+    "tool": 35,
+    "benchmark": 53
   },
   "works": [
+    {
+      "id": "acorn-reporting-norms",
+      "name": "ACORN: AI CO-Scientist Reporting Norms",
+      "date": "2026-11-29",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Proposes a reporting checklist for studies that use AI coding agents. An agent drafts a record of its contributions and the decisions made during the project. Human authors correct omissions and approve the disclosure. The authors illustrate ACORN with their own development report and map its items to seven publishers’ policies. Its effects on disclosure accuracy, reviewer workload and reproducibility remain unmeasured.",
+      "entry_ids": [
+        "acorn-reporting-norms",
+        "acorn-checklist-tool"
+      ],
+      "themes": [
+        "agent-skills",
+        "human-oversight",
+        "provenance",
+        "reporting-guidelines",
+        "reproducibility",
+        "research-integrity"
+      ],
+      "kinds": [
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "writing"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-02"
+    },
     {
       "id": "autonomous-quantum-mineral-microscopy",
       "name": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
@@ -1249,6 +1281,34 @@
       "added_on": "2026-11-10"
     },
     {
+      "id": "agentic-ai-kerr-lab",
+      "name": "The Agentic AI Kerr Lab: LLM Agents for Kerr Microscopy Experiments with Magnetic Skyrmions",
+      "date": "2026-10-30",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "A trained image segmenter measures the shape and position of magnetic skyrmions on a Kerr microscope. An agent uses those measurements to choose field or current changes within fixed instrument limits. In one illustrated run, it recovered after a pulse erased the skyrmions and reached the requested round shapes. Researchers set the objectives and supplied a strategy for a separate nucleation task. Repeatability and time savings were unquantified.",
+      "entry_ids": [
+        "agentic-ai-kerr-lab"
+      ],
+      "themes": [
+        "human-ai-collaboration",
+        "laboratory-automation",
+        "magnetic-microscopy",
+        "physics"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-02"
+    },
+    {
       "id": "collaborative-quantum-spin-lab",
       "name": "Collaborative AI agents for autonomous experimental research with solid-state quantum spins",
       "date": "2026-10-29",
@@ -1862,6 +1922,37 @@
       ],
       "has_code": false,
       "added_on": "2026-10-25"
+    },
+    {
+      "id": "frontiercs-2-paper",
+      "name": "FrontierCS 2: A Benchmark for Computer Science R&D",
+      "date": "2026-10-21",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Evaluates agents that iteratively rebuild removed research contributions in existing codebases. A judge gives development feedback, then grades the agent’s chosen final submission against reference-derived thresholds. In the paper’s 48 tasks, the leading model and harness passed 58% and no pairing passed on 16 tasks. Most runs with a higher combined score than the reference still missed a required threshold. One trial per pairing and task leaves repeatability unmeasured.",
+      "entry_ids": [
+        "frontiercs-2-paper",
+        "frontiercs-2"
+      ],
+      "themes": [
+        "computer-science",
+        "held-out-evaluation",
+        "iterative-improvement",
+        "multi-metric-evaluation",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-02"
     },
     {
       "id": "gav-pde",
@@ -4652,6 +4743,88 @@
   ],
   "records": [
     {
+      "id": "acorn-reporting-norms",
+      "name": "ACORN: AI CO-Scientist Reporting Norms",
+      "kind": "paper",
+      "category": "writing",
+      "year": 2026,
+      "date": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39484",
+      "code_url": "https://github.com/acorn-checklist/acorn-checklist.github.io",
+      "summary": "Proposes a reporting checklist for studies that use AI coding agents. An agent drafts a record of its contributions and the decisions made during the project. Human authors correct omissions and approve the disclosure. The authors illustrate ACORN with their own development report and map its items to seven publishers’ policies. Its effects on disclosure accuracy, reviewer workload and reproducibility remain unmeasured.",
+      "evidence": "preprint",
+      "tags": [
+        "reporting-guidelines",
+        "research-integrity",
+        "human-oversight",
+        "reproducibility"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.39484",
+        "https://arxiv.org/html/2611.39484v1",
+        "https://arxiv.org/pdf/2611.39484v1",
+        "https://acorn-checklist.github.io/",
+        "https://acorn-checklist.github.io/policies.html",
+        "https://acorn-checklist.github.io/examples/acorn-self-report.html",
+        "https://github.com/acorn-checklist/acorn-checklist.github.io/releases/tag/v0.1.0"
+      ],
+      "status": "Preprint v1, first submitted 29 November 2026. The authors describe a proposed reporting norm and their own use of it. No linked journal or proceedings record was verified.",
+      "checked": "2026-12-02",
+      "added_on": "2026-12-02",
+      "related": [
+        "acorn-checklist-tool"
+      ],
+      "work_id": "acorn-reporting-norms",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#acorn-reporting-norms",
+      "code_links": [
+        "https://github.com/acorn-checklist/acorn-checklist.github.io",
+        "https://github.com/acorn-checklist/acorn-checklist.github.io/releases/tag/v0.1.0"
+      ]
+    },
+    {
+      "id": "acorn-checklist-tool",
+      "name": "ACORN reporting checklist and agent skill",
+      "kind": "tool",
+      "category": "writing",
+      "year": 2026,
+      "date": "2026-11-26",
+      "url": "https://github.com/acorn-checklist/acorn-checklist.github.io",
+      "paper_url": "https://arxiv.org/abs/2611.39484",
+      "summary": "Provides 17 core and five optional reporting items, a versioned answer schema and an agent skill for drafting disclosures. Reports identify who supplied each answer and distinguish missing information from inapplicable items. Researchers can use the structured answers for cross-study analysis or share a readable supplement. The release includes fillable templates, an author self-report and a fictional example.",
+      "evidence": "project",
+      "tags": [
+        "reporting-guidelines",
+        "agent-skills",
+        "provenance",
+        "research-integrity"
+      ],
+      "sources": [
+        "https://github.com/acorn-checklist/acorn-checklist.github.io",
+        "https://github.com/acorn-checklist/acorn-checklist.github.io/releases/tag/v0.1.0",
+        "https://doi.org/10.5281/zenodo.24560705",
+        "https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/checklist/versions/0.1.0/checklist.yaml",
+        "https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/checklist/versions/0.1.0/acorn-report.schema.json",
+        "https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/skill/README.md",
+        "https://acorn-checklist.github.io/examples.html",
+        "https://arxiv.org/abs/2611.39484"
+      ],
+      "status": "The public v0.1.0 GitHub release and Zenodo software deposit both date to 26 November 2026. The release tag resolves to ae1b5d2b411d4004dcbd730d222562053713140d. The skill’s behavior is documented by its authors.",
+      "checked": "2026-12-02",
+      "added_on": "2026-12-02",
+      "related": [
+        "acorn-reporting-norms"
+      ],
+      "work_id": "acorn-reporting-norms",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#acorn-checklist-tool",
+      "code_links": [
+        "https://github.com/acorn-checklist/acorn-checklist.github.io",
+        "https://github.com/acorn-checklist/acorn-checklist.github.io/releases/tag/v0.1.0",
+        "https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/checklist/versions/0.1.0/checklist.yaml",
+        "https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/checklist/versions/0.1.0/acorn-report.schema.json",
+        "https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/skill/README.md"
+      ]
+    },
+    {
       "id": "autonomous-quantum-mineral-microscopy",
       "kind": "paper",
       "name": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
@@ -6512,6 +6685,38 @@
       ]
     },
     {
+      "id": "agentic-ai-kerr-lab",
+      "name": "The Agentic AI Kerr Lab: LLM Agents for Kerr Microscopy Experiments with Magnetic Skyrmions",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-10-30",
+      "url": "https://arxiv.org/abs/2611.00299",
+      "summary": "A trained image segmenter measures the shape and position of magnetic skyrmions on a Kerr microscope. An agent uses those measurements to choose field or current changes within fixed instrument limits. In one illustrated run, it recovered after a pulse erased the skyrmions and reached the requested round shapes. Researchers set the objectives and supplied a strategy for a separate nucleation task. Repeatability and time savings were unquantified.",
+      "evidence": "preprint",
+      "tags": [
+        "physics",
+        "magnetic-microscopy",
+        "laboratory-automation",
+        "human-ai-collaboration"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.00299",
+        "https://arxiv.org/html/2611.00299v1",
+        "https://arxiv.org/pdf/2611.00299v1",
+        "https://zenodo.org/records/23736472",
+        "https://ai4sci.eu/",
+        "https://ai4sci.eu/files/DS2026_AI4Sci2026_Schedule1.3.pdf",
+        "https://pure.mpg.de/rest/items/item_3739994"
+      ],
+      "checked": "2026-12-02",
+      "added_on": "2026-12-02",
+      "status": "arXiv v1 first submitted 30 October 2026. The AI4Sci 2026 schedule lists a talk, and the organizers describe an abstract book without archival proceedings. The Max Planck record identifies a preprint. The linked Zenodo deposit contains a supplementary video. A public AgentKerr implementation was not verified.",
+      "work_id": "agentic-ai-kerr-lab",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#agentic-ai-kerr-lab",
+      "code_links": []
+    },
+    {
       "id": "collaborative-quantum-spin-lab",
       "name": "Collaborative AI agents for autonomous experimental research with solid-state quantum spins",
       "kind": "paper",
@@ -7228,6 +7433,80 @@
       "work_id": "expevolve",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#expevolve",
       "code_links": []
+    },
+    {
+      "id": "frontiercs-2",
+      "name": "FrontierCS 2",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-10-21",
+      "checked": "2026-12-02",
+      "added_on": "2026-12-02",
+      "url": "https://frontier-cs.org/",
+      "paper_url": "https://arxiv.org/abs/2610.29932",
+      "code_url": "https://github.com/FrontierCS/FrontierCS-2",
+      "evidence": "project",
+      "tags": [
+        "computer-science",
+        "research-evaluation",
+        "held-out-evaluation"
+      ],
+      "sources": [
+        "https://frontier-cs.org/",
+        "https://github.com/FrontierCS/FrontierCS-2",
+        "https://github.com/FrontierCS/FrontierCS-2/blob/7e48965c7cef2a567c2669c8e2f10b06386289c9/README.md",
+        "https://arxiv.org/abs/2610.29932",
+        "https://arxiv.org/html/2610.29932v1"
+      ],
+      "related": [
+        "frontiercs-2-paper"
+      ],
+      "summary": "Provides 48 tasks across 13 computer-science domains. Agents can evaluate intermediate submissions on development workloads before selecting a final patch. Passing requires meeting every applicable metric threshold on every final workload. The combined score can conceal a shortfall or omit a resource cost. The release documents separation of the agent and judge during evaluation. One task uses entirely public instances.",
+      "status": "Date records the paper’s introduction of the benchmark. The public project and repository describe 48 released tasks and a larger private collection. The published evaluation covers the 48 released tasks.",
+      "work_id": "frontiercs-2-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#frontiercs-2",
+      "code_links": [
+        "https://github.com/FrontierCS/FrontierCS-2",
+        "https://github.com/FrontierCS/FrontierCS-2/blob/7e48965c7cef2a567c2669c8e2f10b06386289c9/README.md"
+      ]
+    },
+    {
+      "id": "frontiercs-2-paper",
+      "name": "FrontierCS 2: A Benchmark for Computer Science R&D",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-10-21",
+      "checked": "2026-12-02",
+      "added_on": "2026-12-02",
+      "url": "https://arxiv.org/abs/2610.29932",
+      "code_url": "https://github.com/FrontierCS/FrontierCS-2",
+      "evidence": "preprint",
+      "tags": [
+        "computer-science",
+        "research-evaluation",
+        "iterative-improvement",
+        "multi-metric-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2610.29932",
+        "https://arxiv.org/html/2610.29932v1",
+        "https://arxiv.org/pdf/2610.29932v1",
+        "https://frontier-cs.org/",
+        "https://github.com/FrontierCS/FrontierCS-2/blob/7e48965c7cef2a567c2669c8e2f10b06386289c9/README.md"
+      ],
+      "related": [
+        "frontiercs-2"
+      ],
+      "summary": "Evaluates agents that iteratively rebuild removed research contributions in existing codebases. A judge gives development feedback, then grades the agent’s chosen final submission against reference-derived thresholds. In the paper’s 48 tasks, the leading model and harness passed 58% and no pairing passed on 16 tasks. Most runs with a higher combined score than the reference still missed a required threshold. One trial per pairing and task leaves repeatability unmeasured.",
+      "status": "arXiv v1, submitted 21 October 2026. No linked proceedings or journal record verified for FrontierCS 2. The predecessor is a distinct publication.",
+      "work_id": "frontiercs-2-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#frontiercs-2-paper",
+      "code_links": [
+        "https://github.com/FrontierCS/FrontierCS-2",
+        "https://github.com/FrontierCS/FrontierCS-2/blob/7e48965c7cef2a567c2669c8e2f10b06386289c9/README.md"
+      ]
     },
     {
       "id": "gav-pde",
@@ -11704,7 +11983,7 @@
     {
       "id": "human-ai-collaboration",
       "label": "Human–AI collaboration",
-      "count": 22
+      "count": 23
     },
     {
       "id": "hypothesis-generation",
@@ -11719,17 +11998,17 @@
     {
       "id": "physics",
       "label": "Physics",
-      "count": 16
+      "count": 17
     },
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 15
+      "count": 16
     },
     {
       "id": "provenance",
       "label": "Provenance",
-      "count": 14
+      "count": 15
     },
     {
       "id": "llm-judge",
@@ -11787,13 +12066,23 @@
       "count": 8
     },
     {
+      "id": "laboratory-automation",
+      "label": "Laboratory automation",
+      "count": 8
+    },
+    {
       "id": "code-execution",
       "label": "Code execution",
       "count": 7
     },
     {
-      "id": "laboratory-automation",
-      "label": "Laboratory automation",
+      "id": "reproducibility",
+      "label": "Reproducibility",
+      "count": 7
+    },
+    {
+      "id": "research-integrity",
+      "label": "Research integrity",
       "count": 7
     },
     {
@@ -11804,16 +12093,6 @@
     {
       "id": "novelty",
       "label": "Novelty",
-      "count": 6
-    },
-    {
-      "id": "reproducibility",
-      "label": "Reproducibility",
-      "count": 6
-    },
-    {
-      "id": "research-integrity",
-      "label": "Research integrity",
       "count": 6
     },
     {
@@ -11872,6 +12151,11 @@
       "count": 4
     },
     {
+      "id": "agent-skills",
+      "label": "Agent skills",
+      "count": 3
+    },
+    {
       "id": "cross-domain",
       "label": "Cross domain",
       "count": 3
@@ -11884,6 +12168,11 @@
     {
       "id": "experiment-design",
       "label": "Experiment design",
+      "count": 3
+    },
+    {
+      "id": "held-out-evaluation",
+      "label": "Held out evaluation",
       "count": 3
     },
     {
@@ -11939,11 +12228,6 @@
     {
       "id": "academic-figures",
       "label": "Academic figures",
-      "count": 2
-    },
-    {
-      "id": "agent-skills",
-      "label": "Agent skills",
       "count": 2
     },
     {
@@ -12012,11 +12296,6 @@
       "count": 2
     },
     {
-      "id": "held-out-evaluation",
-      "label": "Held out evaluation",
-      "count": 2
-    },
-    {
       "id": "hierarchical-search",
       "label": "Hierarchical search",
       "count": 2
@@ -12027,6 +12306,11 @@
       "count": 2
     },
     {
+      "id": "human-oversight",
+      "label": "Human oversight",
+      "count": 2
+    },
+    {
       "id": "hypothesis-evaluation",
       "label": "Hypothesis evaluation",
       "count": 2
@@ -12034,6 +12318,11 @@
     {
       "id": "integrity-audit",
       "label": "Integrity audit",
+      "count": 2
+    },
+    {
+      "id": "iterative-improvement",
+      "label": "Iterative improvement",
       "count": 2
     },
     {
@@ -12317,6 +12606,11 @@
       "count": 1
     },
     {
+      "id": "computer-science",
+      "label": "Computer science",
+      "count": 1
+    },
+    {
       "id": "contamination-controls",
       "label": "Contamination controls",
       "count": 1
@@ -12482,11 +12776,6 @@
       "count": 1
     },
     {
-      "id": "human-oversight",
-      "label": "Human oversight",
-      "count": 1
-    },
-    {
       "id": "human-screening",
       "label": "Human screening",
       "count": 1
@@ -12529,11 +12818,6 @@
     {
       "id": "interpretability",
       "label": "Interpretability",
-      "count": 1
-    },
-    {
-      "id": "iterative-improvement",
-      "label": "Iterative improvement",
       "count": 1
     },
     {
@@ -12612,6 +12896,11 @@
       "count": 1
     },
     {
+      "id": "magnetic-microscopy",
+      "label": "Magnetic microscopy",
+      "count": 1
+    },
+    {
       "id": "measurement",
       "label": "Measurement",
       "count": 1
@@ -12654,6 +12943,11 @@
     {
       "id": "modular-workflow",
       "label": "Modular workflow",
+      "count": 1
+    },
+    {
+      "id": "multi-metric-evaluation",
+      "label": "Multi metric evaluation",
       "count": 1
     },
     {
@@ -12774,6 +13068,11 @@
     {
       "id": "radio-astronomy",
       "label": "Radio astronomy",
+      "count": 1
+    },
+    {
+      "id": "reporting-guidelines",
+      "label": "Reporting guidelines",
       "count": 1
     },
     {

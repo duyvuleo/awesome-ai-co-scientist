@@ -9,7 +9,7 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 147 |
+| Full text appraised | 150 |
 | Partial appraisal; access gaps | 8 |
 | Appraisal incomplete | 1 |
 
@@ -23,6 +23,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 
 | Catalog date | Work | Reading coverage |
 | --- | --- | --- |
+| 2026-11-29 | [ACORN: AI CO-Scientist Reporting Norms](#acorn-reporting-norms) | Full text |
 | 2026-11-26 | [An AI scientist for autonomous quantum microscopy of magnetic minerals](#autonomous-quantum-mineral-microscopy) | Full text |
 | 2026-11-25 | [FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation](#fig-mac) | Full text |
 | 2026-11-25 | [REE: A Scientific Research Entrance Exam for AI Agents](#research-entrance-exam) | Full text |
@@ -64,6 +65,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-11-02 | [Towards AI-Agent-Accelerated Research in High-Energy Physics: A Case Study in Monte Carlo Analysis](#hep-monte-carlo-agents) | Full text |
 | 2026-11-01 | [CONFIRM: Governing Scientific Reporting for Trustworthy Agentic Neuroimaging](#confirm) | Full text |
 | 2026-10-31 | [The Verifier Is Part of the Simulator: Evidence-View Gaming in Agentic Equation Discovery](#evidence-view-gaming) | Full text |
+| 2026-10-30 | [The Agentic AI Kerr Lab: LLM Agents for Kerr Microscopy Experiments with Magnetic Skyrmions](#agentic-ai-kerr-lab) | Full text |
 | 2026-10-29 | [Collaborative AI agents for autonomous experimental research with solid-state quantum spins](#collaborative-quantum-spin-lab) | Full text |
 | 2026-10-28 | [Beyond fabrication: Misattributed numbers in papers written by AI research agents](#misattributed-numbers) | Full text |
 | 2026-10-28 | [MUSE: Multi-Level Memory with Selective Runtime Injection for Scientific Coding Agents](#muse) | Full text |
@@ -85,6 +87,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-10-22 | [RIDAR: Safeguarding Research Integrity in Autonomous Research Agents via Automated Detection and Runtime Intervention](#ridar) | Full text |
 | 2026-10-21 | [Astro2Method](#astro2method) | Full text |
 | 2026-10-21 | [ExpEvolve: Structuring and Reusing Experience for Open-Ended Discovery](#expevolve) | Full text |
+| 2026-10-21 | [FrontierCS 2: A Benchmark for Computer Science R&amp;D](#frontiercs-2-paper) | Full text |
 | 2026-10-21 | [GAV: A scientific experimentation environment for PDE agents](#gav-pde) | Full text |
 | 2026-10-20 | [Automating ML for Science: Can Frontier Agents Climb Scientific Hills in the Wild?](#automating-ml-for-science) | Full text |
 | 2026-10-19 | [Autonomous adaptive spectral analysis with an LLM agent for self-driving laboratories](#adaptive-spectral-analysis) | Full text |
@@ -179,6 +182,22 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2023-05-23 | [SciMON: Scientific Inspiration Machines Optimized for Novelty](#scimon) | Full text |
 | 2021 | [ASReview LAB](#asreview-tool) | Full text |
 | 2009-04-03 | [The Automation of Science (Robot Scientist Adam)](#robot-scientist-adam) | Partial |
+
+<a id="acorn-reporting-norms"></a>
+
+## ACORN: AI CO-Scientist Reporting Norms
+
+**Version:** arXiv:2611.39484v1, submitted 29 November 2026. Checklist release v0.1.0, 26 November 2026.. **Reading status:** Full text. **Recorded:** 2026-12-02. **Coverage:** Read the complete five-page preprint, including its comparative discussion, Table 1, Figure 1, acknowledgements, author contributions, declarations and references. There are no substantive appendices. Inspected the public project documentation, versioned checklist and schema, tagged release, software deposit metadata and the authors’ completed example.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | ACORN adapts items from GUIDE-LLM to empirical and formal research using coding agents. Its seven sections cover agent configuration and supervision, human goals, contributions and idea origins, consequential decisions, human verification and analytic flexibility, reproducibility, and data protection and ethics. The agent reconstructs a draft from available project records and asks the researcher for missing information. Authors review and approve the final disclosure. The schema records the source of each answer and distinguishes reasons for missing values. |
+| Evaluation | The authors completed an ACORN report about developing ACORN. Their disclosure credits an agent with drafting checklist items and policy mappings, writing software and drawing the overview figure. Both authors report reviewing the work and one coauthor reports testing the skill on a test project. The project site distinguishes this self-report from a separate fictional example. Table 1 discusses potential benefits and risks of agentic research and supplies no measured outcomes. |
+| Interpretation and limits | This is a proposed reporting instrument. The paper gives no independent multi-team evaluation of completeness or accuracy, agreement among reviewers, reporting burden, adoption, or downstream reproducibility. A retrospective report depends on the project records available and what humans recall and verify. The authors mapped seven publishers’ policies as of 24 November 2026. Their mapping does not establish publisher endorsement or guarantee acceptance by a particular journal. The peer-reviewed GUIDE-LLM article is prior work. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2611.39484) — v1 date, authors and publication metadata · [Versioned paper](https://arxiv.org/pdf/2611.39484v1) — pp. 2–4, Table 1, Figure 1, checklist design, conclusion and acknowledgements; references on p. 5 · [Frozen v0.1.0 checklist definition](https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/checklist/versions/0.1.0/checklist.yaml) — meta, answer_source, missing_values and seven sections · [Agent skill documentation at release tag](https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/skill/README.md) — Description of report drafts and optional prospective decision log · [Authors’ publisher-policy comparison](https://acorn-checklist.github.io/policies.html) — Dated comparison of five publishers plus Science and PNAS and note about journal-specific requirements · [Authors’ completed development report](https://acorn-checklist.github.io/examples/acorn-self-report.html) — Sections D and E on individual decisions, human checks and coauthor test · [Tagged first release](https://github.com/acorn-checklist/acorn-checklist.github.io/releases/tag/v0.1.0) — v0.1.0, published 26 November 2026 · [Versioned Zenodo software deposit](https://doi.org/10.5281/zenodo.24560705) — Software deposit v0.1.0 issued 26 November 2026.
+
+Catalog: [ACORN: AI CO-Scientist Reporting Norms](papers.md#acorn-reporting-norms) · [ACORN reporting checklist and agent skill](tools.md#acorn-checklist-tool).
 
 <a id="autonomous-quantum-mineral-microscopy"></a>
 
@@ -836,6 +855,22 @@ Sources: [Inspected article](https://arxiv.org/html/2611.01334v1) — Sections 2
 
 Catalog: [The Verifier Is Part of the Simulator: Evidence-View Gaming in Agentic Equation Discovery](papers.md#evidence-view-gaming).
 
+<a id="agentic-ai-kerr-lab"></a>
+
+## The Agentic AI Kerr Lab: LLM Agents for Kerr Microscopy Experiments with Magnetic Skyrmions
+
+**Version:** arXiv:2611.00299v1, submitted 30 October 2026 at 19:22:24 UTC.. **Reading status:** Full text. **Recorded:** 2026-12-02. **Coverage:** Read all four pages, including Sections I–IV, both figures and their captions, acknowledgments and references. There are no tables or appended methods. Checked conference and institutional records and the supplementary video’s author-supplied metadata and file inventory. The recording itself was not reviewed.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | A U-Net converts Kerr micrographs into skyrmion positions and shapes. An agent can use these measurements to choose the next field or current adjustment and can write analysis code. The reported segmentation throughput is about 30 frames per second for 672 × 512 images on an RTX 2070 GPU. A researcher records the microscope GUI controls once. The system adapts and replays these inputs, checking the GUI response with optical character recognition and image analysis. A deterministic instrument policy constrains commands, and a live monitor supports human input and approvals. |
+| Evaluation | Figure 2 follows one physical stripe-to-round run over 11 decision steps using micrographs and the measured mean minor-to-major axis ratio. An in-plane pulse at step 7 annihilated the skyrmions. The agent regenerated them and continued toward the shape target. The paper also reports radius adjustment, current-driven control and single-skyrmion nucleation. Researchers set the goals and outlined a strategy for the single-skyrmion case. The other three tasks were reported without a supplied procedure. Agent-written statistics and plots were requested by researchers. |
+| Interpretation and limits | The article reports using three language models across experiments, without per-model denominators, repeated-run success rates, a matched human or scripted control, or a measured labor-time comparison. The reported frame rate applies to image segmentation. A round shape is an image-derived observable and the run does not independently measure skyrmion topology. Instrument command limits are described, while failure coverage and safety across operating conditions were not evaluated. Direct API integration of this particular microscope, skill-based unattended operation and transfer to other imaging techniques remain development goals. |
+
+Sources: [arXiv version and author comments](https://arxiv.org/abs/2611.00299) — v1 submission date, conference contribution and supplementary video link · [Complete primary v1 paper](https://arxiv.org/pdf/2611.00299v1) — pp. 1–3, Sections I–IV and Figures 1–2. Reference 24 gives the demonstration video DOI. · [Primary article in HTML](https://arxiv.org/html/2611.00299v1) — Sections II–IV, live control architecture, illustrated run and outlook · [Zenodo supplementary recording](https://zenodo.org/records/23736472) — Author metadata, resource type and single MP4 file listing · [AI4Sci 2026 publication policy](https://ai4sci.eu/) — Conference overview explains abstract submission and nonarchival abstract book · [Official AI4Sci program](https://ai4sci.eu/files/DS2026_AI4Sci2026_Schedule1.3.pdf) — p. 6, AI4Physics session, contribution AI4Sci26 · [Max Planck institutional record](https://pure.mpg.de/rest/items/item_3739994) — Metadata genre PREPRINT, reviewMethod NO_REVIEW and arXiv identifier.
+
+Catalog: [The Agentic AI Kerr Lab: LLM Agents for Kerr Microscopy Experiments with Magnetic Skyrmions](papers.md#agentic-ai-kerr-lab).
+
 <a id="collaborative-quantum-spin-lab"></a>
 
 ## Collaborative AI agents for autonomous experimental research with solid-state quantum spins
@@ -1171,6 +1206,22 @@ Catalog: [Astro2Method](benchmarks.md#astro2method).
 Sources: [Full text](https://arxiv.org/html/2610.29303v1) — Sections 3–5; Appendices A–K, especially H.2; Figure 8 · [Earlier CausalEvolve lineage](https://arxiv.org/abs/2603.14575) — Title and submission history only; earlier full text not separately reappraised.
 
 Catalog: [ExpEvolve: Structuring and Reusing Experience for Open-Ended Discovery](papers.md#expevolve).
+
+<a id="frontiercs-2-paper"></a>
+
+## FrontierCS 2: A Benchmark for Computer Science R&amp;D
+
+**Version:** arXiv:2610.29932v1, 21 October 2026. **Reading status:** Full text. **Recorded:** 2026-12-02. **Coverage:** Read the 31-page paper, Sections 1–7, references and Appendices A–D, including all 11 figures and five tables. Checked the public benchmark site and pinned release README. No tasks, patches, traces, research data or models were downloaded or executed.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | For most tasks the authors removed the contribution from a paper’s released implementation, restricted edits to designated files, and measured the original implementation to set metric thresholds. A separate judge returns a development score and limited threshold feedback on intermediate patches. Only the agent’s selected final patch receives the final evaluation, which adds unseen instances such as seeds or input graphs. The evaluation protocol withholds the reference, grader and final workloads during the run. One original task uses published instances and has no held-out portion. Agents receive five hours, with task-specific compute and grading budgets. |
+| Evaluation | Twelve model–harness pairings each ran once per task. A pass requires satisfying all task-specific thresholds across final workloads, including any permitted quality tolerance. The paper reports a 58% pass rate for Claude Opus 5.5 with Claude Code. The other pairings each passed fewer than half, and none passed on 16 of 48 tasks. Two provider refusals count as failures. Most runs above the reference on a task’s combined score still missed a threshold. In one video-attention case, a submission ran faster on every clip and improved mean quality yet failed the quality criterion on two clips. The score for a hardware case rewarded clock speed but omitted circuit size. |
+| Interpretation and limits | One run per pairing and task cannot estimate within-task variability. Model, harness, inference settings and resources vary. References come from earlier public work, so withholding them during a run leaves prior model exposure unresolved. The reported fit combines metric-group outcomes and standardized final-score margins, includes a thirteenth pairing as an anchor, and bootstraps tasks for its 90% capability intervals. The difficulty index estimates the capability at which a task has 50% pass probability. Cost-capped estimates treat runs still underway at the cap as lacking a final submission. They do not re-evaluate intermediate patches at that time. The larger private set was outside the reported evaluation. |
+
+Sources: [Canonical arXiv record](https://arxiv.org/abs/2610.29932) — v1 submission history and author-linked project and code · [Versioned primary article](https://arxiv.org/html/2610.29932v1) — Sections 3–6 and Appendices A–D, including the public-instance exception · [Complete v1 PDF](https://arxiv.org/pdf/2610.29932v1) — Figures 1–11, Tables 1–5, Sections 5.1–5.3 and Appendix D · [Official benchmark site](https://frontier-cs.org/) — 1 December 2026 update, leaderboard methodology, FCI equation and private-set description · [Pinned release README](https://github.com/FrontierCS/FrontierCS-2/blob/7e48965c7cef2a567c2669c8e2f10b06386289c9/README.md) — Task format, release scope, separation of development and final judging, repository contents and run availability.
+
+Catalog: [FrontierCS 2: A Benchmark for Computer Science R&amp;D](papers.md#frontiercs-2-paper) · [FrontierCS 2](benchmarks.md#frontiercs-2).
 
 <a id="gav-pde"></a>
 

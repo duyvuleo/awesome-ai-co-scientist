@@ -1447,5 +1447,36 @@
       "airs-bench-paper"
     ],
     "status": "Date identifies introduction in the preprint. Public repository documentation verified at 18e4f1d501069cf7d7e2740d81c2ca748c56a6a1. No separate first public code-release date was established."
+  },
+  {
+    "id": "frontiercs-2",
+    "name": "FrontierCS 2",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-10-21",
+    "checked": "2026-12-02",
+    "added_on": "2026-12-02",
+    "url": "https://frontier-cs.org/",
+    "paper_url": "https://arxiv.org/abs/2610.29932",
+    "code_url": "https://github.com/FrontierCS/FrontierCS-2",
+    "evidence": "project",
+    "tags": [
+      "computer-science",
+      "research-evaluation",
+      "held-out-evaluation"
+    ],
+    "sources": [
+      "https://frontier-cs.org/",
+      "https://github.com/FrontierCS/FrontierCS-2",
+      "https://github.com/FrontierCS/FrontierCS-2/blob/7e48965c7cef2a567c2669c8e2f10b06386289c9/README.md",
+      "https://arxiv.org/abs/2610.29932",
+      "https://arxiv.org/html/2610.29932v1"
+    ],
+    "related": [
+      "frontiercs-2-paper"
+    ],
+    "summary": "Provides 48 tasks across 13 computer-science domains. Agents can evaluate intermediate submissions on development workloads before selecting a final patch. Passing requires meeting every applicable metric threshold on every final workload. The combined score can conceal a shortfall or omit a resource cost. The release documents separation of the agent and judge during evaluation. One task uses entirely public instances.",
+    "status": "Date records the paper’s introduction of the benchmark. The public project and repository describe 48 released tasks and a larger private collection. The published evaluation covers the 48 released tasks."
   }
 ]

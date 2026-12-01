@@ -1559,5 +1559,39 @@
       "fisher-r1",
       "p-bench"
     ]
+  },
+  {
+    "id": "acorn-checklist-tool",
+    "name": "ACORN reporting checklist and agent skill",
+    "kind": "tool",
+    "category": "writing",
+    "year": 2026,
+    "date": "2026-11-26",
+    "url": "https://github.com/acorn-checklist/acorn-checklist.github.io",
+    "paper_url": "https://arxiv.org/abs/2611.39484",
+    "summary": "Provides 17 core and five optional reporting items, a versioned answer schema and an agent skill for drafting disclosures. Reports identify who supplied each answer and distinguish missing information from inapplicable items. Researchers can use the structured answers for cross-study analysis or share a readable supplement. The release includes fillable templates, an author self-report and a fictional example.",
+    "evidence": "project",
+    "tags": [
+      "reporting-guidelines",
+      "agent-skills",
+      "provenance",
+      "research-integrity"
+    ],
+    "sources": [
+      "https://github.com/acorn-checklist/acorn-checklist.github.io",
+      "https://github.com/acorn-checklist/acorn-checklist.github.io/releases/tag/v0.1.0",
+      "https://doi.org/10.5281/zenodo.24560705",
+      "https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/checklist/versions/0.1.0/checklist.yaml",
+      "https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/checklist/versions/0.1.0/acorn-report.schema.json",
+      "https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/skill/README.md",
+      "https://acorn-checklist.github.io/examples.html",
+      "https://arxiv.org/abs/2611.39484"
+    ],
+    "status": "The public v0.1.0 GitHub release and Zenodo software deposit both date to 26 November 2026. The release tag resolves to ae1b5d2b411d4004dcbd730d222562053713140d. The skill’s behavior is documented by its authors.",
+    "checked": "2026-12-02",
+    "added_on": "2026-12-02",
+    "related": [
+      "acorn-reporting-norms"
+    ]
   }
 ]

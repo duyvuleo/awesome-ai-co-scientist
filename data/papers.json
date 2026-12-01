@@ -3007,5 +3007,98 @@
     "checked": "2026-12-01",
     "added_on": "2026-12-01",
     "status": "Preprint v1, first submitted 26 November 2026. No journal or proceedings record, public agent implementation or separate calibration-task release was verified."
+  },
+  {
+    "id": "acorn-reporting-norms",
+    "name": "ACORN: AI CO-Scientist Reporting Norms",
+    "kind": "paper",
+    "category": "writing",
+    "year": 2026,
+    "date": "2026-11-29",
+    "url": "https://arxiv.org/abs/2611.39484",
+    "code_url": "https://github.com/acorn-checklist/acorn-checklist.github.io",
+    "summary": "Proposes a reporting checklist for studies that use AI coding agents. An agent drafts a record of its contributions and the decisions made during the project. Human authors correct omissions and approve the disclosure. The authors illustrate ACORN with their own development report and map its items to seven publishers’ policies. Its effects on disclosure accuracy, reviewer workload and reproducibility remain unmeasured.",
+    "evidence": "preprint",
+    "tags": [
+      "reporting-guidelines",
+      "research-integrity",
+      "human-oversight",
+      "reproducibility"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2611.39484",
+      "https://arxiv.org/html/2611.39484v1",
+      "https://arxiv.org/pdf/2611.39484v1",
+      "https://acorn-checklist.github.io/",
+      "https://acorn-checklist.github.io/policies.html",
+      "https://acorn-checklist.github.io/examples/acorn-self-report.html",
+      "https://github.com/acorn-checklist/acorn-checklist.github.io/releases/tag/v0.1.0"
+    ],
+    "status": "Preprint v1, first submitted 29 November 2026. The authors describe a proposed reporting norm and their own use of it. No linked journal or proceedings record was verified.",
+    "checked": "2026-12-02",
+    "added_on": "2026-12-02",
+    "related": [
+      "acorn-checklist-tool"
+    ]
+  },
+  {
+    "id": "agentic-ai-kerr-lab",
+    "name": "The Agentic AI Kerr Lab: LLM Agents for Kerr Microscopy Experiments with Magnetic Skyrmions",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-10-30",
+    "url": "https://arxiv.org/abs/2611.00299",
+    "summary": "A trained image segmenter measures the shape and position of magnetic skyrmions on a Kerr microscope. An agent uses those measurements to choose field or current changes within fixed instrument limits. In one illustrated run, it recovered after a pulse erased the skyrmions and reached the requested round shapes. Researchers set the objectives and supplied a strategy for a separate nucleation task. Repeatability and time savings were unquantified.",
+    "evidence": "preprint",
+    "tags": [
+      "physics",
+      "magnetic-microscopy",
+      "laboratory-automation",
+      "human-ai-collaboration"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2611.00299",
+      "https://arxiv.org/html/2611.00299v1",
+      "https://arxiv.org/pdf/2611.00299v1",
+      "https://zenodo.org/records/23736472",
+      "https://ai4sci.eu/",
+      "https://ai4sci.eu/files/DS2026_AI4Sci2026_Schedule1.3.pdf",
+      "https://pure.mpg.de/rest/items/item_3739994"
+    ],
+    "checked": "2026-12-02",
+    "added_on": "2026-12-02",
+    "status": "arXiv v1 first submitted 30 October 2026. The AI4Sci 2026 schedule lists a talk, and the organizers describe an abstract book without archival proceedings. The Max Planck record identifies a preprint. The linked Zenodo deposit contains a supplementary video. A public AgentKerr implementation was not verified."
+  },
+  {
+    "id": "frontiercs-2-paper",
+    "name": "FrontierCS 2: A Benchmark for Computer Science R&D",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-10-21",
+    "checked": "2026-12-02",
+    "added_on": "2026-12-02",
+    "url": "https://arxiv.org/abs/2610.29932",
+    "code_url": "https://github.com/FrontierCS/FrontierCS-2",
+    "evidence": "preprint",
+    "tags": [
+      "computer-science",
+      "research-evaluation",
+      "iterative-improvement",
+      "multi-metric-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2610.29932",
+      "https://arxiv.org/html/2610.29932v1",
+      "https://arxiv.org/pdf/2610.29932v1",
+      "https://frontier-cs.org/",
+      "https://github.com/FrontierCS/FrontierCS-2/blob/7e48965c7cef2a567c2669c8e2f10b06386289c9/README.md"
+    ],
+    "related": [
+      "frontiercs-2"
+    ],
+    "summary": "Evaluates agents that iteratively rebuild removed research contributions in existing codebases. A judge gives development feedback, then grades the agent’s chosen final submission against reference-derived thresholds. In the paper’s 48 tasks, the leading model and harness passed 58% and no pairing passed on 16 tasks. Most runs with a higher combined score than the reference still missed a required threshold. One trial per pairing and task leaves repeatability unmeasured.",
+    "status": "arXiv v1, submitted 21 October 2026. No linked proceedings or journal record verified for FrontierCS 2. The predecessor is a distinct publication."
   }
 ]

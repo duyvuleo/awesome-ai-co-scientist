@@ -1151,6 +1151,29 @@
       "record_ids": [
         "autonomous-quantum-mineral-microscopy"
       ]
+    },
+    {
+      "id": "acorn-reporting-norms",
+      "primary_source": "https://arxiv.org/abs/2611.39484",
+      "record_ids": [
+        "acorn-reporting-norms",
+        "acorn-checklist-tool"
+      ]
+    },
+    {
+      "id": "agentic-ai-kerr-lab",
+      "primary_source": "https://arxiv.org/abs/2611.00299",
+      "record_ids": [
+        "agentic-ai-kerr-lab"
+      ]
+    },
+    {
+      "id": "frontiercs-2-paper",
+      "primary_source": "https://arxiv.org/abs/2610.29932",
+      "record_ids": [
+        "frontiercs-2-paper",
+        "frontiercs-2"
+      ]
     }
   ],
   "reviews": [
@@ -5500,6 +5523,162 @@
           "url": "https://arxiv.org/abs/2611.21765",
           "label": "Cited QORA pulse-control paper",
           "locator": "Title, authors, task and distinct arXiv submission identity"
+        }
+      ]
+    },
+    {
+      "id": "acorn-reporting-norms",
+      "title": "ACORN: AI CO-Scientist Reporting Norms",
+      "primary_source": "https://arxiv.org/abs/2611.39484",
+      "record_ids": [
+        "acorn-reporting-norms",
+        "acorn-checklist-tool"
+      ],
+      "version": "arXiv:2611.39484v1, submitted 29 November 2026. Checklist release v0.1.0, 26 November 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-02",
+      "coverage": "Read the complete five-page preprint, including its comparative discussion, Table 1, Figure 1, acknowledgements, author contributions, declarations and references. There are no substantive appendices. Inspected the public project documentation, versioned checklist and schema, tagged release, software deposit metadata and the authors’ completed example.",
+      "methods": "ACORN adapts items from GUIDE-LLM to empirical and formal research using coding agents. Its seven sections cover agent configuration and supervision, human goals, contributions and idea origins, consequential decisions, human verification and analytic flexibility, reproducibility, and data protection and ethics. The agent reconstructs a draft from available project records and asks the researcher for missing information. Authors review and approve the final disclosure. The schema records the source of each answer and distinguishes reasons for missing values.",
+      "evaluation": "The authors completed an ACORN report about developing ACORN. Their disclosure credits an agent with drafting checklist items and policy mappings, writing software and drawing the overview figure. Both authors report reviewing the work and one coauthor reports testing the skill on a test project. The project site distinguishes this self-report from a separate fictional example. Table 1 discusses potential benefits and risks of agentic research and supplies no measured outcomes.",
+      "limitations": "This is a proposed reporting instrument. The paper gives no independent multi-team evaluation of completeness or accuracy, agreement among reviewers, reporting burden, adoption, or downstream reproducibility. A retrospective report depends on the project records available and what humans recall and verify. The authors mapped seven publishers’ policies as of 24 November 2026. Their mapping does not establish publisher endorsement or guarantee acceptance by a particular journal. The peer-reviewed GUIDE-LLM article is prior work.",
+      "availability": "A public GitHub release and Zenodo software deposit identify ACORN v0.1.0. The tagged repository includes the checklist definition, JSON Schema, codebook, fillable Word, LaTeX and R Markdown forms, and instructions for the optional agent skill. The documented outputs include a YAML report, a readable Markdown report and draft disclosure wording. Public release metadata and documentation were inspected. The skill was neither installed nor run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.39484",
+          "label": "arXiv submission record",
+          "locator": "v1 date, authors and publication metadata"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.39484v1",
+          "label": "Versioned paper",
+          "locator": "pp. 2–4, Table 1, Figure 1, checklist design, conclusion and acknowledgements; references on p. 5"
+        },
+        {
+          "url": "https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/checklist/versions/0.1.0/checklist.yaml",
+          "label": "Frozen v0.1.0 checklist definition",
+          "locator": "meta, answer_source, missing_values and seven sections"
+        },
+        {
+          "url": "https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/skill/README.md",
+          "label": "Agent skill documentation at release tag",
+          "locator": "Description of report drafts and optional prospective decision log"
+        },
+        {
+          "url": "https://acorn-checklist.github.io/policies.html",
+          "label": "Authors’ publisher-policy comparison",
+          "locator": "Dated comparison of five publishers plus Science and PNAS and note about journal-specific requirements"
+        },
+        {
+          "url": "https://acorn-checklist.github.io/examples/acorn-self-report.html",
+          "label": "Authors’ completed development report",
+          "locator": "Sections D and E on individual decisions, human checks and coauthor test"
+        },
+        {
+          "url": "https://github.com/acorn-checklist/acorn-checklist.github.io/releases/tag/v0.1.0",
+          "label": "Tagged first release",
+          "locator": "v0.1.0, published 26 November 2026"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.24560705",
+          "label": "Versioned Zenodo software deposit",
+          "locator": "Software deposit v0.1.0 issued 26 November 2026"
+        }
+      ]
+    },
+    {
+      "id": "agentic-ai-kerr-lab",
+      "primary_source": "https://arxiv.org/abs/2611.00299",
+      "record_ids": [
+        "agentic-ai-kerr-lab"
+      ],
+      "title": "The Agentic AI Kerr Lab: LLM Agents for Kerr Microscopy Experiments with Magnetic Skyrmions",
+      "version": "arXiv:2611.00299v1, submitted 30 October 2026 at 19:22:24 UTC.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-02",
+      "coverage": "Read all four pages, including Sections I–IV, both figures and their captions, acknowledgments and references. There are no tables or appended methods. Checked conference and institutional records and the supplementary video’s author-supplied metadata and file inventory. The recording itself was not reviewed.",
+      "methods": "A U-Net converts Kerr micrographs into skyrmion positions and shapes. An agent can use these measurements to choose the next field or current adjustment and can write analysis code. The reported segmentation throughput is about 30 frames per second for 672 × 512 images on an RTX 2070 GPU. A researcher records the microscope GUI controls once. The system adapts and replays these inputs, checking the GUI response with optical character recognition and image analysis. A deterministic instrument policy constrains commands, and a live monitor supports human input and approvals.",
+      "evaluation": "Figure 2 follows one physical stripe-to-round run over 11 decision steps using micrographs and the measured mean minor-to-major axis ratio. An in-plane pulse at step 7 annihilated the skyrmions. The agent regenerated them and continued toward the shape target. The paper also reports radius adjustment, current-driven control and single-skyrmion nucleation. Researchers set the goals and outlined a strategy for the single-skyrmion case. The other three tasks were reported without a supplied procedure. Agent-written statistics and plots were requested by researchers.",
+      "limitations": "The article reports using three language models across experiments, without per-model denominators, repeated-run success rates, a matched human or scripted control, or a measured labor-time comparison. The reported frame rate applies to image segmentation. A round shape is an image-derived observable and the run does not independently measure skyrmion topology. Instrument command limits are described, while failure coverage and safety across operating conditions were not evaluated. Direct API integration of this particular microscope, skill-based unattended operation and transfer to other imaging techniques remain development goals.",
+      "availability": "The author-linked Zenodo record lists one MP4 recording with AI-generated narration. No public release of the AgentKerr orchestrator, hardware adapters, model weights or evaluation package was established from the paper or release records. No software or experiment was run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.00299",
+          "label": "arXiv version and author comments",
+          "locator": "v1 submission date, conference contribution and supplementary video link"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.00299v1",
+          "label": "Complete primary v1 paper",
+          "locator": "pp. 1–3, Sections I–IV and Figures 1–2. Reference 24 gives the demonstration video DOI."
+        },
+        {
+          "url": "https://arxiv.org/html/2611.00299v1",
+          "label": "Primary article in HTML",
+          "locator": "Sections II–IV, live control architecture, illustrated run and outlook"
+        },
+        {
+          "url": "https://zenodo.org/records/23736472",
+          "label": "Zenodo supplementary recording",
+          "locator": "Author metadata, resource type and single MP4 file listing"
+        },
+        {
+          "url": "https://ai4sci.eu/",
+          "label": "AI4Sci 2026 publication policy",
+          "locator": "Conference overview explains abstract submission and nonarchival abstract book"
+        },
+        {
+          "url": "https://ai4sci.eu/files/DS2026_AI4Sci2026_Schedule1.3.pdf",
+          "label": "Official AI4Sci program",
+          "locator": "p. 6, AI4Physics session, contribution AI4Sci26"
+        },
+        {
+          "url": "https://pure.mpg.de/rest/items/item_3739994",
+          "label": "Max Planck institutional record",
+          "locator": "Metadata genre PREPRINT, reviewMethod NO_REVIEW and arXiv identifier"
+        }
+      ]
+    },
+    {
+      "id": "frontiercs-2-paper",
+      "primary_source": "https://arxiv.org/abs/2610.29932",
+      "record_ids": [
+        "frontiercs-2-paper",
+        "frontiercs-2"
+      ],
+      "title": "FrontierCS 2: A Benchmark for Computer Science R&D",
+      "version": "arXiv:2610.29932v1, 21 October 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-02",
+      "coverage": "Read the 31-page paper, Sections 1–7, references and Appendices A–D, including all 11 figures and five tables. Checked the public benchmark site and pinned release README. No tasks, patches, traces, research data or models were downloaded or executed.",
+      "methods": "For most tasks the authors removed the contribution from a paper’s released implementation, restricted edits to designated files, and measured the original implementation to set metric thresholds. A separate judge returns a development score and limited threshold feedback on intermediate patches. Only the agent’s selected final patch receives the final evaluation, which adds unseen instances such as seeds or input graphs. The evaluation protocol withholds the reference, grader and final workloads during the run. One original task uses published instances and has no held-out portion. Agents receive five hours, with task-specific compute and grading budgets.",
+      "evaluation": "Twelve model–harness pairings each ran once per task. A pass requires satisfying all task-specific thresholds across final workloads, including any permitted quality tolerance. The paper reports a 58% pass rate for Claude Opus 5.5 with Claude Code. The other pairings each passed fewer than half, and none passed on 16 of 48 tasks. Two provider refusals count as failures. Most runs above the reference on a task’s combined score still missed a threshold. In one video-attention case, a submission ran faster on every clip and improved mean quality yet failed the quality criterion on two clips. The score for a hardware case rewarded clock speed but omitted circuit size.",
+      "limitations": "One run per pairing and task cannot estimate within-task variability. Model, harness, inference settings and resources vary. References come from earlier public work, so withholding them during a run leaves prior model exposure unresolved. The reported fit combines metric-group outcomes and standardized final-score margins, includes a thirteenth pairing as an anchor, and bootstraps tasks for its 90% capability intervals. The difficulty index estimates the capability at which a task has 50% pass probability. Cost-capped estimates treat runs still underway at the cap as lacking a final submission. They do not re-evaluate intermediate patches at that time. The larger private set was outside the reported evaluation.",
+      "availability": "The pinned repository README documents task definitions, evaluator components and an archive of formal runs. The publication’s 48 tasks are distinct from the additional private collection described by the authors. The live project site, dated 1 December, reports additional harness and refusal notes and places Kimi K2.7 at 5 on the capability scale. Appendix D of the October paper sets that anchor to 0. The live and paper scales therefore require version labels. The appraisal inspected public documentation and file inventory only.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.29932",
+          "label": "Canonical arXiv record",
+          "locator": "v1 submission history and author-linked project and code"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.29932v1",
+          "label": "Versioned primary article",
+          "locator": "Sections 3–6 and Appendices A–D, including the public-instance exception"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2610.29932v1",
+          "label": "Complete v1 PDF",
+          "locator": "Figures 1–11, Tables 1–5, Sections 5.1–5.3 and Appendix D"
+        },
+        {
+          "url": "https://frontier-cs.org/",
+          "label": "Official benchmark site",
+          "locator": "1 December 2026 update, leaderboard methodology, FCI equation and private-set description"
+        },
+        {
+          "url": "https://github.com/FrontierCS/FrontierCS-2/blob/7e48965c7cef2a567c2669c8e2f10b06386289c9/README.md",
+          "label": "Pinned release README",
+          "locator": "Task format, release scope, separation of development and final judging, repository contents and run availability"
         }
       ]
     }

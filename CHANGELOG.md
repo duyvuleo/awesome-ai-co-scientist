@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-02
+
+- Added the ACORN reporting paper and checklist. The appraisal distinguishes the authors’ self-report from independent evidence that the checklist improves disclosure.
+- Added the FrontierCS 2 paper and benchmark, with the distinction between improving a combined score and meeting every required threshold on the final workloads.
+- Added the AgentKerr microscopy paper. The notes describe the live experiment, the researcher’s role and the limits of a single illustrated run.
+
 ## 2026-12-01
 
 - Added full-text reviews of AI-controlled quantum microscopy of magnetic minerals and AIRS-Bench, plus the AIRS-Bench benchmark record. The benchmark results are tied to arXiv v3. TMLR publication was verified separately.
