@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Capability and evidence matrix](capability-matrix.md) · [Reproducibility reports](reproducibility.md)
 
-**Evidence reviewed: 2 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
+**Evidence reviewed: 3 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
 
 ## 1. Autonomy depends on where human work enters
 
@@ -149,6 +149,8 @@ PaperBench distinguishes code development, execution, and matching research resu
 **Additional evidence.** In AIRS-Bench v3, at least one run beat a published reference score on four of 20 tasks. Each agent and task had at least ten trials. REE reran reference programs on its held-out instances and evaluated each agent once per task. **Interpretation:** the first count describes what a collection of attempts achieved. The second describes what each agent achieved on a single attempt. Comparing the two requires specifying both the repeat budget and how the reference was measured. [AIRS-Bench v3, sections 5–6](https://arxiv.org/html/2602.06855v3) and [REE, sections 3–5](https://arxiv.org/html/2611.34646v1).
 
 **Additional evidence.** FrontierCS 2 compares agent patches with a reference implementation on multiple workloads and metrics. One video-processing patch ran faster on every clip and improved average image quality, yet missed the required quality band on two clips. More broadly, most runs with a better combined score than the reference still missed at least one required threshold. **Interpretation:** when a scientific or engineering claim requires several properties at once, report which conditions failed alongside the aggregate score. A favorable average can conceal a regression on a particular input. [FrontierCS 2, sections 4–5](https://arxiv.org/html/2610.29932v1).
+
+**Additional evidence.** DeltaScience gave each of 11 model–harness configurations five attempts on each of 65 tasks. The leading configuration met the acceptance threshold on 60.0% of tasks at least once and on 49.2% in all five attempts. SciCREST reports a different gap: every relational-analysis task returned a result, while 39.79% of the answers were correct. **Interpretation:** record how often a system finishes the work, how often its deliverable meets the task’s criteria, and how repeatable that success is. Each rate answers a different question, even when measured on the same tasks. [DeltaScience v2, Figure 7](https://arxiv.org/html/2611.35868v2) and [SciCREST, Table 2](https://arxiv.org/html/2611.38498v1).
 
 ## 6. Prospective laboratory evidence and bounded digital evidence are complementary
 

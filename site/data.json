@@ -1,14 +1,42 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 114,
-    "system": 20,
+    "paper": 118,
+    "system": 21,
     "tool": 35,
-    "benchmark": 53
+    "benchmark": 54
   },
   "works": [
+    {
+      "id": "think-again-ml-research",
+      "name": "Think Again: Self-challenging Interventions for Autonomous ML Research",
+      "date": "2026-12-01",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether asking a research agent to challenge a design assumption every tenth proposal broadens its search. In 108 runs across six machine-learning tasks, prompted agents tried more distinct architectural components. Best-so-far task performance also improved in the pooled comparison, but the advantage varied across tasks and search strategies. The study measured progress at matched proposal counts. Token efficiency and novelty relative to published architectures remain open questions.",
+      "entry_ids": [
+        "think-again-ml-research"
+      ],
+      "themes": [
+        "architecture-search",
+        "autoresearch",
+        "experiment-design",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-03"
+    },
     {
       "id": "acorn-reporting-norms",
       "name": "ACORN: AI CO-Scientist Reporting Norms",
@@ -42,6 +70,67 @@
       "added_on": "2026-12-02"
     },
     {
+      "id": "scicrest-dataset-analysis",
+      "name": "An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis",
+      "date": "2026-11-28",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "SciCREST uses file roles and links between observations, definitions and analysis steps to select evidence for questions about scientific datasets. A validator checks planned operations against the permitted files and joins, and final answers can be traced to queries and results. On the authors’ benchmark, every relational task returned a result, but only 39.79% of answers were correct. The highest-level questions were generated from the same graph representation the system uses.",
+      "entry_ids": [
+        "scicrest-dataset-analysis",
+        "sciencedb-dataset-qa-system"
+      ],
+      "themes": [
+        "data-analysis",
+        "hosted-service",
+        "provenance",
+        "research-data",
+        "scientific-data-analysis",
+        "verification"
+      ],
+      "kinds": [
+        "paper",
+        "system"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "categories": [
+        "infrastructure"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-03"
+    },
+    {
+      "id": "structured-visual-critique",
+      "name": "When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation",
+      "date": "2026-11-28",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether a plotting agent benefits from describing a rendered figure before proposing code repairs. On 70 MatPlotBench examples reserved from prompt development, a structured critic improved Gemini 3 Flash’s rubric score by 8.81 points under GPT-5.4. The estimates for two other generators were inconclusive. Diagnostic cases show why a plausible-looking plot can need a structural correction and how an unnecessary edit can damage a good one.",
+      "entry_ids": [
+        "structured-visual-critique"
+      ],
+      "themes": [
+        "research-evaluation",
+        "scientific-communication",
+        "scientific-visualization",
+        "visual-feedback"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "writing"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-03"
+    },
+    {
       "id": "autonomous-quantum-mineral-microscopy",
       "name": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
       "date": "2026-11-26",
@@ -68,6 +157,38 @@
       ],
       "has_code": false,
       "added_on": "2026-12-01"
+    },
+    {
+      "id": "deltascience",
+      "name": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+      "date": "2026-11-26",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether scientific deliverables pass task-specific checks across five attempts by each model and software harness. The leading configuration passed 60.0% of 65 tasks at least once and 49.2% every time. One same-model comparison found an 11-point difference between harnesses. The selected tasks, time budgets and limited set of model–harness pairings constrain how far the ranking generalizes.",
+      "entry_ids": [
+        "deltascience",
+        "deltascience-benchmark"
+      ],
+      "themes": [
+        "computational-science",
+        "hosted-evaluation",
+        "reliability",
+        "research-evaluation",
+        "scientific-reasoning",
+        "verification"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-03"
     },
     {
       "id": "fig-mac",
@@ -3225,7 +3346,7 @@
       "date": "2026",
       "year": 2026,
       "kind": "system",
-      "summary": "Research workspace connects coding agents to literature, experiment execution and artifact inspection, retaining local SQL experiment records and multiple compute backends. Documented features include run monitoring, visualizations and stop/recovery controls. The v0.2.30 release adds project-specific settings and reports fixes to project moves and resumed usage accounting. Installation, runtime behavior and scientific effectiveness were not independently tested.",
+      "summary": "Connects coding agents to literature, experiment runs and a local record of outputs across compute backends. Version 0.2.31 adds pre-launch estimates of time and cost, and can report an unknown estimate for an untimed baseline. The release also documents agent and terminal recovery across server restarts and versioned status reports for chats that track experiments.",
       "entry_ids": [
         "openresearch-system"
       ],
@@ -4743,6 +4864,34 @@
   ],
   "records": [
     {
+      "id": "think-again-ml-research",
+      "name": "Think Again: Self-challenging Interventions for Autonomous ML Research",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01040",
+      "summary": "Tests whether asking a research agent to challenge a design assumption every tenth proposal broadens its search. In 108 runs across six machine-learning tasks, prompted agents tried more distinct architectural components. Best-so-far task performance also improved in the pooled comparison, but the advantage varied across tasks and search strategies. The study measured progress at matched proposal counts. Token efficiency and novelty relative to published architectures remain open questions.",
+      "evidence": "preprint",
+      "tags": [
+        "autoresearch",
+        "architecture-search",
+        "experiment-design",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.01040",
+        "https://arxiv.org/html/2612.01040v1",
+        "https://arxiv.org/pdf/2612.01040v1"
+      ],
+      "checked": "2026-12-03",
+      "added_on": "2026-12-03",
+      "status": "arXiv v1, first submitted 1 December 2026. No journal or proceedings record or separate public implementation of this harness was verified.",
+      "work_id": "think-again-ml-research",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#think-again-ml-research",
+      "code_links": []
+    },
+    {
       "id": "acorn-reporting-norms",
       "name": "ACORN: AI CO-Scientist Reporting Norms",
       "kind": "paper",
@@ -4780,6 +4929,67 @@
         "https://github.com/acorn-checklist/acorn-checklist.github.io",
         "https://github.com/acorn-checklist/acorn-checklist.github.io/releases/tag/v0.1.0"
       ]
+    },
+    {
+      "id": "scicrest-dataset-analysis",
+      "name": "An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis",
+      "kind": "paper",
+      "category": "infrastructure",
+      "year": 2026,
+      "date": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.38498",
+      "summary": "SciCREST uses file roles and links between observations, definitions and analysis steps to select evidence for questions about scientific datasets. A validator checks planned operations against the permitted files and joins, and final answers can be traced to queries and results. On the authors’ benchmark, every relational task returned a result, but only 39.79% of answers were correct. The highest-level questions were generated from the same graph representation the system uses.",
+      "evidence": "preprint",
+      "tags": [
+        "research-data",
+        "data-analysis",
+        "provenance",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.38498",
+        "https://arxiv.org/html/2611.38498v1",
+        "https://arxiv.org/pdf/2611.38498v1",
+        "https://cnic.cas.cn/tzgg/202512/t20251231_8094377.html",
+        "https://agent.scidb.cn/en"
+      ],
+      "checked": "2026-12-03",
+      "added_on": "2026-12-03",
+      "related": [
+        "sciencedb-dataset-qa-system"
+      ],
+      "status": "Preprint v1, first submitted 28 November 2026. The PDF title includes the prefix SciCREST; the arXiv metadata uses the shorter title and calls the system CREST. No linked proceedings or journal record was verified.",
+      "work_id": "scicrest-dataset-analysis",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#scicrest-dataset-analysis",
+      "code_links": []
+    },
+    {
+      "id": "structured-visual-critique",
+      "name": "When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation",
+      "kind": "paper",
+      "category": "writing",
+      "year": 2026,
+      "date": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.38442",
+      "summary": "Tests whether a plotting agent benefits from describing a rendered figure before proposing code repairs. On 70 MatPlotBench examples reserved from prompt development, a structured critic improved Gemini 3 Flash’s rubric score by 8.81 points under GPT-5.4. The estimates for two other generators were inconclusive. Diagnostic cases show why a plausible-looking plot can need a structural correction and how an unnecessary edit can damage a good one.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-visualization",
+        "visual-feedback",
+        "scientific-communication",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.38442",
+        "https://arxiv.org/html/2611.38442v1",
+        "https://arxiv.org/pdf/2611.38442v1"
+      ],
+      "checked": "2026-12-03",
+      "added_on": "2026-12-03",
+      "status": "arXiv v1, first submitted 28 November 2026. The author reports acceptance to the AIAS+ 2026 proceedings (ACM ICPS). An individual publisher or proceedings record was not verified.",
+      "work_id": "structured-visual-critique",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#structured-visual-critique",
+      "code_links": []
     },
     {
       "id": "acorn-checklist-tool",
@@ -4850,6 +5060,71 @@
       "status": "Preprint v1, first submitted 26 November 2026. No journal or proceedings record, public agent implementation or separate calibration-task release was verified.",
       "work_id": "autonomous-quantum-mineral-microscopy",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#autonomous-quantum-mineral-microscopy",
+      "code_links": []
+    },
+    {
+      "id": "deltascience-benchmark",
+      "name": "DeltaScience v1.0",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-11-26",
+      "url": "https://deltascience.bohrium.com/",
+      "paper_url": "https://arxiv.org/abs/2611.35868",
+      "summary": "Evaluates versioned model and harness pairs on 65 computational research tasks. Each task defines inputs, resource limits, expected deliverables, a continuous score and a threshold for acceptance. The authors publish a task directory and leaderboard. Their repository lists seven example task packages. Access to the complete evaluation suite is controlled, and the published terms prohibit training on benchmark material.",
+      "evidence": "project",
+      "tags": [
+        "research-evaluation",
+        "computational-science",
+        "hosted-evaluation",
+        "reliability"
+      ],
+      "sources": [
+        "https://deltascience.bohrium.com/",
+        "https://arxiv.org/abs/2611.35868",
+        "https://arxiv.org/html/2611.35868v2",
+        "https://arxiv.org/pdf/2611.35868v2"
+      ],
+      "status": "Date refers to the first public preprint describing benchmark v1.0. The official website responded with a JavaScript landing page. The v1.0 exemplar repository tag points to e651f19f41dacb53607b80c31772c00bda07a54a. Full-suite local execution and interactive platform access were not verified.",
+      "related": [
+        "deltascience"
+      ],
+      "added_on": "2026-12-03",
+      "checked": "2026-12-03",
+      "work_id": "deltascience",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#deltascience-benchmark",
+      "code_links": []
+    },
+    {
+      "id": "deltascience",
+      "name": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35868",
+      "summary": "Tests whether scientific deliverables pass task-specific checks across five attempts by each model and software harness. The leading configuration passed 60.0% of 65 tasks at least once and 49.2% every time. One same-model comparison found an 11-point difference between harnesses. The selected tasks, time budgets and limited set of model–harness pairings constrain how far the ranking generalizes.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-reasoning",
+        "research-evaluation",
+        "verification",
+        "reliability"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.35868",
+        "https://arxiv.org/html/2611.35868v2",
+        "https://arxiv.org/pdf/2611.35868v2",
+        "https://deltascience.bohrium.com/"
+      ],
+      "status": "Technical report first submitted 26 November 2026, revised 1 December. The v2 manuscript evaluates benchmark v1.0. Results are author-reported. No linked proceedings or journal record was established.",
+      "related": [
+        "deltascience-benchmark"
+      ],
+      "added_on": "2026-12-03",
+      "checked": "2026-12-03",
+      "work_id": "deltascience",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#deltascience",
       "code_links": []
     },
     {
@@ -9860,7 +10135,7 @@
       "year": 2026,
       "date": "2026",
       "url": "https://github.com/alphaXiv/OpenResearch",
-      "summary": "Research workspace connects coding agents to literature, experiment execution and artifact inspection, retaining local SQL experiment records and multiple compute backends. Documented features include run monitoring, visualizations and stop/recovery controls. The v0.2.30 release adds project-specific settings and reports fixes to project moves and resumed usage accounting. Installation, runtime behavior and scientific effectiveness were not independently tested.",
+      "summary": "Connects coding agents to literature, experiment runs and a local record of outputs across compute backends. Version 0.2.31 adds pre-launch estimates of time and cost, and can report an unknown estimate for an untimed baseline. The release also documents agent and terminal recovery across server restarts and versioned status reports for chats that track experiments.",
       "evidence": "project",
       "tags": [
         "code-available",
@@ -9878,10 +10153,17 @@
         "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.29",
         "https://github.com/alphaXiv/OpenResearch/blob/v0.2.29/README.md",
         "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.30",
-        "https://github.com/alphaXiv/OpenResearch/blob/v0.2.30/README.md"
+        "https://github.com/alphaXiv/OpenResearch/blob/v0.2.30/README.md",
+        "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
+        "https://github.com/alphaXiv/OpenResearch/blob/45a8d4a7dcea8d038a8f74ca4811f998d6c24f38/README.md",
+        "https://github.com/alphaXiv/OpenResearch/pull/1217",
+        "https://github.com/alphaXiv/OpenResearch/pull/1179",
+        "https://github.com/alphaXiv/OpenResearch/pull/1073",
+        "https://github.com/alphaXiv/OpenResearch/pull/1202"
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-03",
       "added_on": "2026-10-22",
+      "status": "Stable v0.2.31 published 2 December 2026 UTC. The release notes and merged changes document the features. Modal billing records can replace estimates for eligible accounts and runs once billing settles. This source review included no installation, paid run or independent cost measurement.",
       "work_id": "openresearch-system",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#openresearch-system",
       "code_links": [
@@ -9893,7 +10175,13 @@
         "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.29",
         "https://github.com/alphaXiv/OpenResearch/blob/v0.2.29/README.md",
         "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.30",
-        "https://github.com/alphaXiv/OpenResearch/blob/v0.2.30/README.md"
+        "https://github.com/alphaXiv/OpenResearch/blob/v0.2.30/README.md",
+        "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
+        "https://github.com/alphaXiv/OpenResearch/blob/45a8d4a7dcea8d038a8f74ca4811f998d6c24f38/README.md",
+        "https://github.com/alphaXiv/OpenResearch/pull/1217",
+        "https://github.com/alphaXiv/OpenResearch/pull/1179",
+        "https://github.com/alphaXiv/OpenResearch/pull/1073",
+        "https://github.com/alphaXiv/OpenResearch/pull/1202"
       ]
     },
     {
@@ -10128,6 +10416,40 @@
         "https://github.com/OstarkovSN/verifiable-cyber-science/blob/4d1fa5d6bd019f586a15376404e8f619cfc273ab/lakefile.toml",
         "https://github.com/TheorChemGroup/Self-verifiable_CyberScientist/blob/6efdf9782f574fa8734bbd8fd42a446a601d4d18/README.md"
       ]
+    },
+    {
+      "id": "sciencedb-dataset-qa-system",
+      "name": "ScienceDB AI dataset Q&A",
+      "kind": "system",
+      "category": "infrastructure",
+      "year": 2025,
+      "date": "2025-12-31",
+      "url": "https://agent.scidb.cn/en",
+      "paper_url": "https://arxiv.org/abs/2611.38498",
+      "summary": "A hosted ScienceDB service lets researchers select a dataset and ask questions about its files, variables and summary statistics. The SciCREST paper describes how the analysis service selects supporting files, checks joins and records the queries behind an answer. The platform separately offers dataset recommendation. The provider documents the Q&A feature, while the implementation details and evaluation results come from the authors’ paper.",
+      "evidence": "project",
+      "tags": [
+        "hosted-service",
+        "scientific-data-analysis",
+        "research-data",
+        "provenance"
+      ],
+      "sources": [
+        "https://agent.scidb.cn/en",
+        "https://cnic.cas.cn/tzgg/202512/t20251231_8094377.html",
+        "https://ai.scidb.cn/en/page/adv1/new_session?recommend=true",
+        "https://arxiv.org/abs/2611.38498",
+        "https://arxiv.org/html/2611.38498v1"
+      ],
+      "checked": "2026-12-03",
+      "added_on": "2026-12-03",
+      "related": [
+        "scicrest-dataset-analysis"
+      ],
+      "status": "The date is CNIC’s announcement of the hosted dataset Q&A feature. The specific SciCREST implementation is described in the November 2026 preprint. Public product and release information were inspected. The deployed backend version, source code and live analytical performance were not independently verified.",
+      "work_id": "scicrest-dataset-analysis",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#sciencedb-dataset-qa-system",
+      "code_links": []
     },
     {
       "id": "ainsteinbench",
@@ -11973,7 +12295,7 @@
     {
       "id": "verification",
       "label": "Verification",
-      "count": 27
+      "count": 29
     },
     {
       "id": "machine-learning",
@@ -11991,6 +12313,11 @@
       "count": 19
     },
     {
+      "id": "research-evaluation",
+      "label": "Research evaluation",
+      "count": 19
+    },
+    {
       "id": "multi-agent",
       "label": "Multi-agent systems",
       "count": 17
@@ -12001,14 +12328,9 @@
       "count": 17
     },
     {
-      "id": "research-evaluation",
-      "label": "Research evaluation",
-      "count": 16
-    },
-    {
       "id": "provenance",
       "label": "Provenance",
-      "count": 15
+      "count": 16
     },
     {
       "id": "llm-judge",
@@ -12041,6 +12363,11 @@
       "count": 10
     },
     {
+      "id": "data-analysis",
+      "label": "Data analysis",
+      "count": 9
+    },
+    {
       "id": "experimentation",
       "label": "Experimentation",
       "count": 9
@@ -12053,11 +12380,6 @@
     {
       "id": "chemistry",
       "label": "Chemistry",
-      "count": 8
-    },
-    {
-      "id": "data-analysis",
-      "label": "Data analysis",
       "count": 8
     },
     {
@@ -12086,6 +12408,11 @@
       "count": 7
     },
     {
+      "id": "scientific-reasoning",
+      "label": "Scientific reasoning",
+      "count": 7
+    },
+    {
       "id": "evolutionary-search",
       "label": "Evolutionary search",
       "count": 6
@@ -12093,11 +12420,6 @@
     {
       "id": "novelty",
       "label": "Novelty",
-      "count": 6
-    },
-    {
-      "id": "scientific-reasoning",
-      "label": "Scientific reasoning",
       "count": 6
     },
     {
@@ -12141,6 +12463,11 @@
       "count": 4
     },
     {
+      "id": "experiment-design",
+      "label": "Experiment design",
+      "count": 4
+    },
+    {
       "id": "formal-verification",
       "label": "Formal verification",
       "count": 4
@@ -12163,11 +12490,6 @@
     {
       "id": "evidence",
       "label": "Evidence",
-      "count": 3
-    },
-    {
-      "id": "experiment-design",
-      "label": "Experiment design",
       "count": 3
     },
     {
@@ -12271,6 +12593,11 @@
       "count": 2
     },
     {
+      "id": "computational-science",
+      "label": "Computational science",
+      "count": 2
+    },
+    {
       "id": "compute-budget",
       "label": "Compute budget",
       "count": 2
@@ -12298,6 +12625,11 @@
     {
       "id": "hierarchical-search",
       "label": "Hierarchical search",
+      "count": 2
+    },
+    {
+      "id": "hosted-evaluation",
+      "label": "Hosted evaluation",
       "count": 2
     },
     {
@@ -12486,6 +12818,11 @@
       "count": 1
     },
     {
+      "id": "architecture-search",
+      "label": "Architecture search",
+      "count": 1
+    },
+    {
       "id": "assumption-auditing",
       "label": "Assumption auditing",
       "count": 1
@@ -12513,6 +12850,11 @@
     {
       "id": "autonomy",
       "label": "Autonomy",
+      "count": 1
+    },
+    {
+      "id": "autoresearch",
+      "label": "Autoresearch",
       "count": 1
     },
     {
@@ -12593,11 +12935,6 @@
     {
       "id": "computational-chemistry",
       "label": "Computational chemistry",
-      "count": 1
-    },
-    {
-      "id": "computational-science",
-      "label": "Computational science",
       "count": 1
     },
     {
@@ -12756,8 +13093,8 @@
       "count": 1
     },
     {
-      "id": "hosted-evaluation",
-      "label": "Hosted evaluation",
+      "id": "hosted-service",
+      "label": "Hosted service",
       "count": 1
     },
     {
@@ -13071,6 +13408,11 @@
       "count": 1
     },
     {
+      "id": "reliability",
+      "label": "Reliability",
+      "count": 1
+    },
+    {
       "id": "reporting-guidelines",
       "label": "Reporting guidelines",
       "count": 1
@@ -13083,6 +13425,11 @@
     {
       "id": "research-competitions",
       "label": "Research competitions",
+      "count": 1
+    },
+    {
+      "id": "research-data",
+      "label": "Research data",
       "count": 1
     },
     {
@@ -13141,6 +13488,16 @@
       "count": 1
     },
     {
+      "id": "scientific-communication",
+      "label": "Scientific communication",
+      "count": 1
+    },
+    {
+      "id": "scientific-data-analysis",
+      "label": "Scientific data analysis",
+      "count": 1
+    },
+    {
       "id": "scientific-insight",
       "label": "Scientific insight",
       "count": 1
@@ -13173,6 +13530,11 @@
     {
       "id": "scientific-validity",
       "label": "Scientific validity",
+      "count": 1
+    },
+    {
+      "id": "scientific-visualization",
+      "label": "Scientific visualization",
       "count": 1
     },
     {
@@ -13293,6 +13655,11 @@
     {
       "id": "vision-language-models",
       "label": "Vision language models",
+      "count": 1
+    },
+    {
+      "id": "visual-feedback",
+      "label": "Visual feedback",
       "count": 1
     },
     {
@@ -13478,16 +13845,20 @@
           "basis": "project-documentation"
         },
         "experiment_execution": {
-          "text": "Documents local execution and remote backends including SSH, Slurm, Kubernetes, and managed compute.",
+          "text": "Documents local execution and remote backends including SSH, Slurm, Kubernetes, and managed compute. The v0.2.31 release adds pre-launch time and compute-cost estimates. An untimed baseline can return an unknown estimate.",
           "sources": [
-            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md"
+            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
+            "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
+            "https://github.com/alphaXiv/OpenResearch/pull/1217"
           ],
           "basis": "project-documentation"
         },
         "memory": {
-          "text": "A local SQL experiment database links logs, code, and artifacts for later agent and researcher inspection.",
+          "text": "A local SQL experiment database links logs, code, and artifacts for later agent and researcher inspection. Eligible experiment chats can retain successive versions of a status report with metrics linked to runs.",
           "sources": [
-            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md"
+            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
+            "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
+            "https://github.com/alphaXiv/OpenResearch/pull/1202"
           ],
           "basis": "project-documentation"
         },
@@ -13519,9 +13890,24 @@
           "url": "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
           "label": "Repository README at a3a640ca068b",
           "locator": "Introduction; Get started; How it works"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
+          "label": "OpenResearch v0.2.31 release notes",
+          "locator": "Run estimates and per-chat status reports"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1217",
+          "label": "Pre-launch estimate change",
+          "locator": "Merged change description, estimate output and untimed baseline"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1202",
+          "label": "Experiment chat status reports",
+          "locator": "Merged change description, eligibility, version retention and links to run metrics"
         }
       ],
-      "checked": "2026-10-22"
+      "checked": "2026-12-03"
     },
     {
       "system_id": "sciencebuddy-system",
@@ -14867,6 +15253,81 @@
         }
       ],
       "checked": "2026-11-20"
+    },
+    {
+      "system_id": "sciencedb-dataset-qa-system",
+      "short_name": "ScienceDB AI dataset Q&A",
+      "dimensions": {
+        "human_involvement": {
+          "text": "The researcher selects or supplies a dataset and asks a question. The reported planner requests clarification when operation dependencies form a cycle.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2611.38498v1"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The paper evaluates questions about existing datasets. Autonomous generation and testing of new scientific hypotheses is unestablished.",
+          "basis": "not-established",
+          "sources": [
+            "https://arxiv.org/html/2611.38498v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "Executes computational analyses on selected files and columns, including filtering, normalization and supported joins, after a planner resolves dependencies.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2611.38498v1"
+          ]
+        },
+        "memory": {
+          "text": "Session state and step-level traces are stored in PostgreSQL. Persistent file summaries and typed relations provide dataset context for later queries.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2611.38498v1"
+          ]
+        },
+        "verification": {
+          "text": "An LLM validator checks reads, joins and dependency order. A trace verifier checks the dataset, cited variables and support from generated code before returning the answer.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2611.38498v1"
+          ]
+        },
+        "available_code": {
+          "text": "CNIC documents a hosted Q&A service and the paper describes its backend. A public release of the implementation was not established.",
+          "basis": "not-established",
+          "sources": [
+            "https://cnic.cas.cn/tzgg/202512/t20251231_8094377.html",
+            "https://arxiv.org/html/2611.38498v1"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The authors compare eight baselines on 25,846 generated questions with unanswerable probes and report a separate weighted comparison from online session logs.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2611.38498v1"
+          ]
+        }
+      },
+      "limitations": "Every reported task completed, but relational accuracy was 39.79%. The highest-level questions share the system’s graph construction. Online sample size, component outcomes and score weights are unreported. Public documentation establishes hosted access; public backend source and independent reproducibility remain unverified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.38498v1",
+          "label": "SciCREST v1 architecture",
+          "locator": "Sections 3.1–3.4 and 5.1, including dataset selection, evidence paths, execution validation, stored traces and session state. Section 4 defines the tasks called knowledge discovery."
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.38498v1",
+          "label": "SciDAB and online evaluation",
+          "locator": "pp. 7–9, Sections 4–5, Table 2 and Figure 5"
+        },
+        {
+          "url": "https://cnic.cas.cn/tzgg/202512/t20251231_8094377.html",
+          "label": "Official CNIC dataset Q&A announcement",
+          "locator": "31 December 2025 product description and access link"
+        }
+      ],
+      "checked": "2026-12-03"
     }
   ]
 }

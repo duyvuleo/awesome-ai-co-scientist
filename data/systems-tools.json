@@ -34,7 +34,7 @@
     "year": 2026,
     "date": "2026",
     "url": "https://github.com/alphaXiv/OpenResearch",
-    "summary": "Research workspace connects coding agents to literature, experiment execution and artifact inspection, retaining local SQL experiment records and multiple compute backends. Documented features include run monitoring, visualizations and stop/recovery controls. The v0.2.30 release adds project-specific settings and reports fixes to project moves and resumed usage accounting. Installation, runtime behavior and scientific effectiveness were not independently tested.",
+    "summary": "Connects coding agents to literature, experiment runs and a local record of outputs across compute backends. Version 0.2.31 adds pre-launch estimates of time and cost, and can report an unknown estimate for an untimed baseline. The release also documents agent and terminal recovery across server restarts and versioned status reports for chats that track experiments.",
     "evidence": "project",
     "tags": [
       "code-available",
@@ -52,10 +52,17 @@
       "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.29",
       "https://github.com/alphaXiv/OpenResearch/blob/v0.2.29/README.md",
       "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.30",
-      "https://github.com/alphaXiv/OpenResearch/blob/v0.2.30/README.md"
+      "https://github.com/alphaXiv/OpenResearch/blob/v0.2.30/README.md",
+      "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
+      "https://github.com/alphaXiv/OpenResearch/blob/45a8d4a7dcea8d038a8f74ca4811f998d6c24f38/README.md",
+      "https://github.com/alphaXiv/OpenResearch/pull/1217",
+      "https://github.com/alphaXiv/OpenResearch/pull/1179",
+      "https://github.com/alphaXiv/OpenResearch/pull/1073",
+      "https://github.com/alphaXiv/OpenResearch/pull/1202"
     ],
-    "checked": "2026-11-23",
-    "added_on": "2026-10-22"
+    "checked": "2026-12-03",
+    "added_on": "2026-10-22",
+    "status": "Stable v0.2.31 published 2 December 2026 UTC. The release notes and merged changes document the features. Modal billing records can replace estimates for eligible accounts and runs once billing settles. This source review included no installation, paid run or independent cost measurement."
   },
   {
     "id": "sciencebuddy-system",
@@ -1593,5 +1600,36 @@
     "related": [
       "acorn-reporting-norms"
     ]
+  },
+  {
+    "id": "sciencedb-dataset-qa-system",
+    "name": "ScienceDB AI dataset Q&A",
+    "kind": "system",
+    "category": "infrastructure",
+    "year": 2025,
+    "date": "2025-12-31",
+    "url": "https://agent.scidb.cn/en",
+    "paper_url": "https://arxiv.org/abs/2611.38498",
+    "summary": "A hosted ScienceDB service lets researchers select a dataset and ask questions about its files, variables and summary statistics. The SciCREST paper describes how the analysis service selects supporting files, checks joins and records the queries behind an answer. The platform separately offers dataset recommendation. The provider documents the Q&A feature, while the implementation details and evaluation results come from the authors’ paper.",
+    "evidence": "project",
+    "tags": [
+      "hosted-service",
+      "scientific-data-analysis",
+      "research-data",
+      "provenance"
+    ],
+    "sources": [
+      "https://agent.scidb.cn/en",
+      "https://cnic.cas.cn/tzgg/202512/t20251231_8094377.html",
+      "https://ai.scidb.cn/en/page/adv1/new_session?recommend=true",
+      "https://arxiv.org/abs/2611.38498",
+      "https://arxiv.org/html/2611.38498v1"
+    ],
+    "checked": "2026-12-03",
+    "added_on": "2026-12-03",
+    "related": [
+      "scicrest-dataset-analysis"
+    ],
+    "status": "The date is CNIC’s announcement of the hosted dataset Q&A feature. The specific SciCREST implementation is described in the November 2026 preprint. Public product and release information were inspected. The deployed backend version, source code and live analytical performance were not independently verified."
   }
 ]

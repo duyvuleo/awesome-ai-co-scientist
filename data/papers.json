@@ -3100,5 +3100,114 @@
     ],
     "summary": "Evaluates agents that iteratively rebuild removed research contributions in existing codebases. A judge gives development feedback, then grades the agent’s chosen final submission against reference-derived thresholds. In the paper’s 48 tasks, the leading model and harness passed 58% and no pairing passed on 16 tasks. Most runs with a higher combined score than the reference still missed a required threshold. One trial per pairing and task leaves repeatability unmeasured.",
     "status": "arXiv v1, submitted 21 October 2026. No linked proceedings or journal record verified for FrontierCS 2. The predecessor is a distinct publication."
+  },
+  {
+    "id": "think-again-ml-research",
+    "name": "Think Again: Self-challenging Interventions for Autonomous ML Research",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-01",
+    "url": "https://arxiv.org/abs/2612.01040",
+    "summary": "Tests whether asking a research agent to challenge a design assumption every tenth proposal broadens its search. In 108 runs across six machine-learning tasks, prompted agents tried more distinct architectural components. Best-so-far task performance also improved in the pooled comparison, but the advantage varied across tasks and search strategies. The study measured progress at matched proposal counts. Token efficiency and novelty relative to published architectures remain open questions.",
+    "evidence": "preprint",
+    "tags": [
+      "autoresearch",
+      "architecture-search",
+      "experiment-design",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.01040",
+      "https://arxiv.org/html/2612.01040v1",
+      "https://arxiv.org/pdf/2612.01040v1"
+    ],
+    "checked": "2026-12-03",
+    "added_on": "2026-12-03",
+    "status": "arXiv v1, first submitted 1 December 2026. No journal or proceedings record or separate public implementation of this harness was verified."
+  },
+  {
+    "id": "deltascience",
+    "name": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-11-26",
+    "url": "https://arxiv.org/abs/2611.35868",
+    "summary": "Tests whether scientific deliverables pass task-specific checks across five attempts by each model and software harness. The leading configuration passed 60.0% of 65 tasks at least once and 49.2% every time. One same-model comparison found an 11-point difference between harnesses. The selected tasks, time budgets and limited set of model–harness pairings constrain how far the ranking generalizes.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-reasoning",
+      "research-evaluation",
+      "verification",
+      "reliability"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2611.35868",
+      "https://arxiv.org/html/2611.35868v2",
+      "https://arxiv.org/pdf/2611.35868v2",
+      "https://deltascience.bohrium.com/"
+    ],
+    "status": "Technical report first submitted 26 November 2026, revised 1 December. The v2 manuscript evaluates benchmark v1.0. Results are author-reported. No linked proceedings or journal record was established.",
+    "related": [
+      "deltascience-benchmark"
+    ],
+    "added_on": "2026-12-03",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "scicrest-dataset-analysis",
+    "name": "An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis",
+    "kind": "paper",
+    "category": "infrastructure",
+    "year": 2026,
+    "date": "2026-11-28",
+    "url": "https://arxiv.org/abs/2611.38498",
+    "summary": "SciCREST uses file roles and links between observations, definitions and analysis steps to select evidence for questions about scientific datasets. A validator checks planned operations against the permitted files and joins, and final answers can be traced to queries and results. On the authors’ benchmark, every relational task returned a result, but only 39.79% of answers were correct. The highest-level questions were generated from the same graph representation the system uses.",
+    "evidence": "preprint",
+    "tags": [
+      "research-data",
+      "data-analysis",
+      "provenance",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2611.38498",
+      "https://arxiv.org/html/2611.38498v1",
+      "https://arxiv.org/pdf/2611.38498v1",
+      "https://cnic.cas.cn/tzgg/202512/t20251231_8094377.html",
+      "https://agent.scidb.cn/en"
+    ],
+    "checked": "2026-12-03",
+    "added_on": "2026-12-03",
+    "related": [
+      "sciencedb-dataset-qa-system"
+    ],
+    "status": "Preprint v1, first submitted 28 November 2026. The PDF title includes the prefix SciCREST; the arXiv metadata uses the shorter title and calls the system CREST. No linked proceedings or journal record was verified."
+  },
+  {
+    "id": "structured-visual-critique",
+    "name": "When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation",
+    "kind": "paper",
+    "category": "writing",
+    "year": 2026,
+    "date": "2026-11-28",
+    "url": "https://arxiv.org/abs/2611.38442",
+    "summary": "Tests whether a plotting agent benefits from describing a rendered figure before proposing code repairs. On 70 MatPlotBench examples reserved from prompt development, a structured critic improved Gemini 3 Flash’s rubric score by 8.81 points under GPT-5.4. The estimates for two other generators were inconclusive. Diagnostic cases show why a plausible-looking plot can need a structural correction and how an unnecessary edit can damage a good one.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-visualization",
+      "visual-feedback",
+      "scientific-communication",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2611.38442",
+      "https://arxiv.org/html/2611.38442v1",
+      "https://arxiv.org/pdf/2611.38442v1"
+    ],
+    "checked": "2026-12-03",
+    "added_on": "2026-12-03",
+    "status": "arXiv v1, first submitted 28 November 2026. The author reports acceptance to the AIAS+ 2026 proceedings (ACM ICPS). An individual publisher or proceedings record was not verified."
   }
 ]

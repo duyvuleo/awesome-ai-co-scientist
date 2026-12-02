@@ -9,7 +9,7 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 150 |
+| Full text appraised | 154 |
 | Partial appraisal; access gaps | 8 |
 | Appraisal incomplete | 1 |
 
@@ -23,8 +23,12 @@ Order follows associated catalog dates; these are not inferred publication dates
 
 | Catalog date | Work | Reading coverage |
 | --- | --- | --- |
+| 2026-12-01 | [Think Again: Self-challenging Interventions for Autonomous ML Research](#think-again-ml-research) | Full text |
 | 2026-11-29 | [ACORN: AI CO-Scientist Reporting Norms](#acorn-reporting-norms) | Full text |
+| 2026-11-28 | [An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis](#scicrest-dataset-analysis) | Full text |
+| 2026-11-28 | [When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation](#structured-visual-critique) | Full text |
 | 2026-11-26 | [An AI scientist for autonomous quantum microscopy of magnetic minerals](#autonomous-quantum-mineral-microscopy) | Full text |
+| 2026-11-26 | [DeltaScience: Benchmarking AI Agents on Real Scientific Problems](#deltascience) | Full text |
 | 2026-11-25 | [FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation](#fig-mac) | Full text |
 | 2026-11-25 | [REE: A Scientific Research Entrance Exam for AI Agents](#research-entrance-exam) | Full text |
 | 2026-11-24 | [RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](#recurscibench) | Full text |
@@ -183,6 +187,22 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2021 | [ASReview LAB](#asreview-tool) | Full text |
 | 2009-04-03 | [The Automation of Science (Robot Scientist Adam)](#robot-scientist-adam) | Partial |
 
+<a id="think-again-ml-research"></a>
+
+## Think Again: Self-challenging Interventions for Autonomous ML Research
+
+**Version:** arXiv:2612.01040v1, 1 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-03. **Coverage:** Read the full 18-page v1 paper, including Sections 1–7, Algorithm 1 and Appendices A–C. Inspected Figures 1–5, the additional NanoGPT Figures B.1–B.2, and Tables 1–4. Examined the prompt variations, analysis horizons and reference-audit coverage.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | GPT-5.6 Sol in Codex proposes an edit using active programs and the last 12 proposal summaries, including unsuccessful experiments. The harness tests applicable changes and trains eligible candidates from a fresh initialization. Treated runs receive an instruction every tenth proposal to identify a design assumption and implement an architectural alternative. Two search strategies keep either one incumbent or up to four lineages. The human-activity recognition task uses a Pareto frontier. The four study conditions each contain 27 runs, with three to five per task and condition. The analysis compares independent runs within each task and search strategy, giving the 12 strata equal weight. |
+| Evaluation | There were 16,640 completed proposals across 108 runs and 832 scheduled interventions in 54 treated runs. Relative to proposal nine, the pooled probability that a treated run outperformed a control was 0.83 for new component states (95% stratified bootstrap interval 0.75–0.91) and 0.72 for best-so-far task improvement (0.62–0.82), counting ties as half. Every stratum favored treatment for exploration. For performance, the single-lineage four-digit addition stratum had a probability of 0.44 and only two of the 12 mean-difference intervals excluded zero. The authors found 576 later proposals citing 313 interventions across 53 runs. Of those later proposals, 203 cited rejected interventions. They contextually reviewed 5,294 of the 7,002 screened proposals, with uneven coverage across tasks. |
+| Interpretation and limits | The investigators specified the analysis after collecting the runs. They compared matched proposal counts, while prompts can change token and compute use. Task-specific signatures count qualitative component states relative to the run’s own search history and omit quantitative hyperparameters. The study reports no independent agreement measurement for those architectural classifications. For NanoGPT the primary improvement measure subtracts whole-proposal gains associated with a common optimization that appeared at different times, including before treatment. Accompanying edits and later dependent gains prevent a clean counterfactual. Recorded explanations can refer to rejected experiments, but their contribution to later performance remains unresolved. One model and harness and six specified objectives limit transfer to other research settings. |
+
+Sources: [arXiv version record](https://arxiv.org/abs/2612.01040) — v1 submission history, 1 December 2026 at 05:55 UTC · [Versioned full article](https://arxiv.org/html/2612.01040v1) — Sections 3–6, especially 4.3–4.4 and 5.1–5.5 · [Complete v1 PDF](https://arxiv.org/pdf/2612.01040v1) — Algorithm 1, Figures 1–5 and B.1–B.2, Tables 1–4 and Appendices A–C.
+
+Catalog: [Think Again: Self-challenging Interventions for Autonomous ML Research](papers.md#think-again-ml-research).
+
 <a id="acorn-reporting-norms"></a>
 
 ## ACORN: AI CO-Scientist Reporting Norms
@@ -199,6 +219,38 @@ Sources: [arXiv submission record](https://arxiv.org/abs/2611.39484) — v1 date
 
 Catalog: [ACORN: AI CO-Scientist Reporting Norms](papers.md#acorn-reporting-norms) · [ACORN reporting checklist and agent skill](tools.md#acorn-checklist-tool).
 
+<a id="scicrest-dataset-analysis"></a>
+
+## An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis
+
+**Version:** arXiv:2611.38498v1, submitted 28 November 2026 at 04:15:14 UTC. The full manuscript uses the name SciCREST.. **Reading status:** Full text. **Recorded:** 2026-12-03. **Coverage:** Read the 11-page v1 paper, Sections 1–6 and references, and inspected all five figures and both tables. The paper has no substantive appendices. Checked the paper-linked hosted interface, official product description and CNIC’s earlier Q&amp;A launch announcement without submitting a query or accessing research datasets.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Preprocessing summarizes source files by schema, role and path and records typed relations for definitions, conditions, order and joins. After the user confirms a dataset, an LLM extracts the requested operation, ranks candidate files and follows allowed paths to supporting files. A planner orders dependencies, a model generates restricted relational programs, and an LLM validator checks reads, joins and ordering. A final verifier checks dataset identity, cited variables and support from the executed code. PostgreSQL holds session state and traces. Cached summaries, projected columns and chunked reads reduce the data exposed to each step. |
+| Evaluation | The authors used Qwen-Plus to generate 25,846 SciDAB questions across four levels. Each level includes questions whose correct choice is that the dataset lacks the answer. All eight comparison methods and SciCREST used a Qwen3.5 backend. SciCREST completed all four levels without reported interruption. On the relational level its accuracy was 39.79%, compared with 39.46% for the best baseline. Its reference accuracy was 44.81%, and 30.74% of unanswerable probes were answered incorrectly. Accuracy was 98.21% on structure, 60.81% on profiling and 80.16% on the highest-level graph-based questions. In an online comparison, the authors report the highest weighted score over completion, dialogue turns, latency and question coverage. An LLM judge assessed session logs and experts reviewed a subset. |
+| Interpretation and limits | The highest-level multiple-choice questions were generated from verified paths in the same evidence-graph representation used by SciCREST. Answer support is assessed within selected files and model-checked traces. The paper does not independently validate inferred file relationships, scientific conclusions or discovery of new knowledge. It omits exact per-level and probe denominators, a reproducible scoring procedure for reference accuracy, repeated-run uncertainty and component ablations. The online comparison gives no traffic counts, assignment details, metric weights, expert-review sample size or individual outcome estimates. Platform-scale figures of 10 million datasets and 1 PB describe reported coverage, not the evaluation sample. |
+
+Sources: [arXiv version and submission record](https://arxiv.org/abs/2611.38498) — v1 metadata title, abstract and submission history · [SciCREST methods and hosted service](https://arxiv.org/html/2611.38498v1) — Sections 3.1–3.4 and Figure 4, service entrance in abstract. Sections 4–5 describe benchmark construction and evaluation. · [Published v1 preprint PDF](https://arxiv.org/pdf/2611.38498v1) — Figures 1–5 and Tables 1–2. Table 2 reports level-specific accuracy, hallucination rate, reference accuracy and successful completion. Figure 5 reports the online composite. · [CNIC official hosted Q&amp;A launch](https://cnic.cas.cn/tzgg/202512/t20251231_8094377.html) — 31 December 2025 notice, sections on content-level dataset Q&amp;A and statistical analysis · [ScienceDB AI product description](https://agent.scidb.cn/en) — Intelligent data Q&amp;A and Source Data Understanding and Analysis · [Author-linked ScienceDB AI web entrance](https://ai.scidb.cn/en/page/adv1/new_session?recommend=true) — Linked in the v1 paper, resolves to the ScienceDB AI web application.
+
+Catalog: [An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis](papers.md#scicrest-dataset-analysis) · [ScienceDB AI dataset Q&amp;A](systems.md#sciencedb-dataset-qa-system).
+
+<a id="structured-visual-critique"></a>
+
+## When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation
+
+**Version:** arXiv:2611.38442v1, 28 November 2026. **Reading status:** Full text. **Recorded:** 2026-12-03. **Coverage:** Read the eight-page v1 paper, Sections 1–7 and Appendices A–B, including all three figures, seven tables, the diagnostic gate test and the complete critic prompts. Checked the author’s venue claim and the distinct ACL record for the earlier MatPlotAgent study.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | A MatPlotAgent-style pipeline expands the user’s query, writes plotting code, debugs execution failures and revises the rendered figure. Within each configuration the same backbone performs all stages. Free-form and structured critics see the same code, query and image and receive one call per refinement step. The new prompt asks for a description of the visual state and unmet requirements, followed by repair instructions specifying what to preserve. The reproduction averages reference resemblance and a query-conditioned rubric. The main critic comparison uses the rubric score for paired outputs. |
+| Evaluation | MatPlotBench contains 100 queries with data and human-verified reference figures. Prompt development used 30 examples stratified by a direct generator’s rubric score. On the remaining 70, GPT-5.4 judged a mean gain of 8.81 points for Gemini 3 Flash (95% paired bootstrap interval 5.33–12.38). The corresponding gains were 1.62 for GPT-5.4-mini and 0.53 for Claude Haiku 4.5, both with intervals spanning zero. GPT-4o judged a 9.24-point Gemini gain on 67 complete pairs. A Gemini 3.8 Flash judge rescored 30 frozen cases selected from the remainder after excluding four with missing artifacts. It estimated gains of 8.42 for Gemini and 2.99 for GPT-5.4-mini, and a change of −0.91 for Claude. On a separate 30-case GPT-5.4-mini diagnostic set, a gate that could skip revision raised the score on the easy-degraded group but lowered the overall combined mean from 63.72 to 62.19. |
+| Interpretation and limits | The held-out remainder comes from the same 100-example benchmark. Generation used a single seed per condition. Bootstrap intervals describe differences across examples, and missing paired evaluations change some denominators. Quality scores come from model judges. A third judge uses a different provider from the two original judges but shares a provider with the Gemini generator. The prompt changes both response structure and instructions to preserve correct elements. Improvements cannot be assigned to either change independently. The manually coded failure cases were selected for diagnosis, so they cannot estimate how frequently each failure occurs. Token, latency and price comparisons cover one critic call on frozen inputs. |
+
+Sources: [arXiv record and acceptance statement](https://arxiv.org/abs/2611.38442) — v1 submission history and author-supplied proceedings comment · [Versioned full article](https://arxiv.org/html/2611.38442v1) — Sections 3–6, especially 4.4–4.6 and 5.3–5.4 · [Versioned full PDF](https://arxiv.org/pdf/2611.38442v1) — Figures 1–3, Tables 1–7 and Appendices A–B.
+
+Catalog: [When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation](papers.md#structured-visual-critique).
+
 <a id="autonomous-quantum-mineral-microscopy"></a>
 
 ## An AI scientist for autonomous quantum microscopy of magnetic minerals
@@ -214,6 +266,22 @@ Catalog: [ACORN: AI CO-Scientist Reporting Norms](papers.md#acorn-reporting-norm
 Sources: [arXiv submission record](https://arxiv.org/abs/2611.36672) — Single v1 entry and subject classifications · [Primary full-text article](https://arxiv.org/html/2611.36672v1) — Sections II–III and Figures 1–4 for human roles, calibration, physical imaging and mineral inference. Section IV for oversight and proposed extensions. · [Illustrated v1 PDF](https://arxiv.org/pdf/2611.36672v1) — pp. 2–5, Figures 1–4 including all calibration, imaging and random-source comparisons. Ref. 21 identifies the prior pulse-control work. · [Cited QORA pulse-control paper](https://arxiv.org/abs/2611.21765) — Title, authors, task and distinct arXiv submission identity.
 
 Catalog: [An AI scientist for autonomous quantum microscopy of magnetic minerals](papers.md#autonomous-quantum-mineral-microscopy).
+
+<a id="deltascience"></a>
+
+## DeltaScience: Benchmarking AI Agents on Real Scientific Problems
+
+**Version:** arXiv:2611.35868v2, 1 December 2026, evaluating DeltaScience v1.0. First submitted 26 November 2026.. **Reading status:** Full text. **Recorded:** 2026-12-03. **Coverage:** Read the 26-page v2 report, including Sections 1–8, Appendices A–D on statistics, resources, access and task metadata, and the contributor and reference sections. Inspected the 14 numbered figures and 11 tables in the PDF. Compared the versions of the report and inspected the official landing page, pinned repository README and file inventory.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors evaluated 11 model–harness configurations on 65 research tasks from seven discipline groups and 35 subfields. Each of the 3,575 trials used a separate execution environment and verifier. Timeouts, refusals and harness errors scored zero. The continuous score averages five trials within each task, then weights all tasks equally. Binary acceptance uses each task’s threshold. The report separately gives the fraction of tasks passed at least once and in every trial. Paired bootstrap intervals use 5,000 resamples of tasks. Version 2 clarifies which models ran on pinned self-hosted infrastructure and which used official first-party interfaces. |
+| Evaluation | GPT-6.2 Astra with Codex scored 61.3/100 (task-bootstrap 95% interval 51.3–70.6). It passed 60.0% of tasks at least once, and 49.2% on all five attempts. Across the 715 configuration–task pairs, 61.1% never passed. With HY4 fixed, DSH exceeded CodeBuddy by 11.0 points (paired interval 6.7–15.4). The authors attribute 68.4% of zero-score runs to completed execution whose deliverables failed scientific checks. Six tasks scored zero for every configuration. Eighteen tasks never reached the acceptance threshold with any configuration, which also counts tasks earning partial credit. The original and revised reports present the same main leaderboard results. |
+| Interpretation and limits | These results depend on the selected tasks, the chosen acceptance rules and task-specific time limits of one to 48 hours. Domain labels overlap, and Earth science has one task. Only one comparison holds a model fixed while changing its harness. Other pairings vary several factors. Pointwise bootstrap intervals over the 65 tasks describe sensitivity to task composition. A post-hoc oracle that picks the best configuration on each task does not demonstrate a deployable router. Passing a computational verifier does not measure experimental validation or prospective scientific discovery. Access to the private tasks limits independent verification of the full ranking. |
+
+Sources: [arXiv version record](https://arxiv.org/abs/2611.35868) — v1 and v2 submission history and author-linked project and repository · [Versioned technical report](https://arxiv.org/html/2611.35868v2) — Sections 2–5 and 7, especially Sections 3.1 and 4.1–4.3, Tables 5 and 10, and Appendices A–D · [Complete v2 PDF](https://arxiv.org/pdf/2611.35868v2) — Figures 1–14, Tables 1–11 and Appendix D task directory on pp. 24–26 · [Official hosted platform](https://deltascience.bohrium.com/) — Public landing page. Interactive evaluation was not used. · [Official project documentation at v1.0 tag](https://github.com/deepmodeling/DeltaScience/blob/e651f19f41dacb53607b80c31772c00bda07a54a/README.md) — Official Evaluation Platform &amp; Resources, published exemplar count and Usage Policy &amp; Anti-Contamination Notice.
+
+Catalog: [DeltaScience: Benchmarking AI Agents on Real Scientific Problems](papers.md#deltascience) · [DeltaScience v1.0](benchmarks.md#deltascience-benchmark).
 
 <a id="fig-mac"></a>
 

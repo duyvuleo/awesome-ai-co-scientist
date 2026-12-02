@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-03
+
+- Added DeltaScience and its benchmark, plus the SciCREST paper and ScienceDB’s hosted dataset Q&A service. The appraisals distinguish repeated success, completed analyses and correct answers.
+- Added full-text reviews of structured visual critique for scientific plots and Think Again’s scheduled challenges for autonomous ML research. Both report effects that vary by model or task.
+- Updated OpenResearch to stable release v0.2.31 and documented its run estimates and experiment status reports in the capability matrix.
+
 ## 2026-12-02
 
 - Added the ACORN reporting paper and checklist. The appraisal distinguishes the authors’ self-report from independent evidence that the checklist improves disclosure.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-11-22",
+  "reviewed": "2026-12-03",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -92,16 +92,20 @@
           "basis": "project-documentation"
         },
         "experiment_execution": {
-          "text": "Documents local execution and remote backends including SSH, Slurm, Kubernetes, and managed compute.",
+          "text": "Documents local execution and remote backends including SSH, Slurm, Kubernetes, and managed compute. The v0.2.31 release adds pre-launch time and compute-cost estimates. An untimed baseline can return an unknown estimate.",
           "sources": [
-            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md"
+            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
+            "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
+            "https://github.com/alphaXiv/OpenResearch/pull/1217"
           ],
           "basis": "project-documentation"
         },
         "memory": {
-          "text": "A local SQL experiment database links logs, code, and artifacts for later agent and researcher inspection.",
+          "text": "A local SQL experiment database links logs, code, and artifacts for later agent and researcher inspection. Eligible experiment chats can retain successive versions of a status report with metrics linked to runs.",
           "sources": [
-            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md"
+            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
+            "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
+            "https://github.com/alphaXiv/OpenResearch/pull/1202"
           ],
           "basis": "project-documentation"
         },
@@ -133,9 +137,24 @@
           "url": "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
           "label": "Repository README at a3a640ca068b",
           "locator": "Introduction; Get started; How it works"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
+          "label": "OpenResearch v0.2.31 release notes",
+          "locator": "Run estimates and per-chat status reports"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1217",
+          "label": "Pre-launch estimate change",
+          "locator": "Merged change description, estimate output and untimed baseline"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1202",
+          "label": "Experiment chat status reports",
+          "locator": "Merged change description, eligibility, version retention and links to run metrics"
         }
       ],
-      "checked": "2026-10-22"
+      "checked": "2026-12-03"
     },
     {
       "system_id": "sciencebuddy-system",
@@ -1481,6 +1500,81 @@
         }
       ],
       "checked": "2026-11-20"
+    },
+    {
+      "system_id": "sciencedb-dataset-qa-system",
+      "short_name": "ScienceDB AI dataset Q&A",
+      "dimensions": {
+        "human_involvement": {
+          "text": "The researcher selects or supplies a dataset and asks a question. The reported planner requests clarification when operation dependencies form a cycle.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2611.38498v1"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The paper evaluates questions about existing datasets. Autonomous generation and testing of new scientific hypotheses is unestablished.",
+          "basis": "not-established",
+          "sources": [
+            "https://arxiv.org/html/2611.38498v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "Executes computational analyses on selected files and columns, including filtering, normalization and supported joins, after a planner resolves dependencies.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2611.38498v1"
+          ]
+        },
+        "memory": {
+          "text": "Session state and step-level traces are stored in PostgreSQL. Persistent file summaries and typed relations provide dataset context for later queries.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2611.38498v1"
+          ]
+        },
+        "verification": {
+          "text": "An LLM validator checks reads, joins and dependency order. A trace verifier checks the dataset, cited variables and support from generated code before returning the answer.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2611.38498v1"
+          ]
+        },
+        "available_code": {
+          "text": "CNIC documents a hosted Q&A service and the paper describes its backend. A public release of the implementation was not established.",
+          "basis": "not-established",
+          "sources": [
+            "https://cnic.cas.cn/tzgg/202512/t20251231_8094377.html",
+            "https://arxiv.org/html/2611.38498v1"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The authors compare eight baselines on 25,846 generated questions with unanswerable probes and report a separate weighted comparison from online session logs.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2611.38498v1"
+          ]
+        }
+      },
+      "limitations": "Every reported task completed, but relational accuracy was 39.79%. The highest-level questions share the system’s graph construction. Online sample size, component outcomes and score weights are unreported. Public documentation establishes hosted access; public backend source and independent reproducibility remain unverified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.38498v1",
+          "label": "SciCREST v1 architecture",
+          "locator": "Sections 3.1–3.4 and 5.1, including dataset selection, evidence paths, execution validation, stored traces and session state. Section 4 defines the tasks called knowledge discovery."
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.38498v1",
+          "label": "SciDAB and online evaluation",
+          "locator": "pp. 7–9, Sections 4–5, Table 2 and Figure 5"
+        },
+        {
+          "url": "https://cnic.cas.cn/tzgg/202512/t20251231_8094377.html",
+          "label": "Official CNIC dataset Q&A announcement",
+          "locator": "31 December 2025 product description and access link"
+        }
+      ],
+      "checked": "2026-12-03"
     }
   ]
 }
