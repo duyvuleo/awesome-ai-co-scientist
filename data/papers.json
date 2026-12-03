@@ -3209,5 +3209,131 @@
     "checked": "2026-12-03",
     "added_on": "2026-12-03",
     "status": "arXiv v1, first submitted 28 November 2026. The author reports acceptance to the AIAS+ 2026 proceedings (ACM ICPS). An individual publisher or proceedings record was not verified."
+  },
+  {
+    "id": "egal-research-ideation",
+    "name": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.03867",
+    "code_url": "https://github.com/alvi-uiu/EGAL",
+    "summary": "Turns criticisms of a research proposal into literature searches and asks an agent to revise its idea against the retrieved abstracts. On a retrospective benchmark, retrieval improved judged feasibility more than judged novelty. In 200 blinded comparisons, experts preferred the full method over refinement without retrieval 152 times for feasibility and 115 times for novelty. The study did not test whether the proposed experiments worked.",
+    "evidence": "preprint",
+    "tags": [
+      "research-ideation",
+      "retrieval",
+      "human-evaluation",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.03867",
+      "https://arxiv.org/pdf/2612.03867v1",
+      "https://alvi-uiu.github.io/EGAL/",
+      "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/README.md",
+      "https://huggingface.co/datasets/alvi77/EGAL-Benchmark-1000/blob/fe6bb8b833cc0998a847bfe0ce8a7be1a99c0474/README.md"
+    ],
+    "status": "Preprint v1, first submitted 2 December 2026. The authors report acceptance to Findings of EACL 2027. No individual published proceedings record was verified.",
+    "related": [
+      "egal-ideation-tool",
+      "egal-benchmark-1000"
+    ],
+    "checked": "2026-12-04",
+    "added_on": "2026-12-04"
+  },
+  {
+    "id": "launderbench-paper",
+    "name": "LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-11-28",
+    "checked": "2026-12-04",
+    "added_on": "2026-12-04",
+    "url": "https://arxiv.org/abs/2611.38579",
+    "code_url": "https://github.com/Jiajun-Jiao/launderbench",
+    "summary": "Tests whether research agents treat several reports repeating one weak source as independent evidence. In a controlled handoff, four answering models followed a correct provenance verdict on all 400 weak-source responses and all 384 independent-source controls. When the upstream verdict misclassified weak evidence, the models endorsed it in 159 of 164 responses. The experiment isolates how agents use a supplied source history for one claim. It leaves open how reliably they reconstruct that history on the web.",
+    "evidence": "preprint",
+    "tags": [
+      "citation-provenance",
+      "research-evaluation",
+      "literature-synthesis",
+      "evidence-grounding"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2611.38579",
+      "https://arxiv.org/html/2611.38579v1",
+      "https://arxiv.org/pdf/2611.38579v1",
+      "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/README.md",
+      "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/DATASHEET.md"
+    ],
+    "related": [
+      "launderbench"
+    ],
+    "status": "arXiv v1, first submitted 28 November 2026. The authors report acceptance to the EACL 2027 main conference. An individual proceedings record was not verified."
+  },
+  {
+    "id": "mdgym",
+    "name": "MDGYM: Benchmarking AI Agents on Molecular Simulations",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-05-09",
+    "url": "https://arxiv.org/abs/2605.08941",
+    "summary": "Tests whether coding agents can run specified molecular dynamics simulations and recover numerical properties from their outputs. The revised paper scores 200 problems against expert simulations with uncertainty-aware tolerances. Its strongest configuration solved 44 of 64 easy problems and about 30% at each higher level. In a separate 50-problem test, two models each recovered the target quantities on 72% when given correct simulation output, exposing errors in analysis as well as setup.",
+    "evidence": "preprint",
+    "tags": [
+      "molecular-dynamics",
+      "scientific-computing",
+      "research-evaluation",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2605.08941",
+      "https://arxiv.org/html/2605.08941v2",
+      "https://arxiv.org/pdf/2605.08941v2",
+      "https://arxiv.org/abs/2605.08941v1",
+      "https://sites.google.com/view/ai4mat/accepted-work",
+      "https://sites.google.com/view/ai4mat/submissions",
+      "https://github.com/M3RG-IITD/MDGYM",
+      "https://github.com/M3RG-IITD/MDGYM/blob/001855be0fcd9b8f1051f1a29c663271b374454e/README.md",
+      "https://anonymous.4open.science/api/repo/MDGym-Dataset-CFE8/file/README.md",
+      "https://anonymous.4open.science/api/repo/MDBench-C1F5/file/README.md"
+    ],
+    "related": [
+      "mdgym-benchmark"
+    ],
+    "code_url": "https://github.com/M3RG-IITD/MDGYM",
+    "checked": "2026-12-04",
+    "added_on": "2026-12-04",
+    "status": "First submitted 9 May 2026 and revised 2 December 2026. The v2 manuscript reports 200 simulation problems. The arXiv landing abstract retains the earlier 169-task results. The AI4Mat-NeurIPS 2026 workshop accepted the work and identifies its venue as nonarchival, with no official proceedings."
+  },
+  {
+    "id": "laif-autoresearch",
+    "name": "LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026",
+    "kind": "paper",
+    "category": "end-to-end",
+    "year": 2026,
+    "date": "2026-12-01",
+    "url": "https://arxiv.org/abs/2612.01141",
+    "summary": "Directs agents to computational questions left open by earlier papers. Fresh reviewer agents challenge proposed solutions, and separate checks compare formal proofs with frozen theorem statements where feasible. Of 264 entries the author reports publishing across 44 fields, 148 contain at least one Lean-checked part. Importance scores come from the workflow itself. The report gives neither expert assessments of the complete claims nor a denominator of all attempted problems.",
+    "evidence": "preprint",
+    "tags": [
+      "autoresearch",
+      "formal-verification",
+      "scientific-reasoning",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.01141",
+      "https://arxiv.org/html/2612.01141v1",
+      "https://arxiv.org/pdf/2612.01141v1",
+      "https://doi.org/10.5281/zenodo.24700912",
+      "https://ssenge.github.io/LAIF/"
+    ],
+    "status": "Preprint v1, first submitted 1 December 2026. Zenodo also lists the manuscript as a preprint. The public results collection and a separate workflow engine are documented. Availability of the full LAIF orchestration package was not established.",
+    "added_on": "2026-12-04",
+    "checked": "2026-12-04"
   }
 ]

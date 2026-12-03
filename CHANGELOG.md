@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-04
+
+- Added EGAL, its ideation tool and benchmark. The review records how often experts preferred its revised proposals on feasibility and novelty, and what the experiment actually tested.
+- Added LAIF and LaunderBench, with a separate benchmark record for LaunderBench. LAIF’s inventory distinguishes entries with checked proof components from the scope of the broader claims. LaunderBench tests how downstream answers respond to sound and mistaken judgments about sources.
+- Added MDGYM and its simulation benchmark. The v2 PDF reports 200 problems, while the abstract still describes the earlier 169-task evaluation. The appraisal also identifies the separately inspected repository snapshot.
+
 ## 2026-12-03
 
 - Added DeltaScience and its benchmark, plus the SciCREST paper and ScienceDB’s hosted dataset Q&A service. The appraisals distinguish repeated success, completed analyses and correct answers.

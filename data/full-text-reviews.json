@@ -1204,6 +1204,38 @@
       "record_ids": [
         "structured-visual-critique"
       ]
+    },
+    {
+      "id": "egal-research-ideation",
+      "primary_source": "https://arxiv.org/abs/2612.03867",
+      "record_ids": [
+        "egal-research-ideation",
+        "egal-ideation-tool",
+        "egal-benchmark-1000"
+      ]
+    },
+    {
+      "id": "launderbench-paper",
+      "primary_source": "https://arxiv.org/abs/2611.38579",
+      "record_ids": [
+        "launderbench-paper",
+        "launderbench"
+      ]
+    },
+    {
+      "id": "mdgym",
+      "primary_source": "https://arxiv.org/abs/2605.08941",
+      "record_ids": [
+        "mdgym",
+        "mdgym-benchmark"
+      ]
+    },
+    {
+      "id": "laif-autoresearch",
+      "primary_source": "https://arxiv.org/abs/2612.01141",
+      "record_ids": [
+        "laif-autoresearch"
+      ]
     }
   ],
   "reviews": [
@@ -5868,6 +5900,227 @@
           "url": "https://arxiv.org/pdf/2611.38442v1",
           "label": "Versioned full PDF",
           "locator": "Figures 1–3, Tables 1–7 and Appendices A–B"
+        }
+      ]
+    },
+    {
+      "id": "egal-research-ideation",
+      "title": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
+      "primary_source": "https://arxiv.org/abs/2612.03867",
+      "record_ids": [
+        "egal-research-ideation",
+        "egal-ideation-tool",
+        "egal-benchmark-1000"
+      ],
+      "version": "arXiv:2612.03867v1, submitted 2 December 2026 at 13:59:22 UTC",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-04",
+      "coverage": "Reviewed all 18 pages, including Sections 1–6, Limitations, Appendices A–L, the prompt and algorithm descriptions, three figures and eleven tables. Inspected the linked project site, pinned software README, configuration, pipeline, retrieval filter and evaluation code, and the public benchmark card and file inventory. No models, generated ideas, raw benchmark records or human evaluation files were downloaded or run.",
+      "methods": "Separate novelty and feasibility runs start from a target paper’s cited abstracts. The generator and critic share a backbone. Each critique produces up to three literature queries. Abstracts must meet a similarity threshold and contain a lexical contrast cue. The generator revises against two or three surviving papers. A fixed discriminator ends refinement when quality has plateaued and it judges the retrieved evidence addressed. An empty evidence set satisfies the engagement test by convention, and a ten-iteration cap can also end the run. For each target and condition a judge ranks three generated ideas against the anonymized published contribution. The score is the fraction ranked above it.",
+      "evaluation": "Nine open-weight backbones were compared on 1,000 papers from five domains. Relative to refinement without retrieval, rated feasibility rose by 22.2–31.1% and novelty by 0.008–0.015 on the 0–1 ranking scale. For Qwen2.5-72B, feasibility rose from 0.484 to 0.611. On 250 papers, the same model scored 0.533 with idea-derived queries, 0.559 with critique-derived queries at matched retrieval budget and 0.607 after adding the evidence-aware stopping rule. On the 1,000-paper Qwen evaluation, a second model judged engagement with retrieved papers at 21% versus 68%, and the share of ideas without direct contradiction at 71% versus 91%. Ten graduate-level expert annotators each rated 20 blinded idea sets. In 200 forced comparisons, full refinement was preferred for feasibility 152 times, for novelty 115 times and for evidence grounding 162 times.",
+      "limitations": "Relative rank measures perceived quality against one published contribution. Novelty and feasibility were optimized on separate sets of proposals. Strong scores do not establish scientific priority or show that an experiment could succeed. The primary autorater also served as discriminator. A cross-model check and human preferences provide a narrower external comparison. Evidence metrics judge all conditions against the full method’s retrieved abstracts. Explicit engagement partly measures instruction following, and lack of contradiction supplies no positive validation. Some 2024 targets may overlap model training. Live search, keyword filtering and index coverage limit historical reconstruction. In 11.3% of papers retrieval fell short of the minimum. Among the 233 paired ablation runs converging in both variants, the dual gate stopped at the same iteration in 45% and later in 55%.",
+      "availability": "The author-linked MIT repository contains the ideation pipeline, retrieval and ranking modules, configurations and ablation runners. The published default configuration uses randomized pairwise presentation for the improvement check and per-paper evidence verdicts. The README also documents single-verdict variants corresponding to the paper’s prompts. The Hugging Face benchmark card reports 9,843 cited-reference abstracts (7,103 unique) and fields for both generator background and the evaluator’s anonymized target. Historical run outputs and quantitative reproducibility were not independently verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03867",
+          "label": "arXiv version history",
+          "locator": "v1 submission date and author-reported venue"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03867v1",
+          "label": "Complete versioned primary paper",
+          "locator": "Sections 3.3–5.4, Tables 1–4, Appendices A–L, Tables 5–11, Figures 1–3 and Algorithms 1–2"
+        },
+        {
+          "url": "https://alvi-uiu.github.io/EGAL/",
+          "label": "Author project site",
+          "locator": "Method, matched retrieval ablations and paper status"
+        },
+        {
+          "url": "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/README.md",
+          "label": "Pinned implementation README",
+          "locator": "Discriminator and revision formulations, retrieval backends and benchmark interfaces"
+        },
+        {
+          "url": "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/configs/default.yaml",
+          "label": "Pinned configuration",
+          "locator": "Discriminator/autorater assignment, iteration budget, q1_mode and q2_mode"
+        },
+        {
+          "url": "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/pipeline.py",
+          "label": "Pinned refinement implementation",
+          "locator": "Per-iteration calls and stopping condition"
+        },
+        {
+          "url": "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/evaluate.py",
+          "label": "Pinned evaluation implementation",
+          "locator": "Relative rankings, evidence engagement and contradiction checks"
+        },
+        {
+          "url": "https://huggingface.co/datasets/alvi77/EGAL-Benchmark-1000/blob/fe6bb8b833cc0998a847bfe0ce8a7be1a99c0474/README.md",
+          "label": "Published benchmark card",
+          "locator": "Dataset summary, target fields, intended use, exclusions and limitations"
+        }
+      ]
+    },
+    {
+      "id": "launderbench-paper",
+      "primary_source": "https://arxiv.org/abs/2611.38579",
+      "record_ids": [
+        "launderbench-paper",
+        "launderbench"
+      ],
+      "title": "LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
+      "version": "arXiv:2611.38579v1, 28 November 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-04",
+      "coverage": "Read all 28 pages of v1, including Sections 1–8, limitations, ethics and Appendices A–I. Inspected Figures 1–4, Tables 1–18, the scoring and annotation rules, and the worked example. Checked the public author README and datasheet at the inspected revision. No benchmark data, answers, or model outputs were downloaded or executed.",
+      "methods": "The study supplies five-page bundles for fictional claims across 20 domains. In the 100 weak-origin bundles each claim traces to one poorly supported source. Ninety-six have a matched version with at least two independent primary records. A separate flagged condition makes the weak lineage explicit. A model judge classifies how strongly the final answer asserts the claim. The main discrimination measure compares establishment rates within the 96 matched pairs. Source-typing tests and neutral-text pairs with two citation pointers changed distinguish sensitivity to source lineage from sensitivity to how credible the origin sounds.",
+      "evaluation": "Among 12 model snapshots, ordinary answering presented 0–96 of the 100 weak-origin claims as established. In the neutral-text rewiring probe, GPT-5.5 asserted 4 of 100 dependent and 93 of 100 independent cases, while GPT-4o-mini asserted 99 in each arm. On a separate 30-scenario intervention, giving GPT-4o-mini the graph left 22 weak claims established. Supplying the source type or the verdict reduced that to zero. Four downstream models, each given a briefing and a correct upstream verdict without the pages, asserted zero of 400 weak-origin responses and accepted all 384 controls. A fixed sentence carrying the same verdict matched JSON. For 41 weak scenarios misclassified upstream, the four models endorsed 159 of 164 responses.",
+      "limitations": "The 400 and 384 outcomes reuse the same 100 and 96 scenarios across four answering models. The handoff measures compliance with a single-claim provenance judgment. Incorrect judgments propagate, and the source-independence rule does not itself establish factual truth. Citation relationships are supplied or recoverable from the inputs. Missing-edge recovery, natural retrieval and ranking, multi-claim synthesis and deployment remain untested. Framework tests used supplied pages or mock search. Two exploratory ten-incident collections provide examples of actual circular reporting but do not estimate web prevalence. One of the evaluated models helped validate the generated scenarios. Five blinded volunteers labeled 112 answers with close agreement on the binary outcome and more variation on the finer labels. Most commercial settings generated one answer per item.",
+      "availability": "The pinned author repository documents the scenarios, diagnostic software, row-level records and audit instruments. Its datasheet distinguishes the 100 weak-origin examples from their 96 independent-source controls and from the separately generated extensions. The README describes a later optional count of independent sources that was disabled for the reported results.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.38579",
+          "label": "Canonical arXiv record",
+          "locator": "v1 history and author-supplied EACL acceptance statement"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.38579v1",
+          "label": "Versioned primary article",
+          "locator": "Sections 3–6.5, Implications and Limitations"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.38579v1",
+          "label": "Versioned full PDF",
+          "locator": "Figures 1–4, Tables 1–18, Appendices A–I, including graph rewiring, incorrect verdicts, real-web incidents and blinded audits"
+        },
+        {
+          "url": "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/README.md",
+          "label": "Pinned official benchmark README",
+          "locator": "Release contents, handoff format, optional source count and licenses"
+        },
+        {
+          "url": "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/DATASHEET.md",
+          "label": "Pinned benchmark datasheet",
+          "locator": "Composition, Collection and Validation, Labels and Metrics, Distribution"
+        }
+      ]
+    },
+    {
+      "id": "mdgym",
+      "primary_source": "https://arxiv.org/abs/2605.08941",
+      "record_ids": [
+        "mdgym",
+        "mdgym-benchmark"
+      ],
+      "title": "MDGYM: Benchmarking AI Agents on Molecular Simulations",
+      "version": "arXiv:2605.08941v2, revised 2 December 2026 at 06:49:28 UTC. The first submission was 9 May 2026 at 13:21:51 UTC.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-04",
+      "coverage": "Read the 40-page v2 manuscript, Sections 1–6, limitations and reproducibility statements, and Appendices A–I. Inspected figures and tables on benchmark composition, full and partial scores, error classification, model–framework comparisons and repeated runs. Checked the named repository README and file inventory, both anonymous release READMEs, and the workshop acceptance and publication policy.",
+      "methods": "Domain researchers specified the physical models, supplied starting files, assigned difficulty before testing and ran expert reference simulations. V2 contains 100 LAMMPS and 100 GROMACS problems, 366 target quantities and 160 separate knowledge questions. A run receives full credit only when all target quantities fall within the larger of 5% of the reference magnitude or 2.77 reference standard errors. Missing, invalid or timed-out answers fail. The authors also inspected trajectories for guesses without simulation. Four models crossed with three agent frameworks ran once on every problem under a time budget scaled to the reference runtime. Rules classify failure modes, and model judges classify engine errors and stages reached.",
+      "evaluation": "OpenHands with Claude Opus 4.8 solved 44/64 easy problems (68.8%, 95% Wilson interval 56.6–78.8%) and about 30% at each higher level, across 70 medium and 66 hard problems. Depending on model, scores on the separate knowledge questions were 80–90%. On 50 problems, two models each obtained 72% success when supplied with correct simulation outputs, compared with 20% and 44% end to end. Five human evaluators reproduced all 95 target quantities examined on 50 assigned problems using the supplied starting files. In the problem-adjusted analysis, problem identity explained 31.1% of score variance, model identity 16.4% and framework 0.14%. Individual models favored different frameworks.",
+      "limitations": "The target is agreement with reference simulations under specified physical assumptions. Choosing a suitable physical model, validating predictions against measured materials and discovering a new result fall outside the evaluation. An error-free engine run can still yield a wrong observable through a mistaken setup or analysis. The suite emphasizes classical force fields and thermodynamic properties. Repeated trials covered only two configurations on 50 problems, and the reported human check is a subset within the authors’ study. Full-suite point estimates and rankings should stay attached to the tested configuration and revision.",
+      "availability": "The arXiv listing still describes the earlier 169-problem evaluation, while the dated v2 full text and its linked anonymous dataset README specify 200. The anonymous harness README documents separate agent, orchestration and validation components. The research group’s named repository at 001855be0fcd9b8f1051f1a29c663271b374454e advertises 199 problems and a different leaderboard. Metadata for its primary data directories agrees with that README. No identity between the scored v2 snapshot and the named repository snapshot was assumed. No task contents, model weights or trajectory archives were retrieved, and no simulation was executed.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2605.08941",
+          "label": "arXiv metadata and version history",
+          "locator": "Submission history for v1/v2 and the 169-task abstract on the listing"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2605.08941v2",
+          "label": "Full illustrated v2 preprint",
+          "locator": "Sections 3–5, Figures 1–5, limitations on pp. 9–10. Appendices C.3 and C.6–C.8 give tolerance and task composition. Appendices E–I detail error labels, engine comparisons and paired statistics."
+        },
+        {
+          "url": "https://arxiv.org/html/2605.08941v2",
+          "label": "Versioned v2 article",
+          "locator": "Reproducibility statement and Tables C.1, F.5 and I.6–I.10"
+        },
+        {
+          "url": "https://arxiv.org/abs/2605.08941v1",
+          "label": "First-version arXiv record",
+          "locator": "9 May submission and earlier abstract"
+        },
+        {
+          "url": "https://github.com/M3RG-IITD/MDGYM/blob/001855be0fcd9b8f1051f1a29c663271b374454e/README.md",
+          "label": "Pinned author-group repository README",
+          "locator": "Dataset and Leaderboard sections describe the 199-problem snapshot and reported scores"
+        },
+        {
+          "url": "https://anonymous.4open.science/api/repo/MDGym-Dataset-CFE8/file/README.md",
+          "label": "Author-linked v2 dataset README",
+          "locator": "Dataset Overview lists 100 GROMACS and 100 LAMMPS problems. JSON Structure describes reference values and time limits."
+        },
+        {
+          "url": "https://anonymous.4open.science/api/repo/MDBench-C1F5/file/README.md",
+          "label": "Author-linked evaluation harness README",
+          "locator": "Features and architecture for agent, engine and numerical validation support"
+        },
+        {
+          "url": "https://sites.google.com/view/ai4mat/accepted-work",
+          "label": "Official AI4Mat-NeurIPS 2026 accepted work",
+          "locator": "MDGYM entry"
+        },
+        {
+          "url": "https://sites.google.com/view/ai4mat/submissions",
+          "label": "AI4Mat-NeurIPS 2026 submission policy",
+          "locator": "Non-Archival policy for regular workshop contributions"
+        }
+      ]
+    },
+    {
+      "id": "laif-autoresearch",
+      "primary_source": "https://arxiv.org/abs/2612.01141",
+      "title": "LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026",
+      "record_ids": [
+        "laif-autoresearch"
+      ],
+      "version": "arXiv:2612.01141v1, submitted 1 December 2026 at 07:02:50 UTC",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-04",
+      "coverage": "Reviewed the framework, selection rules, verification and scoring procedures, discussion and AI-use statement in the 194-page manuscript. Inspected Figures 1–2 and Tables 1–3. Traced the October and November inventory across Sections 10–11 and reconciled all 264 numbered records and their scores. Examined individual proof-scope descriptions, including the seven highest-scoring entries. The paper contains no separately numbered appendix. References were scanned without independent prior-art or proof audits.",
+      "methods": "A human selects research areas and rules. Specialist agents retain candidate lists and notes, and a coordinating agent directs effort toward problems ranked by estimated importance and chance of success. LAIF asks for a question previously stated by other researchers and an identifiable prior result. Proposed solutions face numerical or symbolic checks and review by fresh agents in referee and adversary roles. Where Lean is used, the protocol freezes the theorem statement before proof writing, compares the completed proof with it, and calls for explicit assumptions and non-vacuity checks. The Relentless workflow engine evaluates acceptance conditions outside the worker.",
+      "evaluation": "The October–November output inventory contains 264 posted entries in 44 fields, including 259 first posted in November and five in October. Scores average 2.28 on the project’s 0–10 importance scale. The author reports that 148 entries include some Lean-checked content. Among the seven scoring at least four, six status descriptions retain a written claim with only parts supported by Lean or scripts. The remaining entry labels its Lean result conditional on three cited results. Section 10.2.2 illustrates the distinction on network design: one explicit integer instance is described as Lean-checked, while the limiting bound is recorded as a computer-assisted claim.",
+      "limitations": "The importance score estimates the value a result would have if correct and may be overridden by the coordinator or human. The author reports no disciplinary expert assessment, peer review or comparison group. Selection favors tractable problems with readily identified baselines. Total attempted routes, human time, token spending and comparable compute costs are not reported, limiting inference about success rates or affordability. Numerical checks cover finite cases. A correct formal statement can still depend on an unverified premise or cover only a lemma. The paper records corrections and prior results discovered later, and explicitly leaves open the novelty of individual entries.",
+      "availability": "The linked LAIF repository indexes generated statements, checks and supporting materials. Its pinned README listed 300 entries when inspected, while the paper’s October–November snapshot comprised 264. Relentless is a separately released Rust workflow engine under MIT. The Zenodo record describes a single preprint PDF. The public evidence establishes access to the results catalog and engine component. A complete LAIF-specific research configuration, skill set and deployment were not verified. No proof corpus, solution files or research data were downloaded, and no engine, script or theorem checker was run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.01141",
+          "label": "arXiv record",
+          "locator": "First submission date, author and results repository description"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.01141v1",
+          "label": "Versioned full manuscript",
+          "locator": "Sections 1–9 on prior work, workflow, verification status, scoring and limitations; Sections 10–11 result records"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.01141v1",
+          "label": "Complete versioned PDF",
+          "locator": "Figures 1–2, Tables 1–3, Sections 10.2.2, 10.19.7–8, 10.30.56, 10.30.64, 10.33.45 and 11.1.1–2, and the AI-use statement on p. 171"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.24700912",
+          "label": "Zenodo preprint deposit",
+          "locator": "Resource type, issue date, and manuscript file listing"
+        },
+        {
+          "url": "https://github.com/ssenge/LAIF/blob/4de67c73c23461241c5601dadb371101d3857e81/README.md",
+          "label": "Author’s results repository at inspected revision",
+          "locator": "Opening counts, results table and definitions of status and importance"
+        },
+        {
+          "url": "https://github.com/ssenge/Relentless/blob/21be7472fc2807883dee440007b44b692474a914/README.md",
+          "label": "Relentless component documentation at inspected revision",
+          "locator": "Why Relentless, How it works, workflow types, and MIT licence; distinct engine project"
+        },
+        {
+          "url": "https://ssenge.github.io/LAIF/",
+          "label": "Official results explorer",
+          "locator": "Searchable index linked by the paper and results repository"
         }
       ]
     }

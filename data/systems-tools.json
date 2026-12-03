@@ -1631,5 +1631,39 @@
       "scicrest-dataset-analysis"
     ],
     "status": "The date is CNIC’s announcement of the hosted dataset Q&A feature. The specific SciCREST implementation is described in the November 2026 preprint. Public product and release information were inspected. The deployed backend version, source code and live analytical performance were not independently verified."
+  },
+  {
+    "id": "egal-ideation-tool",
+    "name": "EGAL research ideation framework",
+    "kind": "tool",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/alvi-uiu/EGAL",
+    "paper_url": "https://arxiv.org/abs/2612.03867",
+    "summary": "Generates and critiques research proposals from cited abstracts, retrieves literature addressing specific weaknesses, and checks whether revisions engage that evidence. The release provides refinement and comparison modes, configurable search backends and model interfaces, and scripts for ranking proposals. When too few abstracts pass the relevance and contrast filters, a revision can finish without external evidence.",
+    "evidence": "project",
+    "tags": [
+      "code-available",
+      "research-ideation",
+      "retrieval",
+      "scientific-reasoning"
+    ],
+    "status": "Public implementation inspected at 4c072e78721ac04fa8036b5a5b89b27db427a2c7. A separate first public software-release day was not established. The configuration and scoring code were inspected without running models or retrieval.",
+    "sources": [
+      "https://github.com/alvi-uiu/EGAL",
+      "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/README.md",
+      "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/configs/default.yaml",
+      "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/pipeline.py",
+      "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/retrieval.py",
+      "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/evaluate.py",
+      "https://arxiv.org/abs/2612.03867"
+    ],
+    "related": [
+      "egal-research-ideation",
+      "egal-benchmark-1000"
+    ],
+    "checked": "2026-12-04",
+    "added_on": "2026-12-04"
   }
 ]

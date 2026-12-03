@@ -1508,5 +1508,99 @@
     ],
     "added_on": "2026-12-03",
     "checked": "2026-12-03"
+  },
+  {
+    "id": "egal-benchmark-1000",
+    "name": "EGAL-Benchmark-1000",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-02",
+    "url": "https://huggingface.co/datasets/alvi77/EGAL-Benchmark-1000",
+    "paper_url": "https://arxiv.org/abs/2612.03867",
+    "summary": "Supplies cited-reference abstracts for 1,000 target papers from 2024 across five domains. Evaluators rank three generated proposals alongside the anonymized published contribution, separately for novelty and feasibility. The public card lists target identifiers, published reference contributions and a stratified ablation subset. Exposure controls matter because the reference contribution is distributed with each task and some models may have encountered the publications in training.",
+    "evidence": "project",
+    "status": "Date refers to introduction in the preprint. The public benchmark card and file inventory were inspected at fe6bb8b833cc0998a847bfe0ce8a7be1a99c0474. Dataset construction and counts are documented by the authors.",
+    "tags": [
+      "research-evaluation",
+      "research-ideation",
+      "novelty",
+      "feasibility"
+    ],
+    "sources": [
+      "https://huggingface.co/datasets/alvi77/EGAL-Benchmark-1000",
+      "https://huggingface.co/datasets/alvi77/EGAL-Benchmark-1000/blob/fe6bb8b833cc0998a847bfe0ce8a7be1a99c0474/README.md",
+      "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/data/README.md",
+      "https://arxiv.org/abs/2612.03867",
+      "https://arxiv.org/pdf/2612.03867v1"
+    ],
+    "related": [
+      "egal-research-ideation",
+      "egal-ideation-tool"
+    ],
+    "checked": "2026-12-04",
+    "added_on": "2026-12-04"
+  },
+  {
+    "id": "launderbench",
+    "name": "LaunderBench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-11-28",
+    "checked": "2026-12-04",
+    "added_on": "2026-12-04",
+    "url": "https://github.com/Jiajun-Jiao/launderbench",
+    "paper_url": "https://arxiv.org/abs/2611.38579",
+    "summary": "Supplies fictional single-claim scenarios across 20 domains, with known citation links. Evaluators can compare a repeated weak claim with a matched claim supported by independent primary records, then vary whether an answering model receives the source graph or an explicit provenance verdict. The primary label records how strongly the answer asserts the claim. The suite includes 100 weak-origin scenarios and 96 matched independent-source controls.",
+    "evidence": "project",
+    "tags": [
+      "citation-provenance",
+      "research-evaluation",
+      "source-independence"
+    ],
+    "sources": [
+      "https://github.com/Jiajun-Jiao/launderbench",
+      "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/README.md",
+      "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/DATASHEET.md",
+      "https://arxiv.org/abs/2611.38579",
+      "https://arxiv.org/html/2611.38579v1"
+    ],
+    "related": [
+      "launderbench-paper"
+    ],
+    "status": "Date records introduction in the public preprint. The inspected repository documents a frozen scenario panel, generators, behavior diagnostics, audit records and a handoff schema. No separate first public software-release date was verified."
+  },
+  {
+    "id": "mdgym-benchmark",
+    "name": "MDGYM",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-05-09",
+    "url": "https://github.com/M3RG-IITD/MDGYM",
+    "paper_url": "https://arxiv.org/abs/2605.08941",
+    "summary": "Provides a benchmark and scoring software for LAMMPS and GROMACS workflows. The software compares numerical answers with reference simulations and can score each required quantity separately. The v2 dataset documentation lists 100 problems per engine. The named public repository documents 100 GROMACS and 99 LAMMPS problems and a separate leaderboard. Results depend on which release, scoring tolerances and time budget are used.",
+    "evidence": "project",
+    "tags": [
+      "molecular-dynamics",
+      "scientific-computing",
+      "research-evaluation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/M3RG-IITD/MDGYM",
+      "https://github.com/M3RG-IITD/MDGYM/blob/001855be0fcd9b8f1051f1a29c663271b374454e/README.md",
+      "https://anonymous.4open.science/api/repo/MDGym-Dataset-CFE8/file/README.md",
+      "https://anonymous.4open.science/api/repo/MDBench-C1F5/file/README.md",
+      "https://arxiv.org/abs/2605.08941",
+      "https://arxiv.org/pdf/2605.08941v2"
+    ],
+    "related": [
+      "mdgym"
+    ],
+    "checked": "2026-12-04",
+    "added_on": "2026-12-04",
+    "status": "The date identifies the first preprint. Public repository documentation and file inventory were checked at 001855be0fcd9b8f1051f1a29c663271b374454e. The v2 paper links separate anonymized dataset and harness documentation. The named repository has no tagged GitHub release listed. No simulation, task package or saved trajectory was run or downloaded."
   }
 ]

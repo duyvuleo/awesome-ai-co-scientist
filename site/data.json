@@ -1,14 +1,78 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 118,
+    "paper": 122,
     "system": 21,
-    "tool": 35,
-    "benchmark": 54
+    "tool": 36,
+    "benchmark": 57
   },
   "works": [
+    {
+      "id": "egal-research-ideation",
+      "name": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
+      "date": "2026-12-02",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Turns criticisms of a research proposal into literature searches and asks an agent to revise its idea against the retrieved abstracts. On a retrospective benchmark, retrieval improved judged feasibility more than judged novelty. In 200 blinded comparisons, experts preferred the full method over refinement without retrieval 152 times for feasibility and 115 times for novelty. The study did not test whether the proposed experiments worked.",
+      "entry_ids": [
+        "egal-research-ideation",
+        "egal-benchmark-1000",
+        "egal-ideation-tool"
+      ],
+      "themes": [
+        "feasibility",
+        "human-evaluation",
+        "ideation",
+        "novelty",
+        "research-evaluation",
+        "retrieval",
+        "scientific-reasoning"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "ideation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-04"
+    },
+    {
+      "id": "laif-autoresearch",
+      "name": "LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026",
+      "date": "2026-12-01",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Directs agents to computational questions left open by earlier papers. Fresh reviewer agents challenge proposed solutions, and separate checks compare formal proofs with frozen theorem statements where feasible. Of 264 entries the author reports publishing across 44 fields, 148 contain at least one Lean-checked part. Importance scores come from the workflow itself. The report gives neither expert assessments of the complete claims nor a denominator of all attempted problems.",
+      "entry_ids": [
+        "laif-autoresearch"
+      ],
+      "themes": [
+        "autoresearch",
+        "formal-verification",
+        "research-evaluation",
+        "scientific-reasoning"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "end-to-end"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-04"
+    },
     {
       "id": "think-again-ml-research",
       "name": "Think Again: Self-challenging Interventions for Autonomous ML Research",
@@ -101,6 +165,37 @@
       ],
       "has_code": false,
       "added_on": "2026-12-03"
+    },
+    {
+      "id": "launderbench-paper",
+      "name": "LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
+      "date": "2026-11-28",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether research agents treat several reports repeating one weak source as independent evidence. In a controlled handoff, four answering models followed a correct provenance verdict on all 400 weak-source responses and all 384 independent-source controls. When the upstream verdict misclassified weak evidence, the models endorsed it in 159 of 164 responses. The experiment isolates how agents use a supplied source history for one claim. It leaves open how reliably they reconstruct that history on the web.",
+      "entry_ids": [
+        "launderbench-paper",
+        "launderbench"
+      ],
+      "themes": [
+        "citation-provenance",
+        "evidence-grounding",
+        "literature-synthesis",
+        "research-evaluation",
+        "source-independence"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-04"
     },
     {
       "id": "structured-visual-critique",
@@ -3000,6 +3095,36 @@
       "added_on": "2026-11-30"
     },
     {
+      "id": "mdgym",
+      "name": "MDGYM: Benchmarking AI Agents on Molecular Simulations",
+      "date": "2026-05-09",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether coding agents can run specified molecular dynamics simulations and recover numerical properties from their outputs. The revised paper scores 200 problems against expert simulations with uncertainty-aware tolerances. Its strongest configuration solved 44 of 64 easy problems and about 30% at each higher level. In a separate 50-problem test, two models each recovered the target quantities on 72% when given correct simulation output, exposing errors in analysis as well as setup.",
+      "entry_ids": [
+        "mdgym",
+        "mdgym-benchmark"
+      ],
+      "themes": [
+        "molecular-dynamics",
+        "research-evaluation",
+        "scientific-computing",
+        "verification"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-04"
+    },
+    {
       "id": "nora-spatial-research",
       "name": "NORA: A Harness-Engineered Autonomous Research Agent for End-to-End Spatial Data Science",
       "date": "2026-05-03",
@@ -4864,6 +4989,111 @@
   ],
   "records": [
     {
+      "id": "egal-benchmark-1000",
+      "name": "EGAL-Benchmark-1000",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-02",
+      "url": "https://huggingface.co/datasets/alvi77/EGAL-Benchmark-1000",
+      "paper_url": "https://arxiv.org/abs/2612.03867",
+      "summary": "Supplies cited-reference abstracts for 1,000 target papers from 2024 across five domains. Evaluators rank three generated proposals alongside the anonymized published contribution, separately for novelty and feasibility. The public card lists target identifiers, published reference contributions and a stratified ablation subset. Exposure controls matter because the reference contribution is distributed with each task and some models may have encountered the publications in training.",
+      "evidence": "project",
+      "status": "Date refers to introduction in the preprint. The public benchmark card and file inventory were inspected at fe6bb8b833cc0998a847bfe0ce8a7be1a99c0474. Dataset construction and counts are documented by the authors.",
+      "tags": [
+        "research-evaluation",
+        "research-ideation",
+        "novelty",
+        "feasibility"
+      ],
+      "sources": [
+        "https://huggingface.co/datasets/alvi77/EGAL-Benchmark-1000",
+        "https://huggingface.co/datasets/alvi77/EGAL-Benchmark-1000/blob/fe6bb8b833cc0998a847bfe0ce8a7be1a99c0474/README.md",
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/data/README.md",
+        "https://arxiv.org/abs/2612.03867",
+        "https://arxiv.org/pdf/2612.03867v1"
+      ],
+      "related": [
+        "egal-research-ideation",
+        "egal-ideation-tool"
+      ],
+      "checked": "2026-12-04",
+      "added_on": "2026-12-04",
+      "work_id": "egal-research-ideation",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#egal-benchmark-1000",
+      "code_links": [
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/data/README.md"
+      ]
+    },
+    {
+      "id": "egal-research-ideation",
+      "name": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03867",
+      "code_url": "https://github.com/alvi-uiu/EGAL",
+      "summary": "Turns criticisms of a research proposal into literature searches and asks an agent to revise its idea against the retrieved abstracts. On a retrospective benchmark, retrieval improved judged feasibility more than judged novelty. In 200 blinded comparisons, experts preferred the full method over refinement without retrieval 152 times for feasibility and 115 times for novelty. The study did not test whether the proposed experiments worked.",
+      "evidence": "preprint",
+      "tags": [
+        "research-ideation",
+        "retrieval",
+        "human-evaluation",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.03867",
+        "https://arxiv.org/pdf/2612.03867v1",
+        "https://alvi-uiu.github.io/EGAL/",
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/README.md",
+        "https://huggingface.co/datasets/alvi77/EGAL-Benchmark-1000/blob/fe6bb8b833cc0998a847bfe0ce8a7be1a99c0474/README.md"
+      ],
+      "status": "Preprint v1, first submitted 2 December 2026. The authors report acceptance to Findings of EACL 2027. No individual published proceedings record was verified.",
+      "related": [
+        "egal-ideation-tool",
+        "egal-benchmark-1000"
+      ],
+      "checked": "2026-12-04",
+      "added_on": "2026-12-04",
+      "work_id": "egal-research-ideation",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#egal-research-ideation",
+      "code_links": [
+        "https://github.com/alvi-uiu/EGAL",
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/README.md"
+      ]
+    },
+    {
+      "id": "laif-autoresearch",
+      "name": "LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026",
+      "kind": "paper",
+      "category": "end-to-end",
+      "year": 2026,
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01141",
+      "summary": "Directs agents to computational questions left open by earlier papers. Fresh reviewer agents challenge proposed solutions, and separate checks compare formal proofs with frozen theorem statements where feasible. Of 264 entries the author reports publishing across 44 fields, 148 contain at least one Lean-checked part. Importance scores come from the workflow itself. The report gives neither expert assessments of the complete claims nor a denominator of all attempted problems.",
+      "evidence": "preprint",
+      "tags": [
+        "autoresearch",
+        "formal-verification",
+        "scientific-reasoning",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.01141",
+        "https://arxiv.org/html/2612.01141v1",
+        "https://arxiv.org/pdf/2612.01141v1",
+        "https://doi.org/10.5281/zenodo.24700912",
+        "https://ssenge.github.io/LAIF/"
+      ],
+      "status": "Preprint v1, first submitted 1 December 2026. Zenodo also lists the manuscript as a preprint. The public results collection and a separate workflow engine are documented. Availability of the full LAIF orchestration package was not established.",
+      "added_on": "2026-12-04",
+      "checked": "2026-12-04",
+      "work_id": "laif-autoresearch",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#laif-autoresearch",
+      "code_links": []
+    },
+    {
       "id": "think-again-ml-research",
       "name": "Think Again: Self-challenging Interventions for Autonomous ML Research",
       "kind": "paper",
@@ -4962,6 +5192,81 @@
       "work_id": "scicrest-dataset-analysis",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#scicrest-dataset-analysis",
       "code_links": []
+    },
+    {
+      "id": "launderbench",
+      "name": "LaunderBench",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-11-28",
+      "checked": "2026-12-04",
+      "added_on": "2026-12-04",
+      "url": "https://github.com/Jiajun-Jiao/launderbench",
+      "paper_url": "https://arxiv.org/abs/2611.38579",
+      "summary": "Supplies fictional single-claim scenarios across 20 domains, with known citation links. Evaluators can compare a repeated weak claim with a matched claim supported by independent primary records, then vary whether an answering model receives the source graph or an explicit provenance verdict. The primary label records how strongly the answer asserts the claim. The suite includes 100 weak-origin scenarios and 96 matched independent-source controls.",
+      "evidence": "project",
+      "tags": [
+        "citation-provenance",
+        "research-evaluation",
+        "source-independence"
+      ],
+      "sources": [
+        "https://github.com/Jiajun-Jiao/launderbench",
+        "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/README.md",
+        "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/DATASHEET.md",
+        "https://arxiv.org/abs/2611.38579",
+        "https://arxiv.org/html/2611.38579v1"
+      ],
+      "related": [
+        "launderbench-paper"
+      ],
+      "status": "Date records introduction in the public preprint. The inspected repository documents a frozen scenario panel, generators, behavior diagnostics, audit records and a handoff schema. No separate first public software-release date was verified.",
+      "work_id": "launderbench-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#launderbench",
+      "code_links": [
+        "https://github.com/Jiajun-Jiao/launderbench",
+        "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/README.md",
+        "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/DATASHEET.md"
+      ]
+    },
+    {
+      "id": "launderbench-paper",
+      "name": "LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-11-28",
+      "checked": "2026-12-04",
+      "added_on": "2026-12-04",
+      "url": "https://arxiv.org/abs/2611.38579",
+      "code_url": "https://github.com/Jiajun-Jiao/launderbench",
+      "summary": "Tests whether research agents treat several reports repeating one weak source as independent evidence. In a controlled handoff, four answering models followed a correct provenance verdict on all 400 weak-source responses and all 384 independent-source controls. When the upstream verdict misclassified weak evidence, the models endorsed it in 159 of 164 responses. The experiment isolates how agents use a supplied source history for one claim. It leaves open how reliably they reconstruct that history on the web.",
+      "evidence": "preprint",
+      "tags": [
+        "citation-provenance",
+        "research-evaluation",
+        "literature-synthesis",
+        "evidence-grounding"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.38579",
+        "https://arxiv.org/html/2611.38579v1",
+        "https://arxiv.org/pdf/2611.38579v1",
+        "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/README.md",
+        "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/DATASHEET.md"
+      ],
+      "related": [
+        "launderbench"
+      ],
+      "status": "arXiv v1, first submitted 28 November 2026. The authors report acceptance to the EACL 2027 main conference. An individual proceedings record was not verified.",
+      "work_id": "launderbench-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#launderbench-paper",
+      "code_links": [
+        "https://github.com/Jiajun-Jiao/launderbench",
+        "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/README.md",
+        "https://github.com/Jiajun-Jiao/launderbench/blob/4de60aef437a4396e49655a3617002e32fad3703/DATASHEET.md"
+      ]
     },
     {
       "id": "structured-visual-critique",
@@ -9139,6 +9444,86 @@
       ]
     },
     {
+      "id": "mdgym-benchmark",
+      "name": "MDGYM",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-05-09",
+      "url": "https://github.com/M3RG-IITD/MDGYM",
+      "paper_url": "https://arxiv.org/abs/2605.08941",
+      "summary": "Provides a benchmark and scoring software for LAMMPS and GROMACS workflows. The software compares numerical answers with reference simulations and can score each required quantity separately. The v2 dataset documentation lists 100 problems per engine. The named public repository documents 100 GROMACS and 99 LAMMPS problems and a separate leaderboard. Results depend on which release, scoring tolerances and time budget are used.",
+      "evidence": "project",
+      "tags": [
+        "molecular-dynamics",
+        "scientific-computing",
+        "research-evaluation",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/M3RG-IITD/MDGYM",
+        "https://github.com/M3RG-IITD/MDGYM/blob/001855be0fcd9b8f1051f1a29c663271b374454e/README.md",
+        "https://anonymous.4open.science/api/repo/MDGym-Dataset-CFE8/file/README.md",
+        "https://anonymous.4open.science/api/repo/MDBench-C1F5/file/README.md",
+        "https://arxiv.org/abs/2605.08941",
+        "https://arxiv.org/pdf/2605.08941v2"
+      ],
+      "related": [
+        "mdgym"
+      ],
+      "checked": "2026-12-04",
+      "added_on": "2026-12-04",
+      "status": "The date identifies the first preprint. Public repository documentation and file inventory were checked at 001855be0fcd9b8f1051f1a29c663271b374454e. The v2 paper links separate anonymized dataset and harness documentation. The named repository has no tagged GitHub release listed. No simulation, task package or saved trajectory was run or downloaded.",
+      "work_id": "mdgym",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#mdgym-benchmark",
+      "code_links": [
+        "https://github.com/M3RG-IITD/MDGYM",
+        "https://github.com/M3RG-IITD/MDGYM/blob/001855be0fcd9b8f1051f1a29c663271b374454e/README.md"
+      ]
+    },
+    {
+      "id": "mdgym",
+      "name": "MDGYM: Benchmarking AI Agents on Molecular Simulations",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-05-09",
+      "url": "https://arxiv.org/abs/2605.08941",
+      "summary": "Tests whether coding agents can run specified molecular dynamics simulations and recover numerical properties from their outputs. The revised paper scores 200 problems against expert simulations with uncertainty-aware tolerances. Its strongest configuration solved 44 of 64 easy problems and about 30% at each higher level. In a separate 50-problem test, two models each recovered the target quantities on 72% when given correct simulation output, exposing errors in analysis as well as setup.",
+      "evidence": "preprint",
+      "tags": [
+        "molecular-dynamics",
+        "scientific-computing",
+        "research-evaluation",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2605.08941",
+        "https://arxiv.org/html/2605.08941v2",
+        "https://arxiv.org/pdf/2605.08941v2",
+        "https://arxiv.org/abs/2605.08941v1",
+        "https://sites.google.com/view/ai4mat/accepted-work",
+        "https://sites.google.com/view/ai4mat/submissions",
+        "https://github.com/M3RG-IITD/MDGYM",
+        "https://github.com/M3RG-IITD/MDGYM/blob/001855be0fcd9b8f1051f1a29c663271b374454e/README.md",
+        "https://anonymous.4open.science/api/repo/MDGym-Dataset-CFE8/file/README.md",
+        "https://anonymous.4open.science/api/repo/MDBench-C1F5/file/README.md"
+      ],
+      "related": [
+        "mdgym-benchmark"
+      ],
+      "code_url": "https://github.com/M3RG-IITD/MDGYM",
+      "checked": "2026-12-04",
+      "added_on": "2026-12-04",
+      "status": "First submitted 9 May 2026 and revised 2 December 2026. The v2 manuscript reports 200 simulation problems. The arXiv landing abstract retains the earlier 169-task results. The AI4Mat-NeurIPS 2026 workshop accepted the work and identifies its venue as nonarchival, with no official proceedings.",
+      "work_id": "mdgym",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#mdgym",
+      "code_links": [
+        "https://github.com/M3RG-IITD/MDGYM",
+        "https://github.com/M3RG-IITD/MDGYM/blob/001855be0fcd9b8f1051f1a29c663271b374454e/README.md"
+      ]
+    },
+    {
       "id": "nora-spatial-research",
       "name": "NORA: A Harness-Engineered Autonomous Research Agent for End-to-End Spatial Data Science",
       "kind": "paper",
@@ -9851,6 +10236,50 @@
         "https://github.com/owencqueen/DiscoveryAgent-reproduction",
         "https://github.com/owencqueen/DiscoveryAgent-reproduction/blob/97e1964cc65f62abcc014e99155c9165b26a39f4/README.md",
         "https://github.com/owencqueen/DiscoveryAgent-reproduction/blob/97e1964cc65f62abcc014e99155c9165b26a39f4/DATA_REQUIREMENTS.md"
+      ]
+    },
+    {
+      "id": "egal-ideation-tool",
+      "name": "EGAL research ideation framework",
+      "kind": "tool",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/alvi-uiu/EGAL",
+      "paper_url": "https://arxiv.org/abs/2612.03867",
+      "summary": "Generates and critiques research proposals from cited abstracts, retrieves literature addressing specific weaknesses, and checks whether revisions engage that evidence. The release provides refinement and comparison modes, configurable search backends and model interfaces, and scripts for ranking proposals. When too few abstracts pass the relevance and contrast filters, a revision can finish without external evidence.",
+      "evidence": "project",
+      "tags": [
+        "code-available",
+        "research-ideation",
+        "retrieval",
+        "scientific-reasoning"
+      ],
+      "status": "Public implementation inspected at 4c072e78721ac04fa8036b5a5b89b27db427a2c7. A separate first public software-release day was not established. The configuration and scoring code were inspected without running models or retrieval.",
+      "sources": [
+        "https://github.com/alvi-uiu/EGAL",
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/README.md",
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/configs/default.yaml",
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/pipeline.py",
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/retrieval.py",
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/evaluate.py",
+        "https://arxiv.org/abs/2612.03867"
+      ],
+      "related": [
+        "egal-research-ideation",
+        "egal-benchmark-1000"
+      ],
+      "checked": "2026-12-04",
+      "added_on": "2026-12-04",
+      "work_id": "egal-research-ideation",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#egal-ideation-tool",
+      "code_links": [
+        "https://github.com/alvi-uiu/EGAL",
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/README.md",
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/configs/default.yaml",
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/pipeline.py",
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/retrieval.py",
+        "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/evaluate.py"
       ]
     },
     {
@@ -12295,7 +12724,7 @@
     {
       "id": "verification",
       "label": "Verification",
-      "count": 29
+      "count": 30
     },
     {
       "id": "machine-learning",
@@ -12308,13 +12737,13 @@
       "count": 23
     },
     {
-      "id": "hypothesis-generation",
-      "label": "Hypothesis generation",
-      "count": 19
-    },
-    {
       "id": "research-evaluation",
       "label": "Research evaluation",
+      "count": 23
+    },
+    {
+      "id": "hypothesis-generation",
+      "label": "Hypothesis generation",
       "count": 19
     },
     {
@@ -12363,6 +12792,11 @@
       "count": 10
     },
     {
+      "id": "human-evaluation",
+      "label": "Human evaluation",
+      "count": 10
+    },
+    {
       "id": "data-analysis",
       "label": "Data analysis",
       "count": 9
@@ -12373,18 +12807,18 @@
       "count": 9
     },
     {
-      "id": "human-evaluation",
-      "label": "Human evaluation",
+      "id": "ideation",
+      "label": "Ideation",
+      "count": 9
+    },
+    {
+      "id": "scientific-reasoning",
+      "label": "Scientific reasoning",
       "count": 9
     },
     {
       "id": "chemistry",
       "label": "Chemistry",
-      "count": 8
-    },
-    {
-      "id": "ideation",
-      "label": "Ideation",
       "count": 8
     },
     {
@@ -12398,6 +12832,11 @@
       "count": 7
     },
     {
+      "id": "novelty",
+      "label": "Novelty",
+      "count": 7
+    },
+    {
       "id": "reproducibility",
       "label": "Reproducibility",
       "count": 7
@@ -12408,18 +12847,13 @@
       "count": 7
     },
     {
-      "id": "scientific-reasoning",
-      "label": "Scientific reasoning",
-      "count": 7
-    },
-    {
       "id": "evolutionary-search",
       "label": "Evolutionary search",
       "count": 6
     },
     {
-      "id": "novelty",
-      "label": "Novelty",
+      "id": "retrieval",
+      "label": "Retrieval",
       "count": 6
     },
     {
@@ -12438,6 +12872,11 @@
       "count": 5
     },
     {
+      "id": "formal-verification",
+      "label": "Formal verification",
+      "count": 5
+    },
+    {
       "id": "mathematics",
       "label": "Mathematics",
       "count": 5
@@ -12445,11 +12884,6 @@
     {
       "id": "paper-generation",
       "label": "Paper writing",
-      "count": 5
-    },
-    {
-      "id": "retrieval",
-      "label": "Retrieval",
       "count": 5
     },
     {
@@ -12468,8 +12902,8 @@
       "count": 4
     },
     {
-      "id": "formal-verification",
-      "label": "Formal verification",
+      "id": "scientific-computing",
+      "label": "Scientific computing",
       "count": 4
     },
     {
@@ -12533,11 +12967,6 @@
       "count": 3
     },
     {
-      "id": "scientific-computing",
-      "label": "Scientific computing",
-      "count": 3
-    },
-    {
       "id": "scientific-workflows",
       "label": "Scientific workflows",
       "count": 3
@@ -12570,6 +12999,11 @@
     {
       "id": "automated-review",
       "label": "Automated review",
+      "count": 2
+    },
+    {
+      "id": "autoresearch",
+      "label": "Autoresearch",
       "count": 2
     },
     {
@@ -12610,6 +13044,11 @@
     {
       "id": "counterfactual-evaluation",
       "label": "Counterfactual evaluation",
+      "count": 2
+    },
+    {
+      "id": "evidence-grounding",
+      "label": "Evidence grounding",
       "count": 2
     },
     {
@@ -12655,6 +13094,11 @@
     {
       "id": "iterative-improvement",
       "label": "Iterative improvement",
+      "count": 2
+    },
+    {
+      "id": "literature-synthesis",
+      "label": "Literature synthesis",
       "count": 2
     },
     {
@@ -12853,11 +13297,6 @@
       "count": 1
     },
     {
-      "id": "autoresearch",
-      "label": "Autoresearch",
-      "count": 1
-    },
-    {
       "id": "bayesian-inference",
       "label": "Bayesian inference",
       "count": 1
@@ -12895,6 +13334,11 @@
     {
       "id": "citation-graphs",
       "label": "Citation graphs",
+      "count": 1
+    },
+    {
+      "id": "citation-provenance",
+      "label": "Citation provenance",
       "count": 1
     },
     {
@@ -13028,11 +13472,6 @@
       "count": 1
     },
     {
-      "id": "evidence-grounding",
-      "label": "Evidence grounding",
-      "count": 1
-    },
-    {
       "id": "execution",
       "label": "Execution",
       "count": 1
@@ -13055,6 +13494,11 @@
     {
       "id": "falsification",
       "label": "Falsification",
+      "count": 1
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
       "count": 1
     },
     {
@@ -13213,11 +13657,6 @@
       "count": 1
     },
     {
-      "id": "literature-synthesis",
-      "label": "Literature synthesis",
-      "count": 1
-    },
-    {
       "id": "local-coding",
       "label": "Local coding",
       "count": 1
@@ -13280,6 +13719,11 @@
     {
       "id": "modular-workflow",
       "label": "Modular workflow",
+      "count": 1
+    },
+    {
+      "id": "molecular-dynamics",
+      "label": "Molecular dynamics",
       "count": 1
     },
     {
@@ -13565,6 +14009,11 @@
     {
       "id": "software-engineering",
       "label": "Software engineering",
+      "count": 1
+    },
+    {
+      "id": "source-independence",
+      "label": "Source independence",
       "count": 1
     },
     {
