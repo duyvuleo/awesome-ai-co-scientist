@@ -1,14 +1,71 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-04",
+  "checked": "2026-12-07",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 122,
-    "system": 21,
+    "paper": 126,
+    "system": 22,
     "tool": 36,
     "benchmark": 57
   },
   "works": [
+    {
+      "id": "scientists-responsible-agent-development",
+      "name": "\"Alongside us and not against us\": Scientists on How Scientific AI Agents Can be Developed Responsibly",
+      "date": "2026-12-02",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Interviews with 17 US-based scientists reveal disagreements about delegating ideation, writing and reviewing to AI. Participants suggested checks tailored to the task, such as comparing automated analyses with human implementations, tracing literature claims to source papers and showing which sources a search omitted. Recruitment through AI-tool mailing lists and professional contacts limits generalization. The interviews identify candidate evaluation criteria without testing whether those checks work.",
+      "entry_ids": [
+        "scientists-responsible-agent-development"
+      ],
+      "themes": [
+        "human-ai-collaboration",
+        "qualitative-research",
+        "research-evaluation",
+        "scientific-practice"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "survey"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-07"
+    },
+    {
+      "id": "automodelx",
+      "name": "AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning",
+      "date": "2026-12-02",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Coordinates agents that propose, rank and test changes to machine-learning systems. Fast tests update a working branch. Slower checks determine whether a frozen change can advance the verified baseline. One candidate passed against an older baseline but failed after integration with its successor. In a 150-round industrial search, the authors report 68% shorter training time for the retained model under an accuracy constraint. The paper does not report the total cost of the search.",
+      "entry_ids": [
+        "automodelx"
+      ],
+      "themes": [
+        "autoresearch",
+        "experiment-design",
+        "machine-learning",
+        "multi-agent",
+        "verification"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-07"
+    },
     {
       "id": "egal-research-ideation",
       "name": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
@@ -44,6 +101,34 @@
       ],
       "has_code": true,
       "added_on": "2026-12-04"
+    },
+    {
+      "id": "verification-by-design-elasticity",
+      "name": "Verification by design for AI-generated scientific software: a controlled experiment",
+      "date": "2026-12-02",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Studies how to verify agent-written software for crystal elasticity. A scientist specified acceptance criteria before coding and later quantified the external comparison and compared two mathematical formulations, a separate implementation and parameter-convergence scans. Across 15 independent elastic constants in three insulators, each formulation differed from the external code by 0.8% on average. In beryllium, two codes agreed within 2 GPa on each sampling grid while changing grids shifted one elastic constant by about 58 GPa.",
+      "entry_ids": [
+        "verification-by-design-elasticity"
+      ],
+      "themes": [
+        "human-ai-collaboration",
+        "materials-science",
+        "scientific-software",
+        "verification"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-07"
     },
     {
       "id": "laif-autoresearch",
@@ -2861,6 +2946,38 @@
       "added_on": "2026-10-22"
     },
     {
+      "id": "auto-psych-theory-discovery",
+      "name": "Automating the science of mind using agent-driven theory discovery and experimentation",
+      "date": "2026-06-24",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Alternates agent-written probabilistic models with stimulus selection that favors choices on which candidate models disagree. Researchers supplied cognitive tasks, seed models and survey templates. Two domains collected new human responses, while a third drew from existing data. In a preregistered reference-game study with 1,108 included participants, two of three discovered models predicted choices significantly better than the strongest previously selected seed. Better prediction alone cannot identify the underlying cognitive mechanism.",
+      "entry_ids": [
+        "auto-psych-theory-discovery",
+        "auto-psych-system"
+      ],
+      "themes": [
+        "cognitive-science",
+        "experimental-design",
+        "human-participants",
+        "hypothesis-generation",
+        "predictive-evaluation",
+        "research-memory"
+      ],
+      "kinds": [
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "end-to-end"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-07"
+    },
+    {
       "id": "recursive-eureka-machine-system",
       "name": "Recursive Eureka Machine",
       "date": "2026-06-11",
@@ -3471,7 +3588,7 @@
       "date": "2026",
       "year": 2026,
       "kind": "system",
-      "summary": "Connects coding agents to literature, experiment runs and a local record of outputs across compute backends. Version 0.2.31 adds pre-launch estimates of time and cost, and can report an unknown estimate for an untimed baseline. The release also documents agent and terminal recovery across server restarts and versioned status reports for chats that track experiments.",
+      "summary": "Connects coding agents to literature, experiment runs and a local record of outputs across compute backends. Researchers can launch a team around one question, give each agent a separate workspace and use a shared board to track experiments and request reviews. The workspace estimates run costs and distinguishes agent-token spending from metered compute. These features are documented by the project.",
       "entry_ids": [
         "openresearch-system"
       ],
@@ -4989,6 +5106,63 @@
   ],
   "records": [
     {
+      "id": "scientists-responsible-agent-development",
+      "name": "\"Alongside us and not against us\": Scientists on How Scientific AI Agents Can be Developed Responsibly",
+      "kind": "paper",
+      "category": "survey",
+      "year": 2026,
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04648",
+      "summary": "Interviews with 17 US-based scientists reveal disagreements about delegating ideation, writing and reviewing to AI. Participants suggested checks tailored to the task, such as comparing automated analyses with human implementations, tracing literature claims to source papers and showing which sources a search omitted. Recruitment through AI-tool mailing lists and professional contacts limits generalization. The interviews identify candidate evaluation criteria without testing whether those checks work.",
+      "evidence": "preprint",
+      "tags": [
+        "human-ai-collaboration",
+        "scientific-practice",
+        "qualitative-research",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.04648",
+        "https://arxiv.org/html/2612.04648v1",
+        "https://arxiv.org/pdf/2612.04648v1"
+      ],
+      "status": "Preprint v1, submitted 2 December 2026. No linked journal or proceedings publication was verified. This qualitative interview study reports practices, preferences and anticipated risks.",
+      "checked": "2026-12-07",
+      "added_on": "2026-12-07",
+      "work_id": "scientists-responsible-agent-development",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#scientists-responsible-agent-development",
+      "code_links": []
+    },
+    {
+      "id": "automodelx",
+      "name": "AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03221",
+      "summary": "Coordinates agents that propose, rank and test changes to machine-learning systems. Fast tests update a working branch. Slower checks determine whether a frozen change can advance the verified baseline. One candidate passed against an older baseline but failed after integration with its successor. In a 150-round industrial search, the authors report 68% shorter training time for the retained model under an accuracy constraint. The paper does not report the total cost of the search.",
+      "evidence": "preprint",
+      "tags": [
+        "autoresearch",
+        "machine-learning",
+        "multi-agent",
+        "verification",
+        "experiment-design"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.03221",
+        "https://arxiv.org/html/2612.03221v1",
+        "https://arxiv.org/pdf/2612.03221v1"
+      ],
+      "checked": "2026-12-07",
+      "added_on": "2026-12-07",
+      "status": "arXiv v1, first submitted 2 December 2026. No individual proceedings or journal record was verified. The industrial results are author-reported. A public AutoModelX implementation was not independently established.",
+      "work_id": "automodelx",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#automodelx",
+      "code_links": []
+    },
+    {
       "id": "egal-benchmark-1000",
       "name": "EGAL-Benchmark-1000",
       "kind": "benchmark",
@@ -5062,6 +5236,34 @@
         "https://github.com/alvi-uiu/EGAL",
         "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/README.md"
       ]
+    },
+    {
+      "id": "verification-by-design-elasticity",
+      "name": "Verification by design for AI-generated scientific software: a controlled experiment",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04471",
+      "summary": "Studies how to verify agent-written software for crystal elasticity. A scientist specified acceptance criteria before coding and later quantified the external comparison and compared two mathematical formulations, a separate implementation and parameter-convergence scans. Across 15 independent elastic constants in three insulators, each formulation differed from the external code by 0.8% on average. In beryllium, two codes agreed within 2 GPa on each sampling grid while changing grids shifted one elastic constant by about 58 GPa.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-software",
+        "verification",
+        "materials-science",
+        "human-ai-collaboration"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.04471",
+        "https://arxiv.org/html/2612.04471v1",
+        "https://arxiv.org/pdf/2612.04471v1"
+      ],
+      "checked": "2026-12-07",
+      "added_on": "2026-12-07",
+      "status": "arXiv v1, first submitted 2 December 2026. The author describes the workflow and provenance archive as available on request pending a public DOI. No linked journal or proceedings record verified.",
+      "work_id": "verification-by-design-elasticity",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#verification-by-design-elasticity",
+      "code_links": []
     },
     {
       "id": "laif-autoresearch",
@@ -9088,6 +9290,47 @@
       ]
     },
     {
+      "id": "auto-psych-theory-discovery",
+      "name": "Automating the science of mind using agent-driven theory discovery and experimentation",
+      "kind": "paper",
+      "category": "end-to-end",
+      "year": 2026,
+      "date": "2026-06-24",
+      "url": "https://arxiv.org/abs/2606.26460",
+      "summary": "Alternates agent-written probabilistic models with stimulus selection that favors choices on which candidate models disagree. Researchers supplied cognitive tasks, seed models and survey templates. Two domains collected new human responses, while a third drew from existing data. In a preregistered reference-game study with 1,108 included participants, two of three discovered models predicted choices significantly better than the strongest previously selected seed. Better prediction alone cannot identify the underlying cognitive mechanism.",
+      "evidence": "preprint",
+      "checked": "2026-12-07",
+      "added_on": "2026-12-07",
+      "sources": [
+        "https://arxiv.org/abs/2606.26460",
+        "https://arxiv.org/html/2606.26460v2",
+        "https://arxiv.org/pdf/2606.26460v2",
+        "https://api.osf.io/v2/registrations/s48jv/",
+        "https://github.com/mcfrank/auto-psych",
+        "https://github.com/mcfrank/auto-psych/blob/eafaaa3dbf994f693fe1f8891ef237f69e8f9075/README.md",
+        "https://kushinm.com/publications/",
+        "https://lm4sci.github.io/docs/2026/call-for-papers"
+      ],
+      "related": [
+        "auto-psych-system"
+      ],
+      "code_url": "https://github.com/mcfrank/auto-psych",
+      "status": "First submitted 24 June 2026 and revised 1 December 2026. A coauthor lists the earlier work at the COLM 2026 LM4Sci workshop, whose submission policy was nonarchival. No subsequent journal or proceedings publication was verified.",
+      "tags": [
+        "cognitive-science",
+        "hypothesis-generation",
+        "experimental-design",
+        "human-participants",
+        "predictive-evaluation"
+      ],
+      "work_id": "auto-psych-theory-discovery",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#auto-psych-theory-discovery",
+      "code_links": [
+        "https://github.com/mcfrank/auto-psych",
+        "https://github.com/mcfrank/auto-psych/blob/eafaaa3dbf994f693fe1f8891ef237f69e8f9075/README.md"
+      ]
+    },
+    {
       "id": "recursive-eureka-machine-system",
       "name": "Recursive Eureka Machine",
       "kind": "system",
@@ -9924,6 +10167,45 @@
       ]
     },
     {
+      "id": "auto-psych-system",
+      "name": "auto-psych",
+      "kind": "system",
+      "category": "end-to-end",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/mcfrank/auto-psych",
+      "paper_url": "https://arxiv.org/abs/2606.26460",
+      "summary": "A critic compares observed choices with simulations from the best current cognitive model. Theorist agents propose revised programs, and a registry carries competing models and their scores into the next round of stimulus selection. The public framework documents separate modes for live participant recruitment, simulated responses and reuse of existing responses. The reported studies used domain-specific model languages, fitting rules, experiment templates and human oversight.",
+      "evidence": "project",
+      "checked": "2026-12-07",
+      "added_on": "2026-12-07",
+      "sources": [
+        "https://github.com/mcfrank/auto-psych",
+        "https://github.com/mcfrank/auto-psych/blob/eafaaa3dbf994f693fe1f8891ef237f69e8f9075/README.md",
+        "https://github.com/mcfrank/auto-psych/releases/tag/rsa-prereg-final",
+        "https://arxiv.org/abs/2606.26460",
+        "https://arxiv.org/html/2606.26460v2"
+      ],
+      "related": [
+        "auto-psych-theory-discovery"
+      ],
+      "status": "MIT-licensed framework inspected at eafaaa3dbf994f693fe1f8891ef237f69e8f9075. The October 2026 tag rsa-prereg-final identifies a reference-game preregistration snapshot. The original public release day of the general framework was not established. No participant records, live systems or experiments were accessed.",
+      "tags": [
+        "code-available",
+        "cognitive-science",
+        "experimental-design",
+        "hypothesis-generation",
+        "research-memory"
+      ],
+      "work_id": "auto-psych-theory-discovery",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#auto-psych-system",
+      "code_links": [
+        "https://github.com/mcfrank/auto-psych",
+        "https://github.com/mcfrank/auto-psych/blob/eafaaa3dbf994f693fe1f8891ef237f69e8f9075/README.md",
+        "https://github.com/mcfrank/auto-psych/releases/tag/rsa-prereg-final"
+      ]
+    },
+    {
       "id": "astrophysics-auto-research-system",
       "name": "auto_research (high-energy astrophysics)",
       "kind": "system",
@@ -10564,7 +10846,7 @@
       "year": 2026,
       "date": "2026",
       "url": "https://github.com/alphaXiv/OpenResearch",
-      "summary": "Connects coding agents to literature, experiment runs and a local record of outputs across compute backends. Version 0.2.31 adds pre-launch estimates of time and cost, and can report an unknown estimate for an untimed baseline. The release also documents agent and terminal recovery across server restarts and versioned status reports for chats that track experiments.",
+      "summary": "Connects coding agents to literature, experiment runs and a local record of outputs across compute backends. Researchers can launch a team around one question, give each agent a separate workspace and use a shared board to track experiments and request reviews. The workspace estimates run costs and distinguishes agent-token spending from metered compute. These features are documented by the project.",
       "evidence": "project",
       "tags": [
         "code-available",
@@ -10588,11 +10870,14 @@
         "https://github.com/alphaXiv/OpenResearch/pull/1217",
         "https://github.com/alphaXiv/OpenResearch/pull/1179",
         "https://github.com/alphaXiv/OpenResearch/pull/1073",
-        "https://github.com/alphaXiv/OpenResearch/pull/1202"
+        "https://github.com/alphaXiv/OpenResearch/pull/1202",
+        "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
+        "https://github.com/alphaXiv/OpenResearch/pull/1286",
+        "https://github.com/alphaXiv/OpenResearch/pull/1288"
       ],
-      "checked": "2026-12-03",
+      "checked": "2026-12-07",
       "added_on": "2026-10-22",
-      "status": "Stable v0.2.31 published 2 December 2026 UTC. The release notes and merged changes document the features. Modal billing records can replace estimates for eligible accounts and runs once billing settles. This source review included no installation, paid run or independent cost measurement.",
+      "status": "Stable v0.2.32, published 3 December 2026 UTC. The project documents a director chat, experiment cards and separate spending limits. For eligible runs, settled Modal billing can replace estimates. The release provides no controlled evidence that delegation improves scientific results or reduces total cost.",
       "work_id": "openresearch-system",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#openresearch-system",
       "code_links": [
@@ -10610,7 +10895,10 @@
         "https://github.com/alphaXiv/OpenResearch/pull/1217",
         "https://github.com/alphaXiv/OpenResearch/pull/1179",
         "https://github.com/alphaXiv/OpenResearch/pull/1073",
-        "https://github.com/alphaXiv/OpenResearch/pull/1202"
+        "https://github.com/alphaXiv/OpenResearch/pull/1202",
+        "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
+        "https://github.com/alphaXiv/OpenResearch/pull/1286",
+        "https://github.com/alphaXiv/OpenResearch/pull/1288"
       ]
     },
     {
@@ -12724,32 +13012,32 @@
     {
       "id": "verification",
       "label": "Verification",
-      "count": 30
-    },
-    {
-      "id": "machine-learning",
-      "label": "Machine learning",
-      "count": 24
+      "count": 32
     },
     {
       "id": "human-ai-collaboration",
       "label": "Human–AI collaboration",
-      "count": 23
+      "count": 25
+    },
+    {
+      "id": "machine-learning",
+      "label": "Machine learning",
+      "count": 25
     },
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 23
+      "count": 24
     },
     {
       "id": "hypothesis-generation",
       "label": "Hypothesis generation",
-      "count": 19
+      "count": 20
     },
     {
       "id": "multi-agent",
       "label": "Multi-agent systems",
-      "count": 17
+      "count": 18
     },
     {
       "id": "physics",
@@ -12772,13 +13060,13 @@
       "count": 13
     },
     {
-      "id": "evaluation",
-      "label": "Evaluation",
-      "count": 11
-    },
-    {
       "id": "research-memory",
       "label": "Research memory",
+      "count": 12
+    },
+    {
+      "id": "evaluation",
+      "label": "Evaluation",
       "count": 11
     },
     {
@@ -12847,8 +13135,18 @@
       "count": 7
     },
     {
+      "id": "scientific-software",
+      "label": "Scientific software",
+      "count": 7
+    },
+    {
       "id": "evolutionary-search",
       "label": "Evolutionary search",
+      "count": 6
+    },
+    {
+      "id": "experimental-design",
+      "label": "Experimental design",
       "count": 6
     },
     {
@@ -12857,18 +13155,13 @@
       "count": 6
     },
     {
-      "id": "scientific-software",
-      "label": "Scientific software",
-      "count": 6
-    },
-    {
       "id": "tool-use",
       "label": "Tool use",
       "count": 6
     },
     {
-      "id": "experimental-design",
-      "label": "Experimental design",
+      "id": "experiment-design",
+      "label": "Experiment design",
       "count": 5
     },
     {
@@ -12897,11 +13190,6 @@
       "count": 4
     },
     {
-      "id": "experiment-design",
-      "label": "Experiment design",
-      "count": 4
-    },
-    {
       "id": "scientific-computing",
       "label": "Scientific computing",
       "count": 4
@@ -12914,6 +13202,11 @@
     {
       "id": "agent-skills",
       "label": "Agent skills",
+      "count": 3
+    },
+    {
+      "id": "autoresearch",
+      "label": "Autoresearch",
       "count": 3
     },
     {
@@ -12944,6 +13237,11 @@
     {
       "id": "materials",
       "label": "Materials",
+      "count": 3
+    },
+    {
+      "id": "materials-science",
+      "label": "Materials science",
       "count": 3
     },
     {
@@ -12999,11 +13297,6 @@
     {
       "id": "automated-review",
       "label": "Automated review",
-      "count": 2
-    },
-    {
-      "id": "autoresearch",
-      "label": "Autoresearch",
       "count": 2
     },
     {
@@ -13099,11 +13392,6 @@
     {
       "id": "literature-synthesis",
       "label": "Literature synthesis",
-      "count": 2
-    },
-    {
-      "id": "materials-science",
-      "label": "Materials science",
       "count": 2
     },
     {
@@ -13367,6 +13655,11 @@
       "count": 1
     },
     {
+      "id": "cognitive-science",
+      "label": "Cognitive science",
+      "count": 1
+    },
+    {
       "id": "collaboration",
       "label": "Collaboration",
       "count": 1
@@ -13554,6 +13847,11 @@
     {
       "id": "human-judgment",
       "label": "Human judgment",
+      "count": 1
+    },
+    {
+      "id": "human-participants",
+      "label": "Human participants",
       "count": 1
     },
     {
@@ -13807,6 +14105,11 @@
       "count": 1
     },
     {
+      "id": "predictive-evaluation",
+      "label": "Predictive evaluation",
+      "count": 1
+    },
+    {
       "id": "preference-training",
       "label": "Preference training",
       "count": 1
@@ -13824,6 +14127,11 @@
     {
       "id": "protein-design",
       "label": "Protein design",
+      "count": 1
+    },
+    {
+      "id": "qualitative-research",
+      "label": "Qualitative research",
       "count": 1
     },
     {
@@ -13954,6 +14262,11 @@
     {
       "id": "scientific-optimization",
       "label": "Scientific optimization",
+      "count": 1
+    },
+    {
+      "id": "scientific-practice",
+      "label": "Scientific practice",
       "count": 1
     },
     {
@@ -14280,9 +14593,11 @@
       "short_name": "OpenResearch",
       "dimensions": {
         "human_involvement": {
-          "text": "Researchers choose coding agents, projects, and compute; the workspace supports interactive or automated investigation.",
+          "text": "Researchers choose coding agents, projects, and compute; the workspace supports interactive or automated investigation. The user can edit a proposed team and its limits before launch, then follow progress in the director chat.",
           "sources": [
-            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md"
+            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
+            "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
+            "https://github.com/alphaXiv/OpenResearch/pull/1286"
           ],
           "basis": "project-documentation"
         },
@@ -14294,20 +14609,23 @@
           "basis": "project-documentation"
         },
         "experiment_execution": {
-          "text": "Documents local execution and remote backends including SSH, Slurm, Kubernetes, and managed compute. The v0.2.31 release adds pre-launch time and compute-cost estimates. An untimed baseline can return an unknown estimate.",
+          "text": "Documents local, SSH, Slurm, Kubernetes and managed runs. Pre-launch estimates can be unknown for untimed baselines. Teams can cap agent tokens and metered compute separately. Reaching the compute limit cancels team-launched runs on eligible backends.",
           "sources": [
             "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
             "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
-            "https://github.com/alphaXiv/OpenResearch/pull/1217"
+            "https://github.com/alphaXiv/OpenResearch/pull/1217",
+            "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
+            "https://github.com/alphaXiv/OpenResearch/pull/1288"
           ],
           "basis": "project-documentation"
         },
         "memory": {
-          "text": "A local SQL experiment database links logs, code, and artifacts for later agent and researcher inspection. Eligible experiment chats can retain successive versions of a status report with metrics linked to runs.",
+          "text": "A local SQL database links logs, code and artifacts. Eligible chats retain versioned status reports linked to runs. A research team shares a board with experiment cards and review requests.",
           "sources": [
             "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
             "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
-            "https://github.com/alphaXiv/OpenResearch/pull/1202"
+            "https://github.com/alphaXiv/OpenResearch/pull/1202",
+            "https://github.com/alphaXiv/OpenResearch/pull/1286"
           ],
           "basis": "project-documentation"
         },
@@ -14354,9 +14672,24 @@
           "url": "https://github.com/alphaXiv/OpenResearch/pull/1202",
           "label": "Experiment chat status reports",
           "locator": "Merged change description, eligibility, version retention and links to run metrics"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
+          "label": "OpenResearch v0.2.32 release notes",
+          "locator": "Changes for research swarms and the two spending limits"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1286",
+          "label": "Merged research-team change",
+          "locator": "Proposal approval, separate agent workspaces, shared board, experiment cards and director chat"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1288",
+          "label": "Merged spending-limit change",
+          "locator": "Subscription exclusion from agent spending and stopping team-launched metered runs"
         }
       ],
-      "checked": "2026-12-03"
+      "checked": "2026-12-07"
     },
     {
       "system_id": "sciencebuddy-system",
@@ -15777,6 +16110,92 @@
         }
       ],
       "checked": "2026-12-03"
+    },
+    {
+      "system_id": "auto-psych-system",
+      "short_name": "auto-psych",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers supply the paradigms, seed theories, stimulus spaces, consent material and survey templates. Consenting Prolific participants provided choices in two domains under a researcher-approved protocol.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2606.26460v2"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "Theorists use posterior-predictive critiques to propose or refine an explanation, then encode it as a probabilistic program in PyMC or memo.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2606.26460v2"
+          ]
+        },
+        "experiment_execution": {
+          "text": "A program selects stimuli that distinguish registered models. The pipeline deployed constrained online surveys for randomness and reference games. For the number game it sampled previously collected responses.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2606.26460v2"
+          ]
+        },
+        "memory": {
+          "text": "A registry carries candidate programs, fit scores and surviving models between rounds. The next design uses the candidates’ predictions, updated from the data collected so far.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2606.26460v2"
+          ]
+        },
+        "verification": {
+          "text": "Checks include convergence, predictive distinctness and comparison with seeds. A preregistered test on new participants checked reference-game predictions, while separate simulated studies tested recovery of known response distributions.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2606.26460v2",
+            "https://api.osf.io/v2/registrations/s48jv/"
+          ]
+        },
+        "available_code": {
+          "text": "The authors provide a public MIT-licensed framework and instructions for simulated, archived and live collection. A tagged snapshot accompanies the reference-game preregistration.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/mcfrank/auto-psych/blob/eafaaa3dbf994f693fe1f8891ef237f69e8f9075/README.md",
+            "https://github.com/mcfrank/auto-psych/releases/tag/rsa-prereg-final"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "Three constrained paradigms, three discovery runs per paradigm. Two of three reference-game winners beat the strongest promoted seed in the preregistered follow-up with 1,108 included participants.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2606.26460v2"
+          ]
+        }
+      },
+      "limitations": "Only reference games had a separately preregistered prospective comparison. The other studies used trial-level leave-one-out prediction on discovery data or responses held out from an existing corpus. The range of stimuli, model families and recruited population constrains generalization.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2606.26460v2",
+          "label": "Complete v2 methods and empirical results",
+          "locator": "Results pp. 6–12, Methods pp. 14–15 and SI Tables S1–S3; participant accounting and comparison by display type in SI A.4 and C."
+        },
+        {
+          "url": "https://arxiv.org/html/2606.26460v2",
+          "label": "Versioned framework and methods in the paper",
+          "locator": "Workflow and modeling loop. SI A, Algorithms 1 and 2. SI F, prompts for the critic and theorist."
+        },
+        {
+          "url": "https://api.osf.io/v2/registrations/s48jv/",
+          "label": "OSF registration record",
+          "locator": "Reference-resolution prospective test, 15 October 2026"
+        },
+        {
+          "url": "https://github.com/mcfrank/auto-psych/blob/eafaaa3dbf994f693fe1f8891ef237f69e8f9075/README.md",
+          "label": "Framework repository at inspected commit",
+          "locator": "Outer loop, inner loop, number game, preregistration and participant modes"
+        },
+        {
+          "url": "https://github.com/mcfrank/auto-psych/releases/tag/rsa-prereg-final",
+          "label": "Official release tag",
+          "locator": "rsa-prereg-final, published 15 October 2026"
+        }
+      ],
+      "checked": "2026-12-07"
     }
   ]
 }

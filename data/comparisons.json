@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-03",
+  "reviewed": "2026-12-07",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -78,9 +78,11 @@
       "short_name": "OpenResearch",
       "dimensions": {
         "human_involvement": {
-          "text": "Researchers choose coding agents, projects, and compute; the workspace supports interactive or automated investigation.",
+          "text": "Researchers choose coding agents, projects, and compute; the workspace supports interactive or automated investigation. The user can edit a proposed team and its limits before launch, then follow progress in the director chat.",
           "sources": [
-            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md"
+            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
+            "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
+            "https://github.com/alphaXiv/OpenResearch/pull/1286"
           ],
           "basis": "project-documentation"
         },
@@ -92,20 +94,23 @@
           "basis": "project-documentation"
         },
         "experiment_execution": {
-          "text": "Documents local execution and remote backends including SSH, Slurm, Kubernetes, and managed compute. The v0.2.31 release adds pre-launch time and compute-cost estimates. An untimed baseline can return an unknown estimate.",
+          "text": "Documents local, SSH, Slurm, Kubernetes and managed runs. Pre-launch estimates can be unknown for untimed baselines. Teams can cap agent tokens and metered compute separately. Reaching the compute limit cancels team-launched runs on eligible backends.",
           "sources": [
             "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
             "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
-            "https://github.com/alphaXiv/OpenResearch/pull/1217"
+            "https://github.com/alphaXiv/OpenResearch/pull/1217",
+            "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
+            "https://github.com/alphaXiv/OpenResearch/pull/1288"
           ],
           "basis": "project-documentation"
         },
         "memory": {
-          "text": "A local SQL experiment database links logs, code, and artifacts for later agent and researcher inspection. Eligible experiment chats can retain successive versions of a status report with metrics linked to runs.",
+          "text": "A local SQL database links logs, code and artifacts. Eligible chats retain versioned status reports linked to runs. A research team shares a board with experiment cards and review requests.",
           "sources": [
             "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
             "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
-            "https://github.com/alphaXiv/OpenResearch/pull/1202"
+            "https://github.com/alphaXiv/OpenResearch/pull/1202",
+            "https://github.com/alphaXiv/OpenResearch/pull/1286"
           ],
           "basis": "project-documentation"
         },
@@ -152,9 +157,24 @@
           "url": "https://github.com/alphaXiv/OpenResearch/pull/1202",
           "label": "Experiment chat status reports",
           "locator": "Merged change description, eligibility, version retention and links to run metrics"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
+          "label": "OpenResearch v0.2.32 release notes",
+          "locator": "Changes for research swarms and the two spending limits"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1286",
+          "label": "Merged research-team change",
+          "locator": "Proposal approval, separate agent workspaces, shared board, experiment cards and director chat"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1288",
+          "label": "Merged spending-limit change",
+          "locator": "Subscription exclusion from agent spending and stopping team-launched metered runs"
         }
       ],
-      "checked": "2026-12-03"
+      "checked": "2026-12-07"
     },
     {
       "system_id": "sciencebuddy-system",
@@ -1575,6 +1595,92 @@
         }
       ],
       "checked": "2026-12-03"
+    },
+    {
+      "system_id": "auto-psych-system",
+      "short_name": "auto-psych",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers supply the paradigms, seed theories, stimulus spaces, consent material and survey templates. Consenting Prolific participants provided choices in two domains under a researcher-approved protocol.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2606.26460v2"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "Theorists use posterior-predictive critiques to propose or refine an explanation, then encode it as a probabilistic program in PyMC or memo.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2606.26460v2"
+          ]
+        },
+        "experiment_execution": {
+          "text": "A program selects stimuli that distinguish registered models. The pipeline deployed constrained online surveys for randomness and reference games. For the number game it sampled previously collected responses.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2606.26460v2"
+          ]
+        },
+        "memory": {
+          "text": "A registry carries candidate programs, fit scores and surviving models between rounds. The next design uses the candidates’ predictions, updated from the data collected so far.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2606.26460v2"
+          ]
+        },
+        "verification": {
+          "text": "Checks include convergence, predictive distinctness and comparison with seeds. A preregistered test on new participants checked reference-game predictions, while separate simulated studies tested recovery of known response distributions.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2606.26460v2",
+            "https://api.osf.io/v2/registrations/s48jv/"
+          ]
+        },
+        "available_code": {
+          "text": "The authors provide a public MIT-licensed framework and instructions for simulated, archived and live collection. A tagged snapshot accompanies the reference-game preregistration.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/mcfrank/auto-psych/blob/eafaaa3dbf994f693fe1f8891ef237f69e8f9075/README.md",
+            "https://github.com/mcfrank/auto-psych/releases/tag/rsa-prereg-final"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "Three constrained paradigms, three discovery runs per paradigm. Two of three reference-game winners beat the strongest promoted seed in the preregistered follow-up with 1,108 included participants.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2606.26460v2"
+          ]
+        }
+      },
+      "limitations": "Only reference games had a separately preregistered prospective comparison. The other studies used trial-level leave-one-out prediction on discovery data or responses held out from an existing corpus. The range of stimuli, model families and recruited population constrains generalization.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2606.26460v2",
+          "label": "Complete v2 methods and empirical results",
+          "locator": "Results pp. 6–12, Methods pp. 14–15 and SI Tables S1–S3; participant accounting and comparison by display type in SI A.4 and C."
+        },
+        {
+          "url": "https://arxiv.org/html/2606.26460v2",
+          "label": "Versioned framework and methods in the paper",
+          "locator": "Workflow and modeling loop. SI A, Algorithms 1 and 2. SI F, prompts for the critic and theorist."
+        },
+        {
+          "url": "https://api.osf.io/v2/registrations/s48jv/",
+          "label": "OSF registration record",
+          "locator": "Reference-resolution prospective test, 15 October 2026"
+        },
+        {
+          "url": "https://github.com/mcfrank/auto-psych/blob/eafaaa3dbf994f693fe1f8891ef237f69e8f9075/README.md",
+          "label": "Framework repository at inspected commit",
+          "locator": "Outer loop, inner loop, number game, preregistration and participant modes"
+        },
+        {
+          "url": "https://github.com/mcfrank/auto-psych/releases/tag/rsa-prereg-final",
+          "label": "Official release tag",
+          "locator": "rsa-prereg-final, published 15 October 2026"
+        }
+      ],
+      "checked": "2026-12-07"
     }
   ]
 }

@@ -9,7 +9,7 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 158 |
+| Full text appraised | 162 |
 | Partial appraisal; access gaps | 8 |
 | Appraisal incomplete | 1 |
 
@@ -23,7 +23,10 @@ Order follows associated catalog dates; these are not inferred publication dates
 
 | Catalog date | Work | Reading coverage |
 | --- | --- | --- |
+| 2026-12-02 | ["Alongside us and not against us": Scientists on How Scientific AI Agents Can be Developed Responsibly](#scientists-responsible-agent-development) | Full text |
+| 2026-12-02 | [AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning](#automodelx) | Full text |
 | 2026-12-02 | [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](#egal-research-ideation) | Full text |
+| 2026-12-02 | [Verification by design for AI-generated scientific software: a controlled experiment](#verification-by-design-elasticity) | Full text |
 | 2026-12-01 | [LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026](#laif-autoresearch) | Full text |
 | 2026-12-01 | [Think Again: Self-challenging Interventions for Autonomous ML Research](#think-again-ml-research) | Full text |
 | 2026-11-29 | [ACORN: AI CO-Scientist Reporting Norms](#acorn-reporting-norms) | Full text |
@@ -118,6 +121,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-07-10 | [Toward Auditable AI Scientists: A Hypothesis Evolution Protocol for LLM Agents](#hypothesis-evolution-protocol) | Full text |
 | 2026-07-03 | [ResearchStudio-Idea: An Evidence-Grounded Research-Ideation Skill Suite from ML Conference Outcomes](#researchstudio-tool) | Full text |
 | 2026-07-03 | [ResearchStudio-Reel: Automate the Last Mile of Research from Paper to Poster, Video, and Blog](#researchstudio-reel) | Full text |
+| 2026-06-24 | [Automating the science of mind using agent-driven theory discovery and experimentation](#auto-psych-theory-discovery) | Full text |
 | 2026-05-28 | [SoundnessBench: Can Your AI Scientist Really Tell Good Research Ideas from Bad Ones?](#soundnessbench-paper) | Full text |
 | 2026-05-25 | [ScientistOne: Towards Human-Level Autonomous Research via Chain-of-Evidence](#scientist-one) | Full text |
 | 2026-05-19 | [Accelerating scientific discovery with Co-Scientist](#google-co-scientist) | Full text |
@@ -191,6 +195,38 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2021 | [ASReview LAB](#asreview-tool) | Full text |
 | 2009-04-03 | [The Automation of Science (Robot Scientist Adam)](#robot-scientist-adam) | Partial |
 
+<a id="scientists-responsible-agent-development"></a>
+
+## "Alongside us and not against us": Scientists on How Scientific AI Agents Can be Developed Responsibly
+
+**Version:** arXiv:2612.04648v1, submitted 2 December 2026 at 21:27:43 UTC.. **Reading status:** Full text. **Recorded:** 2026-12-07. **Coverage:** Reviewed the 51-page manuscript, Sections 1–7, the ethics and AI-use statements, and Appendices A–F. The five tables document demographics, current AI use, recruitment, the concept codebook and organizational codes. The appendix includes the intake and interview questions. No participant-level files were requested or analyzed.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Two researchers conducted semi-structured remote interviews with scientists employed in research roles in the United States. Recruitment used two Ai2 mailing lists for scientific-tool users and testers, plus professional contacts and referrals. Among eligible volunteers, researchers sought diversity in discipline, experience, gender and institution. Each interviewer initially open-coded interviews conducted by the other. They reconciled a codebook of 120 concept codes, applied it to the interviews, wrote field notes and grouped codes into themes with the wider research team. Researchers checked automated transcriptions line by line. |
+| Evaluation | The paper reports 112 intake responses, 60 eligible volunteers, 31 invitations and 17 interviews. Participants described current uses and deliberate non-use, particularly around idea generation and writing. They distinguished checking code or data processing against known results from checking whether a literature claim follows from its cited source. Some wanted to see which files an agent accessed and what its search left out. Respondents differed on who should set guardrails and take responsibility for failures. The authors derive design recommendations from these accounts. |
+| Interpretation and limits | This US-only convenience sample includes scientists reached through AI research-tool networks. Interview responses span current generative-AI use and hypothetical agent behavior. They cannot establish field-wide adoption rates, actual future harms or the effectiveness of proposed safeguards. Table 3’s broad discipline totals sum to 18 interviews, while the study and the participant table report 17. Recruitment subgroup counts should therefore be interpreted cautiously. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.04648) — Current v1 and submission history · [Full study, results and limitations](https://arxiv.org/html/2612.04648v1) — Sections 3.1–3.3, 4.1–4.5, 5–6 and the research ethics and AI-use statements · [Full primary PDF and appendices](https://arxiv.org/pdf/2612.04648v1) — Table 1 on p. 5; Appendices A–F on pp. 23–51, especially recruitment Table 3 on p. 26, interview questions and Tables 4–5..
+
+Catalog: [&quot;Alongside us and not against us&quot;: Scientists on How Scientific AI Agents Can be Developed Responsibly](papers.md#scientists-responsible-agent-development).
+
+<a id="automodelx"></a>
+
+## AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning
+
+**Version:** arXiv:2612.03221v1, 2 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-07. **Coverage:** Read the complete 14-page v1 paper, Sections I–VII and references. Inspected Figures 1–11 and Tables I–III. The PDF contains no separate appendix. The citation metadata and manuscript links were checked.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | An engineer sets the optimization objective, minimum improvement, guardrails and trial budget before search. Multiple proposal agents suggest hypotheses and code changes. Cross-review ranks candidates for measured trials. Fast checks can retain a candidate on the working branch. Accumulated changes are frozen for slower checks against production-oriented criteria, and promotion requires a compatible parent version. After the baseline changes, a previously verified snapshot must be integrated and checked again. Diagnostic reflection and a hierarchy of prior experiments, research directions and knowledge records inform later proposals. Separate recovery checkpoints preserve state across interruptions. |
+| Evaluation | On a fixed-time language-modeling task, AutoModelX first passed the public baseline’s best recorded validation result in round 22. It reached 0.9705 bits per byte at round 34 versus the baseline’s 0.9773 at round 74. In a separate ranking study, a replay that held incumbents fixed found that the top two candidates per round contained 40 of the 57 admitted trials while using 101 of 265 slots. Figure 9 records a delayed verification that passed against an old baseline but failed after integration with the new baseline. In the industrial training-time search, 40 candidates were admitted over 150 rounds. Recorded training time for the retained model fell from 5,103.0 to 1,632.4 seconds at round 137, with the sample count fixed and the daily accuracy change inside the stated tolerance. The authors also report a 2.03% lift in an online business metric after candidate-generation changes and respective efficiency gains of 85.7% and 6.4% in two conversion-modeling verticals. |
+| Interpretation and limits | Recorded round counts do not equalize proposal calls, parallel trials, compute or wall-clock effort across methods. The ranking replay keeps the actual incumbents fixed, so it cannot establish what trajectory a different allocation would have produced. The reflection, literature and memory component comparisons use one run per arm. The industrial metrics and vertical identities are anonymized, and the staged-verification trace omits raw measurements. The paper gives relative A/B lifts without traffic denominators or uncertainty intervals. These conditions limit attribution to individual system components. The 68% result measures the optimized model’s training time, while the full research campaign’s cost remains unreported. |
+
+Sources: [Canonical arXiv version record](https://arxiv.org/abs/2612.03221) — v1 submitted 2 December 2026 at 06:00 UTC · [Versioned primary paper](https://arxiv.org/html/2612.03221v1) — Sections II–IV on the contracts and staged decisions, Section V-A–D on comparisons and deployments · [Complete versioned PDF](https://arxiv.org/pdf/2612.03221v1) — Figures 1–11 and Tables I–III, especially Figures 6–9 for selection and verification and Figure 11 and Table III for training-time gains.
+
+Catalog: [AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning](papers.md#automodelx).
+
 <a id="egal-research-ideation"></a>
 
 ## EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation
@@ -206,6 +242,22 @@ Order follows associated catalog dates; these are not inferred publication dates
 Sources: [arXiv version history](https://arxiv.org/abs/2612.03867) — v1 submission date and author-reported venue · [Complete versioned primary paper](https://arxiv.org/pdf/2612.03867v1) — Sections 3.3–5.4, Tables 1–4, Appendices A–L, Tables 5–11, Figures 1–3 and Algorithms 1–2 · [Author project site](https://alvi-uiu.github.io/EGAL/) — Method, matched retrieval ablations and paper status · [Pinned implementation README](https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/README.md) — Discriminator and revision formulations, retrieval backends and benchmark interfaces · [Pinned configuration](https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/configs/default.yaml) — Discriminator/autorater assignment, iteration budget, q1_mode and q2_mode · [Pinned refinement implementation](https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/pipeline.py) — Per-iteration calls and stopping condition · [Pinned evaluation implementation](https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/evaluate.py) — Relative rankings, evidence engagement and contradiction checks · [Published benchmark card](https://huggingface.co/datasets/alvi77/EGAL-Benchmark-1000/blob/fe6bb8b833cc0998a847bfe0ce8a7be1a99c0474/README.md) — Dataset summary, target fields, intended use, exclusions and limitations.
 
 Catalog: [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](papers.md#egal-research-ideation) · [EGAL research ideation framework](tools.md#egal-ideation-tool) · [EGAL-Benchmark-1000](benchmarks.md#egal-benchmark-1000).
+
+<a id="verification-by-design-elasticity"></a>
+
+## Verification by design for AI-generated scientific software: a controlled experiment
+
+**Version:** arXiv:2612.04471v1, 2 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-07. **Coverage:** Read the complete 25-page v1 PDF, including the four supplementary notes and the availability statement. Inspected five main figures, one main table, the supplementary timeline and five supplementary tables. The underlying workflow and provenance archive were not available for public inspection.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | A scientist specified ten acceptance criteria before code generation, reviewed the agent’s staged work and controlled commits. The external-reference criterion was qualitative at the initial tag and quantified later. The generated AiiDA workflow estimates a crystal’s elastic tensor separately from changes in stress and in energy. Those routes use distinct deformations, fitted quantities and fitting procedures, but share an electronic-structure engine and numerical settings. The author compared both with thermo_pw and varied numerical settings to check convergence. Twenty unit tests were challenged with targeted mutations, and repository history and the session transcript were used to reconstruct development. |
+| Evaluation | The author identified seven development issues through complementary inspections, including a changed test that masked a defect. All five injected changes to numerical values triggered the unit suite. It missed one of three removed input guards. A physical sign-convention error required checking real calculation output. At the selected settings for silicon, titanium dioxide and alumina, the two formulations differed by 0.2% on average. Each deviated from the external implementation by 0.8% on average over 15 independent elastic constants, with individual discrepancies reaching 2%. A separate beryllium test found cross-code differences below 2 GPa on each of two grids while one elastic constant shifted by about 58 GPa between the grids. |
+| Interpretation and limits | This is a supervised case study of one workflow with an investigator-selected verification design and fault set. The four models contributed unequally. The tests cannot establish comparative model performance or development-time savings. The external implementation uses the same electronic-structure engine, pseudopotentials and numerical parameters, so agreement can preserve shared error. Generality across crystal symmetries follows from the formulation, while the first-principles examples cover four materials. The comparisons address numerical consistency and convergence. Experimental accuracy and transfer to other scientific workflows remain open. |
+
+Sources: [arXiv version record](https://arxiv.org/abs/2612.04471) — v1 submission history, 2 December 2026 at 18:30 UTC · [Versioned primary article](https://arxiv.org/html/2612.04471v1) — Sections 2.1–2.6 on the specification, fault injection, external comparison and numerical convergence, and Methods and availability · [Complete article and supplementary material](https://arxiv.org/pdf/2612.04471v1) — Figures 1–5, Table 1, Supplementary Notes 1–4, Supplementary Figure 1 and Supplementary Tables 1–5.
+
+Catalog: [Verification by design for AI-generated scientific software: a controlled experiment](papers.md#verification-by-design-elasticity).
 
 <a id="laif-autoresearch"></a>
 
@@ -1710,6 +1762,22 @@ Catalog: [ResearchStudio](tools.md#researchstudio-tool).
 Sources: [Distinct ResearchStudio-Reel preprint](https://arxiv.org/pdf/2607.04438v2) — Sections 2–3 and 6; Tables 1–5; Figures 1–11; Appendices A–G · [Primary identity and revision](https://arxiv.org/abs/2607.04438v2) — Title and submission history.
 
 Catalog: [ResearchStudio](tools.md#researchstudio-tool).
+
+<a id="auto-psych-theory-discovery"></a>
+
+## Automating the science of mind using agent-driven theory discovery and experimentation
+
+**Version:** arXiv:2606.26460v2, revised 1 December 2026 at 14:29:34 UTC. The first version appeared 24 June 2026 at 23:43:01 UTC.. **Reading status:** Full text. **Recorded:** 2026-12-07. **Coverage:** Reviewed the 72-page v2 article and supporting information A–F, including seven figures, three supplementary tables, two algorithms, the domain-specific procedures, recovery analyses and prompt specifications. Verified the preregistration metadata and examined pinned public software documentation. No participant-level data or execution traces were retrieved.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The researchers chose three constrained cognitive tasks, adapted literature models into executable seeds, set the stimulus spaces and supplied experiment templates. A critic generates posterior-predictive checks, and theorist agents turn proposed explanations into probabilistic programs. Candidates are fitted, checked for convergence and predictive distinctness, scored and pruned. The outer loop selects stimuli using expected information gain over a registry. The authors report consent and Stanford IRB approval for live online collection. Three discovery runs per domain each used three outer rounds. Synthetic model-recovery tests compare predicted responses over the stimulus space with a known generator. Recovered predictions can agree even when programs differ. |
+| Evaluation | Nine subjective-randomness experiments collected 23,104 judgments from 359 unique participants. Discovery models were evaluated by trial-level approximate leave-one-out prediction on the pooled discovery data. Nine reference-game experiments yielded 21,567 included live trials from 1,659 participants. A separate preregistered study held fitted parameters fixed, included 1,108 of 1,225 participants and scored 14,404 trials on 312 displays, half randomly chosen and half selected by information gain. Two run winners surpassed the strongest promoted seed under the preregistered one-sided Holm-corrected tests (p &lt; 0.0001 and p = 0.008). The third comparison yielded p = 0.37. The number-game runs sampled 22,680 previously collected responses from an archive of 272,700 and scored predictions on stimuli no run had selected. |
+| Interpretation and limits | The three evaluations use different kinds of held-out evidence. The randomness analysis gave no separate prospective participant test, presented stimuli in information-gain order because of a template error, and lost six of eight carried models in one round because of a scoring bug. Participants for live studies were US-based fluent English Prolific users. Winning models in two domains were substantially more complex than their seeds. Backward elimination preserved fit after some mechanisms were removed, and examples of newly captured behavioral effects were identified post hoc. Higher predictive fit, synthetic recovery and successful recruitment do not establish that a proposed program describes the actual cognitive mechanism or extends to less constrained tasks. |
+
+Sources: [arXiv version history](https://arxiv.org/abs/2606.26460) — v1 and v2 submission records · [Complete v2 paper and supporting information](https://arxiv.org/pdf/2606.26460v2) — Figures 1–4 and S1–S3, Tables S1–S3. Results pp. 6–12; Methods pp. 14–15; SI A–E pp. 22–34; domain-specific prompts in SI F pp. 35–72. · [Versioned full text](https://arxiv.org/html/2606.26460v2) — Reference games, Number game, Limitations, Materials and Methods and appendices A–F · [OSF reference-game preregistration](https://api.osf.io/v2/registrations/s48jv/) — Public registration metadata, title and registration timestamp, 15 October 2026 · [Pinned framework README](https://github.com/mcfrank/auto-psych/blob/eafaaa3dbf994f693fe1f8891ef237f69e8f9075/README.md) — Inner and outer loops, number-game domain, reference games and participant modes · [Reference-game preregistration software tag](https://github.com/mcfrank/auto-psych/releases/tag/rsa-prereg-final) — rsa-prereg-final release, 15 October 2026 · [Coauthor publication list](https://kushinm.com/publications/) — Earlier auto-psych work listed at COLM 2026 LM4Sci Workshop · [LM4Sci 2026 publication policy](https://lm4sci.github.io/docs/2026/call-for-papers) — Review procedure and nonarchival status of workshop submissions.
+
+Catalog: [Automating the science of mind using agent-driven theory discovery and experimentation](papers.md#auto-psych-theory-discovery) · [auto-psych](systems.md#auto-psych-system).
 
 <a id="soundnessbench-paper"></a>
 

@@ -34,7 +34,7 @@
     "year": 2026,
     "date": "2026",
     "url": "https://github.com/alphaXiv/OpenResearch",
-    "summary": "Connects coding agents to literature, experiment runs and a local record of outputs across compute backends. Version 0.2.31 adds pre-launch estimates of time and cost, and can report an unknown estimate for an untimed baseline. The release also documents agent and terminal recovery across server restarts and versioned status reports for chats that track experiments.",
+    "summary": "Connects coding agents to literature, experiment runs and a local record of outputs across compute backends. Researchers can launch a team around one question, give each agent a separate workspace and use a shared board to track experiments and request reviews. The workspace estimates run costs and distinguishes agent-token spending from metered compute. These features are documented by the project.",
     "evidence": "project",
     "tags": [
       "code-available",
@@ -58,11 +58,14 @@
       "https://github.com/alphaXiv/OpenResearch/pull/1217",
       "https://github.com/alphaXiv/OpenResearch/pull/1179",
       "https://github.com/alphaXiv/OpenResearch/pull/1073",
-      "https://github.com/alphaXiv/OpenResearch/pull/1202"
+      "https://github.com/alphaXiv/OpenResearch/pull/1202",
+      "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
+      "https://github.com/alphaXiv/OpenResearch/pull/1286",
+      "https://github.com/alphaXiv/OpenResearch/pull/1288"
     ],
-    "checked": "2026-12-03",
+    "checked": "2026-12-07",
     "added_on": "2026-10-22",
-    "status": "Stable v0.2.31 published 2 December 2026 UTC. The release notes and merged changes document the features. Modal billing records can replace estimates for eligible accounts and runs once billing settles. This source review included no installation, paid run or independent cost measurement."
+    "status": "Stable v0.2.32, published 3 December 2026 UTC. The project documents a director chat, experiment cards and separate spending limits. For eligible runs, settled Modal billing can replace estimates. The release provides no controlled evidence that delegation improves scientific results or reduces total cost."
   },
   {
     "id": "sciencebuddy-system",
@@ -1665,5 +1668,37 @@
     ],
     "checked": "2026-12-04",
     "added_on": "2026-12-04"
+  },
+  {
+    "id": "auto-psych-system",
+    "name": "auto-psych",
+    "kind": "system",
+    "category": "end-to-end",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/mcfrank/auto-psych",
+    "paper_url": "https://arxiv.org/abs/2606.26460",
+    "summary": "A critic compares observed choices with simulations from the best current cognitive model. Theorist agents propose revised programs, and a registry carries competing models and their scores into the next round of stimulus selection. The public framework documents separate modes for live participant recruitment, simulated responses and reuse of existing responses. The reported studies used domain-specific model languages, fitting rules, experiment templates and human oversight.",
+    "evidence": "project",
+    "checked": "2026-12-07",
+    "added_on": "2026-12-07",
+    "sources": [
+      "https://github.com/mcfrank/auto-psych",
+      "https://github.com/mcfrank/auto-psych/blob/eafaaa3dbf994f693fe1f8891ef237f69e8f9075/README.md",
+      "https://github.com/mcfrank/auto-psych/releases/tag/rsa-prereg-final",
+      "https://arxiv.org/abs/2606.26460",
+      "https://arxiv.org/html/2606.26460v2"
+    ],
+    "related": [
+      "auto-psych-theory-discovery"
+    ],
+    "status": "MIT-licensed framework inspected at eafaaa3dbf994f693fe1f8891ef237f69e8f9075. The October 2026 tag rsa-prereg-final identifies a reference-game preregistration snapshot. The original public release day of the general framework was not established. No participant records, live systems or experiments were accessed.",
+    "tags": [
+      "code-available",
+      "cognitive-science",
+      "experimental-design",
+      "hypothesis-generation",
+      "research-memory"
+    ]
   }
 ]

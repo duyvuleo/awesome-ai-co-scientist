@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-07
+
+- Added the auto-psych paper and framework, including its preregistered prediction test with 1,108 participants. Added AutoModelX and its account of a change that failed when retested against a newer baseline.
+- Added interviews with 17 scientists on which research tasks they would delegate. Added a crystal-elasticity study in which two implementations agreed closely on each grid even as changing the grid shifted one result by about 58 GPa.
+- Updated OpenResearch to v0.2.32. The system record and evidence matrix cover researcher-approved teams, shared experiment cards and separate agent and compute spending limits.
+
 ## 2026-12-04
 
 - Added EGAL, its ideation tool and benchmark. The review records how often experts preferred its revised proposals on feasibility and novelty, and what the experiment actually tested.

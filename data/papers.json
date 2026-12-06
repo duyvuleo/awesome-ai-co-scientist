@@ -3335,5 +3335,116 @@
     "status": "Preprint v1, first submitted 1 December 2026. Zenodo also lists the manuscript as a preprint. The public results collection and a separate workflow engine are documented. Availability of the full LAIF orchestration package was not established.",
     "added_on": "2026-12-04",
     "checked": "2026-12-04"
+  },
+  {
+    "id": "auto-psych-theory-discovery",
+    "name": "Automating the science of mind using agent-driven theory discovery and experimentation",
+    "kind": "paper",
+    "category": "end-to-end",
+    "year": 2026,
+    "date": "2026-06-24",
+    "url": "https://arxiv.org/abs/2606.26460",
+    "summary": "Alternates agent-written probabilistic models with stimulus selection that favors choices on which candidate models disagree. Researchers supplied cognitive tasks, seed models and survey templates. Two domains collected new human responses, while a third drew from existing data. In a preregistered reference-game study with 1,108 included participants, two of three discovered models predicted choices significantly better than the strongest previously selected seed. Better prediction alone cannot identify the underlying cognitive mechanism.",
+    "evidence": "preprint",
+    "checked": "2026-12-07",
+    "added_on": "2026-12-07",
+    "sources": [
+      "https://arxiv.org/abs/2606.26460",
+      "https://arxiv.org/html/2606.26460v2",
+      "https://arxiv.org/pdf/2606.26460v2",
+      "https://api.osf.io/v2/registrations/s48jv/",
+      "https://github.com/mcfrank/auto-psych",
+      "https://github.com/mcfrank/auto-psych/blob/eafaaa3dbf994f693fe1f8891ef237f69e8f9075/README.md",
+      "https://kushinm.com/publications/",
+      "https://lm4sci.github.io/docs/2026/call-for-papers"
+    ],
+    "related": [
+      "auto-psych-system"
+    ],
+    "code_url": "https://github.com/mcfrank/auto-psych",
+    "status": "First submitted 24 June 2026 and revised 1 December 2026. A coauthor lists the earlier work at the COLM 2026 LM4Sci workshop, whose submission policy was nonarchival. No subsequent journal or proceedings publication was verified.",
+    "tags": [
+      "cognitive-science",
+      "hypothesis-generation",
+      "experimental-design",
+      "human-participants",
+      "predictive-evaluation"
+    ]
+  },
+  {
+    "id": "automodelx",
+    "name": "AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.03221",
+    "summary": "Coordinates agents that propose, rank and test changes to machine-learning systems. Fast tests update a working branch. Slower checks determine whether a frozen change can advance the verified baseline. One candidate passed against an older baseline but failed after integration with its successor. In a 150-round industrial search, the authors report 68% shorter training time for the retained model under an accuracy constraint. The paper does not report the total cost of the search.",
+    "evidence": "preprint",
+    "tags": [
+      "autoresearch",
+      "machine-learning",
+      "multi-agent",
+      "verification",
+      "experiment-design"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.03221",
+      "https://arxiv.org/html/2612.03221v1",
+      "https://arxiv.org/pdf/2612.03221v1"
+    ],
+    "checked": "2026-12-07",
+    "added_on": "2026-12-07",
+    "status": "arXiv v1, first submitted 2 December 2026. No individual proceedings or journal record was verified. The industrial results are author-reported. A public AutoModelX implementation was not independently established."
+  },
+  {
+    "id": "scientists-responsible-agent-development",
+    "name": "\"Alongside us and not against us\": Scientists on How Scientific AI Agents Can be Developed Responsibly",
+    "kind": "paper",
+    "category": "survey",
+    "year": 2026,
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.04648",
+    "summary": "Interviews with 17 US-based scientists reveal disagreements about delegating ideation, writing and reviewing to AI. Participants suggested checks tailored to the task, such as comparing automated analyses with human implementations, tracing literature claims to source papers and showing which sources a search omitted. Recruitment through AI-tool mailing lists and professional contacts limits generalization. The interviews identify candidate evaluation criteria without testing whether those checks work.",
+    "evidence": "preprint",
+    "tags": [
+      "human-ai-collaboration",
+      "scientific-practice",
+      "qualitative-research",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.04648",
+      "https://arxiv.org/html/2612.04648v1",
+      "https://arxiv.org/pdf/2612.04648v1"
+    ],
+    "status": "Preprint v1, submitted 2 December 2026. No linked journal or proceedings publication was verified. This qualitative interview study reports practices, preferences and anticipated risks.",
+    "checked": "2026-12-07",
+    "added_on": "2026-12-07"
+  },
+  {
+    "id": "verification-by-design-elasticity",
+    "name": "Verification by design for AI-generated scientific software: a controlled experiment",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.04471",
+    "summary": "Studies how to verify agent-written software for crystal elasticity. A scientist specified acceptance criteria before coding and later quantified the external comparison and compared two mathematical formulations, a separate implementation and parameter-convergence scans. Across 15 independent elastic constants in three insulators, each formulation differed from the external code by 0.8% on average. In beryllium, two codes agreed within 2 GPa on each sampling grid while changing grids shifted one elastic constant by about 58 GPa.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-software",
+      "verification",
+      "materials-science",
+      "human-ai-collaboration"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.04471",
+      "https://arxiv.org/html/2612.04471v1",
+      "https://arxiv.org/pdf/2612.04471v1"
+    ],
+    "checked": "2026-12-07",
+    "added_on": "2026-12-07",
+    "status": "arXiv v1, first submitted 2 December 2026. The author describes the workflow and provenance archive as available on request pending a public DOI. No linked journal or proceedings record verified."
   }
 ]
