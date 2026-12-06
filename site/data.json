@@ -3,7 +3,7 @@
   "checked": "2026-12-07",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 126,
+    "paper": 127,
     "system": 22,
     "tool": 36,
     "benchmark": 57
@@ -309,6 +309,34 @@
       ],
       "has_code": false,
       "added_on": "2026-12-03"
+    },
+    {
+      "id": "pocketrl",
+      "name": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "date": "2026-11-27",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "An rStation agent proposed two ways to reduce memory during language-model training and wrote the initial implementation. The authors reran and extended the experiments with more models and seeds. On six mathematics tests, their 7B model trained on one RTX 5090 achieved 43.0% mean accuracy across sampled answers. The estimated $4.71 covers that training run. The cost of finding the method remains unreported.",
+      "entry_ids": [
+        "pocketrl"
+      ],
+      "themes": [
+        "autoresearch",
+        "human-ai-collaboration",
+        "machine-learning",
+        "verification"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-07"
     },
     {
       "id": "autonomous-quantum-mineral-microscopy",
@@ -5497,6 +5525,42 @@
       "work_id": "structured-visual-critique",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#structured-visual-critique",
       "code_links": []
+    },
+    {
+      "id": "pocketrl",
+      "name": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37942",
+      "code_url": "https://github.com/dualverse-ai/pocketrl",
+      "summary": "An rStation agent proposed two ways to reduce memory during language-model training and wrote the initial implementation. The authors reran and extended the experiments with more models and seeds. On six mathematics tests, their 7B model trained on one RTX 5090 achieved 43.0% mean accuracy across sampled answers. The estimated $4.71 covers that training run. The cost of finding the method remains unreported.",
+      "evidence": "preprint",
+      "tags": [
+        "autoresearch",
+        "machine-learning",
+        "human-ai-collaboration",
+        "verification",
+        "code-available"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.37942",
+        "https://arxiv.org/pdf/2611.37942v1",
+        "https://arxiv.org/html/2611.37942v1",
+        "https://rstation.ai/problems/math_rlvr/papers/40/v1",
+        "https://github.com/dualverse-ai/pocketrl",
+        "https://github.com/dualverse-ai/pocketrl/blob/ab1aa2da0af22f4ac75e579440e7b3b205a6e38d/README.md"
+      ],
+      "checked": "2026-12-07",
+      "added_on": "2026-12-07",
+      "status": "arXiv v1, submitted 27 November 2026. The rStation report documents the earlier agent result. The authors provide a revised training package and report their own follow-up experiments.",
+      "work_id": "pocketrl",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#pocketrl",
+      "code_links": [
+        "https://github.com/dualverse-ai/pocketrl",
+        "https://github.com/dualverse-ai/pocketrl/blob/ab1aa2da0af22f4ac75e579440e7b3b205a6e38d/README.md"
+      ]
     },
     {
       "id": "acorn-checklist-tool",
@@ -13012,17 +13076,17 @@
     {
       "id": "verification",
       "label": "Verification",
-      "count": 32
+      "count": 33
     },
     {
       "id": "human-ai-collaboration",
       "label": "Human–AI collaboration",
-      "count": 25
+      "count": 26
     },
     {
       "id": "machine-learning",
       "label": "Machine learning",
-      "count": 25
+      "count": 26
     },
     {
       "id": "research-evaluation",
@@ -13180,6 +13244,11 @@
       "count": 5
     },
     {
+      "id": "autoresearch",
+      "label": "Autoresearch",
+      "count": 4
+    },
+    {
       "id": "biology",
       "label": "Biology",
       "count": 4
@@ -13202,11 +13271,6 @@
     {
       "id": "agent-skills",
       "label": "Agent skills",
-      "count": 3
-    },
-    {
-      "id": "autoresearch",
-      "label": "Autoresearch",
       "count": 3
     },
     {

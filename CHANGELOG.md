@@ -4,6 +4,7 @@ Record substantive curation changes here. Source-check dates live with individua
 
 ## 2026-12-07
 
+- Added PocketRL and its full-text appraisal. The original rStation report records a prompt-sensitive result. The authors tested the method across additional models and seeds and estimated the cost of one training run.
 - Added the auto-psych paper and framework, including its preregistered prediction test with 1,108 participants. Added AutoModelX and its account of a change that failed when retested against a newer baseline.
 - Added interviews with 17 scientists on which research tasks they would delegate. Added a crystal-elasticity study in which two implementations agreed closely on each grid even as changing the grid shifted one result by about 58 GPa.
 - Updated OpenResearch to v0.2.32. The system record and evidence matrix cover researcher-approved teams, shared experiment cards and separate agent and compute spending limits.

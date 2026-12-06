@@ -3446,5 +3446,35 @@
     "checked": "2026-12-07",
     "added_on": "2026-12-07",
     "status": "arXiv v1, first submitted 2 December 2026. The author describes the workflow and provenance archive as available on request pending a public DOI. No linked journal or proceedings record verified."
+  },
+  {
+    "id": "pocketrl",
+    "name": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-11-27",
+    "url": "https://arxiv.org/abs/2611.37942",
+    "code_url": "https://github.com/dualverse-ai/pocketrl",
+    "summary": "An rStation agent proposed two ways to reduce memory during language-model training and wrote the initial implementation. The authors reran and extended the experiments with more models and seeds. On six mathematics tests, their 7B model trained on one RTX 5090 achieved 43.0% mean accuracy across sampled answers. The estimated $4.71 covers that training run. The cost of finding the method remains unreported.",
+    "evidence": "preprint",
+    "tags": [
+      "autoresearch",
+      "machine-learning",
+      "human-ai-collaboration",
+      "verification",
+      "code-available"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2611.37942",
+      "https://arxiv.org/pdf/2611.37942v1",
+      "https://arxiv.org/html/2611.37942v1",
+      "https://rstation.ai/problems/math_rlvr/papers/40/v1",
+      "https://github.com/dualverse-ai/pocketrl",
+      "https://github.com/dualverse-ai/pocketrl/blob/ab1aa2da0af22f4ac75e579440e7b3b205a6e38d/README.md"
+    ],
+    "checked": "2026-12-07",
+    "added_on": "2026-12-07",
+    "status": "arXiv v1, submitted 27 November 2026. The rStation report documents the earlier agent result. The authors provide a revised training package and report their own follow-up experiments."
   }
 ]

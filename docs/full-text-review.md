@@ -9,7 +9,7 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 162 |
+| Full text appraised | 163 |
 | Partial appraisal; access gaps | 8 |
 | Appraisal incomplete | 1 |
 
@@ -33,6 +33,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-11-28 | [An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis](#scicrest-dataset-analysis) | Full text |
 | 2026-11-28 | [LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents](#launderbench-paper) | Full text |
 | 2026-11-28 | [When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation](#structured-visual-critique) | Full text |
+| 2026-11-27 | [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](#pocketrl) | Full text |
 | 2026-11-26 | [An AI scientist for autonomous quantum microscopy of magnetic minerals](#autonomous-quantum-mineral-microscopy) | Full text |
 | 2026-11-26 | [DeltaScience: Benchmarking AI Agents on Real Scientific Problems](#deltascience) | Full text |
 | 2026-11-25 | [FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation](#fig-mac) | Full text |
@@ -354,6 +355,22 @@ Catalog: [LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs i
 Sources: [arXiv record and acceptance statement](https://arxiv.org/abs/2611.38442) — v1 submission history and author-supplied proceedings comment · [Versioned full article](https://arxiv.org/html/2611.38442v1) — Sections 3–6, especially 4.4–4.6 and 5.3–5.4 · [Versioned full PDF](https://arxiv.org/pdf/2611.38442v1) — Figures 1–3, Tables 1–7 and Appendices A–B.
 
 Catalog: [When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation](papers.md#structured-visual-critique).
+
+<a id="pocketrl"></a>
+
+## PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090
+
+**Version:** arXiv:2611.37942v1, submitted 27 November 2026. The linked rStation v1 report is dated 26 November 2026.. **Reading status:** Full text. **Recorded:** 2026-12-07. **Coverage:** Read the 20-page paper, including the eight figures, six tables, algorithm and Appendices A–F. Checked the original agent report and the authors’ description of the released package.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors gave an rStation agent the goal of training a competitive 7B model on one RTX 5090. They credit the agent with the activation-fitted gradient projection, the low-precision rounding correction and the original implementation. After selecting the result, the authors reran and extended the experiments outside the platform and reworked the code and manuscript. The projection reduces optimizer storage. The correction preserves small updates that rounding would otherwise erase. |
+| Evaluation | The original agent report tested the same 500 questions using two prompts. Under greedy decoding, the 7B checkpoint gained 142 correct answers with the math prompt and 35 with the bare question. The follow-up paper compared gradient compression methods over three training seeds. Across six mathematics sets, the final 7B model averaged 43.0% correct over eight sampled answers per question, against 41.8% for LoGRA and 40.1% for dense updates. Table 3 reports 7.3 hours on one RTX 5090 for the PocketRL run. |
+| Interpretation and limits | This is one author-selected agent result followed up by the same research group. The experiments establish neither the platform’s discovery rate nor its total research cost. The paper tests one model family on mathematics. Its $4.71 estimate uses quoted GPU rental prices and excludes separate evaluation, idle time and storage. Some external costs were extrapolated. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2611.37942) — v1 and submission history · [Versioned paper and appendices](https://arxiv.org/pdf/2611.37942v1) — Figures 1–8 and Tables 1–6, Section 6 on AI use, Appendix C on evaluation and cost estimates, and Appendix F on limits · [Original rStation agent report](https://rstation.ai/problems/math_rlvr/papers/40/v1) — Version 1, abstract and prompt-matched evaluation of the 7B checkpoint · [Pinned PocketRL README](https://github.com/dualverse-ai/pocketrl/blob/ab1aa2da0af22f4ac75e579440e7b3b205a6e38d/README.md) — Paper runs and the package.
+
+Catalog: [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](papers.md#pocketrl).
 
 <a id="autonomous-quantum-mineral-microscopy"></a>
 

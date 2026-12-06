@@ -1265,6 +1265,13 @@
       "record_ids": [
         "verification-by-design-elasticity"
       ]
+    },
+    {
+      "id": "pocketrl",
+      "primary_source": "https://arxiv.org/abs/2611.37942",
+      "record_ids": [
+        "pocketrl"
+      ]
     }
   ],
   "reviews": [
@@ -6308,6 +6315,44 @@
           "url": "https://arxiv.org/pdf/2612.04471v1",
           "label": "Complete article and supplementary material",
           "locator": "Figures 1–5, Table 1, Supplementary Notes 1–4, Supplementary Figure 1 and Supplementary Tables 1–5"
+        }
+      ]
+    },
+    {
+      "id": "pocketrl",
+      "primary_source": "https://arxiv.org/abs/2611.37942",
+      "record_ids": [
+        "pocketrl"
+      ],
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "version": "arXiv:2611.37942v1, submitted 27 November 2026. The linked rStation v1 report is dated 26 November 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-07",
+      "coverage": "Read the 20-page paper, including the eight figures, six tables, algorithm and Appendices A–F. Checked the original agent report and the authors’ description of the released package.",
+      "methods": "The authors gave an rStation agent the goal of training a competitive 7B model on one RTX 5090. They credit the agent with the activation-fitted gradient projection, the low-precision rounding correction and the original implementation. After selecting the result, the authors reran and extended the experiments outside the platform and reworked the code and manuscript. The projection reduces optimizer storage. The correction preserves small updates that rounding would otherwise erase.",
+      "evaluation": "The original agent report tested the same 500 questions using two prompts. Under greedy decoding, the 7B checkpoint gained 142 correct answers with the math prompt and 35 with the bare question. The follow-up paper compared gradient compression methods over three training seeds. Across six mathematics sets, the final 7B model averaged 43.0% correct over eight sampled answers per question, against 41.8% for LoGRA and 40.1% for dense updates. Table 3 reports 7.3 hours on one RTX 5090 for the PocketRL run.",
+      "limitations": "This is one author-selected agent result followed up by the same research group. The experiments establish neither the platform’s discovery rate nor its total research cost. The paper tests one model family on mathematics. Its $4.71 estimate uses quoted GPU rental prices and excludes separate evaluation, idle time and storage. Some external costs were extrapolated.",
+      "availability": "The public rStation page preserves the original report. The authors link the restructured PocketRL training code. Its README explains that the released decoder differs from the runtime used for the paper, which can change timing and peak memory. The appraisal used public documentation and paper results.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37942",
+          "label": "arXiv submission record",
+          "locator": "v1 and submission history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.37942v1",
+          "label": "Versioned paper and appendices",
+          "locator": "Figures 1–8 and Tables 1–6, Section 6 on AI use, Appendix C on evaluation and cost estimates, and Appendix F on limits"
+        },
+        {
+          "url": "https://rstation.ai/problems/math_rlvr/papers/40/v1",
+          "label": "Original rStation agent report",
+          "locator": "Version 1, abstract and prompt-matched evaluation of the 7B checkpoint"
+        },
+        {
+          "url": "https://github.com/dualverse-ai/pocketrl/blob/ab1aa2da0af22f4ac75e579440e7b3b205a6e38d/README.md",
+          "label": "Pinned PocketRL README",
+          "locator": "Paper runs and the package"
         }
       ]
     }
