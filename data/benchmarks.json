@@ -1602,5 +1602,66 @@
     "checked": "2026-12-04",
     "added_on": "2026-12-04",
     "status": "The date identifies the first preprint. Public repository documentation and file inventory were checked at 001855be0fcd9b8f1051f1a29c663271b374454e. The v2 paper links separate anonymized dataset and harness documentation. The named repository has no tagged GitHub release listed. No simulation, task package or saved trajectory was run or downloaded."
+  },
+  {
+    "year": 2026,
+    "added_on": "2026-12-08",
+    "checked": "2026-12-08",
+    "id": "repo2reproduce-bench",
+    "name": "Repo2ReproduceBench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "date": "2026-12-04",
+    "url": "https://github.com/AMD-AGI/Repo2Reproduce/tree/main/dataset",
+    "paper_url": "https://arxiv.org/abs/2612.07445",
+    "summary": "Pairs ML papers with official repositories and scores recovery of a selected result under its scientific protocol. The authors report 25 tasks, drawn from studies with accessible artifacts and feasible workloads on AMD hardware. The pinned public benchmark README lists 22 paper–repository pairs and allows the target to be selected at run time. Recovering the exact evaluation panel and targets requires more than that list.",
+    "evidence": "project",
+    "tags": [
+      "reproduction",
+      "research-evaluation",
+      "scientific-software"
+    ],
+    "sources": [
+      "https://github.com/AMD-AGI/Repo2Reproduce/tree/main/dataset",
+      "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/dataset/README.md",
+      "https://arxiv.org/abs/2612.07445",
+      "https://arxiv.org/pdf/2612.07445v1"
+    ],
+    "related": [
+      "repo2reproduce",
+      "repo2reproduce-system"
+    ],
+    "status": "Date refers to the preprint introducing the benchmark. The 25-task evaluation in Table 1 and the 22-item public README inventory are documented separately."
+  },
+  {
+    "id": "boxinggym-benchmark",
+    "name": "BoxingGym",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2025,
+    "date": "2025-01-02",
+    "url": "https://github.com/kanishkg/boxing-gym",
+    "paper_url": "https://arxiv.org/abs/2501.01540",
+    "summary": "Supplies probabilistic environments, research goals and interfaces for agents to select experiments, observe simulated outcomes and predict new responses. Its scoring software compares experimental designs by expected information gain and evaluates how well a novice model can apply a scientist model’s explanation. Interventions and outcome distributions are defined in advance. The benchmark permits repeatable comparisons without operating a laboratory or recruiting participants.",
+    "evidence": "project",
+    "tags": [
+      "code-available",
+      "experimental-design",
+      "research-evaluation",
+      "scientific-reasoning"
+    ],
+    "sources": [
+      "https://github.com/kanishkg/boxing-gym",
+      "https://github.com/kanishkg/boxing-gym/blob/b43e38cb03d09c13efa9cf4d9bae740d51157bfd/README.md",
+      "https://github.com/kanishkg/boxing-gym/releases/tag/v0.1.0-beta",
+      "https://arxiv.org/abs/2501.01540",
+      "https://arxiv.org/html/2501.01540v2"
+    ],
+    "checked": "2026-12-08",
+    "added_on": "2026-12-08",
+    "related": [
+      "boxinggym"
+    ],
+    "status": "Public MIT-licensed benchmark and evaluation code. The v0.1.0-beta release was published on 2 January 2025. Documentation and file inventory were checked at b43e38cb03d09c13efa9cf4d9bae740d51157bfd. This source inspection did not execute benchmark tasks."
   }
 ]

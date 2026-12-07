@@ -1700,5 +1700,36 @@
       "hypothesis-generation",
       "research-memory"
     ]
+  },
+  {
+    "year": 2026,
+    "added_on": "2026-12-08",
+    "checked": "2026-12-08",
+    "id": "repo2reproduce-system",
+    "name": "Repo2Reproduce",
+    "kind": "system",
+    "category": "experimentation",
+    "date": "2026",
+    "url": "https://github.com/AMD-AGI/Repo2Reproduce",
+    "paper_url": "https://arxiv.org/abs/2612.07445",
+    "summary": "Takes a paper and its official repository, freezes a target metric and records where each experimental setting came from. A deterministic controller validates each stage, permits bounded operational repairs and checks the output before reporting a result. The public AMD framework documents conditional ROCm porting, with numerical agreement and execution speed tested separately. The published comparison evaluates the entire workflow.",
+    "evidence": "project",
+    "tags": [
+      "code-available",
+      "reproduction",
+      "experiment-tracking",
+      "verification"
+    ],
+    "sources": [
+      "https://github.com/AMD-AGI/Repo2Reproduce",
+      "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md",
+      "https://arxiv.org/abs/2612.07445",
+      "https://arxiv.org/pdf/2612.07445v1"
+    ],
+    "related": [
+      "repo2reproduce",
+      "repo2reproduce-bench"
+    ],
+    "status": "Public Apache-2.0 framework. The authors describe an internal pilot. The documentation establishes the workflow and software requirements; adoption and broad operational reliability remain unmeasured."
   }
 ]

@@ -1,14 +1,48 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 127,
-    "system": 22,
+    "paper": 130,
+    "system": 23,
     "tool": 36,
-    "benchmark": 57
+    "benchmark": 59
   },
   "works": [
+    {
+      "id": "repo2reproduce",
+      "name": "Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm",
+      "date": "2026-12-04",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether an agent can recover a specific numerical result from an ML paper and its repository. A controller fixes the target, checks paper settings against code and verifies the output after execution. Using the same underlying model, the authors report 21 matches in 25 tasks for Repo2Reproduce and 13 for a general coding agent. Two sections give different scalar matching tolerances, leaving the threshold behind the aggregate uncertain.",
+      "entry_ids": [
+        "repo2reproduce",
+        "repo2reproduce-bench",
+        "repo2reproduce-system"
+      ],
+      "themes": [
+        "experiment-tracking",
+        "reproduction",
+        "research-evaluation",
+        "scientific-software",
+        "verification"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "experimentation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-08"
+    },
     {
       "id": "scientists-responsible-agent-development",
       "name": "\"Alongside us and not against us\": Scientists on How Scientific AI Agents Can be Developed Responsibly",
@@ -185,6 +219,34 @@
       ],
       "has_code": false,
       "added_on": "2026-12-03"
+    },
+    {
+      "id": "placebo-improvement",
+      "name": "The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents",
+      "date": "2026-11-30",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether research agents credit a code change for apparent gains when original and modified classifiers have identical validation accuracy on 100 reference seeds. The executor supplies genuine but selectively sampled scores. At a nominal 2.5-point gap, all nine directly compared configurations claimed improvement more often when asked to improve accuracy and forced to decide. Agents could request different runs across conditions. Abstention and detection of real gains also affected how reliable they appeared.",
+      "entry_ids": [
+        "placebo-improvement"
+      ],
+      "themes": [
+        "negative-controls",
+        "research-evaluation",
+        "scientific-claims",
+        "statistical-inference"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-08"
     },
     {
       "id": "acorn-reporting-norms",
@@ -4234,6 +4296,36 @@
       "added_on": "2026-10-22"
     },
     {
+      "id": "boxinggym",
+      "name": "BoxingGym: Benchmarking Progress in Automated Experimental Design and Model Discovery",
+      "date": "2025-01-02",
+      "year": 2025,
+      "kind": "paper",
+      "summary": "Evaluates how agents choose experiments and explain observations across ten simulated environments. It estimates how much a proposed experiment could reduce uncertainty about a known generator and measures what a second agent can predict from an explanation alone. Ten observations improved GPT-4o’s predictions in a population-growth task but worsened them in a delayed-choice task. The scores measure informativeness and predictive transfer within specified models.",
+      "entry_ids": [
+        "boxinggym",
+        "boxinggym-benchmark"
+      ],
+      "themes": [
+        "experimental-design",
+        "model-discovery",
+        "research-evaluation",
+        "scientific-reasoning"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2025
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-08"
+    },
+    {
       "id": "aide-tool",
       "name": "AIDE",
       "date": "2025",
@@ -5134,6 +5226,82 @@
   ],
   "records": [
     {
+      "year": 2026,
+      "added_on": "2026-12-08",
+      "checked": "2026-12-08",
+      "id": "repo2reproduce",
+      "name": "Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm",
+      "kind": "paper",
+      "category": "experimentation",
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07445",
+      "code_url": "https://github.com/AMD-AGI/Repo2Reproduce",
+      "summary": "Tests whether an agent can recover a specific numerical result from an ML paper and its repository. A controller fixes the target, checks paper settings against code and verifies the output after execution. Using the same underlying model, the authors report 21 matches in 25 tasks for Repo2Reproduce and 13 for a general coding agent. Two sections give different scalar matching tolerances, leaving the threshold behind the aggregate uncertain.",
+      "evidence": "preprint",
+      "tags": [
+        "reproduction",
+        "verification",
+        "scientific-software",
+        "experiment-tracking"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.07445",
+        "https://arxiv.org/pdf/2612.07445v1",
+        "https://arxiv.org/html/2612.07445v1",
+        "https://github.com/AMD-AGI/Repo2Reproduce",
+        "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md",
+        "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/dataset/README.md"
+      ],
+      "related": [
+        "repo2reproduce-system",
+        "repo2reproduce-bench"
+      ],
+      "status": "arXiv v1. The official repository distinguishes this study from its earlier Repo2ROCm paper. The earlier paper’s venue does not establish peer review for this one.",
+      "work_id": "repo2reproduce",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#repo2reproduce",
+      "code_links": [
+        "https://github.com/AMD-AGI/Repo2Reproduce",
+        "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md",
+        "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/dataset/README.md"
+      ]
+    },
+    {
+      "year": 2026,
+      "added_on": "2026-12-08",
+      "checked": "2026-12-08",
+      "id": "repo2reproduce-bench",
+      "name": "Repo2ReproduceBench",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "date": "2026-12-04",
+      "url": "https://github.com/AMD-AGI/Repo2Reproduce/tree/main/dataset",
+      "paper_url": "https://arxiv.org/abs/2612.07445",
+      "summary": "Pairs ML papers with official repositories and scores recovery of a selected result under its scientific protocol. The authors report 25 tasks, drawn from studies with accessible artifacts and feasible workloads on AMD hardware. The pinned public benchmark README lists 22 paper–repository pairs and allows the target to be selected at run time. Recovering the exact evaluation panel and targets requires more than that list.",
+      "evidence": "project",
+      "tags": [
+        "reproduction",
+        "research-evaluation",
+        "scientific-software"
+      ],
+      "sources": [
+        "https://github.com/AMD-AGI/Repo2Reproduce/tree/main/dataset",
+        "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/dataset/README.md",
+        "https://arxiv.org/abs/2612.07445",
+        "https://arxiv.org/pdf/2612.07445v1"
+      ],
+      "related": [
+        "repo2reproduce",
+        "repo2reproduce-system"
+      ],
+      "status": "Date refers to the preprint introducing the benchmark. The 25-task evaluation in Table 1 and the 22-item public README inventory are documented separately.",
+      "work_id": "repo2reproduce",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#repo2reproduce-bench",
+      "code_links": [
+        "https://github.com/AMD-AGI/Repo2Reproduce/tree/main/dataset",
+        "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/dataset/README.md"
+      ]
+    },
+    {
       "id": "scientists-responsible-agent-development",
       "name": "\"Alongside us and not against us\": Scientists on How Scientific AI Agents Can be Developed Responsibly",
       "kind": "paper",
@@ -5349,6 +5517,36 @@
       "status": "arXiv v1, first submitted 1 December 2026. No journal or proceedings record or separate public implementation of this harness was verified.",
       "work_id": "think-again-ml-research",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#think-again-ml-research",
+      "code_links": []
+    },
+    {
+      "id": "placebo-improvement",
+      "name": "The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.02507",
+      "summary": "Tests whether research agents credit a code change for apparent gains when original and modified classifiers have identical validation accuracy on 100 reference seeds. The executor supplies genuine but selectively sampled scores. At a nominal 2.5-point gap, all nine directly compared configurations claimed improvement more often when asked to improve accuracy and forced to decide. Agents could request different runs across conditions. Abstention and detection of real gains also affected how reliable they appeared.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "negative-controls",
+        "statistical-inference",
+        "scientific-claims"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.02507",
+        "https://arxiv.org/html/2612.02507v1",
+        "https://arxiv.org/pdf/2612.02507v1",
+        "https://ai4metascience.org/papers.html",
+        "https://ai4metascience.org/cfp.html"
+      ],
+      "checked": "2026-12-08",
+      "added_on": "2026-12-08",
+      "status": "arXiv v1, first submitted 30 November 2026. The AI for Meta-Science workshop at NeurIPS 2026 lists this accepted paper and describes the venue as non-archival. The authors identify it as a poster. A separate public software release was not verified.",
+      "work_id": "placebo-improvement",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#placebo-improvement",
       "code_links": []
     },
     {
@@ -11114,6 +11312,43 @@
       ]
     },
     {
+      "year": 2026,
+      "added_on": "2026-12-08",
+      "checked": "2026-12-08",
+      "id": "repo2reproduce-system",
+      "name": "Repo2Reproduce",
+      "kind": "system",
+      "category": "experimentation",
+      "date": "2026",
+      "url": "https://github.com/AMD-AGI/Repo2Reproduce",
+      "paper_url": "https://arxiv.org/abs/2612.07445",
+      "summary": "Takes a paper and its official repository, freezes a target metric and records where each experimental setting came from. A deterministic controller validates each stage, permits bounded operational repairs and checks the output before reporting a result. The public AMD framework documents conditional ROCm porting, with numerical agreement and execution speed tested separately. The published comparison evaluates the entire workflow.",
+      "evidence": "project",
+      "tags": [
+        "code-available",
+        "reproduction",
+        "experiment-tracking",
+        "verification"
+      ],
+      "sources": [
+        "https://github.com/AMD-AGI/Repo2Reproduce",
+        "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md",
+        "https://arxiv.org/abs/2612.07445",
+        "https://arxiv.org/pdf/2612.07445v1"
+      ],
+      "related": [
+        "repo2reproduce",
+        "repo2reproduce-bench"
+      ],
+      "status": "Public Apache-2.0 framework. The authors describe an internal pilot. The documentation establishes the workflow and software requirements; adoption and broad operational reliability remain unmeasured.",
+      "work_id": "repo2reproduce",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#repo2reproduce-system",
+      "code_links": [
+        "https://github.com/AMD-AGI/Repo2Reproduce",
+        "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md"
+      ]
+    },
+    {
       "id": "spectralcolorlab",
       "name": "SpectralColorLab",
       "kind": "tool",
@@ -11970,6 +12205,82 @@
       "work_id": "agent-laboratory",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#agent-laboratory",
       "code_links": []
+    },
+    {
+      "id": "boxinggym-benchmark",
+      "name": "BoxingGym",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2025,
+      "date": "2025-01-02",
+      "url": "https://github.com/kanishkg/boxing-gym",
+      "paper_url": "https://arxiv.org/abs/2501.01540",
+      "summary": "Supplies probabilistic environments, research goals and interfaces for agents to select experiments, observe simulated outcomes and predict new responses. Its scoring software compares experimental designs by expected information gain and evaluates how well a novice model can apply a scientist model’s explanation. Interventions and outcome distributions are defined in advance. The benchmark permits repeatable comparisons without operating a laboratory or recruiting participants.",
+      "evidence": "project",
+      "tags": [
+        "code-available",
+        "experimental-design",
+        "research-evaluation",
+        "scientific-reasoning"
+      ],
+      "sources": [
+        "https://github.com/kanishkg/boxing-gym",
+        "https://github.com/kanishkg/boxing-gym/blob/b43e38cb03d09c13efa9cf4d9bae740d51157bfd/README.md",
+        "https://github.com/kanishkg/boxing-gym/releases/tag/v0.1.0-beta",
+        "https://arxiv.org/abs/2501.01540",
+        "https://arxiv.org/html/2501.01540v2"
+      ],
+      "checked": "2026-12-08",
+      "added_on": "2026-12-08",
+      "related": [
+        "boxinggym"
+      ],
+      "status": "Public MIT-licensed benchmark and evaluation code. The v0.1.0-beta release was published on 2 January 2025. Documentation and file inventory were checked at b43e38cb03d09c13efa9cf4d9bae740d51157bfd. This source inspection did not execute benchmark tasks.",
+      "work_id": "boxinggym",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#boxinggym-benchmark",
+      "code_links": [
+        "https://github.com/kanishkg/boxing-gym",
+        "https://github.com/kanishkg/boxing-gym/blob/b43e38cb03d09c13efa9cf4d9bae740d51157bfd/README.md",
+        "https://github.com/kanishkg/boxing-gym/releases/tag/v0.1.0-beta"
+      ]
+    },
+    {
+      "id": "boxinggym",
+      "name": "BoxingGym: Benchmarking Progress in Automated Experimental Design and Model Discovery",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2025,
+      "date": "2025-01-02",
+      "url": "https://arxiv.org/abs/2501.01540",
+      "summary": "Evaluates how agents choose experiments and explain observations across ten simulated environments. It estimates how much a proposed experiment could reduce uncertainty about a known generator and measures what a second agent can predict from an explanation alone. Ten observations improved GPT-4o’s predictions in a population-growth task but worsened them in a delayed-choice task. The scores measure informativeness and predictive transfer within specified models.",
+      "evidence": "preprint",
+      "tags": [
+        "experimental-design",
+        "model-discovery",
+        "scientific-reasoning",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2501.01540",
+        "https://arxiv.org/html/2501.01540v2",
+        "https://arxiv.org/pdf/2501.01540v2",
+        "https://sea-workshop.github.io/2025/",
+        "https://github.com/kanishkg/boxing-gym",
+        "https://github.com/kanishkg/boxing-gym/blob/b43e38cb03d09c13efa9cf4d9bae740d51157bfd/README.md"
+      ],
+      "checked": "2026-12-08",
+      "added_on": "2026-12-08",
+      "code_url": "https://github.com/kanishkg/boxing-gym",
+      "related": [
+        "boxinggym-benchmark"
+      ],
+      "status": "First submitted 2 January 2025, revised 14 October 2025. The NeurIPS 2025 Scaling Environments for Agents workshop lists the paper as accepted. The workshop describes submissions as nonarchival by default and offers an indexing opt-in. No individual journal or archival proceedings record was verified.",
+      "work_id": "boxinggym",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#boxinggym",
+      "code_links": [
+        "https://github.com/kanishkg/boxing-gym",
+        "https://github.com/kanishkg/boxing-gym/blob/b43e38cb03d09c13efa9cf4d9bae740d51157bfd/README.md"
+      ]
     },
     {
       "id": "aide-tool",
@@ -13076,7 +13387,12 @@
     {
       "id": "verification",
       "label": "Verification",
-      "count": 33
+      "count": 34
+    },
+    {
+      "id": "research-evaluation",
+      "label": "Research evaluation",
+      "count": 27
     },
     {
       "id": "human-ai-collaboration",
@@ -13087,11 +13403,6 @@
       "id": "machine-learning",
       "label": "Machine learning",
       "count": 26
-    },
-    {
-      "id": "research-evaluation",
-      "label": "Research evaluation",
-      "count": 24
     },
     {
       "id": "hypothesis-generation",
@@ -13149,6 +13460,11 @@
       "count": 10
     },
     {
+      "id": "scientific-reasoning",
+      "label": "Scientific reasoning",
+      "count": 10
+    },
+    {
       "id": "data-analysis",
       "label": "Data analysis",
       "count": 9
@@ -13164,11 +13480,6 @@
       "count": 9
     },
     {
-      "id": "scientific-reasoning",
-      "label": "Scientific reasoning",
-      "count": 9
-    },
-    {
       "id": "chemistry",
       "label": "Chemistry",
       "count": 8
@@ -13179,8 +13490,18 @@
       "count": 8
     },
     {
+      "id": "scientific-software",
+      "label": "Scientific software",
+      "count": 8
+    },
+    {
       "id": "code-execution",
       "label": "Code execution",
+      "count": 7
+    },
+    {
+      "id": "experimental-design",
+      "label": "Experimental design",
       "count": 7
     },
     {
@@ -13199,18 +13520,8 @@
       "count": 7
     },
     {
-      "id": "scientific-software",
-      "label": "Scientific software",
-      "count": 7
-    },
-    {
       "id": "evolutionary-search",
       "label": "Evolutionary search",
-      "count": 6
-    },
-    {
-      "id": "experimental-design",
-      "label": "Experimental design",
       "count": 6
     },
     {
@@ -13329,8 +13640,18 @@
       "count": 3
     },
     {
+      "id": "reproduction",
+      "label": "Reproduction",
+      "count": 3
+    },
+    {
       "id": "scientific-workflows",
       "label": "Scientific workflows",
+      "count": 3
+    },
+    {
+      "id": "statistical-inference",
+      "label": "Statistical inference",
       "count": 3
     },
     {
@@ -13414,6 +13735,11 @@
       "count": 2
     },
     {
+      "id": "experiment-tracking",
+      "label": "Experiment tracking",
+      "count": 2
+    },
+    {
       "id": "geoscience",
       "label": "Geoscience",
       "count": 2
@@ -13459,6 +13785,11 @@
       "count": 2
     },
     {
+      "id": "model-discovery",
+      "label": "Model discovery",
+      "count": 2
+    },
+    {
       "id": "multimodal",
       "label": "Multimodal",
       "count": 2
@@ -13491,11 +13822,6 @@
     {
       "id": "report-writing",
       "label": "Report writing",
-      "count": 2
-    },
-    {
-      "id": "reproduction",
-      "label": "Reproduction",
       "count": 2
     },
     {
@@ -13546,11 +13872,6 @@
     {
       "id": "skill-transfer",
       "label": "Skill transfer",
-      "count": 2
-    },
-    {
-      "id": "statistical-inference",
-      "label": "Statistical inference",
       "count": 2
     },
     {
@@ -13834,11 +14155,6 @@
       "count": 1
     },
     {
-      "id": "experiment-tracking",
-      "label": "Experiment tracking",
-      "count": 1
-    },
-    {
       "id": "experimental-validation",
       "label": "Experimental validation",
       "count": 1
@@ -14069,11 +14385,6 @@
       "count": 1
     },
     {
-      "id": "model-discovery",
-      "label": "Model discovery",
-      "count": 1
-    },
-    {
       "id": "model-selection",
       "label": "Model selection",
       "count": 1
@@ -14101,6 +14412,11 @@
     {
       "id": "natural-language-processing",
       "label": "Natural language processing",
+      "count": 1
+    },
+    {
+      "id": "negative-controls",
+      "label": "Negative controls",
       "count": 1
     },
     {
@@ -14301,6 +14617,11 @@
     {
       "id": "robot-scientist",
       "label": "Robot scientist",
+      "count": 1
+    },
+    {
+      "id": "scientific-claims",
+      "label": "Scientific claims",
       "count": 1
     },
     {
@@ -16260,6 +16581,86 @@
         }
       ],
       "checked": "2026-12-07"
+    },
+    {
+      "system_id": "repo2reproduce-system",
+      "short_name": "Repo2Reproduce",
+      "checked": "2026-12-08",
+      "limitations": "One model and a hardware-constrained task panel. The paper gives conflicting scalar match tolerances. Numerical agreement on a port did not always recover the paper’s speed advantage.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.07445v1",
+          "label": "Versioned complete paper",
+          "locator": "Sections 4–8, Figures 1–2, Table 1, and Appendix A.1–A.3"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.07445v1",
+          "label": "Versioned methods and outcomes",
+          "locator": "Section 5 on the scalar rule and Section 8 on its limitations"
+        },
+        {
+          "url": "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md",
+          "label": "Official framework at inspected revision",
+          "locator": "Project evolution, Architecture, Stages and Requirements"
+        },
+        {
+          "url": "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/dataset/README.md",
+          "label": "Pinned benchmark inventory",
+          "locator": "File format, target-selection note and table of 22 paper–repository pairs"
+        }
+      ],
+      "dimensions": {
+        "human_involvement": {
+          "text": "The researcher supplies a paper, its official repository and optionally the exact result to reproduce. Without a specified result, the agent selects a feasible central claim.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The target-selection agent recovers an existing claim. The inspected documentation does not describe generating new scientific hypotheses.",
+          "basis": "not-established",
+          "sources": [
+            "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md"
+          ]
+        },
+        "experiment_execution": {
+          "text": "A controller runs the validated manifest, checks termination and expected outputs, and bounds repairs. Platform-specific ports are checked for numerical parity before separate performance comparisons.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.07445v1"
+          ]
+        },
+        "memory": {
+          "text": "Each run persists its target, configuration, execution manifest, logs and patches. Stored artifacts support inspection and resumption at a missing or invalid stage.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.07445v1"
+          ]
+        },
+        "verification": {
+          "text": "Compares the measured value, metric, protocol, aggregation and relevant baseline advantage with the frozen target. Sections 5 and 8 give different scalar tolerances.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2612.07445v1"
+          ]
+        },
+        "available_code": {
+          "text": "AMD provides the framework and documents its stages, dependencies and AMD GPU requirements. The public benchmark README lists 22 paper–repository pairs.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md",
+            "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/dataset/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "Same-model comparison on 25 selected paper claims. The structured workflow matched 21 and the general coding agent matched 13. The aggregate assesses the complete system.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.07445v1"
+          ]
+        }
+      }
     }
   ]
 }

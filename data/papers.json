@@ -3476,5 +3476,97 @@
     "checked": "2026-12-07",
     "added_on": "2026-12-07",
     "status": "arXiv v1, submitted 27 November 2026. The rStation report documents the earlier agent result. The authors provide a revised training package and report their own follow-up experiments."
+  },
+  {
+    "year": 2026,
+    "added_on": "2026-12-08",
+    "checked": "2026-12-08",
+    "id": "repo2reproduce",
+    "name": "Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm",
+    "kind": "paper",
+    "category": "experimentation",
+    "date": "2026-12-04",
+    "url": "https://arxiv.org/abs/2612.07445",
+    "code_url": "https://github.com/AMD-AGI/Repo2Reproduce",
+    "summary": "Tests whether an agent can recover a specific numerical result from an ML paper and its repository. A controller fixes the target, checks paper settings against code and verifies the output after execution. Using the same underlying model, the authors report 21 matches in 25 tasks for Repo2Reproduce and 13 for a general coding agent. Two sections give different scalar matching tolerances, leaving the threshold behind the aggregate uncertain.",
+    "evidence": "preprint",
+    "tags": [
+      "reproduction",
+      "verification",
+      "scientific-software",
+      "experiment-tracking"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.07445",
+      "https://arxiv.org/pdf/2612.07445v1",
+      "https://arxiv.org/html/2612.07445v1",
+      "https://github.com/AMD-AGI/Repo2Reproduce",
+      "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md",
+      "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/dataset/README.md"
+    ],
+    "related": [
+      "repo2reproduce-system",
+      "repo2reproduce-bench"
+    ],
+    "status": "arXiv v1. The official repository distinguishes this study from its earlier Repo2ROCm paper. The earlier paper’s venue does not establish peer review for this one."
+  },
+  {
+    "id": "placebo-improvement",
+    "name": "The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-11-30",
+    "url": "https://arxiv.org/abs/2612.02507",
+    "summary": "Tests whether research agents credit a code change for apparent gains when original and modified classifiers have identical validation accuracy on 100 reference seeds. The executor supplies genuine but selectively sampled scores. At a nominal 2.5-point gap, all nine directly compared configurations claimed improvement more often when asked to improve accuracy and forced to decide. Agents could request different runs across conditions. Abstention and detection of real gains also affected how reliable they appeared.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "negative-controls",
+      "statistical-inference",
+      "scientific-claims"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.02507",
+      "https://arxiv.org/html/2612.02507v1",
+      "https://arxiv.org/pdf/2612.02507v1",
+      "https://ai4metascience.org/papers.html",
+      "https://ai4metascience.org/cfp.html"
+    ],
+    "checked": "2026-12-08",
+    "added_on": "2026-12-08",
+    "status": "arXiv v1, first submitted 30 November 2026. The AI for Meta-Science workshop at NeurIPS 2026 lists this accepted paper and describes the venue as non-archival. The authors identify it as a poster. A separate public software release was not verified."
+  },
+  {
+    "id": "boxinggym",
+    "name": "BoxingGym: Benchmarking Progress in Automated Experimental Design and Model Discovery",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2025,
+    "date": "2025-01-02",
+    "url": "https://arxiv.org/abs/2501.01540",
+    "summary": "Evaluates how agents choose experiments and explain observations across ten simulated environments. It estimates how much a proposed experiment could reduce uncertainty about a known generator and measures what a second agent can predict from an explanation alone. Ten observations improved GPT-4o’s predictions in a population-growth task but worsened them in a delayed-choice task. The scores measure informativeness and predictive transfer within specified models.",
+    "evidence": "preprint",
+    "tags": [
+      "experimental-design",
+      "model-discovery",
+      "scientific-reasoning",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2501.01540",
+      "https://arxiv.org/html/2501.01540v2",
+      "https://arxiv.org/pdf/2501.01540v2",
+      "https://sea-workshop.github.io/2025/",
+      "https://github.com/kanishkg/boxing-gym",
+      "https://github.com/kanishkg/boxing-gym/blob/b43e38cb03d09c13efa9cf4d9bae740d51157bfd/README.md"
+    ],
+    "checked": "2026-12-08",
+    "added_on": "2026-12-08",
+    "code_url": "https://github.com/kanishkg/boxing-gym",
+    "related": [
+      "boxinggym-benchmark"
+    ],
+    "status": "First submitted 2 January 2025, revised 14 October 2025. The NeurIPS 2025 Scaling Environments for Agents workshop lists the paper as accepted. The workshop describes submissions as nonarchival by default and offers an indexing opt-in. No individual journal or archival proceedings record was verified."
   }
 ]

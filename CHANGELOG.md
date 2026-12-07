@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-08
+
+- Added Repo2Reproduce, its AMD framework and Repo2ReproduceBench. The paper reports 21 matches in 25 tasks against 13 for the baseline. Its methods and limitations give different scalar tolerances, and the public benchmark README lists 22 papers.
+- Added The Placebo Improvement and its tests of false claims under selective evidence. The appraisal pairs false-claim rates with the fraction of episodes in which an agent made a decision.
+- Added BoxingGym and its benchmark for choosing experiments and explaining results. It uses simulated outcomes and tests whether another model can predict from the explanation.
+
 ## 2026-12-07
 
 - Added PocketRL and its full-text appraisal. The original rStation report records a prompt-sensitive result. The authors tested the method across additional models and seeds and estimated the cost of one training run.

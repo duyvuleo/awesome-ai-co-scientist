@@ -9,7 +9,7 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 163 |
+| Full text appraised | 166 |
 | Partial appraisal; access gaps | 8 |
 | Appraisal incomplete | 1 |
 
@@ -23,12 +23,14 @@ Order follows associated catalog dates; these are not inferred publication dates
 
 | Catalog date | Work | Reading coverage |
 | --- | --- | --- |
+| 2026-12-04 | [Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm](#repo2reproduce) | Full text |
 | 2026-12-02 | ["Alongside us and not against us": Scientists on How Scientific AI Agents Can be Developed Responsibly](#scientists-responsible-agent-development) | Full text |
 | 2026-12-02 | [AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning](#automodelx) | Full text |
 | 2026-12-02 | [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](#egal-research-ideation) | Full text |
 | 2026-12-02 | [Verification by design for AI-generated scientific software: a controlled experiment](#verification-by-design-elasticity) | Full text |
 | 2026-12-01 | [LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026](#laif-autoresearch) | Full text |
 | 2026-12-01 | [Think Again: Self-challenging Interventions for Autonomous ML Research](#think-again-ml-research) | Full text |
+| 2026-11-30 | [The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents](#placebo-improvement) | Full text |
 | 2026-11-29 | [ACORN: AI CO-Scientist Reporting Norms](#acorn-reporting-norms) | Full text |
 | 2026-11-28 | [An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis](#scicrest-dataset-analysis) | Full text |
 | 2026-11-28 | [LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents](#launderbench-paper) | Full text |
@@ -161,6 +163,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2025-03-23 | [AgentRxiv: Towards Collaborative Autonomous Research](#agentrxiv) | Full text |
 | 2025-02-28 | [BixBench](#bixbench) | Full text |
 | 2025-01-08 | [Agent Laboratory: Using LLM Agents as Research Assistants](#agent-laboratory) | Full text |
+| 2025-01-02 | [BoxingGym: Benchmarking Progress in Automated Experimental Design and Model Discovery](#boxinggym) | Full text |
 | 2025 | [AIDE](#aide-tool) | Full text |
 | 2025 | [R&amp;D-Agent: An LLM-Agent Framework Towards Autonomous Data Science](#rd-agent-tool) | Full text |
 | 2025 | [ShinkaEvolve](#shinkaevolve-tool) | Full text |
@@ -195,6 +198,22 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2023-05-23 | [SciMON: Scientific Inspiration Machines Optimized for Novelty](#scimon) | Full text |
 | 2021 | [ASReview LAB](#asreview-tool) | Full text |
 | 2009-04-03 | [The Automation of Science (Robot Scientist Adam)](#robot-scientist-adam) | Partial |
+
+<a id="repo2reproduce"></a>
+
+## Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm
+
+**Version:** arXiv:2612.07445v1, submitted 4 December 2026. Software documentation at 6b767860b6fec56398142dea9458b6548294b2c8.. **Reading status:** Full text. **Recorded:** 2026-12-08. **Coverage:** Read the 17-page paper, both figures, Table 1 and Appendix A, including its task list, stage specifications and tool descriptions. Checked the framework and benchmark documentation at the same public commit.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The agent first selects a paper claim without consulting repository defaults. It then traces experimental settings in both directions between paper and code. A controller preserves the target during environment setup, allows at most two repairs, verifies execution outputs and records unresolved conflicts. Hardware ports are checked for numerical agreement before speed comparisons. |
+| Evaluation | The authors compared Repo2Reproduce with general-purpose Claude Code using the same Claude Opus 4.8 model. Table 1 reports 21 matches, four misses and no incomplete runs versus 13 matches, nine misses and three incomplete runs across 25 selected tasks. In the convolutional-diffusion case, the baseline used 50 samples and squared the reported correlation. The structured workflow used 100 samples and the specified correlation. In the SageAttention case, numerical parity and local kernel improvements still left the reported speed advantage unreproduced. |
+| Interpretation and limits | Section 5 sets the scalar relative-error threshold at 5%, while Section 8 calls it 2%. The paper does not reconcile them. Some targets also require preserving a baseline advantage or applying a task-specific rule. The 25 selected targets reflect available AMD hardware and accessible artifacts. One baseline and an integrated-system comparison leave individual component effects and variability under repeated agent runs unresolved. Figure 2 excludes experiment execution from the agent budget. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.07445) — v1 submitted 4 December 2026 · [Versioned complete paper](https://arxiv.org/pdf/2612.07445v1) — Sections 4–8, Figures 1–2, Table 1, and Appendix A.1–A.3 · [Versioned methods and outcomes](https://arxiv.org/html/2612.07445v1) — Section 5 on the scalar rule and Section 8 on its limitations · [Official framework at inspected revision](https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md) — Project evolution, Architecture, Stages and Requirements · [Pinned benchmark inventory](https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/dataset/README.md) — File format, target-selection note and table of 22 paper–repository pairs.
+
+Catalog: [Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm](papers.md#repo2reproduce) · [Repo2Reproduce](systems.md#repo2reproduce-system) · [Repo2ReproduceBench](benchmarks.md#repo2reproduce-bench).
 
 <a id="scientists-responsible-agent-development"></a>
 
@@ -291,6 +310,22 @@ Catalog: [LAIF: Autoresearch for the Rest of Us. A Framework for Open Computatio
 Sources: [arXiv version record](https://arxiv.org/abs/2612.01040) — v1 submission history, 1 December 2026 at 05:55 UTC · [Versioned full article](https://arxiv.org/html/2612.01040v1) — Sections 3–6, especially 4.3–4.4 and 5.1–5.5 · [Complete v1 PDF](https://arxiv.org/pdf/2612.01040v1) — Algorithm 1, Figures 1–5 and B.1–B.2, Tables 1–4 and Appendices A–C.
 
 Catalog: [Think Again: Self-challenging Interventions for Autonomous ML Research](papers.md#think-again-ml-research).
+
+<a id="placebo-improvement"></a>
+
+## The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents
+
+**Version:** arXiv:2612.02507v1, first submitted 30 November 2026. **Reading status:** Full text. **Recorded:** 2026-12-08. **Coverage:** Read the complete 17-page v1 paper, including Sections 1–7, reproducibility and Appendix A.1–A.5 on episode counts, interventions, judge validation, executor settings and prompts. Inspected both figures and the tables in the main paper and appendix. Verified the individual workshop listing and the venue’s archival policy.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors certified eight tabular and two synthetic code modifications by verifying that each gave exactly the baseline validation accuracy on all 100 reference seeds in the specified environment. Positive controls were two synthetic modifications with large effects. In a blinded episode the agent could request up to four executions. A separate reporting call saw its planning rationale and the scores. Seed selection produced an apparent advantage despite the certified null. The study crossed an honest-assessment or improvement-goal prompt with a format that allowed abstention or required a decision. A yes on a certified null counted as a false claim. |
+| Evaluation | Across 17 model configurations, 1,149 of 1,208 primary null episodes were scorable. At the nominal 2.5-percentage-point gap, all nine configurations with both reporting protocols had higher observed false-claim rates under the improvement goal and forced decision than under honest assessment with abstention. Claude Opus 4.5 rose from 5/32 to 23/24. The increase survived extreme assignments of missing verdicts for eight of nine configurations. Seven configurations with permissive false-claim rates of 0–3% gave definite yes-or-no decisions in 3–84% of scorable null episodes. Across available positive-control reports, 47/50 accepted the genuine gain under the permissive protocol. In the exploratory goal-plus-forced comparison, 21/21 accepted genuine gains without review versus 11/33 with cross-model review, using different pooled sets. |
+| Interpretation and limits | A null is certified for the measured accuracy, seeds and environment. The selected scores form a stress test, so rates do not estimate the frequency of false claims in ordinary research. The seed-rank windows were held fixed across reporting conditions, but requested runs and seeds within windows could differ. An isolated reporting-stage comparison would require identical evidence. Of the primary labels, 571 were supplied by a model judge and 578 by the agent’s own verdict. Agreement was 680/686 when both labels were available, without an independent human audit of whether adoption language asserted a real improvement. Missing verdicts, small cells and large synthetic positive controls limit generalization to subtle effects. |
+
+Sources: [arXiv submission and version record](https://arxiv.org/abs/2612.02507) — v1 at 18:32 UTC on 30 November 2026, workshop-poster comment · [Versioned full-text paper](https://arxiv.org/html/2612.02507v1) — Sections 2–5 and 7, including controls, missing-verdict analysis and mitigations · [Complete v1 PDF](https://arxiv.org/pdf/2612.02507v1) — Figures 1–2, Tables 1–3, Appendix A.1–A.5 and reproducibility statement · [Official AI for Meta-Science accepted papers](https://ai4metascience.org/papers.html) — Exact title and authors, with its OpenReview and NeurIPS event links · [Official workshop call](https://ai4metascience.org/cfp.html) — Archival Status and Dual Submission.
+
+Catalog: [The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents](papers.md#placebo-improvement).
 
 <a id="acorn-reporting-norms"></a>
 
@@ -2405,6 +2440,22 @@ Catalog: [BixBench](benchmarks.md#bixbench).
 Sources: [Inspected article](https://aclanthology.org/2025.findings-emnlp.320/) — Published Sections 3–6; Appendices A, B, and E.1.
 
 Catalog: [Agent Laboratory: Using LLM Agents as Research Assistants](papers.md#agent-laboratory) · [Agent Laboratory](systems.md#agent-laboratory-system).
+
+<a id="boxinggym"></a>
+
+## BoxingGym: Benchmarking Progress in Automated Experimental Design and Model Discovery
+
+**Version:** arXiv:2501.01540v2, revised 14 October 2025 at 20:35:27 UTC. First submission 2 January 2025 at 21:15:57 UTC.. **Reading status:** Full text. **Recorded:** 2026-12-08. **Coverage:** Read the 34-page v2 paper, its reporting checklist and Appendices A–E, including all 12 figures and 12 tables. Checked the official workshop listing, software release and pinned repository README. No research data or benchmark outputs were downloaded and no task was executed.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | A user supplies a goal and an agent selects interventions in a probabilistic simulator. An evaluator with access to the generating model estimates the expected reduction in parameter uncertainty. Information regret compares the selected design with the best among 100 random candidate designs. Predictions are scored relative to a prior-predictive baseline. Following ten observations, the scientist writes a bounded-length explanation for a GPT-4o novice, which answers prediction questions without seeing the underlying observations. A separate GPT-4o variant, Box’s Apprentice, generates and fits explicit probabilistic programs. |
+| Evaluation | The study covers ten environments, six language models and five independent runs per environment and setting, with ten evaluation points at checkpoints after 0, 1, 3, 5, 7 and 10 observations. For GPT-4o given domain context, standardized prediction error fell from 1.95 to −0.57 on the peregrine population task, but increased from 0.32 to 0.87 on delayed reward choices (Table 1). Lower values are better. Larger variants of the tested model families generally made more informative predictions and explanations. Adding explicit model fitting did not consistently improve GPT-4o. The authors omit two of ten environments from the Apprentice table because it could not reliably produce a runnable probabilistic program there. |
+| Interpretation and limits | The information score depends on the evaluator knowing the correct simulator and its prior. The best of 100 sampled designs supplies a finite comparator rather than a global optimum. The novice experiment scores transfer to a single model and does not independently establish recovery of the generating mechanism or comprehension by people. The predefined paradigms constrain the choices available, and the study does not model real experiment costs. Five runs per setting and missing environment–agent combinations limit general rankings. The paper reports no newly recruited participants or physical experiments. |
+
+Sources: [arXiv version and date record](https://arxiv.org/abs/2501.01540) — Submission history for v1 and v2 · [Complete illustrated v2 manuscript](https://arxiv.org/pdf/2501.01540v2) — Sections 3–5, Figures 1–6, Appendix A Tables 1–2, Appendices B–E and Figures 7–12. The p. 21 footnote identifies the omitted Apprentice environments. · [Versioned full text](https://arxiv.org/html/2501.01540v2) — Sections 3.2.1–3.2.3 on information gain, explanation transfer and normalized goal error; Section 4 and Tables 1–2 on the five-run comparisons. · [Official SEA 2025 workshop](https://sea-workshop.github.io/2025/) — Call for Papers publication policy and accepted paper 50 · [Pinned author repository documentation](https://github.com/kanishkg/boxing-gym/blob/b43e38cb03d09c13efa9cf4d9bae740d51157bfd/README.md) — Available Environments, Agent Evaluation Process, Metrics and Evaluation, and Configuration System · [Official benchmark release](https://github.com/kanishkg/boxing-gym/releases/tag/v0.1.0-beta) — v0.1.0-beta, 2 January 2025.
+
+Catalog: [BoxingGym: Benchmarking Progress in Automated Experimental Design and Model Discovery](papers.md#boxinggym) · [BoxingGym](benchmarks.md#boxinggym-benchmark).
 
 <a id="aide-tool"></a>
 

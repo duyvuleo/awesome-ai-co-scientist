@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-07",
+  "reviewed": "2026-12-08",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -1681,6 +1681,86 @@
         }
       ],
       "checked": "2026-12-07"
+    },
+    {
+      "system_id": "repo2reproduce-system",
+      "short_name": "Repo2Reproduce",
+      "checked": "2026-12-08",
+      "limitations": "One model and a hardware-constrained task panel. The paper gives conflicting scalar match tolerances. Numerical agreement on a port did not always recover the paper’s speed advantage.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.07445v1",
+          "label": "Versioned complete paper",
+          "locator": "Sections 4–8, Figures 1–2, Table 1, and Appendix A.1–A.3"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.07445v1",
+          "label": "Versioned methods and outcomes",
+          "locator": "Section 5 on the scalar rule and Section 8 on its limitations"
+        },
+        {
+          "url": "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md",
+          "label": "Official framework at inspected revision",
+          "locator": "Project evolution, Architecture, Stages and Requirements"
+        },
+        {
+          "url": "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/dataset/README.md",
+          "label": "Pinned benchmark inventory",
+          "locator": "File format, target-selection note and table of 22 paper–repository pairs"
+        }
+      ],
+      "dimensions": {
+        "human_involvement": {
+          "text": "The researcher supplies a paper, its official repository and optionally the exact result to reproduce. Without a specified result, the agent selects a feasible central claim.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The target-selection agent recovers an existing claim. The inspected documentation does not describe generating new scientific hypotheses.",
+          "basis": "not-established",
+          "sources": [
+            "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md"
+          ]
+        },
+        "experiment_execution": {
+          "text": "A controller runs the validated manifest, checks termination and expected outputs, and bounds repairs. Platform-specific ports are checked for numerical parity before separate performance comparisons.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.07445v1"
+          ]
+        },
+        "memory": {
+          "text": "Each run persists its target, configuration, execution manifest, logs and patches. Stored artifacts support inspection and resumption at a missing or invalid stage.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.07445v1"
+          ]
+        },
+        "verification": {
+          "text": "Compares the measured value, metric, protocol, aggregation and relevant baseline advantage with the frozen target. Sections 5 and 8 give different scalar tolerances.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2612.07445v1"
+          ]
+        },
+        "available_code": {
+          "text": "AMD provides the framework and documents its stages, dependencies and AMD GPU requirements. The public benchmark README lists 22 paper–repository pairs.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md",
+            "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/dataset/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "Same-model comparison on 25 selected paper claims. The structured workflow matched 21 and the general coding agent matched 13. The aggregate assesses the complete system.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.07445v1"
+          ]
+        }
+      }
     }
   ]
 }
