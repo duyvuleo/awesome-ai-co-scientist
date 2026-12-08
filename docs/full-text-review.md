@@ -9,8 +9,8 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 166 |
-| Partial appraisal; access gaps | 8 |
+| Full text appraised | 169 |
+| Partial appraisal; access gaps | 9 |
 | Appraisal incomplete | 1 |
 
 **Full text** covers the stated version’s methods, results, tables, figures, and substantive attached appendices. Coverage notes identify unavailable supplements, publication-version differences, and excluded raw artifacts. Reading is not execution or independent reproduction.
@@ -27,6 +27,8 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-12-02 | ["Alongside us and not against us": Scientists on How Scientific AI Agents Can be Developed Responsibly](#scientists-responsible-agent-development) | Full text |
 | 2026-12-02 | [AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning](#automodelx) | Full text |
 | 2026-12-02 | [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](#egal-research-ideation) | Full text |
+| 2026-12-02 | [gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research](#gwskills) | Full text |
+| 2026-12-02 | [Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction](#black-hole-recoil-modeling) | Partial |
 | 2026-12-02 | [Verification by design for AI-generated scientific software: a controlled experiment](#verification-by-design-elasticity) | Full text |
 | 2026-12-01 | [LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026](#laif-autoresearch) | Full text |
 | 2026-12-01 | [Think Again: Self-challenging Interventions for Autonomous ML Research](#think-again-ml-research) | Full text |
@@ -116,6 +118,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-10-01 | [Can AI Scientists Coordinate at Runtime?](#runtime-agent-coordination) | Full text |
 | 2026-10-01 | [Denario Project: Deep Knowledge Artificial Intelligence Agents for Scientific Discovery](#denario) | Full text |
 | 2026-09-30 | [Agentic AI–Physicist Collaboration in Experimental Particle Physics: A Proof-of-Concept Measurement with LEP Open Data](#agentic-lep-thrust) | Full text |
+| 2026-09-30 | [ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible](#conflictguide) | Full text |
 | 2026-09-17 | [ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI](#scientist-two) | Full text |
 | 2026-09-15 | [ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents](#sciencebuddy) | Full text |
 | 2026-09-14 | [HypoEvolve: Genetic Algorithms Enable Multi-Agent LLMs to Discover Scientific Hypotheses](#hypoevolve) | Full text |
@@ -144,6 +147,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-02-02 | [FIRE-Bench](#fire-bench) | Full text |
 | 2026 | [Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap](#verification-gap-survey) | Full text |
 | 2026 | [PaperBanana](#paperbanana-tool) | Full text |
+| 2026 | [Repo2ROCm: An Agentic System for Reproducing Research Code on AMD ROCm GPUs](#repo2rocm) | Full text |
 | 2025-12-24 | [AInsteinBench](#ainsteinbench) | Full text |
 | 2025-11-04 | [Kosmos: An AI Scientist for Autonomous Discovery](#kosmos) | Full text |
 | 2025-10-27 | [A Survey of AI Scientists](#ai-scientists-survey) | Full text |
@@ -262,6 +266,38 @@ Catalog: [AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning]
 Sources: [arXiv version history](https://arxiv.org/abs/2612.03867) — v1 submission date and author-reported venue · [Complete versioned primary paper](https://arxiv.org/pdf/2612.03867v1) — Sections 3.3–5.4, Tables 1–4, Appendices A–L, Tables 5–11, Figures 1–3 and Algorithms 1–2 · [Author project site](https://alvi-uiu.github.io/EGAL/) — Method, matched retrieval ablations and paper status · [Pinned implementation README](https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/README.md) — Discriminator and revision formulations, retrieval backends and benchmark interfaces · [Pinned configuration](https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/configs/default.yaml) — Discriminator/autorater assignment, iteration budget, q1_mode and q2_mode · [Pinned refinement implementation](https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/pipeline.py) — Per-iteration calls and stopping condition · [Pinned evaluation implementation](https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/egal/evaluate.py) — Relative rankings, evidence engagement and contradiction checks · [Published benchmark card](https://huggingface.co/datasets/alvi77/EGAL-Benchmark-1000/blob/fe6bb8b833cc0998a847bfe0ce8a7be1a99c0474/README.md) — Dataset summary, target fields, intended use, exclusions and limitations.
 
 Catalog: [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](papers.md#egal-research-ideation) · [EGAL research ideation framework](tools.md#egal-ideation-tool) · [EGAL-Benchmark-1000](benchmarks.md#egal-benchmark-1000).
+
+<a id="gwskills"></a>
+
+## gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research
+
+**Version:** arXiv:2612.10543v1, submitted 2 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-09. **Coverage:** Read the 15-page paper, including all six figures, the tabulated correctness checks and Appendices A and B on additional open-weight and Gemini evaluations.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The four tasks cover black-hole recoil formulas, waveform surrogates, reproducing a published phase correction and designing a detection statistic. Agents had access to public development cases. Expert-written scorers evaluated submissions on held-out cases. The authors compared task-specific skills, a larger skill library, and a loop supplying development checks, revision instructions and export tools. Two routers separately scored each skill description for relevance before an agent session. |
+| Evaluation | The main panel reports five sessions per tested model and configuration. Haiku 4.5 loaded a relevant skill in 30 of 30 waveform-surrogate sessions with two curated skills and zero of 30 after eight distractors were added. Given the full library, Jev routing restored loading in all 20 sessions on that task and recovered the curated-only median waveform error. On BeyondGRBench, the routed agent loaded a relevant skill in 19 of 20 sessions, yet its median score of 3.89 was worse than the unmodified reference score of 1. On 24 general SkillsBench tasks, full-library loading rose from 2 to 23 sessions with Jev. |
+| Interpretation and limits | The library-size and routing comparisons center on Haiku 4.5. The general SkillsBench experiment measured loading over one session per task and condition. Scientific performance was measured on the four astronomy tasks. The validation loop combines instructions, tools and, on two tasks, a working initial candidate. Figure 2 aggregates scores over valid submissions, while Appendix A assigns protocol scores to invalid open-weight submissions. Success rates and score denominators therefore matter when comparing conditions. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.10543) — v1 date and author-provided software availability comment · [Versioned full text](https://arxiv.org/html/2612.10543v1) — Sections 1–4, especially the routing comparison and the SkillsBench transfer experiment · [Versioned PDF](https://arxiv.org/pdf/2612.10543v1) — Figures 1–6, especially Figure 4 panels b–c and Appendices A–B on valid-session scoring and additional models.
+
+Catalog: [gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research](papers.md#gwskills).
+
+<a id="black-hole-recoil-modeling"></a>
+
+## Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction
+
+**Version:** arXiv:2612.10544v1, submitted 2 December 2026. **Reading status:** Partial. **Recorded:** 2026-12-09. **Coverage:** Read the nine-page primary manuscript, all nine figures and six tables. Checked the author-linked tutorial and its benchmark documentation. The separately mentioned supplement covering original instructions, reference settings and execution procedures could not be verified in full.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The agents fitted recoil speeds for aligned-spin and precessing binaries. Expert-written code scored held-out median and tail prediction errors, probed physical constraints and compared the agents’ error estimates with measured errors. The study used 209 sessions across 15 language models. On the aligned task the primary accuracy comparison used 288 withheld numerical-relativity examples. The precessing task used 793, grouping related spin configurations within the same split. |
+| Evaluation | For three guided models on the aligned task, the validation loop plus skills lowered median test errors by 57–64% relative to unguided runs. All nine loop submissions passed every physical check. On the precessing task the full skill lowered median errors but increased mean tail error. The authors could reproduce the full-skill group’s underestimation count (one of nine) by increasing the existing unguided estimates by 10%, without changing any predicted recoil speeds. |
+| Interpretation and limits | The authors developed skills and reference fits alongside the tasks and adjusted the full skill after early runs. Only some conditions disclosed the time budget. Guided comparisons used three independent sessions per model and condition. A spin angle omitted from the precessing task can change recoil while leaving its inputs fixed. The joint success thresholds were chosen after the experiments. |
+
+Sources: [arXiv version and author comments](https://arxiv.org/abs/2612.10544) — v1 submission, workshop acceptance and tutorial link · [Versioned full manuscript](https://arxiv.org/pdf/2612.10544v1) — Figures 1–9, Tables I–VI and Sections III–VIII · [Versioned methods and self-assessment analysis](https://arxiv.org/html/2612.10544v1) — Sections V, VI-E, VI-F and VII · [Pinned KickBench documentation](https://github.com/tousifislam/kickbench-tutorial/blob/3753b4bfa17a679fdbc0990919778a1e850bdf37/kickbench/README.md) — Aligned-spin task, hidden set and starter exercise · [Official AI4AutoSci workshop program](https://ai4autosci.github.io/2026/) — Short talks, Islam and Wadekar.
+
+Catalog: [Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction](papers.md#black-hole-recoil-modeling) · [KickBench](benchmarks.md#kickbench).
 
 <a id="verification-by-design-elasticity"></a>
 
@@ -1687,6 +1723,22 @@ Sources: [Full text](https://arxiv.org/html/2603.05735v3) — Sections 6–9; es
 
 Catalog: [Agentic AI–Physicist Collaboration in Experimental Particle Physics: A Proof-of-Concept Measurement with LEP Open Data](papers.md#agentic-lep-thrust).
 
+<a id="conflictguide"></a>
+
+## ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible
+
+**Version:** arXiv:2609.39933v2, revised 4 December 2026 at 09:10:09 UTC. First submitted 30 September 2026 at 15:17:21 UTC.. **Reading status:** Full text. **Recorded:** 2026-12-09. **Coverage:** Reviewed the 83-page v2 manuscript, including Figures 1–12, Tables 1–31, Appendices A–L, controlled search protocols, held-out skill assessment and retrospective case records. The separately mentioned supplementary software archives were not available for inspection.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | A coding agent first searches using the task score. From each round’s shared checkpoint, a second branch receives a description of competing behaviors and their measured changes after each edit. A controller accepts sufficient task gains directly. Within a prespecified marginal-gain band, retaining an edit requires improvement on the relevant probes and any model-specific guard conditions. No measured task regression is accepted. Researchers, chat models and coding agents jointly developed the five main probe sets. After search, only selected code changes were transferred to formal retraining or refitting with paired evaluation settings. |
+| Evaluation | The authors ran three search rounds in each of five model families. Four families used 100 first-stage proposals and 100 per continuation. The reservoir model used 20 and 50. Across the graph classifier, uncertainty-aware classifier and image compressor, proposals improving both measured behaviors rose from 7.2% to 13.1%, and joint degradations fell from 29.0% to 20.7%. In one spectral-operator round, mean test normalized error fell from 0.0382 to 0.0344 across three paired retraining seeds. Differences in the other two rounds were much smaller. On 20 additional model/task configurations with three attempts apiece, an automated judge accepted both the mechanism and the proposed measurements in 11/60 full-skill attempts, 10/60 without the taxonomy and 3/60 with literature assistance alone. |
+| Interpretation and limits | Matched proposal counts do not include uniform researcher setup time or equal end-to-end cost. The main comparison changes the proposal guidance and retention rule together. In an ablation, adding probe values alone improved the spectral operator but worsened the uncertainty-aware classifier before the retention rule was added. Tests of when to introduce feedback were limited to the spectral operator. The five model-specific conflicts were development cases reconstructed from retained project records. The 20 additional configurations could share model families or data domains with those cases. Their proposed probes were scored by a model but never implemented or run. All 60 full-skill attempts proposed a candidate, leaving appropriate abstention untested. |
+
+Sources: [arXiv record and version history](https://arxiv.org/abs/2609.39933) — v1 and v2 submission dates and canonical title · [Complete revised manuscript and appendices](https://arxiv.org/pdf/2609.39933v2) — Sections 3–4, Figures 1 and 3–6, Tables 2–10. Appendices A, C.5–C.6, G, H and K–L document exploratory timing, development cases, skill evaluation, costs and limitations. · [Versioned full text](https://arxiv.org/html/2609.39933v2) — Reproducibility statement, C.4 release plans, G.4 proposal budgets, G.6 controlled baseline and Appendix L case records 1–5 · [First-author publication listing](https://1xbq1.github.io/) — Selected Publications, Evolving Agent, ConflictGuide preprint entry.
+
+Catalog: [ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible](papers.md#conflictguide).
+
 <a id="scientist-two"></a>
 
 ## ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI
@@ -2136,6 +2188,22 @@ Catalog: [Autonomous Research Agents: A Survey of AI Scientists and the Verifica
 Sources: [Full text](https://arxiv.org/html/2601.23265v2) — Final Sections 5.3–5.5; Tables 1–3; Appendices A–I, especially D · [Official ICML 2026 proceedings](https://proceedings.mlr.press/v306/zhu26ag.html) — Title/authors, pages 167480–167523; final Sections 5.3–5.5 and Appendices A–I.
 
 Catalog: [PaperBanana](tools.md#paperbanana-tool).
+
+<a id="repo2rocm"></a>
+
+## Repo2ROCm: An Agentic System for Reproducing Research Code on AMD ROCm GPUs
+
+**Version:** EMNLP 2026 Industry Track proceedings, October 2026, ACL Anthology 2026.emnlp-industry.134. **Reading status:** Full text. **Recorded:** 2026-12-09. **Coverage:** Read the complete 14-page proceedings article, Sections 1–4, Limitations, ethics, references and Appendices A–D. Inspected Figure 1 and Tables 1–5. Compared the supplied author-hosted PDF with the proceedings PDF and checked the original software README, public benchmark inventory and the successor’s account of their relationship.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The planner identifies dependencies, selects a ROCm image, infers a real workload and records a verification plan. An executor adapts the environment and code, consulting a curated knowledge base, prior repair outcomes and an observer when progress stalls. A deterministic verifier requires runtime evidence of AMD GPU execution. The study also defines a weighted portability score on a 0–100 scale. An automatic judge grades preservation of the original accelerator path from artifacts under a fixed rubric. Metric reproduction is a separate mode requiring an explicit experiment and tolerance. |
+| Evaluation | On ResearchBench, 59 of 60 repositories achieved functional execution after migration, compared with 18 running out of the box. The ten manually selected diagnostic repositories yielded mean portability scores of 77.3 for Repo2ROCm, 61.4 for Claude Code, 58.7 for Mini-SWE-Agent and 40.3 for Cursor Agent. All four used Claude Sonnet 4. Five repeated runs on each of three repositories retained the same functional outcome. On a separate 20-repository ablation, enabling memory raised the verified run count from 15 to 18. In the two explicit metric checks, TurboQuant’s metrics matched within tolerance. dKV-Cache ran, but its speedup missed the target. |
+| Interpretation and limits | The 60-repository result measures execution of a workload, sometimes at reduced scale. The score comparison covers ten selected repositories, and the weight-sensitivity analysis covers five with component annotations. The proposed system also has a curated ROCm knowledge base. A single model judge graded path fidelity, without independent human grading. Metric recovery was tested on two explicit cases. The proceedings give MI350X as the evaluation hardware, while the released README describes MI250X/MI250 hardware. That discrepancy limits reconstruction of the historical setup. Access restrictions on datasets or checkpoints and changes in hardware, software or repository age can affect outcomes. |
+
+Sources: [ACL Anthology proceedings record](https://aclanthology.org/2026.emnlp-industry.134/) — EMNLP 2026 Industry Track, October 2026, pp. 2265–2278; DOI 10.18653/2026.emnlp-industry.134 · [Final 14-page proceedings paper](https://aclanthology.org/2026.emnlp-industry.134.pdf) — Sections 2–3.4 and Limitations, Figure 1, Tables 1–5, Appendices A–D · [Original framework at inspected revision](https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md) — Operating modes, Workflow, Functional reproduction, Result reproduction, Benchmark harness and Limitations · [Pinned benchmark inventory](https://github.com/Gaurav7888/Repo2ROCm/tree/6b94af62ae61347657c936f261ca00279fc83ef0/benchmark) — Benchmark directory with 60-repository inventory and harness · [Successor authors’ version history](https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md) — Project evolution identifies Repo2ROCm as the earlier system and describes the shift to paper-result verification.
+
+Catalog: [Repo2ROCm: An Agentic System for Reproducing Research Code on AMD ROCm GPUs](papers.md#repo2rocm) · [Repo2ROCm](systems.md#repo2rocm-system) · [ResearchBench (Repo2ROCm)](benchmarks.md#researchbench-rocm).
 
 <a id="ainsteinbench"></a>
 

@@ -3568,5 +3568,122 @@
       "boxinggym-benchmark"
     ],
     "status": "First submitted 2 January 2025, revised 14 October 2025. The NeurIPS 2025 Scaling Environments for Agents workshop lists the paper as accepted. The workshop describes submissions as nonarchival by default and offers an indexing opt-in. No individual journal or archival proceedings record was verified."
+  },
+  {
+    "year": 2026,
+    "checked": "2026-12-09",
+    "added_on": "2026-12-09",
+    "id": "black-hole-recoil-modeling",
+    "name": "Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction",
+    "kind": "paper",
+    "category": "domain-science",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.10544",
+    "code_url": "https://github.com/tousifislam/kickbench-tutorial",
+    "related": [
+      "kickbench"
+    ],
+    "evidence": "preprint",
+    "tags": [
+      "astrophysics",
+      "verification",
+      "scientific-modeling",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.10544",
+      "https://arxiv.org/pdf/2612.10544v1",
+      "https://arxiv.org/html/2612.10544v1",
+      "https://github.com/tousifislam/kickbench-tutorial",
+      "https://github.com/tousifislam/kickbench-tutorial/blob/3753b4bfa17a679fdbc0990919778a1e850bdf37/kickbench/README.md",
+      "https://ai4autosci.github.io/2026/"
+    ],
+    "summary": "Tests agent-built models of the recoil speed of merging black holes against held-out simulations and known physical constraints. On the aligned-spin task, all nine submissions using expert skills and executable validation passed six physics checks. On the precessing-spin task, raising the unguided agents’ existing error estimates by 10% matched the guided group’s count of underestimates. Better error reporting could therefore reflect the instruction to raise estimates.",
+    "status": "The authors report acceptance at the IEEE BigData 2026 AI4AutoSci workshop, and the workshop program lists the paper. An individual archival proceedings record was not verified."
+  },
+  {
+    "id": "gwskills",
+    "name": "gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.10543",
+    "summary": "Tests how coding agents choose and use expert workflows on four gravitational-wave research tasks. In a waveform-modeling task, Haiku loaded a curated skill in all 30 sessions when only two were installed. Adding eight other skills reduced that count to zero. A separate model that ranked skills before each session recovered much of the predictive performance on some tasks. On another task, frequent loading still produced poor predictions.",
+    "evidence": "preprint",
+    "tags": [
+      "gravitational-waves",
+      "skill-selection",
+      "scientific-modeling",
+      "held-out-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.10543",
+      "https://arxiv.org/html/2612.10543v1",
+      "https://arxiv.org/pdf/2612.10543v1"
+    ],
+    "checked": "2026-12-09",
+    "added_on": "2026-12-09",
+    "status": "arXiv v1, submitted 2 December 2026. The paper describes a 112-skill library. The named public repository and its GitHub API record returned 404 when checked. A software release and an archival publication were unverified."
+  },
+  {
+    "id": "conflictguide",
+    "name": "ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-09-30",
+    "url": "https://arxiv.org/abs/2609.39933",
+    "summary": "Guides a coding agent’s model edits with measurements of two behaviors that can compete. After an initial search using a single task score, those measurements inform proposals and help decide which marginal improvements to keep. Across three model settings, the share of proposals improving both behaviors rose from 7.2% to 13.1%. Researchers helped develop the five main cases. On new configurations, only 11 of 60 proposed conflict-and-measurement designs met both automated assessment criteria.",
+    "evidence": "preprint",
+    "tags": [
+      "automated-research",
+      "scientific-coding",
+      "experimental-design",
+      "model-optimization"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2609.39933",
+      "https://arxiv.org/html/2609.39933v2",
+      "https://arxiv.org/pdf/2609.39933v2",
+      "https://1xbq1.github.io/"
+    ],
+    "checked": "2026-12-09",
+    "added_on": "2026-12-09",
+    "status": "First submitted 30 September 2026 and revised 4 December 2026. The first author lists the work as a preprint. The paper describes supplementary code archives and a planned public repository. Access to a released implementation was not verified."
+  },
+  {
+    "year": 2026,
+    "date": "2026",
+    "checked": "2026-12-09",
+    "added_on": "2026-12-09",
+    "id": "repo2rocm",
+    "name": "Repo2ROCm: An Agentic System for Reproducing Research Code on AMD ROCm GPUs",
+    "kind": "paper",
+    "category": "experimentation",
+    "url": "https://aclanthology.org/2026.emnlp-industry.134/",
+    "code_url": "https://github.com/Gaurav7888/Repo2ROCm",
+    "evidence": "peer-reviewed",
+    "tags": [
+      "reproduction",
+      "scientific-software",
+      "execution-verification",
+      "gpu-portability"
+    ],
+    "sources": [
+      "https://aclanthology.org/2026.emnlp-industry.134/",
+      "https://aclanthology.org/2026.emnlp-industry.134.pdf",
+      "https://doi.org/10.18653/2026.emnlp-industry.134",
+      "https://github.com/Gaurav7888/Repo2ROCm",
+      "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md",
+      "https://arxiv.org/html/2612.07445v1"
+    ],
+    "related": [
+      "repo2rocm-system",
+      "researchbench-rocm",
+      "repo2reproduce"
+    ],
+    "summary": "Tests whether agents can run published ML repositories on AMD GPUs while preserving the intended computation. Repo2ROCm plans the port, repairs environment and code issues, then checks runtime evidence. The authors verified functional execution for 59 of 60 repositories, compared with 18 out of the box. Only two separate case studies checked paper-reported metrics. One matched, and the other ran successfully but missed the reported speedup.",
+    "status": "Peer-reviewed EMNLP 2026 Industry Track paper, October 2026, pages 2265–2278. The proceedings specify the month without an individual publication day. Repo2Reproduce is a later system and paper that extend this work."
   }
 ]

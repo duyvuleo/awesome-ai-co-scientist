@@ -1663,5 +1663,66 @@
       "boxinggym"
     ],
     "status": "Public MIT-licensed benchmark and evaluation code. The v0.1.0-beta release was published on 2 January 2025. Documentation and file inventory were checked at b43e38cb03d09c13efa9cf4d9bae740d51157bfd. This source inspection did not execute benchmark tasks."
+  },
+  {
+    "year": 2026,
+    "checked": "2026-12-09",
+    "added_on": "2026-12-09",
+    "id": "kickbench",
+    "name": "KickBench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "date": "2026",
+    "url": "https://github.com/tousifislam/kickbench-tutorial",
+    "paper_url": "https://arxiv.org/abs/2612.10544",
+    "related": [
+      "black-hole-recoil-modeling"
+    ],
+    "evidence": "project",
+    "tags": [
+      "astrophysics",
+      "scientific-modeling",
+      "physical-consistency",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://github.com/tousifislam/kickbench-tutorial",
+      "https://github.com/tousifislam/kickbench-tutorial/blob/3753b4bfa17a679fdbc0990919778a1e850bdf37/kickbench/README.md",
+      "https://arxiv.org/abs/2612.10544",
+      "https://arxiv.org/pdf/2612.10544v1"
+    ],
+    "summary": "The published tutorial documents the aligned-spin task. An agent fits a recoil-speed predictor and estimates its error before an external grader checks predictions and six physical constraints. The author withholds the original test targets and provides a starter exercise with a different split. The associated paper also evaluates precessing spins. The documented tutorial alone cannot reproduce that entire evaluation.",
+    "status": "Year of the public tutorial. The inspected documentation describes 288 hidden numerical-relativity examples and 92 hidden perturbation-theory examples for the aligned-spin task."
+  },
+  {
+    "year": 2026,
+    "date": "2026",
+    "checked": "2026-12-09",
+    "added_on": "2026-12-09",
+    "id": "researchbench-rocm",
+    "name": "ResearchBench (Repo2ROCm)",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "url": "https://github.com/Gaurav7888/Repo2ROCm/tree/main/benchmark",
+    "paper_url": "https://aclanthology.org/2026.emnlp-industry.134/",
+    "evidence": "project",
+    "tags": [
+      "research-evaluation",
+      "reproduction",
+      "gpu-portability"
+    ],
+    "sources": [
+      "https://github.com/Gaurav7888/Repo2ROCm/tree/main/benchmark",
+      "https://github.com/Gaurav7888/Repo2ROCm/tree/6b94af62ae61347657c936f261ca00279fc83ef0/benchmark",
+      "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md",
+      "https://aclanthology.org/2026.emnlp-industry.134/",
+      "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+    ],
+    "related": [
+      "repo2rocm",
+      "repo2rocm-system"
+    ],
+    "summary": "Evaluates whether 60 research repositories can execute a real workload on AMD ROCm. The accompanying release lists repositories and includes a benchmark runner and scoring tools. The paper separately compares four same-backbone agents on ten selected repositories using a portability score that accounts for the executed code path, workload, environment and process evidence. The 60-repository table reports functional execution outcomes.",
+    "status": "ResearchBench is introduced in the October 2026 proceedings article. The inspected release contains a 60-repository inventory and benchmark harness. Repo2ReproduceBench belongs to the successor study."
   }
 ]

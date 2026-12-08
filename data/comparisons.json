@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-08",
+  "reviewed": "2026-12-09",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -1758,6 +1758,75 @@
           "basis": "paper-report",
           "sources": [
             "https://arxiv.org/pdf/2612.07445v1"
+          ]
+        }
+      }
+    },
+    {
+      "system_id": "repo2rocm-system",
+      "short_name": "Repo2ROCm",
+      "checked": "2026-12-09",
+      "limitations": "Scientific metric verification was limited to two cases. A single automatic judge graded path fidelity on a manually selected evaluation panel, and the proceedings and current README describe different GPU models.",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-industry.134.pdf",
+          "label": "Final 14-page proceedings paper",
+          "locator": "Sections 2–3.4 and Limitations, Figure 1, Tables 1–5, Appendices A–D"
+        },
+        {
+          "url": "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md",
+          "label": "Original framework at inspected revision",
+          "locator": "Operating modes, Workflow, Functional reproduction, Result reproduction, Benchmark harness and Limitations"
+        }
+      ],
+      "dimensions": {
+        "human_involvement": {
+          "text": "The user supplies a research repository. In the evaluation, researchers selected repositories and defined tasks and the grading rubric. The software plans and attempts the migration.",
+          "basis": "paper-report",
+          "sources": [
+            "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The planner proposes compatibility repairs for an existing workload. Open-ended scientific hypothesis generation was outside the reported task.",
+          "basis": "paper-report",
+          "sources": [
+            "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+          ]
+        },
+        "experiment_execution": {
+          "text": "The executor builds the environment, adapts code and runs a repository workload. A limited optional mode attempts an explicit paper experiment.",
+          "basis": "paper-report",
+          "sources": [
+            "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+          ]
+        },
+        "memory": {
+          "text": "The system stores prior repair actions and outcomes, retrieves similar failures and distills completed trajectories to guide subsequent repositories.",
+          "basis": "paper-report",
+          "sources": [
+            "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+          ]
+        },
+        "verification": {
+          "text": "Functional verification requires runtime evidence of GPU-backed work. A separate metric verifier compares outputs with explicit target values and tolerances.",
+          "basis": "paper-report",
+          "sources": [
+            "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+          ]
+        },
+        "available_code": {
+          "text": "The public repository documents the migration system, benchmark harness, operating modes and artifact formats.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The paper reports 60 functional migrations, a ten-repository same-model comparison, a 20-repository paired memory ablation and two paper-metric case studies.",
+          "basis": "paper-report",
+          "sources": [
+            "https://aclanthology.org/2026.emnlp-industry.134.pdf"
           ]
         }
       }

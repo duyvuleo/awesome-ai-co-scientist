@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 130,
-    "system": 23,
+    "paper": 134,
+    "system": 24,
     "tool": 36,
-    "benchmark": 59
+    "benchmark": 61
   },
   "works": [
     {
@@ -135,6 +135,66 @@
       ],
       "has_code": true,
       "added_on": "2026-12-04"
+    },
+    {
+      "id": "gwskills",
+      "name": "gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research",
+      "date": "2026-12-02",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests how coding agents choose and use expert workflows on four gravitational-wave research tasks. In a waveform-modeling task, Haiku loaded a curated skill in all 30 sessions when only two were installed. Adding eight other skills reduced that count to zero. A separate model that ranked skills before each session recovered much of the predictive performance on some tasks. On another task, frequent loading still produced poor predictions.",
+      "entry_ids": [
+        "gwskills"
+      ],
+      "themes": [
+        "gravitational-waves",
+        "held-out-evaluation",
+        "scientific-modeling",
+        "skill-selection"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-09"
+    },
+    {
+      "id": "black-hole-recoil-modeling",
+      "name": "Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction",
+      "date": "2026-12-02",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests agent-built models of the recoil speed of merging black holes against held-out simulations and known physical constraints. On the aligned-spin task, all nine submissions using expert skills and executable validation passed six physics checks. On the precessing-spin task, raising the unguided agents’ existing error estimates by 10% matched the guided group’s count of underestimates. Better error reporting could therefore reflect the instruction to raise estimates.",
+      "entry_ids": [
+        "black-hole-recoil-modeling",
+        "kickbench"
+      ],
+      "themes": [
+        "astrophysics",
+        "physical-consistency",
+        "research-evaluation",
+        "scientific-modeling",
+        "verification"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "domain-science"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-09"
     },
     {
       "id": "verification-by-design-elasticity",
@@ -2831,6 +2891,34 @@
       "added_on": "2026-10-26"
     },
     {
+      "id": "conflictguide",
+      "name": "ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible",
+      "date": "2026-09-30",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Guides a coding agent’s model edits with measurements of two behaviors that can compete. After an initial search using a single task score, those measurements inform proposals and help decide which marginal improvements to keep. Across three model settings, the share of proposals improving both behaviors rose from 7.2% to 13.1%. Researchers helped develop the five main cases. On new configurations, only 11 of 60 proposed conflict-and-measurement designs met both automated assessment criteria.",
+      "entry_ids": [
+        "conflictguide"
+      ],
+      "themes": [
+        "automated-research",
+        "experimental-design",
+        "model-optimization",
+        "scientific-coding"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-09"
+    },
+    {
       "id": "scientist-two",
       "name": "ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI",
       "date": "2026-09-17",
@@ -3725,6 +3813,41 @@
       ],
       "has_code": true,
       "added_on": "2026-10-22"
+    },
+    {
+      "id": "repo2rocm",
+      "name": "Repo2ROCm: An Agentic System for Reproducing Research Code on AMD ROCm GPUs",
+      "date": "2026",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether agents can run published ML repositories on AMD GPUs while preserving the intended computation. Repo2ROCm plans the port, repairs environment and code issues, then checks runtime evidence. The authors verified functional execution for 59 of 60 repositories, compared with 18 out of the box. Only two separate case studies checked paper-reported metrics. One matched, and the other ran successfully but missed the reported speedup.",
+      "entry_ids": [
+        "repo2rocm",
+        "repo2rocm-system",
+        "researchbench-rocm"
+      ],
+      "themes": [
+        "execution-verification",
+        "gpu-portability",
+        "reproduction",
+        "research-evaluation",
+        "scientific-software",
+        "verification"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "experimentation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-09"
     },
     {
       "id": "ainsteinbench",
@@ -5431,6 +5554,72 @@
       "code_links": [
         "https://github.com/alvi-uiu/EGAL",
         "https://github.com/alvi-uiu/EGAL/blob/4c072e78721ac04fa8036b5a5b89b27db427a2c7/README.md"
+      ]
+    },
+    {
+      "id": "gwskills",
+      "name": "gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.10543",
+      "summary": "Tests how coding agents choose and use expert workflows on four gravitational-wave research tasks. In a waveform-modeling task, Haiku loaded a curated skill in all 30 sessions when only two were installed. Adding eight other skills reduced that count to zero. A separate model that ranked skills before each session recovered much of the predictive performance on some tasks. On another task, frequent loading still produced poor predictions.",
+      "evidence": "preprint",
+      "tags": [
+        "gravitational-waves",
+        "skill-selection",
+        "scientific-modeling",
+        "held-out-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.10543",
+        "https://arxiv.org/html/2612.10543v1",
+        "https://arxiv.org/pdf/2612.10543v1"
+      ],
+      "checked": "2026-12-09",
+      "added_on": "2026-12-09",
+      "status": "arXiv v1, submitted 2 December 2026. The paper describes a 112-skill library. The named public repository and its GitHub API record returned 404 when checked. A software release and an archival publication were unverified.",
+      "work_id": "gwskills",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#gwskills",
+      "code_links": []
+    },
+    {
+      "year": 2026,
+      "checked": "2026-12-09",
+      "added_on": "2026-12-09",
+      "id": "black-hole-recoil-modeling",
+      "name": "Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction",
+      "kind": "paper",
+      "category": "domain-science",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.10544",
+      "code_url": "https://github.com/tousifislam/kickbench-tutorial",
+      "related": [
+        "kickbench"
+      ],
+      "evidence": "preprint",
+      "tags": [
+        "astrophysics",
+        "verification",
+        "scientific-modeling",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.10544",
+        "https://arxiv.org/pdf/2612.10544v1",
+        "https://arxiv.org/html/2612.10544v1",
+        "https://github.com/tousifislam/kickbench-tutorial",
+        "https://github.com/tousifislam/kickbench-tutorial/blob/3753b4bfa17a679fdbc0990919778a1e850bdf37/kickbench/README.md",
+        "https://ai4autosci.github.io/2026/"
+      ],
+      "summary": "Tests agent-built models of the recoil speed of merging black holes against held-out simulations and known physical constraints. On the aligned-spin task, all nine submissions using expert skills and executable validation passed six physics checks. On the precessing-spin task, raising the unguided agents’ existing error estimates by 10% matched the guided group’s count of underestimates. Better error reporting could therefore reflect the instruction to raise estimates.",
+      "status": "The authors report acceptance at the IEEE BigData 2026 AI4AutoSci workshop, and the workshop program lists the paper. An individual archival proceedings record was not verified.",
+      "work_id": "black-hole-recoil-modeling",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#black-hole-recoil-modeling",
+      "code_links": [
+        "https://github.com/tousifislam/kickbench-tutorial",
+        "https://github.com/tousifislam/kickbench-tutorial/blob/3753b4bfa17a679fdbc0990919778a1e850bdf37/kickbench/README.md"
       ]
     },
     {
@@ -9236,6 +9425,35 @@
       ]
     },
     {
+      "id": "conflictguide",
+      "name": "ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-09-30",
+      "url": "https://arxiv.org/abs/2609.39933",
+      "summary": "Guides a coding agent’s model edits with measurements of two behaviors that can compete. After an initial search using a single task score, those measurements inform proposals and help decide which marginal improvements to keep. Across three model settings, the share of proposals improving both behaviors rose from 7.2% to 13.1%. Researchers helped develop the five main cases. On new configurations, only 11 of 60 proposed conflict-and-measurement designs met both automated assessment criteria.",
+      "evidence": "preprint",
+      "tags": [
+        "automated-research",
+        "scientific-coding",
+        "experimental-design",
+        "model-optimization"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2609.39933",
+        "https://arxiv.org/html/2609.39933v2",
+        "https://arxiv.org/pdf/2609.39933v2",
+        "https://1xbq1.github.io/"
+      ],
+      "checked": "2026-12-09",
+      "added_on": "2026-12-09",
+      "status": "First submitted 30 September 2026 and revised 4 December 2026. The first author lists the work as a preprint. The paper describes supplementary code archives and a planned public repository. Access to a released implementation was not verified.",
+      "work_id": "conflictguide",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#conflictguide",
+      "code_links": []
+    },
+    {
       "id": "scientisttwo-system",
       "name": "ScientistTwo",
       "kind": "system",
@@ -10997,6 +11215,42 @@
       ]
     },
     {
+      "year": 2026,
+      "checked": "2026-12-09",
+      "added_on": "2026-12-09",
+      "id": "kickbench",
+      "name": "KickBench",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "date": "2026",
+      "url": "https://github.com/tousifislam/kickbench-tutorial",
+      "paper_url": "https://arxiv.org/abs/2612.10544",
+      "related": [
+        "black-hole-recoil-modeling"
+      ],
+      "evidence": "project",
+      "tags": [
+        "astrophysics",
+        "scientific-modeling",
+        "physical-consistency",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://github.com/tousifislam/kickbench-tutorial",
+        "https://github.com/tousifislam/kickbench-tutorial/blob/3753b4bfa17a679fdbc0990919778a1e850bdf37/kickbench/README.md",
+        "https://arxiv.org/abs/2612.10544",
+        "https://arxiv.org/pdf/2612.10544v1"
+      ],
+      "summary": "The published tutorial documents the aligned-spin task. An agent fits a recoil-speed predictor and estimates its error before an external grader checks predictions and six physical constraints. The author withholds the original test targets and provides a starter exercise with a different split. The associated paper also evaluates precessing spins. The documented tutorial alone cannot reproduce that entire evaluation.",
+      "status": "Year of the public tutorial. The inspected documentation describes 288 hidden numerical-relativity examples and 92 hidden perturbation-theory examples for the aligned-spin task.",
+      "work_id": "black-hole-recoil-modeling",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#kickbench",
+      "code_links": [
+        "https://github.com/tousifislam/kickbench-tutorial",
+        "https://github.com/tousifislam/kickbench-tutorial/blob/3753b4bfa17a679fdbc0990919778a1e850bdf37/kickbench/README.md"
+      ]
+    },
+    {
       "id": "magnolia-tool",
       "name": "Magnolia",
       "kind": "tool",
@@ -11346,6 +11600,121 @@
       "code_links": [
         "https://github.com/AMD-AGI/Repo2Reproduce",
         "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md"
+      ]
+    },
+    {
+      "year": 2026,
+      "date": "2026",
+      "checked": "2026-12-09",
+      "added_on": "2026-12-09",
+      "id": "repo2rocm-system",
+      "name": "Repo2ROCm",
+      "kind": "system",
+      "category": "experimentation",
+      "url": "https://github.com/Gaurav7888/Repo2ROCm",
+      "paper_url": "https://aclanthology.org/2026.emnlp-industry.134/",
+      "evidence": "project",
+      "tags": [
+        "code-available",
+        "reproduction",
+        "scientific-software",
+        "verification"
+      ],
+      "sources": [
+        "https://github.com/Gaurav7888/Repo2ROCm",
+        "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md",
+        "https://aclanthology.org/2026.emnlp-industry.134/",
+        "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+      ],
+      "related": [
+        "repo2rocm",
+        "researchbench-rocm"
+      ],
+      "summary": "Builds an execution environment for a research repository, adapts its accelerator-specific code and runs a repository workload to establish whether the AMD GPU path works. Successful migrations preserve a patch, environment specification, logs and verification evidence. Prior repair outcomes inform later attempts. An optional mode checks an explicit paper metric against a tolerance once functional execution is established.",
+      "status": "The author-linked public repository contains the migration framework, knowledge base and benchmark harness. Documentation inspected at 6b94af62ae61347657c936f261ca00279fc83ef0. A distinct first public software-release day was not verified.",
+      "work_id": "repo2rocm",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#repo2rocm-system",
+      "code_links": [
+        "https://github.com/Gaurav7888/Repo2ROCm",
+        "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md"
+      ]
+    },
+    {
+      "year": 2026,
+      "date": "2026",
+      "checked": "2026-12-09",
+      "added_on": "2026-12-09",
+      "id": "repo2rocm",
+      "name": "Repo2ROCm: An Agentic System for Reproducing Research Code on AMD ROCm GPUs",
+      "kind": "paper",
+      "category": "experimentation",
+      "url": "https://aclanthology.org/2026.emnlp-industry.134/",
+      "code_url": "https://github.com/Gaurav7888/Repo2ROCm",
+      "evidence": "peer-reviewed",
+      "tags": [
+        "reproduction",
+        "scientific-software",
+        "execution-verification",
+        "gpu-portability"
+      ],
+      "sources": [
+        "https://aclanthology.org/2026.emnlp-industry.134/",
+        "https://aclanthology.org/2026.emnlp-industry.134.pdf",
+        "https://doi.org/10.18653/2026.emnlp-industry.134",
+        "https://github.com/Gaurav7888/Repo2ROCm",
+        "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md",
+        "https://arxiv.org/html/2612.07445v1"
+      ],
+      "related": [
+        "repo2rocm-system",
+        "researchbench-rocm",
+        "repo2reproduce"
+      ],
+      "summary": "Tests whether agents can run published ML repositories on AMD GPUs while preserving the intended computation. Repo2ROCm plans the port, repairs environment and code issues, then checks runtime evidence. The authors verified functional execution for 59 of 60 repositories, compared with 18 out of the box. Only two separate case studies checked paper-reported metrics. One matched, and the other ran successfully but missed the reported speedup.",
+      "status": "Peer-reviewed EMNLP 2026 Industry Track paper, October 2026, pages 2265–2278. The proceedings specify the month without an individual publication day. Repo2Reproduce is a later system and paper that extend this work.",
+      "work_id": "repo2rocm",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#repo2rocm",
+      "code_links": [
+        "https://github.com/Gaurav7888/Repo2ROCm",
+        "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md"
+      ]
+    },
+    {
+      "year": 2026,
+      "date": "2026",
+      "checked": "2026-12-09",
+      "added_on": "2026-12-09",
+      "id": "researchbench-rocm",
+      "name": "ResearchBench (Repo2ROCm)",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "url": "https://github.com/Gaurav7888/Repo2ROCm/tree/main/benchmark",
+      "paper_url": "https://aclanthology.org/2026.emnlp-industry.134/",
+      "evidence": "project",
+      "tags": [
+        "research-evaluation",
+        "reproduction",
+        "gpu-portability"
+      ],
+      "sources": [
+        "https://github.com/Gaurav7888/Repo2ROCm/tree/main/benchmark",
+        "https://github.com/Gaurav7888/Repo2ROCm/tree/6b94af62ae61347657c936f261ca00279fc83ef0/benchmark",
+        "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md",
+        "https://aclanthology.org/2026.emnlp-industry.134/",
+        "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+      ],
+      "related": [
+        "repo2rocm",
+        "repo2rocm-system"
+      ],
+      "summary": "Evaluates whether 60 research repositories can execute a real workload on AMD ROCm. The accompanying release lists repositories and includes a benchmark runner and scoring tools. The paper separately compares four same-backbone agents on ten selected repositories using a portability score that accounts for the executed code path, workload, environment and process evidence. The 60-repository table reports functional execution outcomes.",
+      "status": "ResearchBench is introduced in the October 2026 proceedings article. The inspected release contains a 60-repository inventory and benchmark harness. Repo2ReproduceBench belongs to the successor study.",
+      "work_id": "repo2rocm",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#researchbench-rocm",
+      "code_links": [
+        "https://github.com/Gaurav7888/Repo2ROCm/tree/main/benchmark",
+        "https://github.com/Gaurav7888/Repo2ROCm/tree/6b94af62ae61347657c936f261ca00279fc83ef0/benchmark",
+        "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md"
       ]
     },
     {
@@ -13387,12 +13756,12 @@
     {
       "id": "verification",
       "label": "Verification",
-      "count": 34
+      "count": 36
     },
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 27
+      "count": 29
     },
     {
       "id": "human-ai-collaboration",
@@ -13440,13 +13809,13 @@
       "count": 12
     },
     {
-      "id": "evaluation",
-      "label": "Evaluation",
-      "count": 11
-    },
-    {
       "id": "scientific-coding",
       "label": "Scientific coding",
+      "count": 12
+    },
+    {
+      "id": "evaluation",
+      "label": "Evaluation",
       "count": 11
     },
     {
@@ -13480,8 +13849,18 @@
       "count": 9
     },
     {
+      "id": "scientific-software",
+      "label": "Scientific software",
+      "count": 9
+    },
+    {
       "id": "chemistry",
       "label": "Chemistry",
+      "count": 8
+    },
+    {
+      "id": "experimental-design",
+      "label": "Experimental design",
       "count": 8
     },
     {
@@ -13490,18 +13869,8 @@
       "count": 8
     },
     {
-      "id": "scientific-software",
-      "label": "Scientific software",
-      "count": 8
-    },
-    {
       "id": "code-execution",
       "label": "Code execution",
-      "count": 7
-    },
-    {
-      "id": "experimental-design",
-      "label": "Experimental design",
       "count": 7
     },
     {
@@ -13570,6 +13939,16 @@
       "count": 4
     },
     {
+      "id": "held-out-evaluation",
+      "label": "Held out evaluation",
+      "count": 4
+    },
+    {
+      "id": "reproduction",
+      "label": "Reproduction",
+      "count": 4
+    },
+    {
       "id": "scientific-computing",
       "label": "Scientific computing",
       "count": 4
@@ -13592,11 +13971,6 @@
     {
       "id": "evidence",
       "label": "Evidence",
-      "count": 3
-    },
-    {
-      "id": "held-out-evaluation",
-      "label": "Held out evaluation",
       "count": 3
     },
     {
@@ -13640,8 +14014,8 @@
       "count": 3
     },
     {
-      "id": "reproduction",
-      "label": "Reproduction",
+      "id": "scientific-modeling",
+      "label": "Scientific modeling",
       "count": 3
     },
     {
@@ -13677,6 +14051,16 @@
     {
       "id": "astronomy",
       "label": "Astronomy",
+      "count": 2
+    },
+    {
+      "id": "astrophysics",
+      "label": "Astrophysics",
+      "count": 2
+    },
+    {
+      "id": "automated-research",
+      "label": "Automated research",
       "count": 2
     },
     {
@@ -13945,11 +14329,6 @@
       "count": 1
     },
     {
-      "id": "astrophysics",
-      "label": "Astrophysics",
-      "count": 1
-    },
-    {
       "id": "atomic-claims",
       "label": "Atomic claims",
       "count": 1
@@ -13957,11 +14336,6 @@
     {
       "id": "auto-research",
       "label": "Auto research",
-      "count": 1
-    },
-    {
-      "id": "automated-research",
-      "label": "Automated research",
       "count": 1
     },
     {
@@ -14155,6 +14529,11 @@
       "count": 1
     },
     {
+      "id": "execution-verification",
+      "label": "Execution verification",
+      "count": 1
+    },
+    {
       "id": "experimental-validation",
       "label": "Experimental validation",
       "count": 1
@@ -14202,6 +14581,16 @@
     {
       "id": "governance",
       "label": "Governance",
+      "count": 1
+    },
+    {
+      "id": "gpu-portability",
+      "label": "Gpu portability",
+      "count": 1
+    },
+    {
+      "id": "gravitational-waves",
+      "label": "Gravitational waves",
       "count": 1
     },
     {
@@ -14385,6 +14774,11 @@
       "count": 1
     },
     {
+      "id": "model-optimization",
+      "label": "Model optimization",
+      "count": 1
+    },
+    {
       "id": "model-selection",
       "label": "Model selection",
       "count": 1
@@ -14477,6 +14871,11 @@
     {
       "id": "peer-review",
       "label": "Peer review",
+      "count": 1
+    },
+    {
+      "id": "physical-consistency",
+      "label": "Physical consistency",
       "count": 1
     },
     {
@@ -14640,11 +15039,6 @@
       "count": 1
     },
     {
-      "id": "scientific-modeling",
-      "label": "Scientific modeling",
-      "count": 1
-    },
-    {
       "id": "scientific-optimization",
       "label": "Scientific optimization",
       "count": 1
@@ -14702,6 +15096,11 @@
     {
       "id": "skill-evolution",
       "label": "Skill evolution",
+      "count": 1
+    },
+    {
+      "id": "skill-selection",
+      "label": "Skill selection",
       "count": 1
     },
     {
@@ -14883,6 +15282,17 @@
         [
           "recursive-eureka-machine-system",
           "recursive-flint-tool"
+        ]
+      ]
+    },
+    {
+      "source": "repo2reproduce",
+      "target": "repo2rocm",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "repo2reproduce",
+          "repo2rocm"
         ]
       ]
     },
@@ -16658,6 +17068,75 @@
           "basis": "paper-report",
           "sources": [
             "https://arxiv.org/pdf/2612.07445v1"
+          ]
+        }
+      }
+    },
+    {
+      "system_id": "repo2rocm-system",
+      "short_name": "Repo2ROCm",
+      "checked": "2026-12-09",
+      "limitations": "Scientific metric verification was limited to two cases. A single automatic judge graded path fidelity on a manually selected evaluation panel, and the proceedings and current README describe different GPU models.",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-industry.134.pdf",
+          "label": "Final 14-page proceedings paper",
+          "locator": "Sections 2–3.4 and Limitations, Figure 1, Tables 1–5, Appendices A–D"
+        },
+        {
+          "url": "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md",
+          "label": "Original framework at inspected revision",
+          "locator": "Operating modes, Workflow, Functional reproduction, Result reproduction, Benchmark harness and Limitations"
+        }
+      ],
+      "dimensions": {
+        "human_involvement": {
+          "text": "The user supplies a research repository. In the evaluation, researchers selected repositories and defined tasks and the grading rubric. The software plans and attempts the migration.",
+          "basis": "paper-report",
+          "sources": [
+            "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The planner proposes compatibility repairs for an existing workload. Open-ended scientific hypothesis generation was outside the reported task.",
+          "basis": "paper-report",
+          "sources": [
+            "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+          ]
+        },
+        "experiment_execution": {
+          "text": "The executor builds the environment, adapts code and runs a repository workload. A limited optional mode attempts an explicit paper experiment.",
+          "basis": "paper-report",
+          "sources": [
+            "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+          ]
+        },
+        "memory": {
+          "text": "The system stores prior repair actions and outcomes, retrieves similar failures and distills completed trajectories to guide subsequent repositories.",
+          "basis": "paper-report",
+          "sources": [
+            "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+          ]
+        },
+        "verification": {
+          "text": "Functional verification requires runtime evidence of GPU-backed work. A separate metric verifier compares outputs with explicit target values and tolerances.",
+          "basis": "paper-report",
+          "sources": [
+            "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+          ]
+        },
+        "available_code": {
+          "text": "The public repository documents the migration system, benchmark harness, operating modes and artifact formats.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The paper reports 60 functional migrations, a ten-repository same-model comparison, a 20-repository paired memory ablation and two paper-metric case studies.",
+          "basis": "paper-report",
+          "sources": [
+            "https://aclanthology.org/2026.emnlp-industry.134.pdf"
           ]
         }
       }

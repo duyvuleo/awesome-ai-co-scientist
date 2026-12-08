@@ -1731,5 +1731,36 @@
       "repo2reproduce-bench"
     ],
     "status": "Public Apache-2.0 framework. The authors describe an internal pilot. The documentation establishes the workflow and software requirements; adoption and broad operational reliability remain unmeasured."
+  },
+  {
+    "year": 2026,
+    "date": "2026",
+    "checked": "2026-12-09",
+    "added_on": "2026-12-09",
+    "id": "repo2rocm-system",
+    "name": "Repo2ROCm",
+    "kind": "system",
+    "category": "experimentation",
+    "url": "https://github.com/Gaurav7888/Repo2ROCm",
+    "paper_url": "https://aclanthology.org/2026.emnlp-industry.134/",
+    "evidence": "project",
+    "tags": [
+      "code-available",
+      "reproduction",
+      "scientific-software",
+      "verification"
+    ],
+    "sources": [
+      "https://github.com/Gaurav7888/Repo2ROCm",
+      "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md",
+      "https://aclanthology.org/2026.emnlp-industry.134/",
+      "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+    ],
+    "related": [
+      "repo2rocm",
+      "researchbench-rocm"
+    ],
+    "summary": "Builds an execution environment for a research repository, adapts its accelerator-specific code and runs a repository workload to establish whether the AMD GPU path works. Successful migrations preserve a patch, environment specification, logs and verification evidence. Prior repair outcomes inform later attempts. An optional mode checks an explicit paper metric against a tolerance once functional execution is established.",
+    "status": "The author-linked public repository contains the migration framework, knowledge base and benchmark harness. Documentation inspected at 6b94af62ae61347657c936f261ca00279fc83ef0. A distinct first public software-release day was not verified."
   }
 ]

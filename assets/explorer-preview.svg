@@ -4,10 +4,10 @@
 <rect width="1200" height="390" rx="18" fill="#f5f7f5"/>
 <text x="36" y="45" font-family="system-ui,sans-serif" font-size="13" letter-spacing="2" fill="#537568">EXPLORE THE COLLECTION</text>
 <text x="36" y="88" font-family="Georgia,serif" font-size="32" fill="#182d2a">Follow the ideas. Inspect the evidence.</text>
-<text x="36" y="121" font-family="system-ui,sans-serif" font-size="15" fill="#526561">179 grouped works · 248 catalog records · Click to explore</text>
+<text x="36" y="121" font-family="system-ui,sans-serif" font-size="15" fill="#526561">183 grouped works · 255 catalog records · Click to explore</text>
 <line x1="688" y1="151" x2="688" y2="350" stroke="#d4dfd9"/>
-<text x="36" y="190" font-family="system-ui,sans-serif" font-size="26.7" fill="#176d62">Verification</text>
-<text x="340" y="190" font-family="system-ui,sans-serif" font-size="25.4" fill="#176d62">Research evaluation</text>
+<text x="36" y="190" font-family="system-ui,sans-serif" font-size="27.0" fill="#176d62">Verification</text>
+<text x="340" y="190" font-family="system-ui,sans-serif" font-size="25.8" fill="#176d62">Research evaluation</text>
 <text x="50" y="238" font-family="system-ui,sans-serif" font-size="25.2" fill="#176d62">Human–AI collaboration</text>
 <text x="380" y="235" font-family="system-ui,sans-serif" font-size="25.2" fill="#176d62">Machine learning</text>
 <text x="36" y="282" font-family="system-ui,sans-serif" font-size="23.9" fill="#176d62">Hypothesis generation</text>
@@ -19,13 +19,13 @@
 <line x1="937" y1="245" x2="1014.5" y2="310.8179306876173" stroke="#bbd1c6" stroke-dasharray="4 4"/>
 <circle cx="1014.5" cy="310.8179306876173" r="8" fill="#397f9c"><title>AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning</title></circle>
 <line x1="937" y1="245" x2="859.5" y2="310.8179306876174" stroke="#bbd1c6" stroke-dasharray="4 4"/>
-<circle cx="859.5" cy="310.8179306876174" r="8" fill="#397f9c"><title>Verification by design for AI-generated scientific software: a controlled experiment</title></circle>
+<circle cx="859.5" cy="310.8179306876174" r="8" fill="#397f9c"><title>Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction</title></circle>
 <line x1="937" y1="245" x2="782.0" y2="245.0" stroke="#bbd1c6" stroke-dasharray="4 4"/>
-<circle cx="782.0" cy="245.0" r="8" fill="#397f9c"><title>An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis</title></circle>
+<circle cx="782.0" cy="245.0" r="8" fill="#397f9c"><title>Verification by design for AI-generated scientific software: a controlled experiment</title></circle>
 <line x1="937" y1="245" x2="859.4999999999999" y2="179.18206931238268" stroke="#bbd1c6" stroke-dasharray="4 4"/>
-<circle cx="859.4999999999999" cy="179.18206931238268" r="8" fill="#397f9c"><title>PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090</title></circle>
+<circle cx="859.4999999999999" cy="179.18206931238268" r="8" fill="#397f9c"><title>An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis</title></circle>
 <line x1="937" y1="245" x2="1014.5" y2="179.18206931238268" stroke="#bbd1c6" stroke-dasharray="4 4"/>
-<circle cx="1014.5" cy="179.18206931238268" r="8" fill="#397f9c"><title>DeltaScience: Benchmarking AI Agents on Real Scientific Problems</title></circle>
+<circle cx="1014.5" cy="179.18206931238268" r="8" fill="#397f9c"><title>PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090</title></circle>
 <circle cx="937" cy="245" r="29" fill="#176d62"/>
 <text x="937" y="250" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="white">Theme</text>
 <text x="937" y="356" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#526561">Verification · shared tags, not citations</text>

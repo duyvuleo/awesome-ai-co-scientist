@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Capability and evidence matrix](capability-matrix.md) · [Reproducibility reports](reproducibility.md)
 
-**Evidence reviewed: 8 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
+**Evidence reviewed: 9 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
 
 ## 1. Autonomy depends on where human work enters
 
@@ -95,6 +95,8 @@ There is also a practical tension: a single-seed runtime-coordination study foun
 **Additional evidence.** In AutoModelX, one proposed change passed a delayed check against an older baseline. Another change had already advanced the baseline. The authors integrated the proposal with that newer version, tested it again and withheld it after it failed. **Interpretation.** Recording the candidate alone leaves out part of the evidence. A claim that a change is ready to promote needs the baseline version on which it passed. The single trace illustrates why retesting can change a decision, but cannot estimate how often this happens. [AutoModelX, Figure 9](https://arxiv.org/pdf/2612.03221v1).
 
 **Additional evidence.** In The Placebo Improvement, seven model configurations made false improvement claims in 0–3% of scored episodes when allowed to abstain. Their rates of reaching a decision ranged from 3% to 84%. A separate comparison found more false claims when agents were given an improvement goal and required to decide, although the runs they requested could also change. **Interpretation.** A low false-claim rate can reflect caution or an inability to decide. Report decision frequency alongside false claims, and test whether agents still recognize genuine improvements. [The Placebo Improvement, Sections 3–5 and Appendix A](https://arxiv.org/html/2612.02507v1).
+
+**Additional evidence.** In the black-hole recoil study, agents using expert guidance underestimated their precessing-spin prediction error in one of nine reports. Raising the nine unguided estimates by 10% yielded the same count while preserving every prediction. The instructions themselves advised an upward adjustment. **Interpretation.** A decrease in underestimates alone gives limited evidence that an agent can tell which fits are accurate. Compare the size and direction of its errors against a fixed adjustment and check whether its estimates distinguish better fits from worse ones. [Recoil study, Figure 9 and Section VI-E](https://arxiv.org/html/2612.10544v1).
 
 ## 4. Memory, workflow adaptation, and model learning need separate tests
 

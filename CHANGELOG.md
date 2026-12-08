@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-09
+
+- Added the Repo2ROCm proceedings paper, framework and ResearchBench inventory. The authors verified GPU execution for 59 of 60 repositories. They checked agreement with a published metric in two cases and found one match.
+- Added the black-hole recoil modeling paper, its KickBench tutorial and the separate gwskills study. The reviews distinguish passing physical checks, predicting held-out outcomes and finding the relevant skill. The recoil paper’s separate supplement remains unverified.
+- Added ConflictGuide v2. The review distinguishes measurements used during model search from a separate evaluation of proposed measurements that were never run.
+
 ## 2026-12-08
 
 - Added Repo2Reproduce, its AMD framework and Repo2ReproduceBench. The paper reports 21 matches in 25 tasks against 13 for the baseline. Its methods and limitations give different scalar tolerances, and the public benchmark README lists 22 papers.
