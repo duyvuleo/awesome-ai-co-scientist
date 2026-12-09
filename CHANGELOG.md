@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-10
+
+- Added AI4Sci-Bench and its public benchmark. The paper reports results on 100 tasks. The public release documents 33 packaged tasks, with reference access required for grading.
+- Added the Terminal-Bench-Science task analysis and Query-ATLAS v2. The former compares four models on 27 selected tasks. In the latter, the adaptive and fixed searches each passed 47 of 84 eligible extrapolation settings.
+- Added the gwBenchmarks paper and benchmark. Updated the gwskills paper and appraisal after verifying the public gwSkills library, and added a tool entry for the released files.
+
 ## 2026-12-09
 
 - Added the Repo2ROCm proceedings paper, framework and ResearchBench inventory. The authors verified GPU execution for 59 of 60 repositories. They checked agreement with a published metric in two cases and found one match.

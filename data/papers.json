@@ -3620,11 +3620,17 @@
     "sources": [
       "https://arxiv.org/abs/2612.10543",
       "https://arxiv.org/html/2612.10543v1",
-      "https://arxiv.org/pdf/2612.10543v1"
+      "https://arxiv.org/pdf/2612.10543v1",
+      "https://github.com/tousifislam/gwSkills",
+      "https://github.com/tousifislam/gwSkills/blob/1a1f04c518dbaae7de63829398cc4faeee337f07/README.md"
     ],
-    "checked": "2026-12-09",
+    "checked": "2026-12-10",
     "added_on": "2026-12-09",
-    "status": "arXiv v1, submitted 2 December 2026. The paper describes a 112-skill library. The named public repository and its GitHub API record returned 404 when checked. A software release and an archival publication were unverified."
+    "status": "Preprint v1, submitted 2 December 2026. The authors describe a 112-skill experimental library. The publicly accessible repository was verified on 10 December. Its README describes 111 software code maps. The experimental skill pool and public code-map count have different scopes.",
+    "code_url": "https://github.com/tousifislam/gwSkills",
+    "related": [
+      "gwskills-library"
+    ]
   },
   {
     "id": "conflictguide",
@@ -3685,5 +3691,118 @@
     ],
     "summary": "Tests whether agents can run published ML repositories on AMD GPUs while preserving the intended computation. Repo2ROCm plans the port, repairs environment and code issues, then checks runtime evidence. The authors verified functional execution for 59 of 60 repositories, compared with 18 out of the box. Only two separate case studies checked paper-reported metrics. One matched, and the other ran successfully but missed the reported speedup.",
     "status": "Peer-reviewed EMNLP 2026 Industry Track paper, October 2026, pages 2265–2278. The proceedings specify the month without an individual publication day. Repo2Reproduce is a later system and paper that extend this work."
+  },
+  {
+    "id": "ai4sci-bench",
+    "name": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-08",
+    "url": "https://arxiv.org/abs/2612.13502",
+    "summary": "Tests agents on 100 computational analyses contributed by research groups. Agents choose a method from supplied inputs and tools, and a separate verifier reruns their code against sealed references or milestones. Across seven models, the best single-attempt pass rate was 24.3%. One agent result prompted a verified correction to a reference, while a report audit found 15 passing submissions whose written claims contradicted their own outputs. The published pass rates retain those 15.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-workflows",
+      "research-evaluation",
+      "verification",
+      "human-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.13502",
+      "https://arxiv.org/pdf/2612.13502v1",
+      "https://labs.scale.com/papers/ai4sci",
+      "https://labs.scale.com/ai4science",
+      "https://github.com/scaleapi/ai4sci-benchmark-public",
+      "https://github.com/scaleapi/ai4sci-benchmark-public/blob/21658b8b76941e7f934354b37cbad0b768f344bd/README.md"
+    ],
+    "checked": "2026-12-10",
+    "added_on": "2026-12-10",
+    "code_url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+    "related": [
+      "ai4sci-bench-benchmark"
+    ],
+    "status": "arXiv v1 submitted 8 December 2026. Scale Labs announced the benchmark on 7 December. No journal or proceedings record was verified. The paper reports the full 100-task evaluation."
+  },
+  {
+    "id": "terminal-bench-science-analysis",
+    "name": "A Task-Level Analysis of Terminal-Bench-Science",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.11203",
+    "summary": "Examines what the 70 Terminal-Bench-Science tasks ask agents to infer and which information expert reference solutions use. The authors compared four models on 27 selected tasks, with one run per model and task. Opus 5.5 passed 11 of 14 tasks with synthetic or deliberately modified data and two of eight using real scientific data. The selection and difficulty of the tasks limit what the contrast establishes about data provenance.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "scientific-reasoning",
+      "data-provenance",
+      "benchmark-analysis"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.11203",
+      "https://arxiv.org/pdf/2612.11203v2",
+      "https://bubble65.github.io/Terminal-Bench-Science-Analysis/"
+    ],
+    "checked": "2026-12-10",
+    "added_on": "2026-12-10",
+    "status": "First submitted 7 December 2026 and revised the next day. Analyzes Terminal-Bench-Science 0.1."
+  },
+  {
+    "id": "query-atlas",
+    "name": "Towards Agentic Scientific Discovery in Distributed Systems",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-11-15",
+    "url": "https://arxiv.org/abs/2611.20031",
+    "summary": "Query-ATLAS searches for one equation across three simulated clients that observe different input ranges. A language model selects search tools using errors from each client and earlier proposals. Across eight development tasks, adaptive search passed 64 of 96 in-distribution tests versus 59 for a fixed workflow. Both passed 47 of 84 eligible extrapolation tests. The detailed six-task analysis was selected after observing outcomes, and the adaptive workflow used more model calls.",
+    "evidence": "preprint",
+    "tags": [
+      "symbolic-regression",
+      "distributed-learning",
+      "scientific-reasoning",
+      "tool-use"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2611.20031",
+      "https://arxiv.org/html/2611.20031v2",
+      "https://arxiv.org/pdf/2611.20031v2"
+    ],
+    "checked": "2026-12-10",
+    "added_on": "2026-12-10",
+    "status": "arXiv v1 first submitted 15 November 2026. The current v2 is dated 7 December 2026. Its full text and abstract agree on the study reviewed here. No individual journal or proceedings record was verified."
+  },
+  {
+    "id": "gwbenchmarks",
+    "name": "gwBenchmarks: Stress-Testing LLM Agents on High-Precision Gravitational Wave Astronomy",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-05-11",
+    "url": "https://arxiv.org/abs/2605.11269",
+    "code_url": "https://github.com/tousifislam/gwBenchmarks",
+    "summary": "Evaluates scientific agents on eight gravitational-wave modeling tasks. The authors check whether submissions satisfy the task rules, score eligible models on the full validation sets and inspect saved work records. Thirteen of fifteen agent configurations reached outcome scoring. The lowest-error analytic waveform used a prohibited learned representation and was excluded from the compliant ranking. Run budgets differed across configurations.",
+    "evidence": "preprint",
+    "tags": [
+      "gravitational-waves",
+      "scientific-modeling",
+      "research-evaluation",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2605.11269",
+      "https://arxiv.org/pdf/2605.11269v2",
+      "https://arxiv.org/html/2605.11269v2",
+      "https://github.com/tousifislam/gwBenchmarks",
+      "https://github.com/tousifislam/gwBenchmarks/blob/6ed0b8f7a8812412332608dc96fb95704ad603e8/README.md"
+    ],
+    "related": [
+      "gwbenchmarks-benchmark"
+    ],
+    "status": "First submitted 11 May 2026 and revised 20 September 2026. No journal or archival proceedings record was verified.",
+    "checked": "2026-12-10",
+    "added_on": "2026-12-10"
   }
 ]

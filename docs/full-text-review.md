@@ -9,7 +9,7 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 169 |
+| Full text appraised | 173 |
 | Partial appraisal; access gaps | 9 |
 | Appraisal incomplete | 1 |
 
@@ -23,6 +23,8 @@ Order follows associated catalog dates; these are not inferred publication dates
 
 | Catalog date | Work | Reading coverage |
 | --- | --- | --- |
+| 2026-12-08 | [AI4Sci-Bench: End-To-End Science Tasks for AI Agents](#ai4sci-bench) | Full text |
+| 2026-12-07 | [A Task-Level Analysis of Terminal-Bench-Science](#terminal-bench-science-analysis) | Full text |
 | 2026-12-04 | [Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm](#repo2reproduce) | Full text |
 | 2026-12-02 | ["Alongside us and not against us": Scientists on How Scientific AI Agents Can be Developed Responsibly](#scientists-responsible-agent-development) | Full text |
 | 2026-12-02 | [AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning](#automodelx) | Full text |
@@ -51,6 +53,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-11-16 | [AI Scientist Discovered Robust Quantum Control](#qora-quantum-control) | Full text |
 | 2026-11-16 | [DiscoveryAgent: A Framework for Scientist-centric Agentic AI](#discoveryagent-scientist-centric) | Full text |
 | 2026-11-15 | [Eliciting Research Taste in LLMs through Future Research Direction Choice](#research-taste-future-direction-choice) | Full text |
+| 2026-11-15 | [Towards Agentic Scientific Discovery in Distributed Systems](#query-atlas) | Full text |
 | 2026-11-13 | [Interpretable weight-space programming builds transparent transformers and brain encoding models](#interpretable-weight-space-programming) | Full text |
 | 2026-11-11 | [NIBench: benchmarking autonomous AI agents for execution, skill evolution and scientific judgment in neuroimaging](#nibench) | Full text |
 | 2026-11-11 | [Science Prediction Universe](#science-prediction-universe) | Full text |
@@ -134,6 +137,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-05-19 | [Empirical Research Assistance: An AI system to help scientists write expert-level empirical software](#empirical-research-assistance) | Full text |
 | 2026-05-19 | [Robin: A multi-agent system for automating scientific discovery](#robin) | Full text |
 | 2026-05-13 | [PolitNuggets: Benchmarking Agentic Discovery of Long-Tail Political Facts](#politnuggets) | Full text |
+| 2026-05-11 | [gwBenchmarks: Stress-Testing LLM Agents on High-Precision Gravitational Wave Astronomy](#gwbenchmarks) | Full text |
 | 2026-05-09 | [MDGYM: Benchmarking AI Agents on Molecular Simulations](#mdgym) | Full text |
 | 2026-05-03 | [NORA: A Harness-Engineered Autonomous Research Agent for End-to-End Spatial Data Science](#nora-spatial-research) | Full text |
 | 2026-04-06 | [PaperOrchestra](#paperorchestra-tool) | Full text |
@@ -202,6 +206,38 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2023-05-23 | [SciMON: Scientific Inspiration Machines Optimized for Novelty](#scimon) | Full text |
 | 2021 | [ASReview LAB](#asreview-tool) | Full text |
 | 2009-04-03 | [The Automation of Science (Robot Scientist Adam)](#robot-scientist-adam) | Partial |
+
+<a id="ai4sci-bench"></a>
+
+## AI4Sci-Bench: End-To-End Science Tasks for AI Agents
+
+**Version:** arXiv:2612.13502v1, submitted 8 December 2026 at 16:58:42 UTC. Publisher announcement dated 7 December 2026.. **Reading status:** Full text. **Recorded:** 2026-12-10. **Coverage:** Reviewed the 41-page v1 manuscript, including the evaluation and audit methods, aggregate results, and Appendices A–D on task-level scores, selected expert feedback, failure analysis, related benchmarks and validity. Inspected official release documentation and public package metadata. No research data, task bundles, sealed references or experiment runs were accessed.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Researchers proposed 168 designs. The authors set aside 12 solved during development, retired 56 and retained 100 across six fields. Domain experts and reviewers checked input sufficiency, output contracts, reference solutions or milestones, and control submissions before freezing tasks. Agents chose a method within a supplied software environment and 1.5–8 hour limit. Laboratory work that required live instruments was converted into offline tasks. A separate verifier reran submitted code. Seven models in their native harnesses produced ten model/effort settings, each with three attempts on every task. The paper counts refusals as failures and reports task-weighted rates with bootstrap intervals. |
+| Evaluation | The best reported single-attempt pass rate was 24.3%. GPT-6.2 Astra at high effort passed 35/100 tasks at least once and 14/100 on all three attempts. The corresponding at-least-once counts were 15/20 known-answer tasks, 12/41 expert workflows and 8/39 open problems. Across all settings, 31/100 tasks received no pass. The verifier accepted 426 submissions. Two model judges reviewed 2,842 of the 3,000 attempts, finding three false-positive passes. Three additional late passes were removed, leaving 420 counted passes. In 15 of those, a report made claims contradicted by its own outputs. These still counted toward pass rates. A maintainer reproduced one result that prompted a contributing group’s reference to be revised. |
+| Interpretation and limits | The sample favors computational analyses that can be packaged, objectively scored and made difficult for current agents. Each task supplies the question and acceptable outputs. The results do not estimate performance on all laboratory work or sustained research programs. The four tasks classified as having no known answer received zero complete passes in 120 attempts, and one blind prediction received zero in 30. The remaining open-problem tasks use held-out data and a baseline. Selected expert comments and sign-off on the 100 task definitions do not constitute independent human adjudication of all 3,000 attempts. Verifier acceptance and report accuracy are separate outcomes. Cross-provider results also depend on the harnesses and resource policies used. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.13502) — v1 submission history and canonical title · [Complete v1 preprint](https://arxiv.org/pdf/2612.13502v1) — Sections 2–5, Figures 3–6 and Tables 3–6 for task selection, sign-off, metrics and audits. Appendices A–D, especially Tables 7–11 and Figure 10, for denominators, expert feedback and grading scope. · [Pinned benchmark README](https://github.com/scaleapi/ai4sci-benchmark-public/blob/21658b8b76941e7f934354b37cbad0b768f344bd/README.md) — Tasks, Results, What is public and what is gated, and License · [Official benchmark dataset metadata](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) — Gated package identified by the paper and repository. No data files accessed. · [Scale Labs benchmark release](https://labs.scale.com/blog/ai4sci) — Publisher’s launch announcement dated 7 December 2026.
+
+Catalog: [AI4Sci-Bench: End-To-End Science Tasks for AI Agents](papers.md#ai4sci-bench) · [AI4Sci-Bench](benchmarks.md#ai4sci-bench-benchmark).
+
+<a id="terminal-bench-science-analysis"></a>
+
+## A Task-Level Analysis of Terminal-Bench-Science
+
+**Version:** arXiv:2612.11203v2, revised 8 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-10. **Coverage:** Reviewed the 34-page v2 manuscript, including its task-design and trajectory comparisons, Table 1, the category comparison in Figure 10, mathematical extensions in Figures 11–12 and references.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors examined prompts, source materials, reference solutions, grading rules and agent trajectories for all 70 inaugural tasks. They distinguished information used in constructing a reference solution from information available to the solver at run time. They selected 27 tasks for a local comparison and ran each of four model configurations once per task. Separately they used 17 mathematics tasks to organize possible new task designs. |
+| Evaluation | The comparison comprised 108 runs. Opus 5.5 passed 11 of 14 synthetic or controlled-modification tasks, three of five tasks centered on machine learning, and two of eight tasks using real scientific materials. In a glacier-lake classification task, a valid submission reached 50% agreement with the primary annotator and missed the passing threshold. On three new optimization demonstrations the model passed one task initially and two under the reported Max re-evaluation. |
+| Interpretation and limits | The authors chose representative examples and ran each configuration once per selected task. The categories differ in scientific content, tool requirements and grading criteria. Their pass rates cannot isolate the effect of data provenance. A reference solution may encode knowledge unavailable to an agent. Only three optimization demonstrations received the new instance-level evaluation. |
+
+Sources: [Submission history](https://arxiv.org/abs/2612.11203) — v1 and v2 records · [Versioned paper](https://arxiv.org/pdf/2612.11203v2) — Sections 2–5, Table 1 and Figures 10–12 · [Authors’ analysis site](https://bubble65.github.io/Terminal-Bench-Science-Analysis/) — Project linked in the manuscript.
+
+Catalog: [A Task-Level Analysis of Terminal-Bench-Science](papers.md#terminal-bench-science-analysis).
 
 <a id="repo2reproduce"></a>
 
@@ -279,9 +315,9 @@ Catalog: [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference 
 | Evaluation | The main panel reports five sessions per tested model and configuration. Haiku 4.5 loaded a relevant skill in 30 of 30 waveform-surrogate sessions with two curated skills and zero of 30 after eight distractors were added. Given the full library, Jev routing restored loading in all 20 sessions on that task and recovered the curated-only median waveform error. On BeyondGRBench, the routed agent loaded a relevant skill in 19 of 20 sessions, yet its median score of 3.89 was worse than the unmodified reference score of 1. On 24 general SkillsBench tasks, full-library loading rose from 2 to 23 sessions with Jev. |
 | Interpretation and limits | The library-size and routing comparisons center on Haiku 4.5. The general SkillsBench experiment measured loading over one session per task and condition. Scientific performance was measured on the four astronomy tasks. The validation loop combines instructions, tools and, on two tasks, a working initial candidate. Figure 2 aggregates scores over valid submissions, while Appendix A assigns protocol scores to invalid open-weight submissions. Success rates and score denominators therefore matter when comparing conditions. |
 
-Sources: [arXiv submission record](https://arxiv.org/abs/2612.10543) — v1 date and author-provided software availability comment · [Versioned full text](https://arxiv.org/html/2612.10543v1) — Sections 1–4, especially the routing comparison and the SkillsBench transfer experiment · [Versioned PDF](https://arxiv.org/pdf/2612.10543v1) — Figures 1–6, especially Figure 4 panels b–c and Appendices A–B on valid-session scoring and additional models.
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.10543) — v1 date and author-provided software availability comment · [Versioned full text](https://arxiv.org/html/2612.10543v1) — Sections 1–4, especially the routing comparison and the SkillsBench transfer experiment · [Versioned PDF](https://arxiv.org/pdf/2612.10543v1) — Figures 1–6, especially Figure 4 panels b–c and Appendices A–B on valid-session scoring and additional models · [Pinned public library README](https://github.com/tousifislam/gwSkills/blob/1a1f04c518dbaae7de63829398cc4faeee337f07/README.md) — Library layout, software code maps, checks, sister repositories and the two cited December papers.
 
-Catalog: [gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research](papers.md#gwskills).
+Catalog: [gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research](papers.md#gwskills) · [gwSkills library](tools.md#gwskills-library).
 
 <a id="black-hole-recoil-modeling"></a>
 
@@ -650,6 +686,22 @@ Catalog: [DiscoveryAgent: A Framework for Scientist-centric Agentic AI](papers.m
 Sources: [Complete article and appendices](https://arxiv.org/html/2611.19794v1) — Sections 2–3 and 5; Appendices A–C; Tables 1–18 · [Matched primary PDF](https://arxiv.org/pdf/2611.19794v1) — Figures 1–7, PDF pp. 2–5 and 11–12; prompt details, pp. 13–16 · [Pinned author release documentation](https://github.com/Lossfunk/research-taste-eval-v1/blob/523b1f0dcac1d3e3821fc175e76442c3e0a72b18/README.md) — Query/response inventory; canonical divergence subset; missing model in author-preference rerun; analysis notebooks.
 
 Catalog: [Eliciting Research Taste in LLMs through Future Research Direction Choice](papers.md#research-taste-future-direction-choice) · [Research Taste Eval](benchmarks.md#research-taste-eval).
+
+<a id="query-atlas"></a>
+
+## Towards Agentic Scientific Discovery in Distributed Systems
+
+**Version:** arXiv:2611.20031v2, 7 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-10. **Coverage:** Read all five pages of v2, including Sections 1–5, Figure 1, Tables 1–2, the reproducibility statement and references. There is no appendix. The v2 abstract and manuscript agree on the four-architecture study. The v1 PDF under the same identifier describes a different evaluation on twelve Feynman tasks. Results below are from v2 only.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | For each scoped query, three simulated clients share an underlying equation and coefficients but observe overlapping or partitioned input ranges. Each client has 60 fitting observations and two validation sets of 20 observations. The controller can request equation proposals, symbolic searches or relevant equation families. Candidate equations are evaluated across clients. Fitting a shared coefficient vector minimizes pooled squared error, whereas acceptance requires a normalized error of at most 0.10 on the worst client and validation split, along with finite predictions and nonconstant validation support. Where possible, the selector chooses a short expression near the best score. The selected equation and shortlist are frozen before official in-distribution and out-of-distribution evaluation. |
+| Evaluation | Four architectures were examined on eight tasks, three seeds, two client arrangements and two query scopes, giving 96 settings per architecture. Across the full suite, Query-ATLAS passed 64/96 validation and 64/96 in-distribution settings versus 62/96 and 59/96 for fixed PySR–LLM. Both passed 47/84 eligible out-of-distribution settings. Twelve restricted settings lacked test observations within the query’s scope. Detailed Tables 1–2 omit two tasks on which neither LLM-guided workflow passed. In this post-hoc subset, median worst-client extrapolation error was 0.0131 for Query-ATLAS and 0.00504 for the fixed workflow. Both made 1,296 local symbolic-search calls. Query-ATLAS used 635 language-model calls and 3.27 summed hours versus 216 calls and 2.58 hours. Validation passes increased on CRK3 (7/12 versus 3/12) but decreased on MatSci3 (9/12 versus 12/12). |
+| Interpretation and limits | All eight tasks were reused during development and the six-task subset was chosen after the results were known. Stored baseline records were checked but the baselines were not rerun. The fixed in-house comparator includes residual search, which was disabled in the adaptive controller, and the two consumed different inference budgets. These differences limit attribution to scheduling alone. The simulated clients do not establish privacy in a distributed deployment. Predictive acceptance under a numerical threshold cannot certify exact symbolic recovery or physical validity. The served model snapshot was not archived. |
+
+Sources: [arXiv submission history](https://arxiv.org/abs/2611.20031) — v1 submitted 15 November and v2 posted 7 December 2026 · [Revised primary article](https://arxiv.org/html/2611.20031v2) — Sections 2–5 on available tools, candidate selection, development tasks, outcomes and limitations · [Complete v2 PDF](https://arxiv.org/pdf/2611.20031v2) — Figure 1 on page 2, Tables 1–2 on pages 3–4 and full eight-task totals on page 4 · [Prior manuscript for version reconciliation](https://arxiv.org/pdf/2611.20031v1) — Title and abstract on page 1 identify the five-architecture Feynman evaluation.
+
+Catalog: [Towards Agentic Scientific Discovery in Distributed Systems](papers.md#query-atlas).
 
 <a id="interpretable-weight-space-programming"></a>
 
@@ -1978,6 +2030,22 @@ Catalog: [Robin: A multi-agent system for automating scientific discovery](paper
 Sources: [ACL Anthology proceedings record](https://aclanthology.org/2026.acl-long.2085/) — ACL 2026 Volume 1, July 2026, pages 45012–45035 and DOI · [Published article and appendices](https://aclanthology.org/2026.acl-long.2085.pdf) — Sections 2–6 and 9–11. Figure 3, Tables 1–4, Appendix A.1.1 audit and ablation, A.2–A.3 contrasts and baselines, A.4–A.5 examples and evaluation prompts. · [arXiv submission and version](https://arxiv.org/abs/2605.14002) — May 13, 2026 submission history for v1 · [Pinned author pipeline README](https://github.com/yifeifrank/poli_searcher/blob/71bff1a7b93be42109fd01ed18f7eae7393b185b/README.md) — Included, quickstart, smoke run and search-package examples · [Pinned author dataset card](https://huggingface.co/datasets/frankyifei/politnuggets/blob/b6d4e793b83db1ea2f63c1e92e72f0bb0c6fa40e/README.md) — Consolidated Ground Truth, Cached webpages, LRM evaluation package, Companion code and license metadata.
 
 Catalog: [PolitNuggets: Benchmarking Agentic Discovery of Long-Tail Political Facts](papers.md#politnuggets) · [PolitNuggets](benchmarks.md#politnuggets-benchmark).
+
+<a id="gwbenchmarks"></a>
+
+## gwBenchmarks: Stress-Testing LLM Agents on High-Precision Gravitational Wave Astronomy
+
+**Version:** arXiv:2605.11269v2, revised 20 September 2026. First submission 11 May 2026.. **Reading status:** Full text. **Recorded:** 2026-12-10. **Coverage:** Read the versioned 19-page PDF, five figures, four tables and Appendices A–C on terminology, task specifications and metrics. Verified the author-linked benchmark README, project site and public dataset card.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Agents produce models or other scientific artifacts against task-specific instructions. The researchers check integrity and then recompute the physical metric on each eligible artifact using the same reference implementation and validation set. A compliant artifact can receive an independently calculated score even if the agent estimated its performance on too few cases or used the wrong metric. Fixed scripts search saved scorecards, code and changelogs for predefined indicators of problems. |
+| Evaluation | Table IV presents task-specific medians for 13 configurations after two were excluded before scoring. Some retained configurations have missing or invalid task outputs. On the analytic waveform task, the candidate with the lowest loss violated the required closed-form representation. On ringdown, five agents converged on cubic splines with identical per-sample errors. In 69 of 87 agent–task pairs with per-approach scorecards, the agent recorded 20–24 approaches. The checklist requested at least 20. |
+| Interpretation and limits | Wall-clock, turn and token budgets were unmatched, and some agent wrappers allowed additional continuation cycles. A count of attempted methods partly reflects the checklist. The diagnostic scripts used different predefined patterns on saved work records, limiting comparisons between their counts. The reported distributions describe validation cases, and do not quantify variability across repeated agent sessions. The authors’ evaluator was separate from the agents that generated the artifacts. |
+
+Sources: [arXiv version record](https://arxiv.org/abs/2605.11269) — First submission and v2 revision history · [Complete v2 paper and appendices](https://arxiv.org/pdf/2605.11269v2) — Figures 1–5, Tables I–IV, Sections III–VI and Appendices A–C · [Versioned task and scoring descriptions](https://arxiv.org/html/2605.11269v2) — Section III.B on stopping rules, Section IV on evaluation design, Sections V.A–V.D on scores and diagnostics · [Pinned public benchmark README](https://github.com/tousifislam/gwBenchmarks/blob/6ed0b8f7a8812412332608dc96fb95704ad603e8/README.md) — Benchmarks 1–8, dataset overview, rules, scoring interface and project structure · [Public benchmark dataset card](https://huggingface.co/datasets/GWagents/gwBenchmarks) — Task documentation and archive description · [Subsequent gwskills study](https://arxiv.org/html/2612.10543v1) — Section 1, explicit benchmark lineage and reference 26 · [Subsequent recoil-modeling study](https://arxiv.org/html/2612.10544v1) — Section II, comparison to remnant prediction in gwBenchmarks, reference 5.
+
+Catalog: [gwBenchmarks: Stress-Testing LLM Agents on High-Precision Gravitational Wave Astronomy](papers.md#gwbenchmarks) · [gwBenchmarks](benchmarks.md#gwbenchmarks-benchmark).
 
 <a id="mdgym"></a>
 

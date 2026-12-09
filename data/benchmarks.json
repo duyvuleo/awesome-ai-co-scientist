@@ -1724,5 +1724,74 @@
     ],
     "summary": "Evaluates whether 60 research repositories can execute a real workload on AMD ROCm. The accompanying release lists repositories and includes a benchmark runner and scoring tools. The paper separately compares four same-backbone agents on ten selected repositories using a portability score that accounts for the executed code path, workload, environment and process evidence. The 60-repository table reports functional execution outcomes.",
     "status": "ResearchBench is introduced in the October 2026 proceedings article. The inspected release contains a 60-repository inventory and benchmark harness. Repo2ReproduceBench belongs to the successor study."
+  },
+  {
+    "id": "ai4sci-bench-benchmark",
+    "name": "AI4Sci-Bench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-07",
+    "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+    "paper_url": "https://arxiv.org/abs/2612.13502",
+    "summary": "Packages time-limited computational analyses with input files, scientific software and criteria agreed with the contributing research group. The evaluated collection includes 20 known-answer tasks, 41 expert workflows and 39 open problems. The first public repository release documents 33 of the 100 tasks. All 33 verifiers require gated files, so access to the public code alone is insufficient to reproduce the reported evaluation.",
+    "evidence": "project",
+    "tags": [
+      "code-available",
+      "research-evaluation",
+      "scientific-workflows",
+      "verification"
+    ],
+    "sources": [
+      "https://github.com/scaleapi/ai4sci-benchmark-public",
+      "https://github.com/scaleapi/ai4sci-benchmark-public/blob/21658b8b76941e7f934354b37cbad0b768f344bd/README.md",
+      "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+      "https://labs.scale.com/ai4science",
+      "https://labs.scale.com/blog/ai4sci",
+      "https://arxiv.org/abs/2612.13502",
+      "https://arxiv.org/pdf/2612.13502v1"
+    ],
+    "checked": "2026-12-10",
+    "added_on": "2026-12-10",
+    "related": [
+      "ai4sci-bench"
+    ],
+    "status": "Date identifies the Scale Labs public announcement. Repository documentation was inspected at 21658b8b76941e7f934354b37cbad0b768f344bd. It describes 33 packaged tasks, with sealed references and some grader code distributed separately under gated access. The README specifies Apache 2.0 for software, CC BY 4.0 for benchmark-authored data, and separate terms for third-party inputs."
+  },
+  {
+    "id": "gwbenchmarks-benchmark",
+    "name": "gwBenchmarks",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-05-11",
+    "url": "https://github.com/tousifislam/gwBenchmarks",
+    "paper_url": "https://arxiv.org/abs/2605.11269",
+    "summary": "Provides eight gravitational-wave tasks with numerical scoring, including waveform modeling, remnant recoil prediction, ringdown interpolation and template-bank construction. The scientific metric and artifact requirements vary by task. A template bank must cover a prescribed fraction of hidden waveforms, while the analytic waveform task requires an explicit formula. The public package documents scoring interfaces and links the task resources.",
+    "evidence": "project",
+    "tags": [
+      "gravitational-waves",
+      "scientific-modeling",
+      "benchmark",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/tousifislam/gwBenchmarks",
+      "https://github.com/tousifislam/gwBenchmarks/blob/6ed0b8f7a8812412332608dc96fb95704ad603e8/README.md",
+      "https://tousifislam.com/gwBenchmarks/",
+      "https://huggingface.co/datasets/GWagents/gwBenchmarks",
+      "https://arxiv.org/abs/2605.11269",
+      "https://arxiv.org/pdf/2605.11269v2",
+      "https://arxiv.org/html/2612.10543v1",
+      "https://arxiv.org/html/2612.10544v1"
+    ],
+    "related": [
+      "gwbenchmarks",
+      "gwskills",
+      "black-hole-recoil-modeling"
+    ],
+    "status": "Date records the benchmark’s introduction in the preprint. The repository README documents all eight tasks. Later studies explicitly identify gwBenchmarks as prior work on agent skills and black-hole recoil prediction.",
+    "checked": "2026-12-10",
+    "added_on": "2026-12-10"
   }
 ]

@@ -1309,7 +1309,8 @@
       "id": "gwskills",
       "primary_source": "https://arxiv.org/abs/2612.10543",
       "record_ids": [
-        "gwskills"
+        "gwskills",
+        "gwskills-library"
       ]
     },
     {
@@ -1326,6 +1327,36 @@
         "repo2rocm",
         "repo2rocm-system",
         "researchbench-rocm"
+      ]
+    },
+    {
+      "id": "ai4sci-bench",
+      "primary_source": "https://arxiv.org/abs/2612.13502",
+      "record_ids": [
+        "ai4sci-bench",
+        "ai4sci-bench-benchmark"
+      ]
+    },
+    {
+      "id": "terminal-bench-science-analysis",
+      "primary_source": "https://arxiv.org/abs/2612.11203",
+      "record_ids": [
+        "terminal-bench-science-analysis"
+      ]
+    },
+    {
+      "id": "query-atlas",
+      "primary_source": "https://arxiv.org/abs/2611.20031",
+      "record_ids": [
+        "query-atlas"
+      ]
+    },
+    {
+      "id": "gwbenchmarks",
+      "primary_source": "https://arxiv.org/abs/2605.11269",
+      "record_ids": [
+        "gwbenchmarks",
+        "gwbenchmarks-benchmark"
       ]
     }
   ],
@@ -6596,7 +6627,8 @@
       "id": "gwskills",
       "primary_source": "https://arxiv.org/abs/2612.10543",
       "record_ids": [
-        "gwskills"
+        "gwskills",
+        "gwskills-library"
       ],
       "title": "gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research",
       "version": "arXiv:2612.10543v1, submitted 2 December 2026",
@@ -6606,7 +6638,7 @@
       "methods": "The four tasks cover black-hole recoil formulas, waveform surrogates, reproducing a published phase correction and designing a detection statistic. Agents had access to public development cases. Expert-written scorers evaluated submissions on held-out cases. The authors compared task-specific skills, a larger skill library, and a loop supplying development checks, revision instructions and export tools. Two routers separately scored each skill description for relevance before an agent session.",
       "evaluation": "The main panel reports five sessions per tested model and configuration. Haiku 4.5 loaded a relevant skill in 30 of 30 waveform-surrogate sessions with two curated skills and zero of 30 after eight distractors were added. Given the full library, Jev routing restored loading in all 20 sessions on that task and recovered the curated-only median waveform error. On BeyondGRBench, the routed agent loaded a relevant skill in 19 of 20 sessions, yet its median score of 3.89 was worse than the unmodified reference score of 1. On 24 general SkillsBench tasks, full-library loading rose from 2 to 23 sessions with Jev.",
       "limitations": "The library-size and routing comparisons center on Haiku 4.5. The general SkillsBench experiment measured loading over one session per task and condition. Scientific performance was measured on the four astronomy tasks. The validation loop combines instructions, tools and, on two tasks, a working initial candidate. Figure 2 aggregates scores over valid submissions, while Appendix A assigns protocol scores to invalid open-weight submissions. Success rates and score denominators therefore matter when comparing conditions.",
-      "availability": "The paper names the gwSkills repository and describes the routers, benchmark tasks and local evaluation process. The linked repository and its public API record returned 404, and the author-account repository search yielded no public alternative. The named library remains unverified as a separate released artifact.",
+      "availability": "On 10 December 2026 the author-linked gwSkills repository was publicly accessible. The inspected revision includes domain knowledge, software guides and checks. Its 111 software skill manifests describe the public code maps. The paper describes a 112-skill experimental library and separate routing evaluations. Equivalence of the public snapshot and the full evaluated configuration remains unverified.",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.10543",
@@ -6622,6 +6654,11 @@
           "url": "https://arxiv.org/pdf/2612.10543v1",
           "label": "Versioned PDF",
           "locator": "Figures 1–6, especially Figure 4 panels b–c and Appendices A–B on valid-session scoring and additional models"
+        },
+        {
+          "url": "https://github.com/tousifislam/gwSkills/blob/1a1f04c518dbaae7de63829398cc4faeee337f07/README.md",
+          "label": "Pinned public library README",
+          "locator": "Library layout, software code maps, checks, sister repositories and the two cited December papers"
         }
       ]
     },
@@ -6705,6 +6742,175 @@
           "url": "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/README.md",
           "label": "Successor authors’ version history",
           "locator": "Project evolution identifies Repo2ROCm as the earlier system and describes the shift to paper-result verification"
+        }
+      ]
+    },
+    {
+      "id": "ai4sci-bench",
+      "primary_source": "https://arxiv.org/abs/2612.13502",
+      "record_ids": [
+        "ai4sci-bench",
+        "ai4sci-bench-benchmark"
+      ],
+      "title": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
+      "version": "arXiv:2612.13502v1, submitted 8 December 2026 at 16:58:42 UTC. Publisher announcement dated 7 December 2026.",
+      "reviewed": "2026-12-10",
+      "reading_status": "full-text",
+      "coverage": "Reviewed the 41-page v1 manuscript, including the evaluation and audit methods, aggregate results, and Appendices A–D on task-level scores, selected expert feedback, failure analysis, related benchmarks and validity. Inspected official release documentation and public package metadata. No research data, task bundles, sealed references or experiment runs were accessed.",
+      "methods": "Researchers proposed 168 designs. The authors set aside 12 solved during development, retired 56 and retained 100 across six fields. Domain experts and reviewers checked input sufficiency, output contracts, reference solutions or milestones, and control submissions before freezing tasks. Agents chose a method within a supplied software environment and 1.5–8 hour limit. Laboratory work that required live instruments was converted into offline tasks. A separate verifier reran submitted code. Seven models in their native harnesses produced ten model/effort settings, each with three attempts on every task. The paper counts refusals as failures and reports task-weighted rates with bootstrap intervals.",
+      "evaluation": "The best reported single-attempt pass rate was 24.3%. GPT-6.2 Astra at high effort passed 35/100 tasks at least once and 14/100 on all three attempts. The corresponding at-least-once counts were 15/20 known-answer tasks, 12/41 expert workflows and 8/39 open problems. Across all settings, 31/100 tasks received no pass. The verifier accepted 426 submissions. Two model judges reviewed 2,842 of the 3,000 attempts, finding three false-positive passes. Three additional late passes were removed, leaving 420 counted passes. In 15 of those, a report made claims contradicted by its own outputs. These still counted toward pass rates. A maintainer reproduced one result that prompted a contributing group’s reference to be revised.",
+      "limitations": "The sample favors computational analyses that can be packaged, objectively scored and made difficult for current agents. Each task supplies the question and acceptable outputs. The results do not estimate performance on all laboratory work or sustained research programs. The four tasks classified as having no known answer received zero complete passes in 120 attempts, and one blind prediction received zero in 30. The remaining open-problem tasks use held-out data and a baseline. Selected expert comments and sign-off on the 100 task definitions do not constitute independent human adjudication of all 3,000 attempts. Verifier acceptance and report accuracy are separate outcomes. Cross-provider results also depend on the harnesses and resource policies used.",
+      "availability": "The named repository README at 21658b8b76941e7f934354b37cbad0b768f344bd describes the first release of 33 tasks from the 100-task evaluation. All 33 need gated files for scoring; 21 also keep some grader code gated. Some third-party inputs must be obtained from their providers. The benchmark website reports the full evaluation, and public metadata confirms a separate gated Hugging Face deposit. Inspection was limited to the paper, documentation and release metadata.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13502",
+          "label": "arXiv submission record",
+          "locator": "v1 submission history and canonical title"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13502v1",
+          "label": "Complete v1 preprint",
+          "locator": "Sections 2–5, Figures 3–6 and Tables 3–6 for task selection, sign-off, metrics and audits. Appendices A–D, especially Tables 7–11 and Figure 10, for denominators, expert feedback and grading scope."
+        },
+        {
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public/blob/21658b8b76941e7f934354b37cbad0b768f344bd/README.md",
+          "label": "Pinned benchmark README",
+          "locator": "Tasks, Results, What is public and what is gated, and License"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "label": "Official benchmark dataset metadata",
+          "locator": "Gated package identified by the paper and repository. No data files accessed."
+        },
+        {
+          "url": "https://labs.scale.com/blog/ai4sci",
+          "label": "Scale Labs benchmark release",
+          "locator": "Publisher’s launch announcement dated 7 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "terminal-bench-science-analysis",
+      "primary_source": "https://arxiv.org/abs/2612.11203",
+      "record_ids": [
+        "terminal-bench-science-analysis"
+      ],
+      "title": "A Task-Level Analysis of Terminal-Bench-Science",
+      "version": "arXiv:2612.11203v2, revised 8 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-10",
+      "coverage": "Reviewed the 34-page v2 manuscript, including its task-design and trajectory comparisons, Table 1, the category comparison in Figure 10, mathematical extensions in Figures 11–12 and references.",
+      "methods": "The authors examined prompts, source materials, reference solutions, grading rules and agent trajectories for all 70 inaugural tasks. They distinguished information used in constructing a reference solution from information available to the solver at run time. They selected 27 tasks for a local comparison and ran each of four model configurations once per task. Separately they used 17 mathematics tasks to organize possible new task designs.",
+      "evaluation": "The comparison comprised 108 runs. Opus 5.5 passed 11 of 14 synthetic or controlled-modification tasks, three of five tasks centered on machine learning, and two of eight tasks using real scientific materials. In a glacier-lake classification task, a valid submission reached 50% agreement with the primary annotator and missed the passing threshold. On three new optimization demonstrations the model passed one task initially and two under the reported Max re-evaluation.",
+      "limitations": "The authors chose representative examples and ran each configuration once per selected task. The categories differ in scientific content, tool requirements and grading criteria. Their pass rates cannot isolate the effect of data provenance. A reference solution may encode knowledge unavailable to an agent. Only three optimization demonstrations received the new instance-level evaluation.",
+      "availability": "The revised paper and author-linked analysis site are public. The site accompanies this study of the separately developed Terminal-Bench-Science suite.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.11203",
+          "label": "Submission history",
+          "locator": "v1 and v2 records"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.11203v2",
+          "label": "Versioned paper",
+          "locator": "Sections 2–5, Table 1 and Figures 10–12"
+        },
+        {
+          "url": "https://bubble65.github.io/Terminal-Bench-Science-Analysis/",
+          "label": "Authors’ analysis site",
+          "locator": "Project linked in the manuscript"
+        }
+      ]
+    },
+    {
+      "id": "query-atlas",
+      "primary_source": "https://arxiv.org/abs/2611.20031",
+      "record_ids": [
+        "query-atlas"
+      ],
+      "title": "Towards Agentic Scientific Discovery in Distributed Systems",
+      "version": "arXiv:2611.20031v2, 7 December 2026",
+      "reviewed": "2026-12-10",
+      "reading_status": "full-text",
+      "coverage": "Read all five pages of v2, including Sections 1–5, Figure 1, Tables 1–2, the reproducibility statement and references. There is no appendix. The v2 abstract and manuscript agree on the four-architecture study. The v1 PDF under the same identifier describes a different evaluation on twelve Feynman tasks. Results below are from v2 only.",
+      "methods": "For each scoped query, three simulated clients share an underlying equation and coefficients but observe overlapping or partitioned input ranges. Each client has 60 fitting observations and two validation sets of 20 observations. The controller can request equation proposals, symbolic searches or relevant equation families. Candidate equations are evaluated across clients. Fitting a shared coefficient vector minimizes pooled squared error, whereas acceptance requires a normalized error of at most 0.10 on the worst client and validation split, along with finite predictions and nonconstant validation support. Where possible, the selector chooses a short expression near the best score. The selected equation and shortlist are frozen before official in-distribution and out-of-distribution evaluation.",
+      "evaluation": "Four architectures were examined on eight tasks, three seeds, two client arrangements and two query scopes, giving 96 settings per architecture. Across the full suite, Query-ATLAS passed 64/96 validation and 64/96 in-distribution settings versus 62/96 and 59/96 for fixed PySR–LLM. Both passed 47/84 eligible out-of-distribution settings. Twelve restricted settings lacked test observations within the query’s scope. Detailed Tables 1–2 omit two tasks on which neither LLM-guided workflow passed. In this post-hoc subset, median worst-client extrapolation error was 0.0131 for Query-ATLAS and 0.00504 for the fixed workflow. Both made 1,296 local symbolic-search calls. Query-ATLAS used 635 language-model calls and 3.27 summed hours versus 216 calls and 2.58 hours. Validation passes increased on CRK3 (7/12 versus 3/12) but decreased on MatSci3 (9/12 versus 12/12).",
+      "limitations": "All eight tasks were reused during development and the six-task subset was chosen after the results were known. Stored baseline records were checked but the baselines were not rerun. The fixed in-house comparator includes residual search, which was disabled in the adaptive controller, and the two consumed different inference budgets. These differences limit attribution to scheduling alone. The simulated clients do not establish privacy in a distributed deployment. Predictive acceptance under a numerical threshold cannot certify exact symbolic recovery or physical validity. The served model snapshot was not archived.",
+      "availability": "The article identifies PySR and the sources of the LLM-SR and LLM-SRBench tasks. Its reproducibility note describes checks against saved records and hashes. A public implementation or saved-run archive for Query-ATLAS itself was not verified. No research code or data were run or downloaded.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.20031",
+          "label": "arXiv submission history",
+          "locator": "v1 submitted 15 November and v2 posted 7 December 2026"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.20031v2",
+          "label": "Revised primary article",
+          "locator": "Sections 2–5 on available tools, candidate selection, development tasks, outcomes and limitations"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.20031v2",
+          "label": "Complete v2 PDF",
+          "locator": "Figure 1 on page 2, Tables 1–2 on pages 3–4 and full eight-task totals on page 4"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.20031v1",
+          "label": "Prior manuscript for version reconciliation",
+          "locator": "Title and abstract on page 1 identify the five-architecture Feynman evaluation"
+        }
+      ]
+    },
+    {
+      "id": "gwbenchmarks",
+      "primary_source": "https://arxiv.org/abs/2605.11269",
+      "record_ids": [
+        "gwbenchmarks",
+        "gwbenchmarks-benchmark"
+      ],
+      "title": "gwBenchmarks: Stress-Testing LLM Agents on High-Precision Gravitational Wave Astronomy",
+      "version": "arXiv:2605.11269v2, revised 20 September 2026. First submission 11 May 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-10",
+      "coverage": "Read the versioned 19-page PDF, five figures, four tables and Appendices A–C on terminology, task specifications and metrics. Verified the author-linked benchmark README, project site and public dataset card.",
+      "methods": "Agents produce models or other scientific artifacts against task-specific instructions. The researchers check integrity and then recompute the physical metric on each eligible artifact using the same reference implementation and validation set. A compliant artifact can receive an independently calculated score even if the agent estimated its performance on too few cases or used the wrong metric. Fixed scripts search saved scorecards, code and changelogs for predefined indicators of problems.",
+      "evaluation": "Table IV presents task-specific medians for 13 configurations after two were excluded before scoring. Some retained configurations have missing or invalid task outputs. On the analytic waveform task, the candidate with the lowest loss violated the required closed-form representation. On ringdown, five agents converged on cubic splines with identical per-sample errors. In 69 of 87 agent–task pairs with per-approach scorecards, the agent recorded 20–24 approaches. The checklist requested at least 20.",
+      "limitations": "Wall-clock, turn and token budgets were unmatched, and some agent wrappers allowed additional continuation cycles. A count of attempted methods partly reflects the checklist. The diagnostic scripts used different predefined patterns on saved work records, limiting comparisons between their counts. The reported distributions describe validation cases, and do not quantify variability across repeated agent sessions. The authors’ evaluator was separate from the agents that generated the artifacts.",
+      "availability": "The public repository documents eight tasks, a numerical evaluation package, configuration files and links to data. Its companion site describes the benchmark. Later work on gwskills explicitly builds on the benchmark, and a separate recoil-modeling paper identifies its remnant task as the closest prior evaluation. The review inspected the primary texts, documentation and dataset card.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2605.11269",
+          "label": "arXiv version record",
+          "locator": "First submission and v2 revision history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2605.11269v2",
+          "label": "Complete v2 paper and appendices",
+          "locator": "Figures 1–5, Tables I–IV, Sections III–VI and Appendices A–C"
+        },
+        {
+          "url": "https://arxiv.org/html/2605.11269v2",
+          "label": "Versioned task and scoring descriptions",
+          "locator": "Section III.B on stopping rules, Section IV on evaluation design, Sections V.A–V.D on scores and diagnostics"
+        },
+        {
+          "url": "https://github.com/tousifislam/gwBenchmarks/blob/6ed0b8f7a8812412332608dc96fb95704ad603e8/README.md",
+          "label": "Pinned public benchmark README",
+          "locator": "Benchmarks 1–8, dataset overview, rules, scoring interface and project structure"
+        },
+        {
+          "url": "https://huggingface.co/datasets/GWagents/gwBenchmarks",
+          "label": "Public benchmark dataset card",
+          "locator": "Task documentation and archive description"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10543v1",
+          "label": "Subsequent gwskills study",
+          "locator": "Section 1, explicit benchmark lineage and reference 26"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10544v1",
+          "label": "Subsequent recoil-modeling study",
+          "locator": "Section II, comparison to remnant prediction in gwBenchmarks, reference 5"
         }
       ]
     }

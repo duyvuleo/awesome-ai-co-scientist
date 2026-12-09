@@ -1,14 +1,72 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 134,
+    "paper": 138,
     "system": 24,
-    "tool": 36,
-    "benchmark": 61
+    "tool": 37,
+    "benchmark": 63
   },
   "works": [
+    {
+      "id": "ai4sci-bench",
+      "name": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
+      "date": "2026-12-08",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests agents on 100 computational analyses contributed by research groups. Agents choose a method from supplied inputs and tools, and a separate verifier reruns their code against sealed references or milestones. Across seven models, the best single-attempt pass rate was 24.3%. One agent result prompted a verified correction to a reference, while a report audit found 15 passing submissions whose written claims contradicted their own outputs. The published pass rates retain those 15.",
+      "entry_ids": [
+        "ai4sci-bench",
+        "ai4sci-bench-benchmark"
+      ],
+      "themes": [
+        "human-evaluation",
+        "research-evaluation",
+        "scientific-workflows",
+        "verification"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-10"
+    },
+    {
+      "id": "terminal-bench-science-analysis",
+      "name": "A Task-Level Analysis of Terminal-Bench-Science",
+      "date": "2026-12-07",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Examines what the 70 Terminal-Bench-Science tasks ask agents to infer and which information expert reference solutions use. The authors compared four models on 27 selected tasks, with one run per model and task. Opus 5.5 passed 11 of 14 tasks with synthetic or deliberately modified data and two of eight using real scientific data. The selection and difficulty of the tasks limit what the contrast establishes about data provenance.",
+      "entry_ids": [
+        "terminal-bench-science-analysis"
+      ],
+      "themes": [
+        "benchmark-analysis",
+        "data-provenance",
+        "research-evaluation",
+        "scientific-reasoning"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-10"
+    },
     {
       "id": "repo2reproduce",
       "name": "Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm",
@@ -144,16 +202,19 @@
       "kind": "paper",
       "summary": "Tests how coding agents choose and use expert workflows on four gravitational-wave research tasks. In a waveform-modeling task, Haiku loaded a curated skill in all 30 sessions when only two were installed. Adding eight other skills reduced that count to zero. A separate model that ranked skills before each session recovered much of the predictive performance on some tasks. On another task, frequent loading still produced poor predictions.",
       "entry_ids": [
-        "gwskills"
+        "gwskills",
+        "gwskills-library"
       ],
       "themes": [
         "gravitational-waves",
         "held-out-evaluation",
+        "research-skills",
         "scientific-modeling",
         "skill-selection"
       ],
       "kinds": [
-        "paper"
+        "paper",
+        "tool"
       ],
       "years": [
         2026
@@ -161,8 +222,8 @@
       "categories": [
         "domain-science"
       ],
-      "has_code": false,
-      "added_on": "2026-12-09"
+      "has_code": true,
+      "added_on": "2026-12-10"
     },
     {
       "id": "black-hole-recoil-modeling",
@@ -851,6 +912,34 @@
       ],
       "has_code": true,
       "added_on": "2026-11-19"
+    },
+    {
+      "id": "query-atlas",
+      "name": "Towards Agentic Scientific Discovery in Distributed Systems",
+      "date": "2026-11-15",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Query-ATLAS searches for one equation across three simulated clients that observe different input ranges. A language model selects search tools using errors from each client and earlier proposals. Across eight development tasks, adaptive search passed 64 of 96 in-distribution tests versus 59 for a fixed workflow. Both passed 47 of 84 eligible extrapolation tests. The detailed six-task analysis was selected after observing outcomes, and the adaptive workflow used more model calls.",
+      "entry_ids": [
+        "query-atlas"
+      ],
+      "themes": [
+        "distributed-learning",
+        "scientific-reasoning",
+        "symbolic-regression",
+        "tool-use"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-10"
     },
     {
       "id": "interpretable-weight-space-programming",
@@ -3390,6 +3479,37 @@
       "added_on": "2026-11-30"
     },
     {
+      "id": "gwbenchmarks",
+      "name": "gwBenchmarks: Stress-Testing LLM Agents on High-Precision Gravitational Wave Astronomy",
+      "date": "2026-05-11",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Evaluates scientific agents on eight gravitational-wave modeling tasks. The authors check whether submissions satisfy the task rules, score eligible models on the full validation sets and inspect saved work records. Thirteen of fifteen agent configurations reached outcome scoring. The lowest-error analytic waveform used a prohibited learned representation and was excluded from the compliant ranking. Run budgets differed across configurations.",
+      "entry_ids": [
+        "gwbenchmarks",
+        "gwbenchmarks-benchmark"
+      ],
+      "themes": [
+        "benchmark",
+        "gravitational-waves",
+        "research-evaluation",
+        "scientific-modeling",
+        "verification"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-10"
+    },
+    {
       "id": "mdgym",
       "name": "MDGYM: Benchmarking AI Agents on Molecular Simulations",
       "date": "2026-05-09",
@@ -5349,6 +5469,111 @@
   ],
   "records": [
     {
+      "id": "ai4sci-bench",
+      "name": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13502",
+      "summary": "Tests agents on 100 computational analyses contributed by research groups. Agents choose a method from supplied inputs and tools, and a separate verifier reruns their code against sealed references or milestones. Across seven models, the best single-attempt pass rate was 24.3%. One agent result prompted a verified correction to a reference, while a report audit found 15 passing submissions whose written claims contradicted their own outputs. The published pass rates retain those 15.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-workflows",
+        "research-evaluation",
+        "verification",
+        "human-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13502",
+        "https://arxiv.org/pdf/2612.13502v1",
+        "https://labs.scale.com/papers/ai4sci",
+        "https://labs.scale.com/ai4science",
+        "https://github.com/scaleapi/ai4sci-benchmark-public",
+        "https://github.com/scaleapi/ai4sci-benchmark-public/blob/21658b8b76941e7f934354b37cbad0b768f344bd/README.md"
+      ],
+      "checked": "2026-12-10",
+      "added_on": "2026-12-10",
+      "code_url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+      "related": [
+        "ai4sci-bench-benchmark"
+      ],
+      "status": "arXiv v1 submitted 8 December 2026. Scale Labs announced the benchmark on 7 December. No journal or proceedings record was verified. The paper reports the full 100-task evaluation.",
+      "work_id": "ai4sci-bench",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#ai4sci-bench",
+      "code_links": [
+        "https://github.com/scaleapi/ai4sci-benchmark-public",
+        "https://github.com/scaleapi/ai4sci-benchmark-public/blob/21658b8b76941e7f934354b37cbad0b768f344bd/README.md"
+      ]
+    },
+    {
+      "id": "terminal-bench-science-analysis",
+      "name": "A Task-Level Analysis of Terminal-Bench-Science",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11203",
+      "summary": "Examines what the 70 Terminal-Bench-Science tasks ask agents to infer and which information expert reference solutions use. The authors compared four models on 27 selected tasks, with one run per model and task. Opus 5.5 passed 11 of 14 tasks with synthetic or deliberately modified data and two of eight using real scientific data. The selection and difficulty of the tasks limit what the contrast establishes about data provenance.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "scientific-reasoning",
+        "data-provenance",
+        "benchmark-analysis"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.11203",
+        "https://arxiv.org/pdf/2612.11203v2",
+        "https://bubble65.github.io/Terminal-Bench-Science-Analysis/"
+      ],
+      "checked": "2026-12-10",
+      "added_on": "2026-12-10",
+      "status": "First submitted 7 December 2026 and revised the next day. Analyzes Terminal-Bench-Science 0.1.",
+      "work_id": "terminal-bench-science-analysis",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#terminal-bench-science-analysis",
+      "code_links": []
+    },
+    {
+      "id": "ai4sci-bench-benchmark",
+      "name": "AI4Sci-Bench",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-07",
+      "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+      "paper_url": "https://arxiv.org/abs/2612.13502",
+      "summary": "Packages time-limited computational analyses with input files, scientific software and criteria agreed with the contributing research group. The evaluated collection includes 20 known-answer tasks, 41 expert workflows and 39 open problems. The first public repository release documents 33 of the 100 tasks. All 33 verifiers require gated files, so access to the public code alone is insufficient to reproduce the reported evaluation.",
+      "evidence": "project",
+      "tags": [
+        "code-available",
+        "research-evaluation",
+        "scientific-workflows",
+        "verification"
+      ],
+      "sources": [
+        "https://github.com/scaleapi/ai4sci-benchmark-public",
+        "https://github.com/scaleapi/ai4sci-benchmark-public/blob/21658b8b76941e7f934354b37cbad0b768f344bd/README.md",
+        "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+        "https://labs.scale.com/ai4science",
+        "https://labs.scale.com/blog/ai4sci",
+        "https://arxiv.org/abs/2612.13502",
+        "https://arxiv.org/pdf/2612.13502v1"
+      ],
+      "checked": "2026-12-10",
+      "added_on": "2026-12-10",
+      "related": [
+        "ai4sci-bench"
+      ],
+      "status": "Date identifies the Scale Labs public announcement. Repository documentation was inspected at 21658b8b76941e7f934354b37cbad0b768f344bd. It describes 33 packaged tasks, with sealed references and some grader code distributed separately under gated access. The README specifies Apache 2.0 for software, CC BY 4.0 for benchmark-authored data, and separate terms for third-party inputs.",
+      "work_id": "ai4sci-bench",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#ai4sci-bench-benchmark",
+      "code_links": [
+        "https://github.com/scaleapi/ai4sci-benchmark-public",
+        "https://github.com/scaleapi/ai4sci-benchmark-public/blob/21658b8b76941e7f934354b37cbad0b768f344bd/README.md"
+      ]
+    },
+    {
       "year": 2026,
       "added_on": "2026-12-08",
       "checked": "2026-12-08",
@@ -5575,14 +5800,23 @@
       "sources": [
         "https://arxiv.org/abs/2612.10543",
         "https://arxiv.org/html/2612.10543v1",
-        "https://arxiv.org/pdf/2612.10543v1"
+        "https://arxiv.org/pdf/2612.10543v1",
+        "https://github.com/tousifislam/gwSkills",
+        "https://github.com/tousifislam/gwSkills/blob/1a1f04c518dbaae7de63829398cc4faeee337f07/README.md"
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "added_on": "2026-12-09",
-      "status": "arXiv v1, submitted 2 December 2026. The paper describes a 112-skill library. The named public repository and its GitHub API record returned 404 when checked. A software release and an archival publication were unverified.",
+      "status": "Preprint v1, submitted 2 December 2026. The authors describe a 112-skill experimental library. The publicly accessible repository was verified on 10 December. Its README describes 111 software code maps. The experimental skill pool and public code-map count have different scopes.",
+      "code_url": "https://github.com/tousifislam/gwSkills",
+      "related": [
+        "gwskills-library"
+      ],
       "work_id": "gwskills",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#gwskills",
-      "code_links": []
+      "code_links": [
+        "https://github.com/tousifislam/gwSkills",
+        "https://github.com/tousifislam/gwSkills/blob/1a1f04c518dbaae7de63829398cc4faeee337f07/README.md"
+      ]
     },
     {
       "year": 2026,
@@ -6650,6 +6884,34 @@
         "https://github.com/Lossfunk/research-taste-eval-v1",
         "https://github.com/Lossfunk/research-taste-eval-v1/blob/523b1f0dcac1d3e3821fc175e76442c3e0a72b18/README.md"
       ]
+    },
+    {
+      "id": "query-atlas",
+      "name": "Towards Agentic Scientific Discovery in Distributed Systems",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-11-15",
+      "url": "https://arxiv.org/abs/2611.20031",
+      "summary": "Query-ATLAS searches for one equation across three simulated clients that observe different input ranges. A language model selects search tools using errors from each client and earlier proposals. Across eight development tasks, adaptive search passed 64 of 96 in-distribution tests versus 59 for a fixed workflow. Both passed 47 of 84 eligible extrapolation tests. The detailed six-task analysis was selected after observing outcomes, and the adaptive workflow used more model calls.",
+      "evidence": "preprint",
+      "tags": [
+        "symbolic-regression",
+        "distributed-learning",
+        "scientific-reasoning",
+        "tool-use"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.20031",
+        "https://arxiv.org/html/2611.20031v2",
+        "https://arxiv.org/pdf/2611.20031v2"
+      ],
+      "checked": "2026-12-10",
+      "added_on": "2026-12-10",
+      "status": "arXiv v1 first submitted 15 November 2026. The current v2 is dated 7 December 2026. Its full text and abstract agree on the study reviewed here. No individual journal or proceedings record was verified.",
+      "work_id": "query-atlas",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#query-atlas",
+      "code_links": []
     },
     {
       "id": "interpretable-weight-space-programming",
@@ -10167,6 +10429,85 @@
       ]
     },
     {
+      "id": "gwbenchmarks-benchmark",
+      "name": "gwBenchmarks",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-05-11",
+      "url": "https://github.com/tousifislam/gwBenchmarks",
+      "paper_url": "https://arxiv.org/abs/2605.11269",
+      "summary": "Provides eight gravitational-wave tasks with numerical scoring, including waveform modeling, remnant recoil prediction, ringdown interpolation and template-bank construction. The scientific metric and artifact requirements vary by task. A template bank must cover a prescribed fraction of hidden waveforms, while the analytic waveform task requires an explicit formula. The public package documents scoring interfaces and links the task resources.",
+      "evidence": "project",
+      "tags": [
+        "gravitational-waves",
+        "scientific-modeling",
+        "benchmark",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/tousifislam/gwBenchmarks",
+        "https://github.com/tousifislam/gwBenchmarks/blob/6ed0b8f7a8812412332608dc96fb95704ad603e8/README.md",
+        "https://tousifislam.com/gwBenchmarks/",
+        "https://huggingface.co/datasets/GWagents/gwBenchmarks",
+        "https://arxiv.org/abs/2605.11269",
+        "https://arxiv.org/pdf/2605.11269v2",
+        "https://arxiv.org/html/2612.10543v1",
+        "https://arxiv.org/html/2612.10544v1"
+      ],
+      "related": [
+        "gwbenchmarks",
+        "gwskills",
+        "black-hole-recoil-modeling"
+      ],
+      "status": "Date records the benchmark’s introduction in the preprint. The repository README documents all eight tasks. Later studies explicitly identify gwBenchmarks as prior work on agent skills and black-hole recoil prediction.",
+      "checked": "2026-12-10",
+      "added_on": "2026-12-10",
+      "work_id": "gwbenchmarks",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#gwbenchmarks-benchmark",
+      "code_links": [
+        "https://github.com/tousifislam/gwBenchmarks",
+        "https://github.com/tousifislam/gwBenchmarks/blob/6ed0b8f7a8812412332608dc96fb95704ad603e8/README.md"
+      ]
+    },
+    {
+      "id": "gwbenchmarks",
+      "name": "gwBenchmarks: Stress-Testing LLM Agents on High-Precision Gravitational Wave Astronomy",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-05-11",
+      "url": "https://arxiv.org/abs/2605.11269",
+      "code_url": "https://github.com/tousifislam/gwBenchmarks",
+      "summary": "Evaluates scientific agents on eight gravitational-wave modeling tasks. The authors check whether submissions satisfy the task rules, score eligible models on the full validation sets and inspect saved work records. Thirteen of fifteen agent configurations reached outcome scoring. The lowest-error analytic waveform used a prohibited learned representation and was excluded from the compliant ranking. Run budgets differed across configurations.",
+      "evidence": "preprint",
+      "tags": [
+        "gravitational-waves",
+        "scientific-modeling",
+        "research-evaluation",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2605.11269",
+        "https://arxiv.org/pdf/2605.11269v2",
+        "https://arxiv.org/html/2605.11269v2",
+        "https://github.com/tousifislam/gwBenchmarks",
+        "https://github.com/tousifislam/gwBenchmarks/blob/6ed0b8f7a8812412332608dc96fb95704ad603e8/README.md"
+      ],
+      "related": [
+        "gwbenchmarks-benchmark"
+      ],
+      "status": "First submitted 11 May 2026 and revised 20 September 2026. No journal or archival proceedings record was verified.",
+      "checked": "2026-12-10",
+      "added_on": "2026-12-10",
+      "work_id": "gwbenchmarks",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#gwbenchmarks",
+      "code_links": [
+        "https://github.com/tousifislam/gwBenchmarks",
+        "https://github.com/tousifislam/gwBenchmarks/blob/6ed0b8f7a8812412332608dc96fb95704ad603e8/README.md"
+      ]
+    },
+    {
       "id": "mdgym-benchmark",
       "name": "MDGYM",
       "kind": "benchmark",
@@ -11172,6 +11513,43 @@
         "https://github.com/google-deepmind/formal-quantum-computation/blob/489edc7039aa4cdded53724b39ea90e33d2c88b4/lakefile.toml",
         "https://github.com/google-deepmind/formal-quantum-computation/blob/489edc7039aa4cdded53724b39ea90e33d2c88b4/lean-toolchain",
         "https://github.com/google-deepmind/formal-quantum-computation/blob/a88de8ff65d78af564b2373088ca369dc95f6547/QuantumComputationDiscoveries/README.md"
+      ]
+    },
+    {
+      "id": "gwskills-library",
+      "name": "gwSkills library",
+      "kind": "tool",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/tousifislam/gwSkills",
+      "paper_url": "https://arxiv.org/abs/2612.10543",
+      "summary": "Packages gravitational-wave modeling knowledge for researchers and coding agents. The public documentation organizes source-linked physics results, software guides, known pitfalls and executable checks. The inspected repository contains 111 software guides with skill manifests. The associated paper evaluates skill selection and downstream performance on four tasks. Reproducing the reported routing experiments from this public snapshot remains unverified.",
+      "evidence": "project",
+      "tags": [
+        "gravitational-waves",
+        "code-available",
+        "scientific-modeling",
+        "research-skills"
+      ],
+      "sources": [
+        "https://github.com/tousifislam/gwSkills",
+        "https://github.com/tousifislam/gwSkills/blob/1a1f04c518dbaae7de63829398cc4faeee337f07/README.md",
+        "https://arxiv.org/abs/2612.10543"
+      ],
+      "related": [
+        "gwskills",
+        "black-hole-recoil-modeling",
+        "gwbenchmarks-benchmark"
+      ],
+      "checked": "2026-12-10",
+      "added_on": "2026-12-10",
+      "status": "Public source and README inspected at 1a1f04c518dbaae7de63829398cc4faeee337f07. The repository’s creation and commit dates do not establish its first public release day.",
+      "work_id": "gwskills",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#gwskills-library",
+      "code_links": [
+        "https://github.com/tousifislam/gwSkills",
+        "https://github.com/tousifislam/gwSkills/blob/1a1f04c518dbaae7de63829398cc4faeee337f07/README.md"
       ]
     },
     {
@@ -13756,12 +14134,12 @@
     {
       "id": "verification",
       "label": "Verification",
-      "count": 36
+      "count": 38
     },
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 29
+      "count": 32
     },
     {
       "id": "human-ai-collaboration",
@@ -13814,23 +14192,23 @@
       "count": 12
     },
     {
+      "id": "scientific-reasoning",
+      "label": "Scientific reasoning",
+      "count": 12
+    },
+    {
       "id": "evaluation",
       "label": "Evaluation",
       "count": 11
     },
     {
-      "id": "biomedicine",
-      "label": "Biomedicine",
-      "count": 10
-    },
-    {
       "id": "human-evaluation",
       "label": "Human evaluation",
-      "count": 10
+      "count": 11
     },
     {
-      "id": "scientific-reasoning",
-      "label": "Scientific reasoning",
+      "id": "biomedicine",
+      "label": "Biomedicine",
       "count": 10
     },
     {
@@ -13889,6 +14267,11 @@
       "count": 7
     },
     {
+      "id": "tool-use",
+      "label": "Tool use",
+      "count": 7
+    },
+    {
       "id": "evolutionary-search",
       "label": "Evolutionary search",
       "count": 6
@@ -13896,11 +14279,6 @@
     {
       "id": "retrieval",
       "label": "Retrieval",
-      "count": 6
-    },
-    {
-      "id": "tool-use",
-      "label": "Tool use",
       "count": 6
     },
     {
@@ -13951,6 +14329,16 @@
     {
       "id": "scientific-computing",
       "label": "Scientific computing",
+      "count": 4
+    },
+    {
+      "id": "scientific-modeling",
+      "label": "Scientific modeling",
+      "count": 4
+    },
+    {
+      "id": "scientific-workflows",
+      "label": "Scientific workflows",
       "count": 4
     },
     {
@@ -14014,16 +14402,6 @@
       "count": 3
     },
     {
-      "id": "scientific-modeling",
-      "label": "Scientific modeling",
-      "count": 3
-    },
-    {
-      "id": "scientific-workflows",
-      "label": "Scientific workflows",
-      "count": 3
-    },
-    {
       "id": "statistical-inference",
       "label": "Statistical inference",
       "count": 3
@@ -14071,6 +14449,11 @@
     {
       "id": "belief-revision",
       "label": "Belief revision",
+      "count": 2
+    },
+    {
+      "id": "benchmark",
+      "label": "Benchmark",
       "count": 2
     },
     {
@@ -14126,6 +14509,11 @@
     {
       "id": "geoscience",
       "label": "Geoscience",
+      "count": 2
+    },
+    {
+      "id": "gravitational-waves",
+      "label": "Gravitational waves",
       "count": 2
     },
     {
@@ -14354,8 +14742,8 @@
       "count": 1
     },
     {
-      "id": "benchmark",
-      "label": "Benchmark",
+      "id": "benchmark-analysis",
+      "label": "Benchmark analysis",
       "count": 1
     },
     {
@@ -14474,6 +14862,11 @@
       "count": 1
     },
     {
+      "id": "data-provenance",
+      "label": "Data provenance",
+      "count": 1
+    },
+    {
       "id": "data-science",
       "label": "Data science",
       "count": 1
@@ -14481,6 +14874,11 @@
     {
       "id": "data-systems",
       "label": "Data systems",
+      "count": 1
+    },
+    {
+      "id": "distributed-learning",
+      "label": "Distributed learning",
       "count": 1
     },
     {
@@ -14586,11 +14984,6 @@
     {
       "id": "gpu-portability",
       "label": "Gpu portability",
-      "count": 1
-    },
-    {
-      "id": "gravitational-waves",
-      "label": "Gravitational waves",
       "count": 1
     },
     {
@@ -14989,6 +15382,11 @@
       "count": 1
     },
     {
+      "id": "research-skills",
+      "label": "Research skills",
+      "count": 1
+    },
+    {
       "id": "research-taste",
       "label": "Research taste",
       "count": 1
@@ -15149,6 +15547,11 @@
       "count": 1
     },
     {
+      "id": "symbolic-regression",
+      "label": "Symbolic regression",
+      "count": 1
+    },
+    {
       "id": "synthesis",
       "label": "Synthesis",
       "count": 1
@@ -15253,6 +15656,28 @@
       ]
     },
     {
+      "source": "black-hole-recoil-modeling",
+      "target": "gwbenchmarks",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "black-hole-recoil-modeling",
+          "gwbenchmarks-benchmark"
+        ]
+      ]
+    },
+    {
+      "source": "black-hole-recoil-modeling",
+      "target": "gwskills",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "black-hole-recoil-modeling",
+          "gwskills-library"
+        ]
+      ]
+    },
+    {
       "source": "empirical-research-assistance",
       "target": "google-computational-discovery",
       "kind": "catalog-related",
@@ -15271,6 +15696,21 @@
         [
           "evoscientist",
           "recurscibench"
+        ]
+      ]
+    },
+    {
+      "source": "gwbenchmarks",
+      "target": "gwskills",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "gwbenchmarks-benchmark",
+          "gwskills"
+        ],
+        [
+          "gwbenchmarks-benchmark",
+          "gwskills-library"
         ]
       ]
     },

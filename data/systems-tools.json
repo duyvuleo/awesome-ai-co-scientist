@@ -1762,5 +1762,36 @@
     ],
     "summary": "Builds an execution environment for a research repository, adapts its accelerator-specific code and runs a repository workload to establish whether the AMD GPU path works. Successful migrations preserve a patch, environment specification, logs and verification evidence. Prior repair outcomes inform later attempts. An optional mode checks an explicit paper metric against a tolerance once functional execution is established.",
     "status": "The author-linked public repository contains the migration framework, knowledge base and benchmark harness. Documentation inspected at 6b94af62ae61347657c936f261ca00279fc83ef0. A distinct first public software-release day was not verified."
+  },
+  {
+    "id": "gwskills-library",
+    "name": "gwSkills library",
+    "kind": "tool",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/tousifislam/gwSkills",
+    "paper_url": "https://arxiv.org/abs/2612.10543",
+    "summary": "Packages gravitational-wave modeling knowledge for researchers and coding agents. The public documentation organizes source-linked physics results, software guides, known pitfalls and executable checks. The inspected repository contains 111 software guides with skill manifests. The associated paper evaluates skill selection and downstream performance on four tasks. Reproducing the reported routing experiments from this public snapshot remains unverified.",
+    "evidence": "project",
+    "tags": [
+      "gravitational-waves",
+      "code-available",
+      "scientific-modeling",
+      "research-skills"
+    ],
+    "sources": [
+      "https://github.com/tousifislam/gwSkills",
+      "https://github.com/tousifislam/gwSkills/blob/1a1f04c518dbaae7de63829398cc4faeee337f07/README.md",
+      "https://arxiv.org/abs/2612.10543"
+    ],
+    "related": [
+      "gwskills",
+      "black-hole-recoil-modeling",
+      "gwbenchmarks-benchmark"
+    ],
+    "checked": "2026-12-10",
+    "added_on": "2026-12-10",
+    "status": "Public source and README inspected at 1a1f04c518dbaae7de63829398cc4faeee337f07. The repository’s creation and commit dates do not establish its first public release day."
   }
 ]
