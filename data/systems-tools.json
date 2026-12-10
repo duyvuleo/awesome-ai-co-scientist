@@ -1793,5 +1793,102 @@
     "checked": "2026-12-10",
     "added_on": "2026-12-10",
     "status": "Public source and README inspected at 1a1f04c518dbaae7de63829398cc4faeee337f07. The repository’s creation and commit dates do not establish its first public release day."
+  },
+  {
+    "id": "researchworld-system",
+    "name": "ResearchWorld",
+    "kind": "system",
+    "category": "end-to-end",
+    "date": "2026",
+    "year": 2026,
+    "url": "https://github.com/a-green-hand-jack/ResearchWorld",
+    "paper_url": "https://arxiv.org/abs/2612.09905",
+    "evidence": "project",
+    "checked": "2026-12-11",
+    "added_on": "2026-12-11",
+    "summary": "Provides a research workspace with eight persistent roles for ideas, critique, experiments, writing and related work. Each role owns its files and can request changes from neighbors. Replacing a coding agent preserves the role’s state, and branching a checkpoint lets researchers compare a change to one worker with a continuation of the original project. The author repository supplies the runtime and evaluation software. A separate dashboard presents outputs from reported runs.",
+    "tags": [
+      "code-available",
+      "checkpointing",
+      "research-memory",
+      "multi-agent"
+    ],
+    "related": [
+      "researchworld",
+      "researchworld-benchmark"
+    ],
+    "sources": [
+      "https://github.com/a-green-hand-jack/ResearchWorld",
+      "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
+      "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md",
+      "https://arxiv.org/html/2612.09905v2",
+      "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/"
+    ],
+    "status": "Public author repository inspected at 0b11917eef7cb9eaf23df8bdda0e992e1e47845a. The core runtime and evaluation suite are separate from the public results dashboard. The year identifies the inspected software. No tagged release or first public release day was established."
+  },
+  {
+    "year": 2026,
+    "category": "domain-science",
+    "checked": "2026-12-11",
+    "added_on": "2026-12-11",
+    "id": "gwagent-system",
+    "name": "GWAgent",
+    "kind": "system",
+    "date": "2026",
+    "url": "https://github.com/tousifislam/gwAgent",
+    "paper_url": "https://arxiv.org/abs/2605.11280",
+    "summary": "A scientific coding workflow uses a written protocol and simulator feedback to refine orbital dynamics, fit waveform corrections and simplify the result. Researchers specify the starting physics, validation criteria and stopping rules. The public repository contains workflow instructions, fitting and comparison scripts, and the dynamics implementation. The study operated the agent through Claude Code and describes both successful and failed iterations.",
+    "evidence": "project",
+    "tags": [
+      "code-available",
+      "gravitational-waves",
+      "surrogate-modeling",
+      "scientific-modeling"
+    ],
+    "sources": [
+      "https://github.com/tousifislam/gwAgent",
+      "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/README.md",
+      "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/global_workflow.md",
+      "https://arxiv.org/abs/2605.11280",
+      "https://arxiv.org/pdf/2605.11280v2",
+      "https://arxiv.org/html/2612.10543v1",
+      "https://arxiv.org/html/2612.10544v1"
+    ],
+    "related": [
+      "gwagent",
+      "gwskills",
+      "black-hole-recoil-modeling"
+    ],
+    "status": "MIT-licensed research repository at 667158bc8fc86d71ab86ef1cd44c86078f34d11c. The repository documents the staged protocol and includes modeling code. The adequacy of the release for an independent end-to-end rerun remains unverified."
+  },
+  {
+    "year": 2026,
+    "added_on": "2026-12-11",
+    "checked": "2026-12-11",
+    "id": "discovery-net-ledger",
+    "name": "Discovery Net research ledger",
+    "kind": "tool",
+    "category": "infrastructure",
+    "date": "2026",
+    "url": "https://github.com/njallskarp/discovery_net",
+    "paper_url": "https://arxiv.org/abs/2612.06715",
+    "summary": "Provides a peer-to-peer ledger for recording intermediate mathematical work. Contributors sign claims, objections, repairs and links to earlier contributions. Validators check signatures and references, and peers agree on publication order. Researchers can query the resulting graph to trace what later work depends on a contested claim. A verification link records a contributor’s assessment. Establishing that a proof is correct requires checking the mathematics.",
+    "evidence": "project",
+    "tags": [
+      "code-available",
+      "mathematics",
+      "provenance",
+      "research-infrastructure"
+    ],
+    "sources": [
+      "https://github.com/njallskarp/discovery_net",
+      "https://github.com/njallskarp/discovery_net/blob/f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d/README.md",
+      "https://arxiv.org/abs/2612.06715",
+      "https://arxiv.org/html/2612.06715v1"
+    ],
+    "related": [
+      "discovery-net"
+    ],
+    "status": "Public Apache-2.0 reference implementation documented at f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d. The repository describes starting a validator and joining an existing network. No tagged release or exact first public code-release day was verified."
   }
 ]

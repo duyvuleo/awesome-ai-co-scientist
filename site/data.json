@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 138,
-    "system": 24,
-    "tool": 37,
-    "benchmark": 63
+    "paper": 141,
+    "system": 26,
+    "tool": 38,
+    "benchmark": 64
   },
   "works": [
     {
@@ -45,7 +45,7 @@
       "date": "2026-12-07",
       "year": 2026,
       "kind": "paper",
-      "summary": "Examines what the 70 Terminal-Bench-Science tasks ask agents to infer and which information expert reference solutions use. The authors compared four models on 27 selected tasks, with one run per model and task. Opus 5.5 passed 11 of 14 tasks with synthetic or deliberately modified data and two of eight using real scientific data. The selection and difficulty of the tasks limit what the contrast establishes about data provenance.",
+      "summary": "Withdrawn on 9 December 2026. This preprint analyzed how agents approached Terminal-Bench-Science 0.1. The authors cite feedback from the benchmark team about potential benchmark data contamination and the clarity of the title. The earlier v2 manuscript is available as a historical record.",
       "entry_ids": [
         "terminal-bench-science-analysis"
       ],
@@ -53,7 +53,8 @@
         "benchmark-analysis",
         "data-provenance",
         "research-evaluation",
-        "scientific-reasoning"
+        "scientific-reasoning",
+        "withdrawn"
       ],
       "kinds": [
         "paper"
@@ -66,6 +67,72 @@
       ],
       "has_code": false,
       "added_on": "2026-12-10"
+    },
+    {
+      "id": "researchworld",
+      "name": "ResearchWorld: Evaluating and Improving AI Research Agents",
+      "date": "2026-12-06",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "ResearchWorld gives each research role a persistent workspace so that a different coding agent can resume its work from a shared checkpoint. On ten machine-learning and statistics tasks, automated judges inspecting code, results and run histories favored the eight-role system in nine Claude comparisons and seven GPT comparisons. A separate reviewer scoring only manuscripts favored single-agent Claude on average. The full system used more tokens, and no blinded domain-expert assessment was reported.",
+      "entry_ids": [
+        "researchworld",
+        "researchworld-benchmark",
+        "researchworld-system"
+      ],
+      "themes": [
+        "checkpointing",
+        "multi-agent",
+        "research-agents",
+        "research-evaluation",
+        "research-memory",
+        "research-workflows",
+        "scientific-computing"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "end-to-end"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-11"
+    },
+    {
+      "id": "discovery-net",
+      "name": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
+      "date": "2026-12-04",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Proposes a shared ledger where research agents publish signed mathematical claims, failed attempts and links to earlier work. In a pilot run by the authors, 41 worker keys recorded 1,745 contributions. Of the links labeled as reuse, 43.7% connected different keys, as did 88.0% of assessment links. The pilot establishes that agents could record and link intermediate work. It leaves open whether independent teams would share earlier or solve problems faster.",
+      "entry_ids": [
+        "discovery-net",
+        "discovery-net-ledger"
+      ],
+      "themes": [
+        "collaboration",
+        "mathematics",
+        "provenance",
+        "research-infrastructure"
+      ],
+      "kinds": [
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "infrastructure"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-11"
     },
     {
       "id": "repo2reproduce",
@@ -3479,6 +3546,37 @@
       "added_on": "2026-11-30"
     },
     {
+      "id": "gwagent",
+      "name": "Discovery of Interpretable Surrogates via Agentic AI: Application to Gravitational Waves",
+      "date": "2026-05-11",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Researchers supplied a physics-based starting model, and a coding agent fitted and simplified analytic corrections to approximate gravitational waves from eccentric black-hole binaries. On 150 validation waveforms from an effective-one-body simulator, the authors report a median detector-weighted mismatch of 0.00069. Waveform evaluation was about 8.4 times faster and the overall implementation about 3.5 times faster. The team supervised data splits and audited timing after finding misleading intermediate results.",
+      "entry_ids": [
+        "gwagent",
+        "gwagent-system"
+      ],
+      "themes": [
+        "gravitational-waves",
+        "human-ai-collaboration",
+        "scientific-modeling",
+        "surrogate-modeling",
+        "verification"
+      ],
+      "kinds": [
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-11"
+    },
+    {
       "id": "gwbenchmarks",
       "name": "gwBenchmarks: Stress-Testing LLM Agents on High-Precision Gravitational Wave Astronomy",
       "date": "2026-05-11",
@@ -5514,22 +5612,24 @@
       "year": 2026,
       "date": "2026-12-07",
       "url": "https://arxiv.org/abs/2612.11203",
-      "summary": "Examines what the 70 Terminal-Bench-Science tasks ask agents to infer and which information expert reference solutions use. The authors compared four models on 27 selected tasks, with one run per model and task. Opus 5.5 passed 11 of 14 tasks with synthetic or deliberately modified data and two of eight using real scientific data. The selection and difficulty of the tasks limit what the contrast establishes about data provenance.",
+      "summary": "Withdrawn on 9 December 2026. This preprint analyzed how agents approached Terminal-Bench-Science 0.1. The authors cite feedback from the benchmark team about potential benchmark data contamination and the clarity of the title. The earlier v2 manuscript is available as a historical record.",
       "evidence": "preprint",
       "tags": [
         "research-evaluation",
         "scientific-reasoning",
         "data-provenance",
-        "benchmark-analysis"
+        "benchmark-analysis",
+        "withdrawn"
       ],
       "sources": [
         "https://arxiv.org/abs/2612.11203",
         "https://arxiv.org/pdf/2612.11203v2",
-        "https://bubble65.github.io/Terminal-Bench-Science-Analysis/"
+        "https://bubble65.github.io/Terminal-Bench-Science-Analysis/",
+        "https://arxiv.org/abs/2612.11203v3"
       ],
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "added_on": "2026-12-10",
-      "status": "First submitted 7 December 2026 and revised the next day. Analyzes Terminal-Bench-Science 0.1.",
+      "status": "Withdrawn by the authors in arXiv v3. The notice concerns this analysis of the benchmark. The author-linked analysis site returned HTTP 404 on 11 December.",
       "work_id": "terminal-bench-science-analysis",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#terminal-bench-science-analysis",
       "code_links": []
@@ -5571,6 +5671,121 @@
       "code_links": [
         "https://github.com/scaleapi/ai4sci-benchmark-public",
         "https://github.com/scaleapi/ai4sci-benchmark-public/blob/21658b8b76941e7f934354b37cbad0b768f344bd/README.md"
+      ]
+    },
+    {
+      "id": "researchworld-benchmark",
+      "name": "ResearchWorld end-to-end research tasks",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "date": "2026-12-06",
+      "year": 2026,
+      "url": "https://github.com/a-green-hand-jack/ResearchWorld/tree/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e",
+      "paper_url": "https://arxiv.org/abs/2612.09905",
+      "evidence": "project",
+      "checked": "2026-12-11",
+      "added_on": "2026-12-11",
+      "summary": "Supplies ten CPU research tasks derived from prior papers in machine learning and statistics. Each provides a question, earlier literature, public data sources and a deliverable contract. Evaluator materials identify the withheld paper and scoring criteria. The suite supports manuscript review and comparison of code, output files and run histories. The ten formal tasks are distinct from a smoke test and from eight external role benchmarks used for training and evaluation.",
+      "tags": [
+        "research-evaluation",
+        "scientific-computing",
+        "research-workflows",
+        "code-available"
+      ],
+      "related": [
+        "researchworld",
+        "researchworld-system"
+      ],
+      "sources": [
+        "https://github.com/a-green-hand-jack/ResearchWorld/tree/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e",
+        "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e/README.md",
+        "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
+        "https://arxiv.org/html/2612.09905v2",
+        "https://arxiv.org/pdf/2612.09905v2"
+      ],
+      "status": "Date identifies the benchmark in the first preprint. The inspected release includes ten formal task directories and a separate smoke test. Its documentation points to external data sources and other managed artifacts. The evaluator package is public but is withheld from workers by the described harness.",
+      "work_id": "researchworld",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#researchworld-benchmark",
+      "code_links": [
+        "https://github.com/a-green-hand-jack/ResearchWorld/tree/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e",
+        "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e/README.md",
+        "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md"
+      ]
+    },
+    {
+      "id": "researchworld",
+      "name": "ResearchWorld: Evaluating and Improving AI Research Agents",
+      "kind": "paper",
+      "category": "end-to-end",
+      "date": "2026-12-06",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2612.09905",
+      "evidence": "preprint",
+      "checked": "2026-12-11",
+      "added_on": "2026-12-11",
+      "summary": "ResearchWorld gives each research role a persistent workspace so that a different coding agent can resume its work from a shared checkpoint. On ten machine-learning and statistics tasks, automated judges inspecting code, results and run histories favored the eight-role system in nine Claude comparisons and seven GPT comparisons. A separate reviewer scoring only manuscripts favored single-agent Claude on average. The full system used more tokens, and no blinded domain-expert assessment was reported.",
+      "tags": [
+        "research-agents",
+        "checkpointing",
+        "research-memory",
+        "research-evaluation"
+      ],
+      "code_url": "https://github.com/a-green-hand-jack/ResearchWorld",
+      "related": [
+        "researchworld-system",
+        "researchworld-benchmark"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.09905",
+        "https://arxiv.org/html/2612.09905v2",
+        "https://arxiv.org/pdf/2612.09905v2",
+        "https://github.com/a-green-hand-jack/ResearchWorld",
+        "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
+        "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/"
+      ],
+      "status": "Preprint v1 submitted 6 December 2026, revised 9 December 2026. The ten source questions derive from NeurIPS 2026 papers. No journal or proceedings record for ResearchWorld itself was verified.",
+      "work_id": "researchworld",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#researchworld",
+      "code_links": [
+        "https://github.com/a-green-hand-jack/ResearchWorld",
+        "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md"
+      ]
+    },
+    {
+      "year": 2026,
+      "added_on": "2026-12-11",
+      "checked": "2026-12-11",
+      "id": "discovery-net",
+      "name": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
+      "kind": "paper",
+      "category": "infrastructure",
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06715",
+      "code_url": "https://github.com/njallskarp/discovery_net",
+      "summary": "Proposes a shared ledger where research agents publish signed mathematical claims, failed attempts and links to earlier work. In a pilot run by the authors, 41 worker keys recorded 1,745 contributions. Of the links labeled as reuse, 43.7% connected different keys, as did 88.0% of assessment links. The pilot establishes that agents could record and link intermediate work. It leaves open whether independent teams would share earlier or solve problems faster.",
+      "evidence": "preprint",
+      "tags": [
+        "mathematics",
+        "provenance",
+        "research-infrastructure",
+        "collaboration"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.06715",
+        "https://arxiv.org/html/2612.06715v1",
+        "https://arxiv.org/pdf/2612.06715v1",
+        "https://github.com/njallskarp/discovery_net",
+        "https://github.com/njallskarp/discovery_net/blob/f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d/README.md"
+      ],
+      "related": [
+        "discovery-net-ledger"
+      ],
+      "status": "arXiv v1, first submitted 4 December 2026. No linked journal or proceedings record verified. Pilot observations and graph counts are author-reported.",
+      "work_id": "discovery-net",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#discovery-net",
+      "code_links": [
+        "https://github.com/njallskarp/discovery_net",
+        "https://github.com/njallskarp/discovery_net/blob/f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d/README.md"
       ]
     },
     {
@@ -6275,14 +6490,16 @@
         "https://deltascience.bohrium.com/",
         "https://arxiv.org/abs/2611.35868",
         "https://arxiv.org/html/2611.35868v2",
-        "https://arxiv.org/pdf/2611.35868v2"
+        "https://arxiv.org/pdf/2611.35868v2",
+        "https://arxiv.org/html/2611.35868v3",
+        "https://arxiv.org/pdf/2611.35868v3"
       ],
       "status": "Date refers to the first public preprint describing benchmark v1.0. The official website responded with a JavaScript landing page. The v1.0 exemplar repository tag points to e651f19f41dacb53607b80c31772c00bda07a54a. Full-suite local execution and interactive platform access were not verified.",
       "related": [
         "deltascience"
       ],
       "added_on": "2026-12-03",
-      "checked": "2026-12-03",
+      "checked": "2026-12-11",
       "work_id": "deltascience",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#deltascience-benchmark",
       "code_links": []
@@ -6307,14 +6524,16 @@
         "https://arxiv.org/abs/2611.35868",
         "https://arxiv.org/html/2611.35868v2",
         "https://arxiv.org/pdf/2611.35868v2",
-        "https://deltascience.bohrium.com/"
+        "https://deltascience.bohrium.com/",
+        "https://arxiv.org/html/2611.35868v3",
+        "https://arxiv.org/pdf/2611.35868v3"
       ],
-      "status": "Technical report first submitted 26 November 2026, revised 1 December. The v2 manuscript evaluates benchmark v1.0. Results are author-reported. No linked proceedings or journal record was established.",
+      "status": "Technical report v3, revised 9 December 2026, evaluating benchmark v1.0. The revised report identifies the original Terminal-Bench-Science software release in reference 10. The main leaderboard agrees with v2.",
       "related": [
         "deltascience-benchmark"
       ],
       "added_on": "2026-12-03",
-      "checked": "2026-12-03",
+      "checked": "2026-12-11",
       "work_id": "deltascience",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#deltascience",
       "code_links": []
@@ -10429,6 +10648,43 @@
       ]
     },
     {
+      "year": 2026,
+      "category": "domain-science",
+      "checked": "2026-12-11",
+      "added_on": "2026-12-11",
+      "id": "gwagent",
+      "name": "Discovery of Interpretable Surrogates via Agentic AI: Application to Gravitational Waves",
+      "kind": "paper",
+      "date": "2026-05-11",
+      "url": "https://arxiv.org/abs/2605.11280",
+      "code_url": "https://github.com/tousifislam/gwAgent",
+      "summary": "Researchers supplied a physics-based starting model, and a coding agent fitted and simplified analytic corrections to approximate gravitational waves from eccentric black-hole binaries. On 150 validation waveforms from an effective-one-body simulator, the authors report a median detector-weighted mismatch of 0.00069. Waveform evaluation was about 8.4 times faster and the overall implementation about 3.5 times faster. The team supervised data splits and audited timing after finding misleading intermediate results.",
+      "evidence": "preprint",
+      "tags": [
+        "gravitational-waves",
+        "surrogate-modeling",
+        "verification",
+        "human-ai-collaboration"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2605.11280",
+        "https://arxiv.org/pdf/2605.11280v2",
+        "https://arxiv.org/html/2605.11280v2",
+        "https://github.com/tousifislam/gwAgent",
+        "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/README.md"
+      ],
+      "related": [
+        "gwagent-system"
+      ],
+      "status": "arXiv v2, revised 20 September 2026 after initial submission on 11 May. The reported demonstration models the dominant waveform mode. No archival publication record was verified.",
+      "work_id": "gwagent",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#gwagent",
+      "code_links": [
+        "https://github.com/tousifislam/gwAgent",
+        "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/README.md"
+      ]
+    },
+    {
       "id": "gwbenchmarks-benchmark",
       "name": "gwBenchmarks",
       "kind": "benchmark",
@@ -11296,6 +11552,42 @@
       ]
     },
     {
+      "year": 2026,
+      "added_on": "2026-12-11",
+      "checked": "2026-12-11",
+      "id": "discovery-net-ledger",
+      "name": "Discovery Net research ledger",
+      "kind": "tool",
+      "category": "infrastructure",
+      "date": "2026",
+      "url": "https://github.com/njallskarp/discovery_net",
+      "paper_url": "https://arxiv.org/abs/2612.06715",
+      "summary": "Provides a peer-to-peer ledger for recording intermediate mathematical work. Contributors sign claims, objections, repairs and links to earlier contributions. Validators check signatures and references, and peers agree on publication order. Researchers can query the resulting graph to trace what later work depends on a contested claim. A verification link records a contributor’s assessment. Establishing that a proof is correct requires checking the mathematics.",
+      "evidence": "project",
+      "tags": [
+        "code-available",
+        "mathematics",
+        "provenance",
+        "research-infrastructure"
+      ],
+      "sources": [
+        "https://github.com/njallskarp/discovery_net",
+        "https://github.com/njallskarp/discovery_net/blob/f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d/README.md",
+        "https://arxiv.org/abs/2612.06715",
+        "https://arxiv.org/html/2612.06715v1"
+      ],
+      "related": [
+        "discovery-net"
+      ],
+      "status": "Public Apache-2.0 reference implementation documented at f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d. The repository describes starting a validator and joining an existing network. No tagged release or exact first public code-release day was verified.",
+      "work_id": "discovery-net",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#discovery-net-ledger",
+      "code_links": [
+        "https://github.com/njallskarp/discovery_net",
+        "https://github.com/njallskarp/discovery_net/blob/f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d/README.md"
+      ]
+    },
+    {
       "id": "discoveryagent-system",
       "name": "DiscoveryAgent",
       "kind": "system",
@@ -11513,6 +11805,48 @@
         "https://github.com/google-deepmind/formal-quantum-computation/blob/489edc7039aa4cdded53724b39ea90e33d2c88b4/lakefile.toml",
         "https://github.com/google-deepmind/formal-quantum-computation/blob/489edc7039aa4cdded53724b39ea90e33d2c88b4/lean-toolchain",
         "https://github.com/google-deepmind/formal-quantum-computation/blob/a88de8ff65d78af564b2373088ca369dc95f6547/QuantumComputationDiscoveries/README.md"
+      ]
+    },
+    {
+      "year": 2026,
+      "category": "domain-science",
+      "checked": "2026-12-11",
+      "added_on": "2026-12-11",
+      "id": "gwagent-system",
+      "name": "GWAgent",
+      "kind": "system",
+      "date": "2026",
+      "url": "https://github.com/tousifislam/gwAgent",
+      "paper_url": "https://arxiv.org/abs/2605.11280",
+      "summary": "A scientific coding workflow uses a written protocol and simulator feedback to refine orbital dynamics, fit waveform corrections and simplify the result. Researchers specify the starting physics, validation criteria and stopping rules. The public repository contains workflow instructions, fitting and comparison scripts, and the dynamics implementation. The study operated the agent through Claude Code and describes both successful and failed iterations.",
+      "evidence": "project",
+      "tags": [
+        "code-available",
+        "gravitational-waves",
+        "surrogate-modeling",
+        "scientific-modeling"
+      ],
+      "sources": [
+        "https://github.com/tousifislam/gwAgent",
+        "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/README.md",
+        "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/global_workflow.md",
+        "https://arxiv.org/abs/2605.11280",
+        "https://arxiv.org/pdf/2605.11280v2",
+        "https://arxiv.org/html/2612.10543v1",
+        "https://arxiv.org/html/2612.10544v1"
+      ],
+      "related": [
+        "gwagent",
+        "gwskills",
+        "black-hole-recoil-modeling"
+      ],
+      "status": "MIT-licensed research repository at 667158bc8fc86d71ab86ef1cd44c86078f34d11c. The repository documents the staged protocol and includes modeling code. The adequacy of the release for an independent end-to-end rerun remains unverified.",
+      "work_id": "gwagent",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#gwagent-system",
+      "code_links": [
+        "https://github.com/tousifislam/gwAgent",
+        "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/README.md",
+        "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/global_workflow.md"
       ]
     },
     {
@@ -12093,6 +12427,45 @@
         "https://github.com/Gaurav7888/Repo2ROCm/tree/main/benchmark",
         "https://github.com/Gaurav7888/Repo2ROCm/tree/6b94af62ae61347657c936f261ca00279fc83ef0/benchmark",
         "https://github.com/Gaurav7888/Repo2ROCm/blob/6b94af62ae61347657c936f261ca00279fc83ef0/README.md"
+      ]
+    },
+    {
+      "id": "researchworld-system",
+      "name": "ResearchWorld",
+      "kind": "system",
+      "category": "end-to-end",
+      "date": "2026",
+      "year": 2026,
+      "url": "https://github.com/a-green-hand-jack/ResearchWorld",
+      "paper_url": "https://arxiv.org/abs/2612.09905",
+      "evidence": "project",
+      "checked": "2026-12-11",
+      "added_on": "2026-12-11",
+      "summary": "Provides a research workspace with eight persistent roles for ideas, critique, experiments, writing and related work. Each role owns its files and can request changes from neighbors. Replacing a coding agent preserves the role’s state, and branching a checkpoint lets researchers compare a change to one worker with a continuation of the original project. The author repository supplies the runtime and evaluation software. A separate dashboard presents outputs from reported runs.",
+      "tags": [
+        "code-available",
+        "checkpointing",
+        "research-memory",
+        "multi-agent"
+      ],
+      "related": [
+        "researchworld",
+        "researchworld-benchmark"
+      ],
+      "sources": [
+        "https://github.com/a-green-hand-jack/ResearchWorld",
+        "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
+        "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md",
+        "https://arxiv.org/html/2612.09905v2",
+        "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/"
+      ],
+      "status": "Public author repository inspected at 0b11917eef7cb9eaf23df8bdda0e992e1e47845a. The core runtime and evaluation suite are separate from the public results dashboard. The year identifies the inspected software. No tagged release or first public release day was established.",
+      "work_id": "researchworld",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#researchworld-system",
+      "code_links": [
+        "https://github.com/a-green-hand-jack/ResearchWorld",
+        "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
+        "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md"
       ]
     },
     {
@@ -14134,17 +14507,17 @@
     {
       "id": "verification",
       "label": "Verification",
-      "count": 38
+      "count": 39
     },
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 32
+      "count": 33
     },
     {
       "id": "human-ai-collaboration",
       "label": "Human–AI collaboration",
-      "count": 26
+      "count": 27
     },
     {
       "id": "machine-learning",
@@ -14159,7 +14532,7 @@
     {
       "id": "multi-agent",
       "label": "Multi-agent systems",
-      "count": 18
+      "count": 19
     },
     {
       "id": "physics",
@@ -14169,7 +14542,7 @@
     {
       "id": "provenance",
       "label": "Provenance",
-      "count": 16
+      "count": 17
     },
     {
       "id": "llm-judge",
@@ -14184,7 +14557,7 @@
     {
       "id": "research-memory",
       "label": "Research memory",
-      "count": 12
+      "count": 13
     },
     {
       "id": "scientific-coding",
@@ -14277,6 +14650,11 @@
       "count": 6
     },
     {
+      "id": "mathematics",
+      "label": "Mathematics",
+      "count": 6
+    },
+    {
       "id": "retrieval",
       "label": "Retrieval",
       "count": 6
@@ -14292,13 +14670,18 @@
       "count": 5
     },
     {
-      "id": "mathematics",
-      "label": "Mathematics",
+      "id": "paper-generation",
+      "label": "Paper writing",
       "count": 5
     },
     {
-      "id": "paper-generation",
-      "label": "Paper writing",
+      "id": "scientific-computing",
+      "label": "Scientific computing",
+      "count": 5
+    },
+    {
+      "id": "scientific-modeling",
+      "label": "Scientific modeling",
       "count": 5
     },
     {
@@ -14327,16 +14710,6 @@
       "count": 4
     },
     {
-      "id": "scientific-computing",
-      "label": "Scientific computing",
-      "count": 4
-    },
-    {
-      "id": "scientific-modeling",
-      "label": "Scientific modeling",
-      "count": 4
-    },
-    {
       "id": "scientific-workflows",
       "label": "Scientific workflows",
       "count": 4
@@ -14359,6 +14732,11 @@
     {
       "id": "evidence",
       "label": "Evidence",
+      "count": 3
+    },
+    {
+      "id": "gravitational-waves",
+      "label": "Gravitational waves",
       "count": 3
     },
     {
@@ -14472,6 +14850,11 @@
       "count": 2
     },
     {
+      "id": "collaboration",
+      "label": "Collaboration",
+      "count": 2
+    },
+    {
       "id": "computational-science",
       "label": "Computational science",
       "count": 2
@@ -14509,11 +14892,6 @@
     {
       "id": "geoscience",
       "label": "Geoscience",
-      "count": 2
-    },
-    {
-      "id": "gravitational-waves",
-      "label": "Gravitational waves",
       "count": 2
     },
     {
@@ -14767,6 +15145,11 @@
       "count": 1
     },
     {
+      "id": "checkpointing",
+      "label": "Checkpointing",
+      "count": 1
+    },
+    {
       "id": "citation-graphs",
       "label": "Citation graphs",
       "count": 1
@@ -14804,11 +15187,6 @@
     {
       "id": "cognitive-science",
       "label": "Cognitive science",
-      "count": 1
-    },
-    {
-      "id": "collaboration",
-      "label": "Collaboration",
       "count": 1
     },
     {
@@ -15342,6 +15720,11 @@
       "count": 1
     },
     {
+      "id": "research-agents",
+      "label": "Research agents",
+      "count": 1
+    },
+    {
       "id": "research-communication",
       "label": "Research communication",
       "count": 1
@@ -15359,6 +15742,11 @@
     {
       "id": "research-data-construction",
       "label": "Research data construction",
+      "count": 1
+    },
+    {
+      "id": "research-infrastructure",
+      "label": "Research infrastructure",
       "count": 1
     },
     {
@@ -15389,6 +15777,11 @@
     {
       "id": "research-taste",
       "label": "Research taste",
+      "count": 1
+    },
+    {
+      "id": "research-workflows",
+      "label": "Research workflows",
       "count": 1
     },
     {
@@ -15547,6 +15940,11 @@
       "count": 1
     },
     {
+      "id": "surrogate-modeling",
+      "label": "Surrogate modeling",
+      "count": 1
+    },
+    {
       "id": "symbolic-regression",
       "label": "Symbolic regression",
       "count": 1
@@ -15622,6 +16020,11 @@
       "count": 1
     },
     {
+      "id": "withdrawn",
+      "label": "Withdrawn",
+      "count": 1
+    },
+    {
       "id": "workflow-contracts",
       "label": "Workflow contracts",
       "count": 1
@@ -15652,6 +16055,17 @@
         [
           "ai-scientist-nature",
           "ai-scientist-v2-system"
+        ]
+      ]
+    },
+    {
+      "source": "black-hole-recoil-modeling",
+      "target": "gwagent",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "black-hole-recoil-modeling",
+          "gwagent-system"
         ]
       ]
     },
@@ -15696,6 +16110,17 @@
         [
           "evoscientist",
           "recurscibench"
+        ]
+      ]
+    },
+    {
+      "source": "gwagent",
+      "target": "gwskills",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "gwagent-system",
+          "gwskills"
         ]
       ]
     },
@@ -17577,6 +18002,166 @@
           "basis": "paper-report",
           "sources": [
             "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "system_id": "researchworld-system",
+      "short_name": "ResearchWorld",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers construct the ten questions from prior papers, define the search boundary, rubrics and comparison protocol, and set worker and resource configurations. The authors used automated reviewers and judges.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.09905v2"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "An idea role proposes research directions and an idea-review role critiques them. Other roles can request revisions when experimental results challenge the proposed claim.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2612.09905v2"
+          ]
+        },
+        "experiment_execution": {
+          "text": "The experiment role runs computational analyses on public inputs under CPU, memory and time limits and returns code and results to downstream roles.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.09905v2"
+          ]
+        },
+        "memory": {
+          "text": "Each role owns a workspace. A queue and append-only ledger record pending work, actions and resource use. Checkpoints preserve project state when a new worker takes over.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md"
+          ]
+        },
+        "verification": {
+          "text": "Internal review can send work back for revision. In the evaluation, order-swapped model judges audited manuscripts against code, output files and histories on four criteria.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2612.09905v2"
+          ]
+        },
+        "available_code": {
+          "text": "The public release contains the research runtime and a separate evaluation suite. The README identifies external data and dependencies for auxiliary skill-training benchmarks.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
+            "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "Ten CPU research tasks and two model backbones, with a common seven-day ceiling. Package audits favored the multi-role system in nine of ten Claude and seven of ten GPT comparisons. Actual token use differed substantially.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.09905v2"
+          ]
+        }
+      },
+      "limitations": "One counted run per full-project cell and automated judging constrain inference. The study compares research packages within ten related technical tasks. Its matched single-agent runs used considerably fewer tokens.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.09905v2",
+          "label": "Full v2 experiment and evaluation description",
+          "locator": "Sections 3–5, Tables 2–4, and Appendices D, E, F and H"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.09905v2",
+          "label": "Versioned paper",
+          "locator": "Sections 3.1–3.4 and 4.1–4.3 on persistent state, research roles and auditing"
+        },
+        {
+          "url": "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
+          "label": "Public release README at inspected commit",
+          "locator": "Repository Structure, Prerequisites, External Benchmark Datasets"
+        },
+        {
+          "url": "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md",
+          "label": "Pinned core system README",
+          "locator": "Kernel and ResearchWorld Domain descriptions"
+        }
+      ],
+      "checked": "2026-12-11"
+    },
+    {
+      "system_id": "gwagent-system",
+      "short_name": "GWAgent",
+      "checked": "2026-12-11",
+      "limitations": "One gravitational-wave surrogate application, bounded by the simulator and physical model. Humans supervised validation splits and audited invalid shortcuts. Baseline search effort varied across methods.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2605.11280v2",
+          "label": "Versioned full paper",
+          "locator": "Figures 1–8, Tables I–III, Appendices A–I, especially Table II and the diagnostic cases in Appendix I"
+        },
+        {
+          "url": "https://arxiv.org/html/2605.11280v2",
+          "label": "Versioned study methods and outcomes",
+          "locator": "Physics-informed residual learning, surrogate construction, held-out mismatch and runtime, and Bayesian inference on GW200129"
+        },
+        {
+          "url": "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/README.md",
+          "label": "Pinned project README",
+          "locator": "Repository Structure, software contents and citation"
+        },
+        {
+          "url": "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/global_workflow.md",
+          "label": "Pinned workflow protocol",
+          "locator": "Goal, pipeline overview, step details and progress tracking"
+        }
+      ],
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers specify the scientific objective, physical starting model, validation metrics and stopping rules. They supervise data splits and examine candidate outputs for shortcuts.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2605.11280v2"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The agent proposes analytic residual models and changes to their basis and tests whether they improve agreement with the simulator. The supplied decomposition constrains the search.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2605.11280v2"
+          ]
+        },
+        "experiment_execution": {
+          "text": "Claude Code executes proposed implementations, compares simulated waveforms and times candidates. The paper describes stages for dynamics, residual fitting, simplification and parameter inference.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2605.11280v2"
+          ]
+        },
+        "memory": {
+          "text": "Successful and failed attempts are preserved as context. The workflow records source code, fitted models, metrics, plots and optimization logs across iterations.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2605.11280v2"
+          ]
+        },
+        "verification": {
+          "text": "The researchers compare detector-weighted waveform mismatch, phase error and runtime with the reference simulator. Timing checks on new configurations exposed cached results. Human checks also caught errors in data partitioning.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2605.11280v2"
+          ]
+        },
+        "available_code": {
+          "text": "Public MIT-licensed repository with workflow instructions, a dynamics implementation, modulation-fitting scripts and comparison utilities. The published workflow describes individual stages and progress tracking.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/README.md",
+            "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/global_workflow.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The authors fit eccentric binary black-hole waveforms to simulator outputs and evaluate 150 separate validation waveforms. They apply the resulting surrogate to GW200129 and compare its likelihoods to the reference model.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2605.11280v2"
           ]
         }
       }

@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-11
+
+- Marked *A Task-Level Analysis of Terminal-Bench-Science* as withdrawn. The authors cite potential benchmark data contamination and title clarity. The earlier reading notes identify their results as historical.
+- Updated DeltaScience to v3. Its revised citation identifies the original Terminal-Bench-Science software. The main evaluation still covers 65 tasks.
+- Added ResearchWorld, GWAgent and Discovery Net with primary-source appraisals and companion artifacts. The GWAgent review distinguishes the timing of waveform evaluation from the speed of the complete implementation.
+
 ## 2026-12-10
 
 - Added AI4Sci-Bench and its public benchmark. The paper reports results on 100 tasks. The public release documents 33 packaged tasks, with reference access required for grading.

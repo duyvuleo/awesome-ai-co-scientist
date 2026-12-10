@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Capability and evidence matrix](capability-matrix.md) · [Reproducibility reports](reproducibility.md)
 
-**Evidence reviewed: 10 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
+**Evidence reviewed: 11 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
 
 ## 1. Autonomy depends on where human work enters
 
@@ -163,6 +163,8 @@ PaperBench distinguishes code development, execution, and matching research resu
 **Additional evidence.** DeltaScience gave each of 11 model–harness configurations five attempts on each of 65 tasks. The leading configuration met the acceptance threshold on 60.0% of tasks at least once and on 49.2% in all five attempts. SciCREST reports a different gap: every relational-analysis task returned a result, while 39.79% of the answers were correct. **Interpretation:** record how often a system finishes the work, how often its deliverable meets the task’s criteria, and how repeatable that success is. Each rate answers a different question, even when measured on the same tasks. [DeltaScience v2, Figure 7](https://arxiv.org/html/2611.35868v2) and [SciCREST, Table 2](https://arxiv.org/html/2611.38498v1).
 
 **Additional evidence.** In gwBenchmarks, the lowest-error submission for an analytic waveform task used a learned representation that the task ruled out. The authors excluded it from the eligible ranking. In AI4Sci-Bench, auditors found passing submissions whose written reports contradicted their own output files. **Interpretation.** A single pass rate can hide two different questions about whether a method satisfies the task rules and whether the report accurately describes the result. Record each judgment alongside the measured score. [gwBenchmarks](https://arxiv.org/abs/2605.11269v2) · [AI4Sci-Bench](https://arxiv.org/abs/2612.13502).
+
+**Additional evidence.** In ResearchWorld’s ten-project comparison on Claude Sonnet 5.5, the automated project audit favored the multi-agent system on nine projects and tied on one. An automated reviewer reading only the manuscripts gave the single worker a higher mean score, 6.92 versus 6.77. Both had a seven-day ceiling, but the multi-agent runs used 139.7 million tokens on average compared with 42.6 million. When the authors capped the multi-agent budget on four tasks, the single worker won all four soundness comparisons. **Interpretation.** The choice of evidence available to the evaluator can change which workflow looks better. Report manuscript assessments alongside project audits and record consumed resources when comparing workflows. [ResearchWorld, evaluation and resource comparisons](https://arxiv.org/pdf/2612.09905v2).
 
 ## 6. Prospective laboratory evidence and bounded digital evidence are complementary
 

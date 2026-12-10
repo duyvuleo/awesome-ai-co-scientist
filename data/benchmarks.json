@@ -1500,14 +1500,16 @@
       "https://deltascience.bohrium.com/",
       "https://arxiv.org/abs/2611.35868",
       "https://arxiv.org/html/2611.35868v2",
-      "https://arxiv.org/pdf/2611.35868v2"
+      "https://arxiv.org/pdf/2611.35868v2",
+      "https://arxiv.org/html/2611.35868v3",
+      "https://arxiv.org/pdf/2611.35868v3"
     ],
     "status": "Date refers to the first public preprint describing benchmark v1.0. The official website responded with a JavaScript landing page. The v1.0 exemplar repository tag points to e651f19f41dacb53607b80c31772c00bda07a54a. Full-suite local execution and interactive platform access were not verified.",
     "related": [
       "deltascience"
     ],
     "added_on": "2026-12-03",
-    "checked": "2026-12-03"
+    "checked": "2026-12-11"
   },
   {
     "id": "egal-benchmark-1000",
@@ -1793,5 +1795,37 @@
     "status": "Date records the benchmark’s introduction in the preprint. The repository README documents all eight tasks. Later studies explicitly identify gwBenchmarks as prior work on agent skills and black-hole recoil prediction.",
     "checked": "2026-12-10",
     "added_on": "2026-12-10"
+  },
+  {
+    "id": "researchworld-benchmark",
+    "name": "ResearchWorld end-to-end research tasks",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "date": "2026-12-06",
+    "year": 2026,
+    "url": "https://github.com/a-green-hand-jack/ResearchWorld/tree/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e",
+    "paper_url": "https://arxiv.org/abs/2612.09905",
+    "evidence": "project",
+    "checked": "2026-12-11",
+    "added_on": "2026-12-11",
+    "summary": "Supplies ten CPU research tasks derived from prior papers in machine learning and statistics. Each provides a question, earlier literature, public data sources and a deliverable contract. Evaluator materials identify the withheld paper and scoring criteria. The suite supports manuscript review and comparison of code, output files and run histories. The ten formal tasks are distinct from a smoke test and from eight external role benchmarks used for training and evaluation.",
+    "tags": [
+      "research-evaluation",
+      "scientific-computing",
+      "research-workflows",
+      "code-available"
+    ],
+    "related": [
+      "researchworld",
+      "researchworld-system"
+    ],
+    "sources": [
+      "https://github.com/a-green-hand-jack/ResearchWorld/tree/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e",
+      "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e/README.md",
+      "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
+      "https://arxiv.org/html/2612.09905v2",
+      "https://arxiv.org/pdf/2612.09905v2"
+    ],
+    "status": "Date identifies the benchmark in the first preprint. The inspected release includes ten formal task directories and a separate smoke test. Its documentation points to external data sources and other managed artifacts. The evaluator package is public but is withheld from workers by the described harness."
   }
 ]

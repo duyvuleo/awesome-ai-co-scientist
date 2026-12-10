@@ -3146,14 +3146,16 @@
       "https://arxiv.org/abs/2611.35868",
       "https://arxiv.org/html/2611.35868v2",
       "https://arxiv.org/pdf/2611.35868v2",
-      "https://deltascience.bohrium.com/"
+      "https://deltascience.bohrium.com/",
+      "https://arxiv.org/html/2611.35868v3",
+      "https://arxiv.org/pdf/2611.35868v3"
     ],
-    "status": "Technical report first submitted 26 November 2026, revised 1 December. The v2 manuscript evaluates benchmark v1.0. Results are author-reported. No linked proceedings or journal record was established.",
+    "status": "Technical report v3, revised 9 December 2026, evaluating benchmark v1.0. The revised report identifies the original Terminal-Bench-Science software release in reference 10. The main leaderboard agrees with v2.",
     "related": [
       "deltascience-benchmark"
     ],
     "added_on": "2026-12-03",
-    "checked": "2026-12-03"
+    "checked": "2026-12-11"
   },
   {
     "id": "scicrest-dataset-analysis",
@@ -3732,22 +3734,24 @@
     "year": 2026,
     "date": "2026-12-07",
     "url": "https://arxiv.org/abs/2612.11203",
-    "summary": "Examines what the 70 Terminal-Bench-Science tasks ask agents to infer and which information expert reference solutions use. The authors compared four models on 27 selected tasks, with one run per model and task. Opus 5.5 passed 11 of 14 tasks with synthetic or deliberately modified data and two of eight using real scientific data. The selection and difficulty of the tasks limit what the contrast establishes about data provenance.",
+    "summary": "Withdrawn on 9 December 2026. This preprint analyzed how agents approached Terminal-Bench-Science 0.1. The authors cite feedback from the benchmark team about potential benchmark data contamination and the clarity of the title. The earlier v2 manuscript is available as a historical record.",
     "evidence": "preprint",
     "tags": [
       "research-evaluation",
       "scientific-reasoning",
       "data-provenance",
-      "benchmark-analysis"
+      "benchmark-analysis",
+      "withdrawn"
     ],
     "sources": [
       "https://arxiv.org/abs/2612.11203",
       "https://arxiv.org/pdf/2612.11203v2",
-      "https://bubble65.github.io/Terminal-Bench-Science-Analysis/"
+      "https://bubble65.github.io/Terminal-Bench-Science-Analysis/",
+      "https://arxiv.org/abs/2612.11203v3"
     ],
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "added_on": "2026-12-10",
-    "status": "First submitted 7 December 2026 and revised the next day. Analyzes Terminal-Bench-Science 0.1."
+    "status": "Withdrawn by the authors in arXiv v3. The notice concerns this analysis of the benchmark. The author-linked analysis site returned HTTP 404 on 11 December."
   },
   {
     "id": "query-atlas",
@@ -3804,5 +3808,100 @@
     "status": "First submitted 11 May 2026 and revised 20 September 2026. No journal or archival proceedings record was verified.",
     "checked": "2026-12-10",
     "added_on": "2026-12-10"
+  },
+  {
+    "id": "researchworld",
+    "name": "ResearchWorld: Evaluating and Improving AI Research Agents",
+    "kind": "paper",
+    "category": "end-to-end",
+    "date": "2026-12-06",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.09905",
+    "evidence": "preprint",
+    "checked": "2026-12-11",
+    "added_on": "2026-12-11",
+    "summary": "ResearchWorld gives each research role a persistent workspace so that a different coding agent can resume its work from a shared checkpoint. On ten machine-learning and statistics tasks, automated judges inspecting code, results and run histories favored the eight-role system in nine Claude comparisons and seven GPT comparisons. A separate reviewer scoring only manuscripts favored single-agent Claude on average. The full system used more tokens, and no blinded domain-expert assessment was reported.",
+    "tags": [
+      "research-agents",
+      "checkpointing",
+      "research-memory",
+      "research-evaluation"
+    ],
+    "code_url": "https://github.com/a-green-hand-jack/ResearchWorld",
+    "related": [
+      "researchworld-system",
+      "researchworld-benchmark"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.09905",
+      "https://arxiv.org/html/2612.09905v2",
+      "https://arxiv.org/pdf/2612.09905v2",
+      "https://github.com/a-green-hand-jack/ResearchWorld",
+      "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
+      "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/"
+    ],
+    "status": "Preprint v1 submitted 6 December 2026, revised 9 December 2026. The ten source questions derive from NeurIPS 2026 papers. No journal or proceedings record for ResearchWorld itself was verified."
+  },
+  {
+    "year": 2026,
+    "category": "domain-science",
+    "checked": "2026-12-11",
+    "added_on": "2026-12-11",
+    "id": "gwagent",
+    "name": "Discovery of Interpretable Surrogates via Agentic AI: Application to Gravitational Waves",
+    "kind": "paper",
+    "date": "2026-05-11",
+    "url": "https://arxiv.org/abs/2605.11280",
+    "code_url": "https://github.com/tousifislam/gwAgent",
+    "summary": "Researchers supplied a physics-based starting model, and a coding agent fitted and simplified analytic corrections to approximate gravitational waves from eccentric black-hole binaries. On 150 validation waveforms from an effective-one-body simulator, the authors report a median detector-weighted mismatch of 0.00069. Waveform evaluation was about 8.4 times faster and the overall implementation about 3.5 times faster. The team supervised data splits and audited timing after finding misleading intermediate results.",
+    "evidence": "preprint",
+    "tags": [
+      "gravitational-waves",
+      "surrogate-modeling",
+      "verification",
+      "human-ai-collaboration"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2605.11280",
+      "https://arxiv.org/pdf/2605.11280v2",
+      "https://arxiv.org/html/2605.11280v2",
+      "https://github.com/tousifislam/gwAgent",
+      "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/README.md"
+    ],
+    "related": [
+      "gwagent-system"
+    ],
+    "status": "arXiv v2, revised 20 September 2026 after initial submission on 11 May. The reported demonstration models the dominant waveform mode. No archival publication record was verified."
+  },
+  {
+    "year": 2026,
+    "added_on": "2026-12-11",
+    "checked": "2026-12-11",
+    "id": "discovery-net",
+    "name": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
+    "kind": "paper",
+    "category": "infrastructure",
+    "date": "2026-12-04",
+    "url": "https://arxiv.org/abs/2612.06715",
+    "code_url": "https://github.com/njallskarp/discovery_net",
+    "summary": "Proposes a shared ledger where research agents publish signed mathematical claims, failed attempts and links to earlier work. In a pilot run by the authors, 41 worker keys recorded 1,745 contributions. Of the links labeled as reuse, 43.7% connected different keys, as did 88.0% of assessment links. The pilot establishes that agents could record and link intermediate work. It leaves open whether independent teams would share earlier or solve problems faster.",
+    "evidence": "preprint",
+    "tags": [
+      "mathematics",
+      "provenance",
+      "research-infrastructure",
+      "collaboration"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.06715",
+      "https://arxiv.org/html/2612.06715v1",
+      "https://arxiv.org/pdf/2612.06715v1",
+      "https://github.com/njallskarp/discovery_net",
+      "https://github.com/njallskarp/discovery_net/blob/f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d/README.md"
+    ],
+    "related": [
+      "discovery-net-ledger"
+    ],
+    "status": "arXiv v1, first submitted 4 December 2026. No linked journal or proceedings record verified. Pilot observations and graph counts are author-reported."
   }
 ]

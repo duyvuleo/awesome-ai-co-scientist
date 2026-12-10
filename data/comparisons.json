@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-09",
+  "reviewed": "2026-12-11",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -1827,6 +1827,166 @@
           "basis": "paper-report",
           "sources": [
             "https://aclanthology.org/2026.emnlp-industry.134.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "system_id": "researchworld-system",
+      "short_name": "ResearchWorld",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers construct the ten questions from prior papers, define the search boundary, rubrics and comparison protocol, and set worker and resource configurations. The authors used automated reviewers and judges.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.09905v2"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "An idea role proposes research directions and an idea-review role critiques them. Other roles can request revisions when experimental results challenge the proposed claim.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2612.09905v2"
+          ]
+        },
+        "experiment_execution": {
+          "text": "The experiment role runs computational analyses on public inputs under CPU, memory and time limits and returns code and results to downstream roles.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.09905v2"
+          ]
+        },
+        "memory": {
+          "text": "Each role owns a workspace. A queue and append-only ledger record pending work, actions and resource use. Checkpoints preserve project state when a new worker takes over.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md"
+          ]
+        },
+        "verification": {
+          "text": "Internal review can send work back for revision. In the evaluation, order-swapped model judges audited manuscripts against code, output files and histories on four criteria.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/html/2612.09905v2"
+          ]
+        },
+        "available_code": {
+          "text": "The public release contains the research runtime and a separate evaluation suite. The README identifies external data and dependencies for auxiliary skill-training benchmarks.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
+            "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "Ten CPU research tasks and two model backbones, with a common seven-day ceiling. Package audits favored the multi-role system in nine of ten Claude and seven of ten GPT comparisons. Actual token use differed substantially.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.09905v2"
+          ]
+        }
+      },
+      "limitations": "One counted run per full-project cell and automated judging constrain inference. The study compares research packages within ten related technical tasks. Its matched single-agent runs used considerably fewer tokens.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.09905v2",
+          "label": "Full v2 experiment and evaluation description",
+          "locator": "Sections 3–5, Tables 2–4, and Appendices D, E, F and H"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.09905v2",
+          "label": "Versioned paper",
+          "locator": "Sections 3.1–3.4 and 4.1–4.3 on persistent state, research roles and auditing"
+        },
+        {
+          "url": "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
+          "label": "Public release README at inspected commit",
+          "locator": "Repository Structure, Prerequisites, External Benchmark Datasets"
+        },
+        {
+          "url": "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md",
+          "label": "Pinned core system README",
+          "locator": "Kernel and ResearchWorld Domain descriptions"
+        }
+      ],
+      "checked": "2026-12-11"
+    },
+    {
+      "system_id": "gwagent-system",
+      "short_name": "GWAgent",
+      "checked": "2026-12-11",
+      "limitations": "One gravitational-wave surrogate application, bounded by the simulator and physical model. Humans supervised validation splits and audited invalid shortcuts. Baseline search effort varied across methods.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2605.11280v2",
+          "label": "Versioned full paper",
+          "locator": "Figures 1–8, Tables I–III, Appendices A–I, especially Table II and the diagnostic cases in Appendix I"
+        },
+        {
+          "url": "https://arxiv.org/html/2605.11280v2",
+          "label": "Versioned study methods and outcomes",
+          "locator": "Physics-informed residual learning, surrogate construction, held-out mismatch and runtime, and Bayesian inference on GW200129"
+        },
+        {
+          "url": "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/README.md",
+          "label": "Pinned project README",
+          "locator": "Repository Structure, software contents and citation"
+        },
+        {
+          "url": "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/global_workflow.md",
+          "label": "Pinned workflow protocol",
+          "locator": "Goal, pipeline overview, step details and progress tracking"
+        }
+      ],
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers specify the scientific objective, physical starting model, validation metrics and stopping rules. They supervise data splits and examine candidate outputs for shortcuts.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2605.11280v2"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The agent proposes analytic residual models and changes to their basis and tests whether they improve agreement with the simulator. The supplied decomposition constrains the search.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2605.11280v2"
+          ]
+        },
+        "experiment_execution": {
+          "text": "Claude Code executes proposed implementations, compares simulated waveforms and times candidates. The paper describes stages for dynamics, residual fitting, simplification and parameter inference.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2605.11280v2"
+          ]
+        },
+        "memory": {
+          "text": "Successful and failed attempts are preserved as context. The workflow records source code, fitted models, metrics, plots and optimization logs across iterations.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2605.11280v2"
+          ]
+        },
+        "verification": {
+          "text": "The researchers compare detector-weighted waveform mismatch, phase error and runtime with the reference simulator. Timing checks on new configurations exposed cached results. Human checks also caught errors in data partitioning.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2605.11280v2"
+          ]
+        },
+        "available_code": {
+          "text": "Public MIT-licensed repository with workflow instructions, a dynamics implementation, modulation-fitting scripts and comparison utilities. The published workflow describes individual stages and progress tracking.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/README.md",
+            "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/global_workflow.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The authors fit eccentric binary black-hole waveforms to simulator outputs and evaluate 150 separate validation waveforms. They apply the resulting surrogate to GW200129 and compare its likelihoods to the reference model.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2605.11280v2"
           ]
         }
       }

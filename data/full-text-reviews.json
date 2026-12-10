@@ -1358,6 +1358,31 @@
         "gwbenchmarks",
         "gwbenchmarks-benchmark"
       ]
+    },
+    {
+      "id": "researchworld",
+      "primary_source": "https://arxiv.org/abs/2612.09905",
+      "record_ids": [
+        "researchworld",
+        "researchworld-system",
+        "researchworld-benchmark"
+      ]
+    },
+    {
+      "id": "gwagent",
+      "primary_source": "https://arxiv.org/abs/2605.11280",
+      "record_ids": [
+        "gwagent",
+        "gwagent-system"
+      ]
+    },
+    {
+      "id": "discovery-net",
+      "primary_source": "https://arxiv.org/abs/2612.06715",
+      "record_ids": [
+        "discovery-net",
+        "discovery-net-ledger"
+      ]
     }
   ],
   "reviews": [
@@ -5907,10 +5932,10 @@
         "deltascience-benchmark"
       ],
       "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
-      "version": "arXiv:2611.35868v2, 1 December 2026, evaluating DeltaScience v1.0. First submitted 26 November 2026.",
+      "version": "arXiv:2611.35868v3, revised 9 December 2026, evaluating DeltaScience v1.0. First submitted 26 November.",
       "reading_status": "full-text",
-      "reviewed": "2026-12-03",
-      "coverage": "Read the 26-page v2 report, including Sections 1–8, Appendices A–D on statistics, resources, access and task metadata, and the contributor and reference sections. Inspected the 14 numbered figures and 11 tables in the PDF. Compared the versions of the report and inspected the official landing page, pinned repository README and file inventory.",
+      "reviewed": "2026-12-11",
+      "coverage": "Read the 26-page v2 report, including Sections 1–8, Appendices A–D on statistics, resources, access and task metadata, and the contributor and reference sections. Inspected the 14 numbered figures and 11 tables in the PDF. Compared the versions of the report and inspected the official landing page, pinned repository README and file inventory. Compared the complete v3 text and tables with v2. The changes include the Terminal-Bench-Science software citation and an explicit report link. The task and leaderboard counts are consistent across the two versions.",
       "methods": "The authors evaluated 11 model–harness configurations on 65 research tasks from seven discipline groups and 35 subfields. Each of the 3,575 trials used a separate execution environment and verifier. Timeouts, refusals and harness errors scored zero. The continuous score averages five trials within each task, then weights all tasks equally. Binary acceptance uses each task’s threshold. The report separately gives the fraction of tasks passed at least once and in every trial. Paired bootstrap intervals use 5,000 resamples of tasks. Version 2 clarifies which models ran on pinned self-hosted infrastructure and which used official first-party interfaces.",
       "evaluation": "GPT-6.2 Astra with Codex scored 61.3/100 (task-bootstrap 95% interval 51.3–70.6). It passed 60.0% of tasks at least once, and 49.2% on all five attempts. Across the 715 configuration–task pairs, 61.1% never passed. With HY4 fixed, DSH exceeded CodeBuddy by 11.0 points (paired interval 6.7–15.4). The authors attribute 68.4% of zero-score runs to completed execution whose deliverables failed scientific checks. Six tasks scored zero for every configuration. Eighteen tasks never reached the acceptance threshold with any configuration, which also counts tasks earning partial credit. The original and revised reports present the same main leaderboard results.",
       "limitations": "These results depend on the selected tasks, the chosen acceptance rules and task-specific time limits of one to 48 hours. Domain labels overlap, and Earth science has one task. Only one comparison holds a model fixed while changing its harness. Other pairings vary several factors. Pointwise bootstrap intervals over the 65 tasks describe sensitivity to task composition. A post-hoc oracle that picks the best configuration on each task does not demonstrate a deployable router. Passing a computational verifier does not measure experimental validation or prospective scientific discovery. Access to the private tasks limits independent verification of the full ranking.",
@@ -5940,6 +5965,16 @@
           "url": "https://github.com/deepmodeling/DeltaScience/blob/e651f19f41dacb53607b80c31772c00bda07a54a/README.md",
           "label": "Official project documentation at v1.0 tag",
           "locator": "Official Evaluation Platform & Resources, published exemplar count and Usage Policy & Anti-Contamination Notice"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.35868v3",
+          "label": "Revised technical report",
+          "locator": "Benchmark design and evaluation, Sections 2–5"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.35868v3",
+          "label": "Complete v3 PDF",
+          "locator": "Leaderboard, reference 10 and Appendices A–D"
         }
       ]
     },
@@ -6796,14 +6831,14 @@
         "terminal-bench-science-analysis"
       ],
       "title": "A Task-Level Analysis of Terminal-Bench-Science",
-      "version": "arXiv:2612.11203v2, revised 8 December 2026",
+      "version": "Withdrawn in arXiv:2612.11203v3 on 9 December 2026. The full-text appraisal below concerns v2, revised 8 December.",
       "reading_status": "full-text",
       "reviewed": "2026-12-10",
-      "coverage": "Reviewed the 34-page v2 manuscript, including its task-design and trajectory comparisons, Table 1, the category comparison in Figure 10, mathematical extensions in Figures 11–12 and references.",
+      "coverage": "Withdrawal notice verified on 11 December. The previously reviewed v2 manuscript is retained here for the historical record. Reviewed the 34-page v2 manuscript, including its task-design and trajectory comparisons, Table 1, the category comparison in Figure 10, mathematical extensions in Figures 11–12 and references.",
       "methods": "The authors examined prompts, source materials, reference solutions, grading rules and agent trajectories for all 70 inaugural tasks. They distinguished information used in constructing a reference solution from information available to the solver at run time. They selected 27 tasks for a local comparison and ran each of four model configurations once per task. Separately they used 17 mathematics tasks to organize possible new task designs.",
-      "evaluation": "The comparison comprised 108 runs. Opus 5.5 passed 11 of 14 synthetic or controlled-modification tasks, three of five tasks centered on machine learning, and two of eight tasks using real scientific materials. In a glacier-lake classification task, a valid submission reached 50% agreement with the primary annotator and missed the passing threshold. On three new optimization demonstrations the model passed one task initially and two under the reported Max re-evaluation.",
-      "limitations": "The authors chose representative examples and ran each configuration once per selected task. The categories differ in scientific content, tool requirements and grading criteria. Their pass rates cannot isolate the effect of data provenance. A reference solution may encode knowledge unavailable to an agent. Only three optimization demonstrations received the new instance-level evaluation.",
-      "availability": "The revised paper and author-linked analysis site are public. The site accompanies this study of the separately developed Terminal-Bench-Science suite.",
+      "evaluation": "In the withdrawn v2 manuscript, the authors reported the following results. The comparison comprised 108 runs. Opus 5.5 passed 11 of 14 synthetic or controlled-modification tasks, three of five tasks centered on machine learning, and two of eight tasks using real scientific materials. In a glacier-lake classification task, a valid submission reached 50% agreement with the primary annotator and missed the passing threshold. On three new optimization demonstrations the model passed one task initially and two under the reported Max re-evaluation.",
+      "limitations": "The authors withdrew the analysis after the benchmark team raised concerns about potential data contamination and title clarity. The v2 comparisons below are historical results from the withdrawn study. The authors chose representative examples and ran each configuration once per selected task. The categories differ in scientific content, tool requirements and grading criteria. Their pass rates cannot isolate the effect of data provenance. A reference solution may encode knowledge unavailable to an agent. Only three optimization demonstrations received the new instance-level evaluation.",
+      "availability": "arXiv v3 is a withdrawal notice without a replacement PDF. The v2 PDF remains available. The authors’ companion site returned HTTP 404 on 11 December.",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.11203",
@@ -6817,8 +6852,13 @@
         },
         {
           "url": "https://bubble65.github.io/Terminal-Bench-Science-Analysis/",
-          "label": "Authors’ analysis site",
-          "locator": "Project linked in the manuscript"
+          "label": "Former analysis site",
+          "locator": "Link preserved from v2. It returned HTTP 404 following withdrawal."
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.11203v3",
+          "label": "Author withdrawal notice",
+          "locator": "Comments, v3 status and submission history"
         }
       ]
     },
@@ -6911,6 +6951,154 @@
           "url": "https://arxiv.org/html/2612.10544v1",
           "label": "Subsequent recoil-modeling study",
           "locator": "Section II, comparison to remnant prediction in gwBenchmarks, reference 5"
+        }
+      ]
+    },
+    {
+      "id": "researchworld",
+      "primary_source": "https://arxiv.org/abs/2612.09905",
+      "record_ids": [
+        "researchworld",
+        "researchworld-system",
+        "researchworld-benchmark"
+      ],
+      "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
+      "version": "arXiv:2612.09905v2, revised 9 December 2026 at 16:19:55 UTC. The first submission was 6 December 2026 at 17:33:11 UTC.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-11",
+      "coverage": "Reviewed the 75-page v2 manuscript, Figures 1–6, Tables 1–24 and Appendices A–J on the runtime, task packs, judging, resource use, worker changes and skill distillation. Inspected release documentation, directory inventories and the link to the separate results dashboard. No study data or run archives were downloaded and no system was executed.",
+      "methods": "Eight roles own persistent project files and collaborate over 15 fixed links. A role’s coding agent can be replaced while preserving its contract, state and outstanding requests. Ten tasks derived from NeurIPS 2026 papers ask agents to conduct CPU-based ML or statistical investigations and deliver a manuscript, code and results. Date-limited literature access and source-paper blocklists restrict what runs can retrieve. The authors compare automated PDF scores with a second assessment that traces claims to code, results and execution records. The latter judges novelty, soundness, results and consistency, with presentations in both orders. Sixteen worker-change continuations across four tasks measure local and final effects separately.",
+      "evaluation": "The primary automated package judge scored ResearchWorld against matched single agents at nine wins, one tie and zero losses under Claude Sonnet 5.5, and seven wins, one tie and two losses under GPT-6.2 Sol. Under Claude, mean PDF-only scores favored the single agent, 6.92 to 6.77. Three model judges each detected 15 of 16 deliberately planted defects on a calibration set. Mean tokens per counted project were 139.7 million versus 42.6 million under Claude and 71.5 million versus 4.1 million under GPT. Distilled five-role packages improved single-agent Pi on six of ten tasks but won only one of ten comparisons in the eight-role GPT system, despite zero discrepancies among 604 checked numerical claims in the latter.",
+      "limitations": "The same CPU, memory and wall-time ceilings allowed very different actual resources. A four-task Claude budget sensitivity check found the capped system lost all four soundness comparisons with single-agent Claude Code. The primary full-project evaluation counted one run per task and condition, with replacement rules for infrastructure failures or superseded runs. Worker-change arms were each run once per checkpoint, so model sampling and asynchronous timing can affect differences. No blinded human domain panel evaluated the projects. A source-relative PDF score and agreement with generated result files measure different outcomes from independently establishing original science. The authors report zero audited source-paper use across 60 counted runs, which cannot exclude prior model exposure.",
+      "availability": "The author publishes a standalone runtime and a separately organized evaluation suite in the same GitHub repository. The inspected commit contains ten formal task directories plus one smoke test. The role-training stage depends on external benchmark assets. The paper links a different public dashboard for generated manuscripts, traces and audit records. Code presence and documentation establish availability, not successful installation or replication.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.09905",
+          "label": "arXiv version history",
+          "locator": "v1 and v2 dates and canonical title"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.09905v2",
+          "label": "Complete v2 primary manuscript",
+          "locator": "Sections 3–5, Tables 2–4 and Figures 3–5. Appendices D–F describe tasks and judges, G–H compare results and cost, and I–J report interventions and skill transfer."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.09905v2",
+          "label": "Versioned primary full text",
+          "locator": "Sections 4.1–4.5 and Tables 7, 14, 17–19 and 23, including task boundaries, capped-budget comparison and transfer losses."
+        },
+        {
+          "url": "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
+          "label": "Pinned author release overview",
+          "locator": "Repository structure, prerequisites, external assets and evaluation suite"
+        },
+        {
+          "url": "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md",
+          "label": "Pinned runtime documentation",
+          "locator": "Kernel, checkpoints and research role architecture"
+        },
+        {
+          "url": "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e/README.md",
+          "label": "Pinned evaluation package documentation",
+          "locator": "Candidate/evaluator split, formal task list and smoke test"
+        },
+        {
+          "url": "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/",
+          "label": "Author-linked evaluation dashboard",
+          "locator": "Results presentation, separate from runtime source"
+        }
+      ]
+    },
+    {
+      "id": "gwagent",
+      "primary_source": "https://arxiv.org/abs/2605.11280",
+      "record_ids": [
+        "gwagent",
+        "gwagent-system"
+      ],
+      "title": "Discovery of Interpretable Surrogates via Agentic AI: Application to Gravitational Waves",
+      "version": "arXiv:2605.11280v2, revised 20 September 2026. First submitted 11 May 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-11",
+      "coverage": "Reviewed the 17-page v2 paper, Figures 1–8, Tables I–III and Appendices A–I, including the modeling assumptions, evaluation metrics, alternative methods, inference example and human oversight. Inspected the pinned project README, workflow document and file inventory.",
+      "methods": "The researchers specified a physical decomposition of the dominant gravitational waveform, reference simulator, validation metrics and runtime objectives. A Claude Code workflow proposed models for the residual amplitude and frequency, executed candidates and retained quantitative feedback for subsequent iterations. A later stage ranked contributions to the fitted basis and rewrote the surrogate in a more compact analytic form. The authors supervised data partitions and audited failed or misleading solutions.",
+      "evaluation": "The study reports 300 training waveforms and a separately sampled set of 150 validation waveforms generated by SEOBNRv5EHM. The authors report a median Advanced LIGO mismatch of 0.00069, a waveform evaluation time near 13 milliseconds and an overall speedup of about 3.5 times, including an 8.4-fold speedup in waveform evaluation. They also estimated orbital eccentricity for the event GW200129 and compared about 20,000 likelihood evaluations against the reference model.",
+      "limitations": "The evaluation covers the dominant quadrupole mode in a restricted binary parameter range. Agreement with a reference simulator quantifies surrogate fidelity. The paper describes symbolic-regression baselines receiving a single search while the agent iteratively refined candidates. The single-event inference depends on the waveform model and priors. Some development runs reported training results as validation or reused cached products during timing. Those findings prompted stricter checks by the researchers.",
+      "availability": "The author-linked MIT-licensed repository supplies scientific workflow specifications, code for orbital dynamics and modulation fitting, and comparison scripts. The study identifies Claude Code as its execution harness. Its run and accuracy results are author-reported. Later work on gwskills and black-hole recoil modeling cites GWAgent as a prior simulation-guided approach.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2605.11280",
+          "label": "Canonical arXiv record",
+          "locator": "Submission and revision history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2605.11280v2",
+          "label": "Versioned full paper",
+          "locator": "Figures 1–8, Tables I–III, Appendices A–I, especially Table II and the diagnostic cases in Appendix I"
+        },
+        {
+          "url": "https://arxiv.org/html/2605.11280v2",
+          "label": "Versioned study methods and outcomes",
+          "locator": "Physics-informed residual learning, surrogate construction, held-out mismatch and runtime, and Bayesian inference on GW200129"
+        },
+        {
+          "url": "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/README.md",
+          "label": "Pinned project README",
+          "locator": "Repository Structure, software contents and citation"
+        },
+        {
+          "url": "https://github.com/tousifislam/gwAgent/blob/667158bc8fc86d71ab86ef1cd44c86078f34d11c/global_workflow.md",
+          "label": "Pinned workflow protocol",
+          "locator": "Goal, pipeline overview, step details and progress tracking"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10543v1",
+          "label": "Later skill-routing study",
+          "locator": "Section 1 and concluding remarks, GWAgent cited as reference 58"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10544v1",
+          "label": "Later black-hole recoil modeling study",
+          "locator": "Sections I–II, GWAgent cited as reference 6"
+        }
+      ]
+    },
+    {
+      "id": "discovery-net",
+      "primary_source": "https://arxiv.org/abs/2612.06715",
+      "record_ids": [
+        "discovery-net",
+        "discovery-net-ledger"
+      ],
+      "title": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
+      "version": "arXiv:2612.06715v1, 4 December 2026",
+      "reviewed": "2026-12-11",
+      "reading_status": "full-text",
+      "coverage": "Read the complete 12-page v1 paper, Sections 1–5, disclosure and references. Inspected Figures 1–4 and Tables 1–3. Figures 1–3 illustrate the proposed design, and Figure 4 reports observations from two pilot clusters. There is no appendix. Checked the official repository inventory, license and README at the inspected revision.",
+      "methods": "Participants publish signed, content-addressed contributions and typed links. A correction enters the graph as a new signed contribution referring to the earlier record. Nodes validate record format, signatures and link endpoints. The consensus layer orders accepted records, while a local index supports read-only queries of dependencies and reviews. The authors propose that this publication record could reward early sharing of partial results and failed approaches. They evaluated feasibility through an internal mathematics pilot and counted links at two ledger heights.",
+      "evaluation": "At block 3,440, the entire ledger held 1,745 contributions and 8,296 typed relations signed across 41 author-team worker keys. Of 3,339 declared reuse links, 1,458 connected distinct keys (43.7%). Of 1,023 assessment links, 900 did so (88.0%). The two categories overlap on 505 formalization or reproduction links. Of all relations, 8,295 were signed by the source contribution’s key and one by its target’s key. At the later height of 4,362, a filtered census found 1,443 distinct research contributions from 37 keys in 20 curated problem clusters. The later count uses different inclusion rules and cannot serve as a growth rate relative to the earlier full-ledger total.",
+      "limitations": "The three equal-weight validators and all worker keys belonged to the author team. Some agents were assigned to review or reproduce earlier claims, so links across keys capture internal activity, not adoption by independent research groups. The three-validator deployment tolerated zero Byzantine faults under the stated protocol assumptions and was tested in benign operation. The authors did not independently audit the recorded proofs or whether a declared reuse link reflected substantive reuse. There was no comparison with isolated agents under matched compute. Incentive effects, productivity, originality and robustness under adversarial participation remain unmeasured.",
+      "availability": "The author-linked repository provides a reference node and documentation for setting up a local network or joining a peer. No research agents, network nodes or proof-verification tools were executed for this appraisal. The ledger establishes order inside the network and ties signed statements to keys. Identity verification and proof correctness require additional evidence.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06715",
+          "label": "Canonical arXiv record",
+          "locator": "v1 submission history and code link"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.06715v1",
+          "label": "Versioned primary article",
+          "locator": "Sections 2.1–2.2 on infrastructure, 3.1–3.3 on the pilot and 4.1–4.2 on limitations"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.06715v1",
+          "label": "Complete 12-page v1 PDF",
+          "locator": "Figures 1–4 and Tables 1–3, especially the denominators, overlap and cluster filters in Tables 2–3"
+        },
+        {
+          "url": "https://github.com/njallskarp/discovery_net/blob/f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d/README.md",
+          "label": "Pinned reference-implementation README",
+          "locator": "Starting a validator, joining a network and license"
         }
       ]
     }
