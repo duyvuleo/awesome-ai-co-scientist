@@ -1383,6 +1383,36 @@
         "discovery-net",
         "discovery-net-ledger"
       ]
+    },
+    {
+      "id": "figarchitect",
+      "primary_source": "https://arxiv.org/abs/2612.16979",
+      "record_ids": [
+        "figarchitect",
+        "figarchitect-tool"
+      ]
+    },
+    {
+      "id": "recthry",
+      "primary_source": "https://arxiv.org/abs/2612.16576",
+      "record_ids": [
+        "recthry"
+      ]
+    },
+    {
+      "id": "citation-grounded-claim-verification",
+      "primary_source": "https://arxiv.org/abs/2612.14537",
+      "record_ids": [
+        "citation-grounded-claim-verification"
+      ]
+    },
+    {
+      "id": "opencontexts",
+      "primary_source": "https://arxiv.org/abs/2612.13799",
+      "record_ids": [
+        "opencontexts",
+        "opencontexts-platform"
+      ]
     }
   ],
   "reviews": [
@@ -7099,6 +7129,175 @@
           "url": "https://github.com/njallskarp/discovery_net/blob/f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d/README.md",
           "label": "Pinned reference-implementation README",
           "locator": "Starting a validator, joining a network and license"
+        }
+      ]
+    },
+    {
+      "id": "figarchitect",
+      "primary_source": "https://arxiv.org/abs/2612.16979",
+      "record_ids": [
+        "figarchitect",
+        "figarchitect-tool"
+      ],
+      "title": "FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation",
+      "version": "arXiv:2612.16979v1, first submitted 10 December 2026 at 15:54:43 UTC.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-14",
+      "coverage": "Reviewed the 36-page v1 manuscript and Supplement S1–S6, including Figures 1–7 and S1–S9, Tables 1–5 and S1–S11, reviewer agreement, generation costs, qualitative examples and evaluation prompts. Checked the official project page, pinned README, chart validation and SVG renderer without executing the system or downloading benchmark data.",
+      "methods": "A multimodal model translates a brief into a hierarchy of regions, components and relationships, then selects drawing, charting and optional local image tools. The runtime checks object IDs, ownership, geometry, endpoints and asset bindings. A separate critic context of the same base model inspects rendered previews and proposes localized repairs. Up to two successful model-directed revisions are allowed and the highest-rated exportable version is selected internally. The external Gemini 3.8 Flash judge scores delivered raster previews. Three doctoral-level reviewers ranked six outputs per task by suitability for inclusion in a paper with method names hidden.",
+      "evaluation": "On 59 CraftBench academic tasks, automated overall scores out of ten were 7.168 for FigArchitect–Qwen and 6.415 for direct Qwen SVG. On all 300 FigureBench tasks, they were 8.468 and 7.419. The shared evaluation used 20 CraftBench and 100 FigureBench tasks. The external judge flagged evident publication-form or readability issues in 20/120 FigArchitect outputs and 70/120 Codex–Astra outputs. Across 360 task–reviewer rankings, FigArchitect ranked first 172 times and ahead of Codex–Astra 270 times, with mean rank 1.875 of six and mean taskwise Kendall W 0.595. Flat-contract, native-only and reduced-critic variants all scored below the full harness on that shared subset.",
+      "limitations": "The human study measured visual suitability, without asking users to make edits, timing corrections or testing whether changes preserved neighboring scientific relationships. Benchmarks evaluate raster previews with a model judge. Numerical-token checks support traceability, but do not verify units, variable bindings, equations or scientific meaning. Human confidence intervals resample tasks while keeping the three reviewers fixed. FigTree used a limited one-round configuration and it and Crafter were compared on only 100 of the 300 FigureBench tasks. The reported $0.121 versus $1.852 per delivered figure estimates generation API costs and excludes external judging. On the 223 tasks with complete records counting all attempts, the estimates were $0.2126 and $1.9551.",
+      "availability": "The author-linked repository at 9e377f7617396c3a3ac818d19072ebe65424a148 contains implementation, tests, package metadata and documentation. Static inspection confirms separate SVG text, path and image elements, and numerical token checks against a quoted source passage for nonschematic plots. The gallery and demo illustrate outputs, and the hosted API is advertised as forthcoming. The paper uses existing benchmarks and does not introduce a separate benchmark. No installation, editing trial or generation was performed.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.16979",
+          "label": "arXiv version history",
+          "locator": "v1 title, date and author project link"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.16979v1",
+          "label": "Complete v1 paper and supplement",
+          "locator": "Sections 3–5; Tables 1–5; S1–S6, especially S1.1 chart validation, S2 scoring, S3 cost scopes and S4 reviewer agreement."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.16979v1",
+          "label": "Versioned full text",
+          "locator": "Sections 5.4–5.8 and Supplement S4–S6 on construction ablations, human rankings, repair examples and prompts."
+        },
+        {
+          "url": "https://sgysy.github.io/figarchitect/",
+          "label": "Author project page",
+          "locator": "Code link, examples, demo and API status"
+        },
+        {
+          "url": "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/README.md",
+          "label": "Pinned implementation README",
+          "locator": "Quickstart, Results, workflow documentation and outputs"
+        },
+        {
+          "url": "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/src/scientific_fig_agent/_runtime/chart_tool.py",
+          "label": "Chart input validation at inspected commit",
+          "locator": "Source-quotation and numeric-token checks, native chart records"
+        },
+        {
+          "url": "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/src/scientific_fig_agent/assembly/procedural_scene_renderer.mjs",
+          "label": "SVG renderer at inspected commit",
+          "locator": "Text and tspans, vector paths and image objects"
+        }
+      ]
+    },
+    {
+      "id": "recthry",
+      "primary_source": "https://arxiv.org/abs/2612.16576",
+      "record_ids": [
+        "recthry"
+      ],
+      "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+      "version": "arXiv:2612.16576v1, 10 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-14",
+      "coverage": "Read the 25-page manuscript, including the protocol and limitations, seven figures, and Appendices A–C on search rules, selected candidate histories and per-metric validation.",
+      "methods": "A manager proposes explanations for performance bottlenecks, a second agent designs interventions, and coding agents implement candidate models. A persistent history connects each training outcome with the idea and hypothesis it tested. Each comparison method received 25 batches of ten counted trials. The LLM-based methods shared a backbone, hardware type and agent harness. Human steering was disabled in the benchmark campaigns.",
+      "evaluation": "There was one search campaign per method per task, with feedback from a fixed test split. The authors then retrained the selected configurations using five folds. RECTHRY had the highest mean combined score on the two user-disjoint retrieval evaluations. An evolutionary agent led on the interaction-level watch-time evaluation, 2.502 versus 2.151 for RECTHRY. On the larger retrieval task, random hyperparameter search narrowly led on the initial split, 1.924 versus 1.918, and the mean ordering reversed across folds.",
+      "limitations": "Reevaluating selected candidates across folds does not measure variability across independent searches. Equal counted trials do not establish equal total compute. The authors identify a candidate whose explanation credited a scaling term that stayed at one. A measured score alone cannot establish which part of a composite change caused it. The abstract mentions a production improvement without providing enough detail to assess its effect.",
+      "availability": "The paper supplies the search operators, baseline definitions, per-task comparisons and selected histories. The method uses existing public recommendation benchmarks. A released RECTHRY framework or public production evaluation was not verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.16576",
+          "label": "arXiv submission record",
+          "locator": "v1 history and title"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.16576v1",
+          "label": "Complete versioned paper",
+          "locator": "Sections 3–7, Tables 1–7 and Appendices A–C"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.16576v1",
+          "label": "Versioned HTML article",
+          "locator": "Section 4.3 on the search protocol, Section 5.4 on cross-validation and Section 6 on attribution"
+        }
+      ]
+    },
+    {
+      "id": "citation-grounded-claim-verification",
+      "primary_source": "https://arxiv.org/abs/2612.14537",
+      "record_ids": [
+        "citation-grounded-claim-verification"
+      ],
+      "title": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
+      "version": "arXiv:2612.14537v1, 9 December 2026",
+      "reviewed": "2026-12-14",
+      "reading_status": "full-text",
+      "coverage": "Read all 13 pages of v1, including Sections 1–9, the references, Appendices A–D, Figure 1 and Tables 1–7. The appendices cover retrieval depth, reasoning settings, prompt wording, generated claim examples and agent limits.",
+      "methods": "For a claim paired with its cited source, the verifier predicts the degree of support and gives a rationale. A single-pass system searches with the claim itself. The agent can reformulate queries and request passages from the same hybrid lexical and vector index. Both use three passages per retrieval by default. Invalid labels, failed tool calls that exhaust retries and message-limit failures count against performance. The tests use three different sources: balanced FEVER claims with constructed 50-evidence-text documents, 166 generated academic claims adapted from 97 MMLongBenchDoc question-answer pairs and reviewed by one author, and 208 real citation claims from the earlier scientific Error Detection dataset.",
+      "evaluation": "On the 9,999-claim FEVER test split, all four single-pass models scored above 92% macro-F1. In the academic document adaptation, iterative retrieval raised Qwen3.6-35B-A3B from 63.0 to 71.9 and lowered GPT 5.4-mini from 63.3 to 51.9. On the real citation panel, the highest macro-F1 was GPT 5.4-mini’s 48.5, while Gemma-4 31B gave the highest accuracy at 58.2%. GPT-OSS 120B lost about 11% of agentic predictions to repeated invalid tool names. On FEVER its agentic macro-F1 was 87.6% counting failures and 93.5% among successful outputs. Increasing passage count from three to five had mixed effects in the Gemma ablation.",
+      "limitations": "The panels differ in task construction, document length, claim origins and label distributions. Only ten of 208 real scientific claims were partially supported. The authors excluded 36 of the original 244 claims because source PDFs were inaccessible, and some retained copies had retraction notices that may affect parsing. The academic panels lack usable passage-level gold annotations, so the measured errors cannot be apportioned between failed retrieval and misinterpretation of retrieved evidence. The comparison also changes tool interaction and failure opportunities. The MMLongBench-derived claims were reviewed by one author without annotator-agreement estimates. Reported efficiency uses token counts as a proxy for cost. Decisions were tested on supplied claims and known citations, leaving autonomous discovery of references or erroneous claims outside the evaluation.",
+      "availability": "The paper documents prompts, agent limits, data construction and example transformations. Its cited FEVER, MMLongBenchDoc and Error Detection resources are prior work. A distinct public release containing this study’s adapted claims, source index or evaluation pipeline was not verified. No benchmark or model was run in this review.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14537",
+          "label": "arXiv version record",
+          "locator": "v1 submitted 9 December 2026 at 08:10 UTC"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.14537v1",
+          "label": "Versioned full article",
+          "locator": "Sections 3–8 on task construction, retrieval settings, paired differences and limitations"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14537v1",
+          "label": "Complete v1 PDF",
+          "locator": "Figure 1, Tables 1–7, Appendices A–D and experimental prompts"
+        }
+      ]
+    },
+    {
+      "id": "opencontexts",
+      "primary_source": "https://arxiv.org/abs/2612.13799",
+      "record_ids": [
+        "opencontexts",
+        "opencontexts-platform"
+      ],
+      "title": "Accelerating research through human-AI collaboration: A case study in quantum foundations",
+      "version": "arXiv:2612.13799v1, submitted 8 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-14",
+      "coverage": "Read the 40-page manuscript, including Sections I–IV, Figures 1–3, Boxes I–III, the author-contribution and AI-use statements and references. The paper contains no separate appendix. Inspected the hosted problem register, agenda, governance and progress pages.",
+      "methods": "Researchers collected and refined questions through correspondence and a workshop, selected them for clarity, relevance, significance and feasibility, and linked each to a long-term goal. The paper illustrates four questions from the 46-item list. Named researchers take responsibility for contributions. Moderators record a claim separately from acceptance of a solution and can reopen a disputed result. The author statements credit humans with the ideas and problem selection, and AI with assistance in literature search, editing, standardizing entries, producing figures and building the platform.",
+      "evaluation": "The authors identify who posed each problem and credit two questions to earlier publications. They propose a one-year follow-up reporting partial and verified results, attribution, time to a first claim and time from claim to verification. At inspection on 14 December, the site listed 46 problems, with a claimed solution to problem 5 under revision and none marked solved.",
+      "limitations": "The follow-up is prospective and has no control group. Participation, selection of tractable problems, moderation effort and new attention to the field can all affect the pace of progress. Agreement from several reviewers may reflect shared sources. Elapsed time alone cannot distinguish faster generation from changes in the labor required to check claims.",
+      "availability": "OpenContexts provides a readable public problem index, an agenda organized by three scientific goals, governance information and a progress dashboard. This review inspected the public pages. The hosted register documents claims and decisions without independently certifying the scientific correctness of a proposed solution.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13799",
+          "label": "arXiv submission record",
+          "locator": "v1 submitted 8 December 2026"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13799v1",
+          "label": "Complete versioned paper",
+          "locator": "Sections II.B–F and III.C, Figures 1–3, Boxes I–III, Section IV.B, author contributions and AI-use statement on pp. 27–28"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.13799v1",
+          "label": "Versioned primary text",
+          "locator": "Problem selection, moderation, prospective assessment and human attribution"
+        },
+        {
+          "url": "https://www.open-contexts.com/about",
+          "label": "OpenContexts governance",
+          "locator": "How a problem moves and credited roles"
+        },
+        {
+          "url": "https://www.open-contexts.com/agenda",
+          "label": "OpenContexts research agenda",
+          "locator": "Three goals in generalized contextuality"
+        },
+        {
+          "url": "https://www.open-contexts.com/progress",
+          "label": "Public project progress",
+          "locator": "Public launch date, status counts and history for problem 5, inspected 14 December 2026"
         }
       ]
     }

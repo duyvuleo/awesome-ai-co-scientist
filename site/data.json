@@ -1,14 +1,132 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-11",
+  "checked": "2026-12-14",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 141,
+    "paper": 145,
     "system": 26,
-    "tool": 38,
+    "tool": 40,
     "benchmark": 64
   },
   "works": [
+    {
+      "id": "figarchitect",
+      "name": "FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation",
+      "date": "2026-12-10",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Builds scientific diagrams from text by assigning content to editable components, rendering them and repairing local defects. A vision-language judge scored the resulting figures above direct SVG generation on 59 CraftBench and 300 FigureBench tasks. On a 120-task subset, three blinded researchers gave FigArchitect the best mean rank among six methods for suitability in a paper. They ranked finished figures and did not measure editing effort or independently verify each scientific claim.",
+      "entry_ids": [
+        "figarchitect",
+        "figarchitect-tool"
+      ],
+      "themes": [
+        "human-evaluation",
+        "scientific-communication",
+        "scientific-figures",
+        "visualization"
+      ],
+      "kinds": [
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "writing"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-14"
+    },
+    {
+      "id": "recthry",
+      "name": "Open-Ended Autonomous Model Research for Recommendation Systems",
+      "date": "2026-12-10",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "RECTHRY links each hypothesis about a recommender model to proposed changes and the training runs that test them. It updates its hypotheses after each batch. On five-fold reevaluation, its selected models had the highest mean combined score on two retrieval tasks. An evolutionary baseline led on watch-time prediction. The authors also document an explanation that credited a gain to a factor whose value was fixed at one during the experiment.",
+      "entry_ids": [
+        "recthry"
+      ],
+      "themes": [
+        "autoresearch",
+        "experiment-tracking",
+        "hypothesis-generation",
+        "recommendation"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-14"
+    },
+    {
+      "id": "citation-grounded-claim-verification",
+      "name": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
+      "date": "2026-12-09",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Compares four language models that retrieve evidence from a known cited document and judge whether it supports a claim. The models either receive passages once or search the document iteratively. All four single-pass models exceeded 92% macro-F1 on a constructed Wikipedia control. The best configuration reached 48.5% on actual scientific citations. Tool failures and missing passage-level annotations limit what these scores reveal about evidence retrieval and interpretation.",
+      "entry_ids": [
+        "citation-grounded-claim-verification"
+      ],
+      "themes": [
+        "citation-verification",
+        "research-evaluation",
+        "retrieval",
+        "scientific-writing"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-14"
+    },
+    {
+      "id": "opencontexts",
+      "name": "Accelerating research through human-AI collaboration: A case study in quantum foundations",
+      "date": "2026-12-08",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Quantum foundations researchers organized 46 human-posed problems around three research goals and opened a public register for contributions, claimed solutions and independent checks. AI assisted with literature searches, formatting, editing and building the site. The authors plan to follow the list for one year. Status timestamps can show how long verification takes, but the study design cannot isolate the contribution of AI to the pace of discovery.",
+      "entry_ids": [
+        "opencontexts",
+        "opencontexts-platform"
+      ],
+      "themes": [
+        "human-ai-collaboration",
+        "provenance",
+        "quantum-foundations",
+        "research-agendas",
+        "research-coordination"
+      ],
+      "kinds": [
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "ideation",
+        "infrastructure"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-14"
+    },
     {
       "id": "ai4sci-bench",
       "name": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
@@ -5566,6 +5684,169 @@
     }
   ],
   "records": [
+    {
+      "id": "figarchitect",
+      "name": "FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation",
+      "kind": "paper",
+      "category": "writing",
+      "year": 2026,
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16979",
+      "summary": "Builds scientific diagrams from text by assigning content to editable components, rendering them and repairing local defects. A vision-language judge scored the resulting figures above direct SVG generation on 59 CraftBench and 300 FigureBench tasks. On a 120-task subset, three blinded researchers gave FigArchitect the best mean rank among six methods for suitability in a paper. They ranked finished figures and did not measure editing effort or independently verify each scientific claim.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-figures",
+        "scientific-communication",
+        "human-evaluation",
+        "visualization"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.16979",
+        "https://arxiv.org/html/2612.16979v1",
+        "https://arxiv.org/pdf/2612.16979v1",
+        "https://sgysy.github.io/figarchitect/",
+        "https://github.com/SGYSY/FigArchitect",
+        "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/README.md"
+      ],
+      "checked": "2026-12-14",
+      "added_on": "2026-12-14",
+      "code_url": "https://github.com/SGYSY/FigArchitect",
+      "related": [
+        "figarchitect-tool"
+      ],
+      "status": "Preprint v1, submitted 10 December 2026. The authors provide a public project site and implementation. No linked journal or proceedings record was verified.",
+      "work_id": "figarchitect",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#figarchitect",
+      "code_links": [
+        "https://github.com/SGYSY/FigArchitect",
+        "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/README.md"
+      ]
+    },
+    {
+      "id": "recthry",
+      "name": "Open-Ended Autonomous Model Research for Recommendation Systems",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16576",
+      "summary": "RECTHRY links each hypothesis about a recommender model to proposed changes and the training runs that test them. It updates its hypotheses after each batch. On five-fold reevaluation, its selected models had the highest mean combined score on two retrieval tasks. An evolutionary baseline led on watch-time prediction. The authors also document an explanation that credited a gain to a factor whose value was fixed at one during the experiment.",
+      "evidence": "preprint",
+      "tags": [
+        "hypothesis-generation",
+        "autoresearch",
+        "recommendation",
+        "experiment-tracking"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.16576",
+        "https://arxiv.org/pdf/2612.16576v1",
+        "https://arxiv.org/html/2612.16576v1"
+      ],
+      "checked": "2026-12-14",
+      "added_on": "2026-12-14",
+      "status": "First submitted 10 December 2026. The study describes an evaluated agent. A separate author-linked public implementation was not verified.",
+      "work_id": "recthry",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#recthry",
+      "code_links": []
+    },
+    {
+      "id": "citation-grounded-claim-verification",
+      "name": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14537",
+      "summary": "Compares four language models that retrieve evidence from a known cited document and judge whether it supports a claim. The models either receive passages once or search the document iteratively. All four single-pass models exceeded 92% macro-F1 on a constructed Wikipedia control. The best configuration reached 48.5% on actual scientific citations. Tool failures and missing passage-level annotations limit what these scores reveal about evidence retrieval and interpretation.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "citation-verification",
+        "scientific-writing",
+        "retrieval"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14537",
+        "https://arxiv.org/html/2612.14537v1",
+        "https://arxiv.org/pdf/2612.14537v1"
+      ],
+      "checked": "2026-12-14",
+      "added_on": "2026-12-14",
+      "status": "arXiv v1, submitted 9 December 2026. No individual proceedings or journal record verified. The paper describes adaptations of existing datasets. A separate public release of the adapted benchmark was not verified.",
+      "work_id": "citation-grounded-claim-verification",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#citation-grounded-claim-verification",
+      "code_links": []
+    },
+    {
+      "id": "opencontexts-platform",
+      "name": "OpenContexts",
+      "kind": "tool",
+      "category": "infrastructure",
+      "year": 2026,
+      "date": "2026-12-09",
+      "url": "https://www.open-contexts.com/",
+      "paper_url": "https://arxiv.org/abs/2612.13799",
+      "summary": "A public, moderated directory connects problems in generalized contextuality to a research agenda. Researchers can follow a problem’s dated status history and see who posed it, claimed a solution or contributed verification. The project distinguishes a claimed solution under review from a problem marked solved. It also credits partial work and records disclosed AI contributions.",
+      "evidence": "project",
+      "tags": [
+        "research-coordination",
+        "provenance",
+        "quantum-foundations",
+        "human-ai-collaboration"
+      ],
+      "sources": [
+        "https://www.open-contexts.com/",
+        "https://www.open-contexts.com/about",
+        "https://www.open-contexts.com/agenda",
+        "https://www.open-contexts.com/progress",
+        "https://arxiv.org/abs/2612.13799",
+        "https://arxiv.org/pdf/2612.13799v1"
+      ],
+      "related": [
+        "opencontexts"
+      ],
+      "checked": "2026-12-14",
+      "added_on": "2026-12-14",
+      "status": "The project’s progress page dates the public launch to 9 December 2026. On 14 December it displayed 45 open problems, one under revision and zero solved. The project presents these as moderation statuses.",
+      "work_id": "opencontexts",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#opencontexts-platform",
+      "code_links": []
+    },
+    {
+      "id": "opencontexts",
+      "name": "Accelerating research through human-AI collaboration: A case study in quantum foundations",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13799",
+      "summary": "Quantum foundations researchers organized 46 human-posed problems around three research goals and opened a public register for contributions, claimed solutions and independent checks. AI assisted with literature searches, formatting, editing and building the site. The authors plan to follow the list for one year. Status timestamps can show how long verification takes, but the study design cannot isolate the contribution of AI to the pace of discovery.",
+      "evidence": "preprint",
+      "tags": [
+        "research-coordination",
+        "human-ai-collaboration",
+        "research-agendas",
+        "quantum-foundations"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13799",
+        "https://arxiv.org/pdf/2612.13799v1",
+        "https://arxiv.org/html/2612.13799v1",
+        "https://www.open-contexts.com/",
+        "https://www.open-contexts.com/about",
+        "https://www.open-contexts.com/progress"
+      ],
+      "related": [
+        "opencontexts-platform"
+      ],
+      "checked": "2026-12-14",
+      "added_on": "2026-12-14",
+      "status": "arXiv v1, submitted 8 December 2026. The paper reports the initial curated list, describes the moderation procedure and proposes a future assessment. No journal or proceedings publication was verified.",
+      "work_id": "opencontexts",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#opencontexts",
+      "code_links": []
+    },
     {
       "id": "ai4sci-bench",
       "name": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
@@ -11721,6 +12002,46 @@
       ]
     },
     {
+      "id": "figarchitect-tool",
+      "name": "FigArchitect",
+      "kind": "tool",
+      "category": "writing",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/SGYSY/FigArchitect",
+      "paper_url": "https://arxiv.org/abs/2612.16979",
+      "summary": "Produces scientific SVGs from a text brief using a persistent scene of addressable labels, shapes, paths, chart marks and connectors. A model can patch objects or rebuild a component after inspecting the render. Optional generated icons remain replaceable image objects. The chart tool checks that numerical coordinates occur in a quoted source passage, which can catch invented numbers but cannot establish that a value was assigned to the right variable or unit.",
+      "evidence": "project",
+      "tags": [
+        "code-available",
+        "scientific-figures",
+        "scientific-communication",
+        "visualization"
+      ],
+      "sources": [
+        "https://github.com/SGYSY/FigArchitect",
+        "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/README.md",
+        "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/src/scientific_fig_agent/_runtime/chart_tool.py",
+        "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/src/scientific_fig_agent/assembly/procedural_scene_renderer.mjs",
+        "https://sgysy.github.io/figarchitect/",
+        "https://arxiv.org/pdf/2612.16979v1"
+      ],
+      "checked": "2026-12-14",
+      "added_on": "2026-12-14",
+      "related": [
+        "figarchitect"
+      ],
+      "status": "Public repository and selected source files inspected at 9e377f7617396c3a3ac818d19072ebe65424a148. The local workflow uses Python and Node.js, with model services required for online generation. The project page marks its hosted API as forthcoming. An exact first public software release day was not established.",
+      "work_id": "figarchitect",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#figarchitect-tool",
+      "code_links": [
+        "https://github.com/SGYSY/FigArchitect",
+        "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/README.md",
+        "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/src/scientific_fig_agent/_runtime/chart_tool.py",
+        "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/src/scientific_fig_agent/assembly/procedural_scene_renderer.mjs"
+      ]
+    },
+    {
       "id": "fisher-r1-tool",
       "name": "Fisher-R1 statistical analysis agent",
       "kind": "tool",
@@ -14512,12 +14833,12 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 33
+      "count": 34
     },
     {
       "id": "human-ai-collaboration",
       "label": "Human–AI collaboration",
-      "count": 27
+      "count": 28
     },
     {
       "id": "machine-learning",
@@ -14527,7 +14848,7 @@
     {
       "id": "hypothesis-generation",
       "label": "Hypothesis generation",
-      "count": 20
+      "count": 21
     },
     {
       "id": "multi-agent",
@@ -14535,13 +14856,13 @@
       "count": 19
     },
     {
-      "id": "physics",
-      "label": "Physics",
-      "count": 17
-    },
-    {
       "id": "provenance",
       "label": "Provenance",
+      "count": 18
+    },
+    {
+      "id": "physics",
+      "label": "Physics",
       "count": 17
     },
     {
@@ -14560,6 +14881,11 @@
       "count": 13
     },
     {
+      "id": "human-evaluation",
+      "label": "Human evaluation",
+      "count": 12
+    },
+    {
       "id": "scientific-coding",
       "label": "Scientific coding",
       "count": 12
@@ -14572,11 +14898,6 @@
     {
       "id": "evaluation",
       "label": "Evaluation",
-      "count": 11
-    },
-    {
-      "id": "human-evaluation",
-      "label": "Human evaluation",
       "count": 11
     },
     {
@@ -14640,6 +14961,11 @@
       "count": 7
     },
     {
+      "id": "retrieval",
+      "label": "Retrieval",
+      "count": 7
+    },
+    {
       "id": "tool-use",
       "label": "Tool use",
       "count": 7
@@ -14655,9 +14981,9 @@
       "count": 6
     },
     {
-      "id": "retrieval",
-      "label": "Retrieval",
-      "count": 6
+      "id": "autoresearch",
+      "label": "Autoresearch",
+      "count": 5
     },
     {
       "id": "experiment-design",
@@ -14683,11 +15009,6 @@
       "id": "scientific-modeling",
       "label": "Scientific modeling",
       "count": 5
-    },
-    {
-      "id": "autoresearch",
-      "label": "Autoresearch",
-      "count": 4
     },
     {
       "id": "biology",
@@ -14732,6 +15053,11 @@
     {
       "id": "evidence",
       "label": "Evidence",
+      "count": 3
+    },
+    {
+      "id": "experiment-tracking",
+      "label": "Experiment tracking",
       "count": 3
     },
     {
@@ -14885,11 +15211,6 @@
       "count": 2
     },
     {
-      "id": "experiment-tracking",
-      "label": "Experiment tracking",
-      "count": 2
-    },
-    {
       "id": "geoscience",
       "label": "Geoscience",
       "count": 2
@@ -15007,6 +15328,11 @@
     {
       "id": "runtime-intervention",
       "label": "Runtime intervention",
+      "count": 2
+    },
+    {
+      "id": "scientific-communication",
+      "label": "Scientific communication",
       "count": 2
     },
     {
@@ -15157,6 +15483,11 @@
     {
       "id": "citation-provenance",
       "label": "Citation provenance",
+      "count": 1
+    },
+    {
+      "id": "citation-verification",
+      "label": "Citation verification",
       "count": 1
     },
     {
@@ -15695,6 +16026,11 @@
       "count": 1
     },
     {
+      "id": "quantum-foundations",
+      "label": "Quantum foundations",
+      "count": 1
+    },
+    {
       "id": "quantum-physics",
       "label": "Quantum physics",
       "count": 1
@@ -15710,6 +16046,11 @@
       "count": 1
     },
     {
+      "id": "recommendation",
+      "label": "Recommendation",
+      "count": 1
+    },
+    {
       "id": "reliability",
       "label": "Reliability",
       "count": 1
@@ -15717,6 +16058,11 @@
     {
       "id": "reporting-guidelines",
       "label": "Reporting guidelines",
+      "count": 1
+    },
+    {
+      "id": "research-agendas",
+      "label": "Research agendas",
       "count": 1
     },
     {
@@ -15732,6 +16078,11 @@
     {
       "id": "research-competitions",
       "label": "Research competitions",
+      "count": 1
+    },
+    {
+      "id": "research-coordination",
+      "label": "Research coordination",
       "count": 1
     },
     {
@@ -15815,13 +16166,13 @@
       "count": 1
     },
     {
-      "id": "scientific-communication",
-      "label": "Scientific communication",
+      "id": "scientific-data-analysis",
+      "label": "Scientific data analysis",
       "count": 1
     },
     {
-      "id": "scientific-data-analysis",
-      "label": "Scientific data analysis",
+      "id": "scientific-figures",
+      "label": "Scientific figures",
       "count": 1
     },
     {
@@ -15862,6 +16213,11 @@
     {
       "id": "scientific-visualization",
       "label": "Scientific visualization",
+      "count": 1
+    },
+    {
+      "id": "scientific-writing",
+      "label": "Scientific writing",
       "count": 1
     },
     {
@@ -16012,6 +16368,11 @@
     {
       "id": "visual-verification",
       "label": "Visual verification",
+      "count": 1
+    },
+    {
+      "id": "visualization",
+      "label": "Visualization",
       "count": 1
     },
     {

@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-14
+
+- Added the OpenContexts quantum-foundations study and its public problem register. Researchers posed all 46 problems. By 14 December, one proposed solution was under revision and none had been accepted.
+- Added RECTHRY and a study of scientific citation verification. The reviews distinguish testing a candidate model from explaining its gain, and retrieving passages from judging whether they support a claim.
+- Added FigArchitect and its released figure-generation tool. Reviewers ranked the rendered figures. The study leaves the time required for a researcher to edit them unmeasured.
+
 ## 2026-12-11
 
 - Marked *A Task-Level Analysis of Terminal-Bench-Science* as withdrawn. The authors cite potential benchmark data contamination and title clarity. The earlier reading notes identify their results as historical.

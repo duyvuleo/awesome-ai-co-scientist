@@ -1890,5 +1890,69 @@
       "discovery-net"
     ],
     "status": "Public Apache-2.0 reference implementation documented at f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d. The repository describes starting a validator and joining an existing network. No tagged release or exact first public code-release day was verified."
+  },
+  {
+    "id": "figarchitect-tool",
+    "name": "FigArchitect",
+    "kind": "tool",
+    "category": "writing",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/SGYSY/FigArchitect",
+    "paper_url": "https://arxiv.org/abs/2612.16979",
+    "summary": "Produces scientific SVGs from a text brief using a persistent scene of addressable labels, shapes, paths, chart marks and connectors. A model can patch objects or rebuild a component after inspecting the render. Optional generated icons remain replaceable image objects. The chart tool checks that numerical coordinates occur in a quoted source passage, which can catch invented numbers but cannot establish that a value was assigned to the right variable or unit.",
+    "evidence": "project",
+    "tags": [
+      "code-available",
+      "scientific-figures",
+      "scientific-communication",
+      "visualization"
+    ],
+    "sources": [
+      "https://github.com/SGYSY/FigArchitect",
+      "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/README.md",
+      "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/src/scientific_fig_agent/_runtime/chart_tool.py",
+      "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/src/scientific_fig_agent/assembly/procedural_scene_renderer.mjs",
+      "https://sgysy.github.io/figarchitect/",
+      "https://arxiv.org/pdf/2612.16979v1"
+    ],
+    "checked": "2026-12-14",
+    "added_on": "2026-12-14",
+    "related": [
+      "figarchitect"
+    ],
+    "status": "Public repository and selected source files inspected at 9e377f7617396c3a3ac818d19072ebe65424a148. The local workflow uses Python and Node.js, with model services required for online generation. The project page marks its hosted API as forthcoming. An exact first public software release day was not established."
+  },
+  {
+    "id": "opencontexts-platform",
+    "name": "OpenContexts",
+    "kind": "tool",
+    "category": "infrastructure",
+    "year": 2026,
+    "date": "2026-12-09",
+    "url": "https://www.open-contexts.com/",
+    "paper_url": "https://arxiv.org/abs/2612.13799",
+    "summary": "A public, moderated directory connects problems in generalized contextuality to a research agenda. Researchers can follow a problem’s dated status history and see who posed it, claimed a solution or contributed verification. The project distinguishes a claimed solution under review from a problem marked solved. It also credits partial work and records disclosed AI contributions.",
+    "evidence": "project",
+    "tags": [
+      "research-coordination",
+      "provenance",
+      "quantum-foundations",
+      "human-ai-collaboration"
+    ],
+    "sources": [
+      "https://www.open-contexts.com/",
+      "https://www.open-contexts.com/about",
+      "https://www.open-contexts.com/agenda",
+      "https://www.open-contexts.com/progress",
+      "https://arxiv.org/abs/2612.13799",
+      "https://arxiv.org/pdf/2612.13799v1"
+    ],
+    "related": [
+      "opencontexts"
+    ],
+    "checked": "2026-12-14",
+    "added_on": "2026-12-14",
+    "status": "The project’s progress page dates the public launch to 9 December 2026. On 14 December it displayed 45 open problems, one under revision and zero solved. The project presents these as moderation statuses."
   }
 ]

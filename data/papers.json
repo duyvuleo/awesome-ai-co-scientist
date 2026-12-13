@@ -3903,5 +3903,118 @@
       "discovery-net-ledger"
     ],
     "status": "arXiv v1, first submitted 4 December 2026. No linked journal or proceedings record verified. Pilot observations and graph counts are author-reported."
+  },
+  {
+    "id": "figarchitect",
+    "name": "FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation",
+    "kind": "paper",
+    "category": "writing",
+    "year": 2026,
+    "date": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.16979",
+    "summary": "Builds scientific diagrams from text by assigning content to editable components, rendering them and repairing local defects. A vision-language judge scored the resulting figures above direct SVG generation on 59 CraftBench and 300 FigureBench tasks. On a 120-task subset, three blinded researchers gave FigArchitect the best mean rank among six methods for suitability in a paper. They ranked finished figures and did not measure editing effort or independently verify each scientific claim.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-figures",
+      "scientific-communication",
+      "human-evaluation",
+      "visualization"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.16979",
+      "https://arxiv.org/html/2612.16979v1",
+      "https://arxiv.org/pdf/2612.16979v1",
+      "https://sgysy.github.io/figarchitect/",
+      "https://github.com/SGYSY/FigArchitect",
+      "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/README.md"
+    ],
+    "checked": "2026-12-14",
+    "added_on": "2026-12-14",
+    "code_url": "https://github.com/SGYSY/FigArchitect",
+    "related": [
+      "figarchitect-tool"
+    ],
+    "status": "Preprint v1, submitted 10 December 2026. The authors provide a public project site and implementation. No linked journal or proceedings record was verified."
+  },
+  {
+    "id": "recthry",
+    "name": "Open-Ended Autonomous Model Research for Recommendation Systems",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.16576",
+    "summary": "RECTHRY links each hypothesis about a recommender model to proposed changes and the training runs that test them. It updates its hypotheses after each batch. On five-fold reevaluation, its selected models had the highest mean combined score on two retrieval tasks. An evolutionary baseline led on watch-time prediction. The authors also document an explanation that credited a gain to a factor whose value was fixed at one during the experiment.",
+    "evidence": "preprint",
+    "tags": [
+      "hypothesis-generation",
+      "autoresearch",
+      "recommendation",
+      "experiment-tracking"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.16576",
+      "https://arxiv.org/pdf/2612.16576v1",
+      "https://arxiv.org/html/2612.16576v1"
+    ],
+    "checked": "2026-12-14",
+    "added_on": "2026-12-14",
+    "status": "First submitted 10 December 2026. The study describes an evaluated agent. A separate author-linked public implementation was not verified."
+  },
+  {
+    "id": "citation-grounded-claim-verification",
+    "name": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-09",
+    "url": "https://arxiv.org/abs/2612.14537",
+    "summary": "Compares four language models that retrieve evidence from a known cited document and judge whether it supports a claim. The models either receive passages once or search the document iteratively. All four single-pass models exceeded 92% macro-F1 on a constructed Wikipedia control. The best configuration reached 48.5% on actual scientific citations. Tool failures and missing passage-level annotations limit what these scores reveal about evidence retrieval and interpretation.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "citation-verification",
+      "scientific-writing",
+      "retrieval"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.14537",
+      "https://arxiv.org/html/2612.14537v1",
+      "https://arxiv.org/pdf/2612.14537v1"
+    ],
+    "checked": "2026-12-14",
+    "added_on": "2026-12-14",
+    "status": "arXiv v1, submitted 9 December 2026. No individual proceedings or journal record verified. The paper describes adaptations of existing datasets. A separate public release of the adapted benchmark was not verified."
+  },
+  {
+    "id": "opencontexts",
+    "name": "Accelerating research through human-AI collaboration: A case study in quantum foundations",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-12-08",
+    "url": "https://arxiv.org/abs/2612.13799",
+    "summary": "Quantum foundations researchers organized 46 human-posed problems around three research goals and opened a public register for contributions, claimed solutions and independent checks. AI assisted with literature searches, formatting, editing and building the site. The authors plan to follow the list for one year. Status timestamps can show how long verification takes, but the study design cannot isolate the contribution of AI to the pace of discovery.",
+    "evidence": "preprint",
+    "tags": [
+      "research-coordination",
+      "human-ai-collaboration",
+      "research-agendas",
+      "quantum-foundations"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.13799",
+      "https://arxiv.org/pdf/2612.13799v1",
+      "https://arxiv.org/html/2612.13799v1",
+      "https://www.open-contexts.com/",
+      "https://www.open-contexts.com/about",
+      "https://www.open-contexts.com/progress"
+    ],
+    "related": [
+      "opencontexts-platform"
+    ],
+    "checked": "2026-12-14",
+    "added_on": "2026-12-14",
+    "status": "arXiv v1, submitted 8 December 2026. The paper reports the initial curated list, describes the moderation procedure and proposes a future assessment. No journal or proceedings publication was verified."
   }
 ]
