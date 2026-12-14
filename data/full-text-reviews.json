@@ -1413,6 +1413,38 @@
         "opencontexts",
         "opencontexts-platform"
       ]
+    },
+    {
+      "id": "openphysics-bench",
+      "primary_source": "https://arxiv.org/abs/2612.18501",
+      "record_ids": [
+        "openphysics-bench",
+        "openphysics-benchmark"
+      ]
+    },
+    {
+      "id": "rsi-compass",
+      "primary_source": "https://arxiv.org/abs/2612.18769",
+      "record_ids": [
+        "rsi-compass",
+        "rsi-compass-benchmark"
+      ]
+    },
+    {
+      "id": "portable-units-of-knowledge",
+      "primary_source": "https://arxiv.org/abs/2612.15769",
+      "record_ids": [
+        "portable-units-of-knowledge",
+        "puk-scientific-tool-ports"
+      ]
+    },
+    {
+      "id": "matscout",
+      "primary_source": "https://arxiv.org/abs/2612.16907",
+      "record_ids": [
+        "matscout",
+        "matscout-extraction-tool"
+      ]
     }
   ],
   "reviews": [
@@ -6993,13 +7025,13 @@
         "researchworld-benchmark"
       ],
       "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
-      "version": "arXiv:2612.09905v2, revised 9 December 2026 at 16:19:55 UTC. The first submission was 6 December 2026 at 17:33:11 UTC.",
+      "version": "arXiv:2612.09905v3, revised 10 December 2026. The first version was submitted 6 December.",
       "reading_status": "full-text",
-      "reviewed": "2026-12-11",
-      "coverage": "Reviewed the 75-page v2 manuscript, Figures 1–6, Tables 1–24 and Appendices A–J on the runtime, task packs, judging, resource use, worker changes and skill distillation. Inspected release documentation, directory inventories and the link to the separate results dashboard. No study data or run archives were downloaded and no system was executed.",
+      "reviewed": "2026-12-15",
+      "coverage": "Reviewed the 75-page v3 manuscript against v2, including its main tables, figures and appendices on worker interventions, resources and skill transfer. The earlier v2 source links identify historical comparisons. The public software and evaluation inventories were previously inspected at the pinned revision below.",
       "methods": "Eight roles own persistent project files and collaborate over 15 fixed links. A role’s coding agent can be replaced while preserving its contract, state and outstanding requests. Ten tasks derived from NeurIPS 2026 papers ask agents to conduct CPU-based ML or statistical investigations and deliver a manuscript, code and results. Date-limited literature access and source-paper blocklists restrict what runs can retrieve. The authors compare automated PDF scores with a second assessment that traces claims to code, results and execution records. The latter judges novelty, soundness, results and consistency, with presentations in both orders. Sixteen worker-change continuations across four tasks measure local and final effects separately.",
-      "evaluation": "The primary automated package judge scored ResearchWorld against matched single agents at nine wins, one tie and zero losses under Claude Sonnet 5.5, and seven wins, one tie and two losses under GPT-6.2 Sol. Under Claude, mean PDF-only scores favored the single agent, 6.92 to 6.77. Three model judges each detected 15 of 16 deliberately planted defects on a calibration set. Mean tokens per counted project were 139.7 million versus 42.6 million under Claude and 71.5 million versus 4.1 million under GPT. Distilled five-role packages improved single-agent Pi on six of ten tasks but won only one of ten comparisons in the eight-role GPT system, despite zero discrepancies among 604 checked numerical claims in the latter.",
-      "limitations": "The same CPU, memory and wall-time ceilings allowed very different actual resources. A four-task Claude budget sensitivity check found the capped system lost all four soundness comparisons with single-agent Claude Code. The primary full-project evaluation counted one run per task and condition, with replacement rules for infrastructure failures or superseded runs. Worker-change arms were each run once per checkpoint, so model sampling and asynchronous timing can affect differences. No blinded human domain panel evaluated the projects. A source-relative PDF score and agreement with generated result files measure different outcomes from independently establishing original science. The authors report zero audited source-paper use across 60 counted runs, which cannot exclude prior model exposure.",
+      "evaluation": "The primary automated package judge scored ResearchWorld against matched single agents at nine wins, one tie and zero losses under Claude Sonnet 5.5, and seven wins, one tie and two losses under GPT-6.2 Sol. Under Claude, mean PDF-only scores favored the single agent, 6.92 to 6.77. Three model judges each detected 15 of 16 deliberately planted defects on a calibration set. Mean tokens per counted project were 139.7 million versus 42.6 million under Claude and 71.5 million versus 4.1 million under GPT. In the v3 transfer study, single-agent Pi with dual-source skills won six and lost four comparisons on held-out projects across two folds (exact two-sided p = 0.7539). Numerical claims traceable to a source increased from 178/300 to 199/276. This check measures traceability within project files.",
+      "limitations": "The same CPU, memory and wall-time ceilings allowed very different actual resources. The four-task capped-budget comparison in v2 Appendix H.4 and the two eight-role GPT skill-transfer rows in v2 Table 4 are absent from v3. The primary full-project evaluation counted one run per task and condition, with replacement rules for infrastructure failures or superseded runs. Worker-change arms were each run once per checkpoint, so model sampling and asynchronous timing can affect differences. No blinded human domain panel evaluated the projects. A source-relative PDF score and agreement with generated result files measure different outcomes from independently establishing original science. The authors identify possible prior model exposure to two older source preprints. The eight-project sensitivity analysis preserves the direction of the main automated comparisons.",
       "availability": "The author publishes a standalone runtime and a separately organized evaluation suite in the same GitHub repository. The inspected commit contains ten formal task directories plus one smoke test. The role-training stage depends on external benchmark assets. The paper links a different public dashboard for generated manuscripts, traces and audit records. Code presence and documentation establish availability, not successful installation or replication.",
       "sources": [
         {
@@ -7036,6 +7068,16 @@
           "url": "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/",
           "label": "Author-linked evaluation dashboard",
           "locator": "Results presentation, separate from runtime source"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.09905v3",
+          "label": "Current v3 full manuscript",
+          "locator": "Sections 4–5, Tables 2 and 4, Appendices D.4, H and J.2–J.3"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.09905v3",
+          "label": "Current versioned article",
+          "locator": "Full-project comparisons, limitations and single-agent skill transfer"
         }
       ]
     },
@@ -7298,6 +7340,192 @@
           "url": "https://www.open-contexts.com/progress",
           "label": "Public project progress",
           "locator": "Public launch date, status counts and history for problem 5, inspected 14 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "openphysics-bench",
+      "primary_source": "https://arxiv.org/abs/2612.18501",
+      "record_ids": [
+        "openphysics-bench",
+        "openphysics-benchmark"
+      ],
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "version": "arXiv:2612.18501v1, submitted 11 December 2026. The PDF title page is dated 12 December.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-15",
+      "coverage": "Inspected the complete 28-page report, including the task and scoring definitions, configuration and timing protocols, figures, sensitivity analyses and the object-level verification inventory in Appendices A–E. Also checked the public harness documentation.",
+      "methods": "Experts selected tasks with computationally checkable outcomes and fixed research references before evaluation. The suite credits attaining a reference, improving it and meeting a further target separately. Configurations received six hours on eight CPU cores per task. Two configurations had three repetitions per task, while the others had one. The additional result review used separate AI agents to reconstruct checks outside the original verifier, expert review and literature comparison.",
+      "evaluation": "The v1 study comprises 1,200 runs of 20 configurations on 50 tasks from seven physics subdomains. Across configurations, agents exceeded the reference on 30 of the 41 open tasks. Appendix E follows 45 distinct result objects from 13 tasks. Of these, 38 from ten tasks passed rechecking and 35 from ten tasks were classified as novel. A task improvement may correspond to several related objects. The counts do not estimate the probability that a new investigation will produce a discovery.",
+      "limitations": "The suite favors tractable computational checks, and task selection was informed by pilot runs. Harnesses and repetition counts differ. The paper does not supply matched-budget human or classical-algorithm baselines. Separate verification agents and the authors’ literature comparisons provide evidence within the study. Establishing broader novelty or scientific significance requires further scrutiny.",
+      "availability": "The project publishes a harness and documentation, a leaderboard and links to controlled-access task packages. The pinned README describes a later leaderboard with 1,250 runs. No tasks, trajectories or verification experiments were executed for this appraisal.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.18501",
+          "label": "arXiv version record",
+          "locator": "Submission date and author-linked resources"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.18501v1",
+          "label": "Complete v1 study",
+          "locator": "Sections 2–5, Figures 1–9 and Appendices A–E, especially Tables 4, 6 and 7"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/openphysics-bench/blob/9a842eb4f16b91a69af855ba56f23c50eaad7a2e/README.md",
+          "label": "Pinned official harness README",
+          "locator": "Full and Lite suites, leaderboard counts and gated problem packages"
+        },
+        {
+          "url": "https://openrsi.foundation/openrsi-physics/",
+          "label": "Official project site",
+          "locator": "Leaderboard and benchmark overview"
+        }
+      ]
+    },
+    {
+      "id": "rsi-compass",
+      "primary_source": "https://arxiv.org/abs/2612.18769",
+      "record_ids": [
+        "rsi-compass",
+        "rsi-compass-benchmark"
+      ],
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "version": "arXiv:2612.18769v1, submitted 11 December 2026 at 16:19:19 UTC. The technical report bears a 14 December 2026 date.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-15",
+      "coverage": "Reviewed the 22-page v1 report, Sections 1–6, eight figures, six tables and Appendices A–C, including the registry, transfer design and infrastructure description. Checked the author repository, pinned README, leaderboard mirror and asset-access metadata. No research code, models or task assets were run or downloaded.",
+      "methods": "Tier 0 freezes the research agent and scores how well it improves an assigned target within a fixed time and hardware allowance. Tier 1 updates the research agent from permitted experience, freezes the updated agent and compares fresh runs from the same initial target on both base and related tasks. The experiment compares instruction distillation, meta-agent workflow updates and hill climbing with the same unmodified GLM 5.3 Flash researcher. Its underlying model weights remain fixed. Tier 2 specifies a separate test on held-out tasks: give the once-evolved agent and an initially unevolved control the same second learning opportunity and compare their incremental gains. The protocol also asks for the four underlying scores and monotonicity to diagnose ceiling effects.",
+      "evaluation": "Six fixed research systems were evaluated on all ten tasks in five families. At Tier 1, both completed workflow-search methods improved on all five base tasks (10/10 method–family comparisons). The instruction-distillation base-task results were pending. Across all three update methods, 13/15 related-task comparisons improved. On the larger multimodal target, HyperAgents and Hill Climb scored 52.96 and 50.19 against the native score of 55.78, despite improving their base-task scores. Distilled instructions scored 59.38 on the larger target. Each multimodal mean uses eight trials. The technical report and inspected leaderboard provide no controlled Tier 2 outcome.",
+      "limitations": "The single-update study starts from one research agent chosen for room to improve. The five related tasks test limited transfer within predefined families. Positive method–family comparisons are directional results, not independent replications or evidence of a second-order gain. The authors flag model fallback affecting some Opus baseline scores. Eight task tracks hide final test inputs, while the other two rely on public-test rules and policy audits. Repetition and metrics differ across families. Additional no-update controls matching total compute, evolution of researcher model weights, broader transfer and empirical Tier 2 studies remain future work.",
+      "availability": "The authors link an Apache-2.0 repository with task definitions, evaluation infrastructure, the reference Skills Evolve implementation and a public leaderboard. At f454e18410cea74191a9cf66df85175c35ef3b6c, the leaderboard mirror has empty score cells for both Tier 2 branches. Six asset-backed tasks need additional gated resources, and some tasks or methods depend on external services or upstream components. This review checked documentation and metadata only.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.18769",
+          "label": "arXiv technical-report record",
+          "locator": "v1 identity and submission history"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.18769v1",
+          "label": "Versioned full manuscript",
+          "locator": "Sections 2.1–2.4 distinguish recursion order from transfer and define the controlled second round. Sections 4.1–4.4 and 6 describe results and limits."
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.18769v1",
+          "label": "Illustrated report and registry",
+          "locator": "Figures 1–8, Tables 1–6; especially Table 5 and Figure 7 for first-round measurements, and Appendices B–C for verification and release scope."
+        },
+        {
+          "url": "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/README.md",
+          "label": "Pinned framework README",
+          "locator": "Evaluation tasks, leaderboard tiers, dependencies, and access to externally hosted task assets"
+        },
+        {
+          "url": "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/leaderboard/README.md",
+          "label": "Pinned official leaderboard mirror",
+          "locator": "Tier 0, Tier 1 base/related tables, and Tier 2 controlled comparisons awaiting results"
+        }
+      ]
+    },
+    {
+      "id": "portable-units-of-knowledge",
+      "primary_source": "https://arxiv.org/abs/2612.15769",
+      "record_ids": [
+        "portable-units-of-knowledge",
+        "puk-scientific-tool-ports"
+      ],
+      "title": "Portable Units of Knowledge for Framework-Free Scientific Agent Systems",
+      "version": "arXiv:2612.15769v1, 9 December 2026",
+      "reviewed": "2026-12-15",
+      "reading_status": "full-text",
+      "coverage": "Read the complete 45-page v1 paper, Sections 1–3, the availability statement and Appendices A–D. Inspected all ten figures and seventeen tables, including the original agent rosters, additional reproduced cases, construction prompts and Codex comparison. Checked the pinned author repository README and documentation for the second host and beamline port.",
+      "methods": "The authors extracted domain functions and conventions from four earlier multi-agent systems spanning three coordination frameworks. MCP servers expose the selected capabilities to one coding agent. The agent determines the order of calls. The authors compared one main experiment per port with published reference outputs and repeated those four experiments under Codex in fresh sessions using the same servers and initial prompts, with host-specific configuration. In a separate block-copolymer simulation study, they compared hand-decomposed construction with two single-pass builds, one using the paper and researcher corpus and one using the paper alone.",
+      "evaluation": "For the nickel–copper example, Claude Code produced a melting-point estimate of 1,813 K and Codex 1,823 K, versus 1,814 K for the original agentic workflow. The hosts chose different cell sizes and heating rates. For lithium, they obtained lattice constants of 3.4398 and 3.4414 Å using different sampling meshes; Codex needed one follow-up before continuing. Both hosts produced accepted forms of a beamline command. Additional Claude Code examples included elastic constants and phonon dispersion. All three separately constructed polymer workflows produced vertical lamellae above the threshold at one target condition. The paper-plus-corpus build used a different temperature schedule and the paper-only build also used a different box size.",
+      "limitations": "The cross-host evidence covers four selected experiments. Shared tools preserve substantial scientific implementation and sometimes the original numerical routines, so the comparison primarily tests whether a host can use those packaged capabilities. It does not independently validate the underlying physics. For the beamline port, the reported output is generated instrument-control code, with no new physical measurement. The polymer study changes the sources, instructions and degree of decomposition together. Table 8 describes the fidelity percentages as approximate qualitative judgments. Elapsed construction times and a researcher’s prior work do not establish a controlled labor saving. Portability across further agents and workflows, or reliability over repeated runs, remains unmeasured.",
+      "availability": "The repository documents four sets of ports, their host-specific setup, experiment prompts and recorded outputs. Its Codex guide describes reusing the existing MCP servers with a translated configuration. Documentation establishes the first-part ports. A separately packaged release of the second-part polymer skills was not verified from the inspected inventory. No simulations, experimental outputs, datasets or coding agents were run or downloaded for this review.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15769",
+          "label": "arXiv record",
+          "locator": "Submission history, v1, 9 December 2026"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.15769v1",
+          "label": "Versioned primary article",
+          "locator": "Sections 2.1–2.2 and conclusion on portability, construction and supervision"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15769v1",
+          "label": "Complete versioned PDF",
+          "locator": "Tables 1–17, Figures 1–10 and Appendices A–D, especially Table 8 and Appendix D Table 17"
+        },
+        {
+          "url": "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/README.md",
+          "label": "Pinned author repository documentation",
+          "locator": "Case study inventory, experiment records and acknowledgements"
+        },
+        {
+          "url": "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/codex/README.md",
+          "label": "Pinned second-host documentation",
+          "locator": "Versions, case-study scope, initial prompts and translated configuration"
+        },
+        {
+          "url": "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/vision/README.md",
+          "label": "Pinned beamline port documentation",
+          "locator": "Original components, code-generation interface and recorded experiments"
+        }
+      ]
+    },
+    {
+      "id": "matscout",
+      "primary_source": "https://arxiv.org/abs/2612.16907",
+      "record_ids": [
+        "matscout",
+        "matscout-extraction-tool"
+      ],
+      "title": "MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature",
+      "version": "arXiv:2612.16907v2, revised 11 December 2026. First submitted 10 December 2026.",
+      "reviewed": "2026-12-15",
+      "reading_status": "full-text",
+      "coverage": "Reviewed the full 12-page v2 paper, Sections 1–7, Figures 1–3, Tables 1–2 and references. The version has no separate appendix. Checked the first author’s development-branch documentation and the extraction, validation and repair source files.",
+      "methods": "The authors supplied either manually selected papers or automatically retrieved evidence. Qwen2.5-72B-Instruct extracted properties separately from each document into one of two 14-property schemas. After aggregation, a deterministic check identified incomplete fields for targeted repair. Coverage measured whether a property contained information. The numerical score pooled fields within a 10% tolerance, counting missing numeric predictions as incorrect. A separate ranking evaluation used manually judged candidates.",
+      "evaluation": "Table 1 reports 88.3% coverage and 56.8% numerical accuracy for manual evidence plus repair on 22 materials, compared with 67.2% and 49.8% for GPT-5.6 on the same 22. Automatic search plus repair yielded 66.9% and 23.5% on 19 materials. In a separate three-material ablation, repair increased populated slots from 21 to 26 out of 42. On 12 queries with 120 judged candidate documents, 11 top-ranked papers were relevant. The ranking panel did not evaluate access, PDF parsing or claim extraction.",
+      "limitations": "Three materials without search-pipeline outputs were omitted from its average. Additional fields could still be attributed to the wrong source, and the paper does not report a claim-level provenance accuracy. Numerical agreement depends on reference conditions: for four band-gap predictions, two agreed within tolerance with one computational method and one agreed with the other. The retrieval test used a small, separately selected panel and cannot identify the cause of extraction errors.",
+      "availability": "The first author’s public repository has extraction documentation and code on its development branch. The inspected driver feeds a reference record to the structural validator before repair, which sees flags for missing or incomplete fields. The paper describes evaluation-only use of reference records. The relationship between that snapshot and the reported runs is unverified. Separate public ranking code was not established.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.16907",
+          "label": "arXiv submission record",
+          "locator": "v1 and v2 history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.16907v2",
+          "label": "Complete v2 paper",
+          "locator": "Sections 3–6, Figures 1–3, Tables 1–2 and Section 7 on future claim-level checks"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.16907v2",
+          "label": "Versioned primary text",
+          "locator": "Sections 5.1–5.3 and 6.1–6.4 on denominators, ablation and reference conditions"
+        },
+        {
+          "url": "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/README.md",
+          "label": "Pinned development documentation",
+          "locator": "Supported schemas, full pipeline, separate stages and structural evaluation"
+        },
+        {
+          "url": "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/run_material_pipeline.py",
+          "label": "Pinned pipeline driver",
+          "locator": "Extraction, merge and validation, followed by repair"
+        },
+        {
+          "url": "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/validate_predictions.py",
+          "label": "Pinned structure checks",
+          "locator": "compare_values, compare_property_fields and compare"
+        },
+        {
+          "url": "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/repair_predictions.py",
+          "label": "Pinned repair stage",
+          "locator": "gather_relevant_text and run_repair"
         }
       ]
     }

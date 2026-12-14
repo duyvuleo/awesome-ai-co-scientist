@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-15",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -1879,10 +1879,11 @@
           ]
         },
         "evaluation_setting": {
-          "text": "Ten CPU research tasks and two model backbones, with a common seven-day ceiling. Package audits favored the multi-role system in nine of ten Claude and seven of ten GPT comparisons. Actual token use differed substantially.",
+          "text": "Ten CPU research tasks with a shared seven-day ceiling. Automated package audits favored the multi-role system in nine Claude comparisons and seven GPT comparisons. Multi-role runs used more tokens on average.",
           "basis": "paper-report",
           "sources": [
-            "https://arxiv.org/pdf/2612.09905v2"
+            "https://arxiv.org/pdf/2612.09905v2",
+            "https://arxiv.org/pdf/2612.09905v3"
           ]
         }
       },
@@ -1907,9 +1908,14 @@
           "url": "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md",
           "label": "Pinned core system README",
           "locator": "Kernel and ResearchWorld Domain descriptions"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.09905v3",
+          "label": "V3 package evaluation and resource comparison",
+          "locator": "Section 4.2 and Table 2, with underlying effort in Appendix H"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "system_id": "gwagent-system",

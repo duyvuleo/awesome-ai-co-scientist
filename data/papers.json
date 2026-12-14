@@ -3818,7 +3818,7 @@
     "year": 2026,
     "url": "https://arxiv.org/abs/2612.09905",
     "evidence": "preprint",
-    "checked": "2026-12-11",
+    "checked": "2026-12-15",
     "added_on": "2026-12-11",
     "summary": "ResearchWorld gives each research role a persistent workspace so that a different coding agent can resume its work from a shared checkpoint. On ten machine-learning and statistics tasks, automated judges inspecting code, results and run histories favored the eight-role system in nine Claude comparisons and seven GPT comparisons. A separate reviewer scoring only manuscripts favored single-agent Claude on average. The full system used more tokens, and no blinded domain-expert assessment was reported.",
     "tags": [
@@ -3838,9 +3838,11 @@
       "https://arxiv.org/pdf/2612.09905v2",
       "https://github.com/a-green-hand-jack/ResearchWorld",
       "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
-      "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/"
+      "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/",
+      "https://arxiv.org/html/2612.09905v3",
+      "https://arxiv.org/pdf/2612.09905v3"
     ],
-    "status": "Preprint v1 submitted 6 December 2026, revised 9 December 2026. The ten source questions derive from NeurIPS 2026 papers. No journal or proceedings record for ResearchWorld itself was verified."
+    "status": "Technical report v3, revised 10 December 2026. The ten projects derive from published research questions. The authors report the main comparison on two model backbones and revised their skill-transfer results. No archival publication for ResearchWorld itself was verified."
   },
   {
     "year": 2026,
@@ -4016,5 +4018,131 @@
     "checked": "2026-12-14",
     "added_on": "2026-12-14",
     "status": "arXiv v1, submitted 8 December 2026. The paper reports the initial curated list, describes the moderation procedure and proposes a future assessment. No journal or proceedings publication was verified."
+  },
+  {
+    "year": 2026,
+    "checked": "2026-12-15",
+    "added_on": "2026-12-15",
+    "id": "openphysics-bench",
+    "name": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "kind": "paper",
+    "category": "benchmark",
+    "date": "2026-12-11",
+    "url": "https://arxiv.org/abs/2612.18501",
+    "code_url": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+    "related": [
+      "openphysics-benchmark"
+    ],
+    "summary": "Evaluates research agents on 41 open physics tasks and nine reproduction tasks. Across 1,200 runs the authors report improvements over the reference on 30 open tasks. They consolidated selected submissions into 45 distinct results from 13 tasks. Separate verification agents confirmed 38 results, and the authors classified 35 from ten tasks as new after comparing them with the literature. These judgments concern different units and stages of review.",
+    "evidence": "preprint",
+    "tags": [
+      "physics",
+      "scientific-discovery",
+      "verification",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.18501",
+      "https://arxiv.org/pdf/2612.18501v1",
+      "https://github.com/OpenRSI-Foundation/openphysics-bench",
+      "https://github.com/OpenRSI-Foundation/openphysics-bench/blob/9a842eb4f16b91a69af855ba56f23c50eaad7a2e/README.md",
+      "https://openrsi.foundation/openrsi-physics/"
+    ],
+    "status": "arXiv v1, first submitted 11 December 2026. The study evaluates 20 model and harness configurations. The later public leaderboard described in the pinned README includes an additional configuration."
+  },
+  {
+    "id": "rsi-compass",
+    "name": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-11",
+    "url": "https://arxiv.org/abs/2612.18769",
+    "summary": "Distinguishes improving a research target from improving the agent that does the research. The authors freeze each agent version, reset the target, and test whether lessons from a base task carry over to a related task. One update improved 13 of 15 method–task-family comparisons on related tasks. The proposed test of recursive acceleration compares second-round gains against an initially unevolved control on held-out tasks. No second-round results were reported.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "self-improvement",
+      "transfer",
+      "autonomous-research"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.18769",
+      "https://arxiv.org/html/2612.18769v1",
+      "https://arxiv.org/pdf/2612.18769v1",
+      "https://github.com/hypervolve-ai/rsi-compass",
+      "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/README.md",
+      "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/leaderboard/README.md"
+    ],
+    "checked": "2026-12-15",
+    "added_on": "2026-12-15",
+    "code_url": "https://github.com/hypervolve-ai/rsi-compass",
+    "related": [
+      "rsi-compass-benchmark"
+    ],
+    "status": "arXiv v1 submitted 11 December 2026. The technical report itself is dated 14 December. No journal or proceedings publication was verified. Version 0.1 reports results for the first two tiers and specifies the third-tier comparison."
+  },
+  {
+    "year": 2026,
+    "checked": "2026-12-15",
+    "added_on": "2026-12-15",
+    "id": "portable-units-of-knowledge",
+    "name": "Portable Units of Knowledge for Framework-Free Scientific Agent Systems",
+    "kind": "paper",
+    "category": "infrastructure",
+    "date": "2026-12-09",
+    "url": "https://arxiv.org/abs/2612.15769",
+    "code_url": "https://github.com/CFN-softbio/PUK",
+    "summary": "Packages domain tools and procedures so a coding agent can use them directly. The authors removed custom coordination from four scientific systems and tested one representative task from each with both Claude Code and Codex. The hosts produced close simulation results despite some different parameter choices. The beamline case compared generated commands. A separate polymer simulation recovered the expected morphology even when the reconstructed procedure deviated from the original.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-software",
+      "tool-use",
+      "reproducibility",
+      "materials-science"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.15769",
+      "https://arxiv.org/html/2612.15769v1",
+      "https://arxiv.org/pdf/2612.15769v1",
+      "https://github.com/CFN-softbio/PUK",
+      "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/README.md",
+      "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/codex/README.md"
+    ],
+    "related": [
+      "puk-scientific-tool-ports"
+    ],
+    "status": "arXiv v1, first submitted 9 December 2026. No individual journal or proceedings record verified. The reported reproductions were performed by the authors."
+  },
+  {
+    "id": "matscout",
+    "name": "MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature",
+    "kind": "paper",
+    "category": "literature",
+    "year": 2026,
+    "date": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.16907",
+    "code_url": "https://github.com/ehs9nino/matscout/tree/dev",
+    "summary": "MatScout turns reported material properties into structured records, retains paper-level extractions and revisits incomplete fields. Using manually selected papers and repair, the authors report 88.3% property coverage and 56.8% numerical accuracy across 22 materials. With automatic search and repair, coverage was 66.9% and accuracy 23.5% across 19 materials with outputs. The separate ranking test assessed document relevance and left claim-level attribution unmeasured.",
+    "evidence": "preprint",
+    "tags": [
+      "materials-science",
+      "literature-extraction",
+      "provenance",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.16907",
+      "https://arxiv.org/html/2612.16907v2",
+      "https://arxiv.org/pdf/2612.16907v2",
+      "https://github.com/ehs9nino/matscout/tree/dev",
+      "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/README.md"
+    ],
+    "related": [
+      "matscout-extraction-tool"
+    ],
+    "checked": "2026-12-15",
+    "added_on": "2026-12-15",
+    "status": "arXiv v2, revised 11 December 2026 after initial submission on 10 December. No journal or proceedings publication was verified."
   }
 ]

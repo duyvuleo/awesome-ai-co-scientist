@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-15
+
+- Added the OpenPhysics-Bench and RSI-Compass papers and benchmarks. The OpenPhysics appraisal follows results from task scores through separate verification and literature checks. The RSI-Compass appraisal distinguishes the measured first round of self-improvement from a proposed second-round test.
+- Added MatScout and its extraction tool, alongside the Portable Units of Knowledge paper and its scientific tool ports. The reviews document which portions of each workflow the public code supports.
+- Updated ResearchWorld to v3. The main ten-project comparison persists. The four-task capped-budget analysis and two eight-role GPT skill-transfer comparisons appeared in v2 and are absent from v3.
+
 ## 2026-12-14
 
 - Added the OpenContexts quantum-foundations study and its public problem register. Researchers posed all 46 problems. By 14 December, one proposed solution was under revision and none had been accepted.

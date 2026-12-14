@@ -1804,7 +1804,7 @@
     "url": "https://github.com/a-green-hand-jack/ResearchWorld",
     "paper_url": "https://arxiv.org/abs/2612.09905",
     "evidence": "project",
-    "checked": "2026-12-11",
+    "checked": "2026-12-15",
     "added_on": "2026-12-11",
     "summary": "Provides a research workspace with eight persistent roles for ideas, critique, experiments, writing and related work. Each role owns its files and can request changes from neighbors. Replacing a coding agent preserves the role’s state, and branching a checkpoint lets researchers compare a change to one worker with a continuation of the original project. The author repository supplies the runtime and evaluation software. A separate dashboard presents outputs from reported runs.",
     "tags": [
@@ -1822,7 +1822,9 @@
       "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
       "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md",
       "https://arxiv.org/html/2612.09905v2",
-      "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/"
+      "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/",
+      "https://arxiv.org/html/2612.09905v3",
+      "https://arxiv.org/pdf/2612.09905v3"
     ],
     "status": "Public author repository inspected at 0b11917eef7cb9eaf23df8bdda0e992e1e47845a. The core runtime and evaluation suite are separate from the public results dashboard. The year identifies the inspected software. No tagged release or first public release day was established."
   },
@@ -1954,5 +1956,70 @@
     "checked": "2026-12-14",
     "added_on": "2026-12-14",
     "status": "The project’s progress page dates the public launch to 9 December 2026. On 14 December it displayed 45 open problems, one under revision and zero solved. The project presents these as moderation statuses."
+  },
+  {
+    "year": 2026,
+    "checked": "2026-12-15",
+    "added_on": "2026-12-15",
+    "id": "puk-scientific-tool-ports",
+    "name": "PUK scientific tool ports",
+    "kind": "tool",
+    "category": "infrastructure",
+    "date": "2026",
+    "url": "https://github.com/CFN-softbio/PUK",
+    "paper_url": "https://arxiv.org/abs/2612.15769",
+    "summary": "Exposes selected capabilities from AtomAgents, LAMMPS-Agents, DREAMS and VISION through Model Context Protocol servers. A coding agent can call the underlying simulation, analysis or command-generation tools while managing the sequence itself. The release documents per-case requirements, prompts and host configuration. Four selected experiments have documented runs under both Claude Code and Codex.",
+    "evidence": "project",
+    "tags": [
+      "code-available",
+      "scientific-software",
+      "tool-use",
+      "materials-science"
+    ],
+    "sources": [
+      "https://github.com/CFN-softbio/PUK",
+      "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/README.md",
+      "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/codex/README.md",
+      "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/vision/README.md",
+      "https://arxiv.org/abs/2612.15769"
+    ],
+    "related": [
+      "portable-units-of-knowledge"
+    ],
+    "status": "Author-linked public repository checked at 9ca5bb016e1e50ca2dac689650372d9b13866d10. Documentation and the file inventory confirm the four ports. A separate first public release date was not verified."
+  },
+  {
+    "id": "matscout-extraction-tool",
+    "name": "MatScout extraction pipeline",
+    "kind": "tool",
+    "category": "literature",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/ehs9nino/matscout/tree/dev",
+    "paper_url": "https://arxiv.org/abs/2612.16907",
+    "summary": "Processes a supplied directory of papers using bulk or two-dimensional material property schemas. The development branch includes scripts that save each paper’s prediction, merge fields, flag incomplete records and use passages labeled with file and page to attempt repairs. The public driver requires a reference record for its structural checks. Its input is a local document collection, so its availability does not establish release of the paper’s separate ranking agent.",
+    "evidence": "project",
+    "tags": [
+      "materials-science",
+      "literature-extraction",
+      "provenance",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/ehs9nino/matscout/tree/dev",
+      "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/README.md",
+      "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/run_material_pipeline.py",
+      "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/run_extraction.py",
+      "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/validate_predictions.py",
+      "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/repair_predictions.py",
+      "https://arxiv.org/abs/2612.16907",
+      "https://arxiv.org/pdf/2612.16907v2"
+    ],
+    "related": [
+      "matscout"
+    ],
+    "checked": "2026-12-15",
+    "added_on": "2026-12-15",
+    "status": "The first author’s public development branch contains a README, two schemas and pipeline scripts. The default branch has no implementation. No tagged public release was found. Documentation and source were inspected at 7bb072131271ca0b60c1027a5a6e96a14e6a8617."
   }
 ]

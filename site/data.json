@@ -1,14 +1,74 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-14",
+  "checked": "2026-12-15",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 145,
+    "paper": 149,
     "system": 26,
-    "tool": 40,
-    "benchmark": 64
+    "tool": 42,
+    "benchmark": 66
   },
   "works": [
+    {
+      "id": "openphysics-bench",
+      "name": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "date": "2026-12-11",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Evaluates research agents on 41 open physics tasks and nine reproduction tasks. Across 1,200 runs the authors report improvements over the reference on 30 open tasks. They consolidated selected submissions into 45 distinct results from 13 tasks. Separate verification agents confirmed 38 results, and the authors classified 35 from ten tasks as new after comparing them with the literature. These judgments concern different units and stages of review.",
+      "entry_ids": [
+        "openphysics-bench",
+        "openphysics-benchmark"
+      ],
+      "themes": [
+        "physics",
+        "research-evaluation",
+        "scientific-discovery",
+        "verification"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-15"
+    },
+    {
+      "id": "rsi-compass",
+      "name": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "date": "2026-12-11",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Distinguishes improving a research target from improving the agent that does the research. The authors freeze each agent version, reset the target, and test whether lessons from a base task carry over to a related task. One update improved 13 of 15 method–task-family comparisons on related tasks. The proposed test of recursive acceleration compares second-round gains against an initially unevolved control on held-out tasks. No second-round results were reported.",
+      "entry_ids": [
+        "rsi-compass",
+        "rsi-compass-benchmark"
+      ],
+      "themes": [
+        "autonomous-research",
+        "research-evaluation",
+        "self-improvement",
+        "transfer"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-15"
+    },
     {
       "id": "figarchitect",
       "name": "FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation",
@@ -38,6 +98,36 @@
       ],
       "has_code": true,
       "added_on": "2026-12-14"
+    },
+    {
+      "id": "matscout",
+      "name": "MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature",
+      "date": "2026-12-10",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "MatScout turns reported material properties into structured records, retains paper-level extractions and revisits incomplete fields. Using manually selected papers and repair, the authors report 88.3% property coverage and 56.8% numerical accuracy across 22 materials. With automatic search and repair, coverage was 66.9% and accuracy 23.5% across 19 materials with outputs. The separate ranking test assessed document relevance and left claim-level attribution unmeasured.",
+      "entry_ids": [
+        "matscout",
+        "matscout-extraction-tool"
+      ],
+      "themes": [
+        "literature-extraction",
+        "materials-science",
+        "provenance",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "literature"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-15"
     },
     {
       "id": "recthry",
@@ -94,6 +184,36 @@
       ],
       "has_code": false,
       "added_on": "2026-12-14"
+    },
+    {
+      "id": "portable-units-of-knowledge",
+      "name": "Portable Units of Knowledge for Framework-Free Scientific Agent Systems",
+      "date": "2026-12-09",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Packages domain tools and procedures so a coding agent can use them directly. The authors removed custom coordination from four scientific systems and tested one representative task from each with both Claude Code and Codex. The hosts produced close simulation results despite some different parameter choices. The beamline case compared generated commands. A separate polymer simulation recovered the expected morphology even when the reconstructed procedure deviated from the original.",
+      "entry_ids": [
+        "portable-units-of-knowledge",
+        "puk-scientific-tool-ports"
+      ],
+      "themes": [
+        "materials-science",
+        "reproducibility",
+        "scientific-software",
+        "tool-use"
+      ],
+      "kinds": [
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "infrastructure"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-15"
     },
     {
       "id": "opencontexts",
@@ -5685,6 +5805,121 @@
   ],
   "records": [
     {
+      "year": 2026,
+      "checked": "2026-12-15",
+      "added_on": "2026-12-15",
+      "id": "openphysics-bench",
+      "name": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "kind": "paper",
+      "category": "benchmark",
+      "date": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18501",
+      "code_url": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+      "related": [
+        "openphysics-benchmark"
+      ],
+      "summary": "Evaluates research agents on 41 open physics tasks and nine reproduction tasks. Across 1,200 runs the authors report improvements over the reference on 30 open tasks. They consolidated selected submissions into 45 distinct results from 13 tasks. Separate verification agents confirmed 38 results, and the authors classified 35 from ten tasks as new after comparing them with the literature. These judgments concern different units and stages of review.",
+      "evidence": "preprint",
+      "tags": [
+        "physics",
+        "scientific-discovery",
+        "verification",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.18501",
+        "https://arxiv.org/pdf/2612.18501v1",
+        "https://github.com/OpenRSI-Foundation/openphysics-bench",
+        "https://github.com/OpenRSI-Foundation/openphysics-bench/blob/9a842eb4f16b91a69af855ba56f23c50eaad7a2e/README.md",
+        "https://openrsi.foundation/openrsi-physics/"
+      ],
+      "status": "arXiv v1, first submitted 11 December 2026. The study evaluates 20 model and harness configurations. The later public leaderboard described in the pinned README includes an additional configuration.",
+      "work_id": "openphysics-bench",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#openphysics-bench",
+      "code_links": [
+        "https://github.com/OpenRSI-Foundation/openphysics-bench",
+        "https://github.com/OpenRSI-Foundation/openphysics-bench/blob/9a842eb4f16b91a69af855ba56f23c50eaad7a2e/README.md"
+      ]
+    },
+    {
+      "id": "rsi-compass-benchmark",
+      "name": "RSI-Compass v0.1",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-11",
+      "url": "https://github.com/hypervolve-ai/rsi-compass",
+      "paper_url": "https://arxiv.org/abs/2612.18769",
+      "summary": "Provides a containerized evaluation framework, ten tasks in five base-and-transfer pairs, verification software and a leaderboard. It reports each task in its own units and records failures and incomplete evaluations. The repository supplies task definitions and a reference workflow for updating an agent’s instructions and skills. Some required assets have separate access conditions. The published scoreboard includes baseline and single-update results, with no completed controlled test of recursive acceleration.",
+      "evidence": "project",
+      "tags": [
+        "code-available",
+        "research-evaluation",
+        "self-improvement",
+        "transfer"
+      ],
+      "sources": [
+        "https://github.com/hypervolve-ai/rsi-compass",
+        "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/README.md",
+        "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/leaderboard/README.md",
+        "https://hypervolve-ai.github.io/rsi-compass/",
+        "https://arxiv.org/abs/2612.18769",
+        "https://arxiv.org/pdf/2612.18769v1"
+      ],
+      "checked": "2026-12-15",
+      "added_on": "2026-12-15",
+      "related": [
+        "rsi-compass"
+      ],
+      "status": "The date records the benchmark introduction in the first preprint. The public repository contains Apache-2.0 framework code and evaluation documentation at f454e18410cea74191a9cf66df85175c35ef3b6c. Its README identifies six tasks with separately gated runtime assets. Task execution and published scores were not independently reproduced.",
+      "work_id": "rsi-compass",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#rsi-compass-benchmark",
+      "code_links": [
+        "https://github.com/hypervolve-ai/rsi-compass",
+        "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/README.md",
+        "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/leaderboard/README.md"
+      ]
+    },
+    {
+      "id": "rsi-compass",
+      "name": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18769",
+      "summary": "Distinguishes improving a research target from improving the agent that does the research. The authors freeze each agent version, reset the target, and test whether lessons from a base task carry over to a related task. One update improved 13 of 15 method–task-family comparisons on related tasks. The proposed test of recursive acceleration compares second-round gains against an initially unevolved control on held-out tasks. No second-round results were reported.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "self-improvement",
+        "transfer",
+        "autonomous-research"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.18769",
+        "https://arxiv.org/html/2612.18769v1",
+        "https://arxiv.org/pdf/2612.18769v1",
+        "https://github.com/hypervolve-ai/rsi-compass",
+        "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/README.md",
+        "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/leaderboard/README.md"
+      ],
+      "checked": "2026-12-15",
+      "added_on": "2026-12-15",
+      "code_url": "https://github.com/hypervolve-ai/rsi-compass",
+      "related": [
+        "rsi-compass-benchmark"
+      ],
+      "status": "arXiv v1 submitted 11 December 2026. The technical report itself is dated 14 December. No journal or proceedings publication was verified. Version 0.1 reports results for the first two tiers and specifies the third-tier comparison.",
+      "work_id": "rsi-compass",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#rsi-compass",
+      "code_links": [
+        "https://github.com/hypervolve-ai/rsi-compass",
+        "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/README.md",
+        "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/leaderboard/README.md"
+      ]
+    },
+    {
       "id": "figarchitect",
       "name": "FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation",
       "kind": "paper",
@@ -5720,6 +5955,43 @@
       "code_links": [
         "https://github.com/SGYSY/FigArchitect",
         "https://github.com/SGYSY/FigArchitect/blob/9e377f7617396c3a3ac818d19072ebe65424a148/README.md"
+      ]
+    },
+    {
+      "id": "matscout",
+      "name": "MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature",
+      "kind": "paper",
+      "category": "literature",
+      "year": 2026,
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16907",
+      "code_url": "https://github.com/ehs9nino/matscout/tree/dev",
+      "summary": "MatScout turns reported material properties into structured records, retains paper-level extractions and revisits incomplete fields. Using manually selected papers and repair, the authors report 88.3% property coverage and 56.8% numerical accuracy across 22 materials. With automatic search and repair, coverage was 66.9% and accuracy 23.5% across 19 materials with outputs. The separate ranking test assessed document relevance and left claim-level attribution unmeasured.",
+      "evidence": "preprint",
+      "tags": [
+        "materials-science",
+        "literature-extraction",
+        "provenance",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.16907",
+        "https://arxiv.org/html/2612.16907v2",
+        "https://arxiv.org/pdf/2612.16907v2",
+        "https://github.com/ehs9nino/matscout/tree/dev",
+        "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/README.md"
+      ],
+      "related": [
+        "matscout-extraction-tool"
+      ],
+      "checked": "2026-12-15",
+      "added_on": "2026-12-15",
+      "status": "arXiv v2, revised 11 December 2026 after initial submission on 10 December. No journal or proceedings publication was verified.",
+      "work_id": "matscout",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#matscout",
+      "code_links": [
+        "https://github.com/ehs9nino/matscout/tree/dev",
+        "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/README.md"
       ]
     },
     {
@@ -5812,6 +6084,45 @@
       "work_id": "opencontexts",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#opencontexts-platform",
       "code_links": []
+    },
+    {
+      "year": 2026,
+      "checked": "2026-12-15",
+      "added_on": "2026-12-15",
+      "id": "portable-units-of-knowledge",
+      "name": "Portable Units of Knowledge for Framework-Free Scientific Agent Systems",
+      "kind": "paper",
+      "category": "infrastructure",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15769",
+      "code_url": "https://github.com/CFN-softbio/PUK",
+      "summary": "Packages domain tools and procedures so a coding agent can use them directly. The authors removed custom coordination from four scientific systems and tested one representative task from each with both Claude Code and Codex. The hosts produced close simulation results despite some different parameter choices. The beamline case compared generated commands. A separate polymer simulation recovered the expected morphology even when the reconstructed procedure deviated from the original.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-software",
+        "tool-use",
+        "reproducibility",
+        "materials-science"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15769",
+        "https://arxiv.org/html/2612.15769v1",
+        "https://arxiv.org/pdf/2612.15769v1",
+        "https://github.com/CFN-softbio/PUK",
+        "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/README.md",
+        "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/codex/README.md"
+      ],
+      "related": [
+        "puk-scientific-tool-ports"
+      ],
+      "status": "arXiv v1, first submitted 9 December 2026. No individual journal or proceedings record verified. The reported reproductions were performed by the authors.",
+      "work_id": "portable-units-of-knowledge",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#portable-units-of-knowledge",
+      "code_links": [
+        "https://github.com/CFN-softbio/PUK",
+        "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/README.md",
+        "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/codex/README.md"
+      ]
     },
     {
       "id": "opencontexts",
@@ -5964,7 +6275,7 @@
       "url": "https://github.com/a-green-hand-jack/ResearchWorld/tree/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e",
       "paper_url": "https://arxiv.org/abs/2612.09905",
       "evidence": "project",
-      "checked": "2026-12-11",
+      "checked": "2026-12-15",
       "added_on": "2026-12-11",
       "summary": "Supplies ten CPU research tasks derived from prior papers in machine learning and statistics. Each provides a question, earlier literature, public data sources and a deliverable contract. Evaluator materials identify the withheld paper and scoring criteria. The suite supports manuscript review and comparison of code, output files and run histories. The ten formal tasks are distinct from a smoke test and from eight external role benchmarks used for training and evaluation.",
       "tags": [
@@ -5982,7 +6293,9 @@
         "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e/README.md",
         "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
         "https://arxiv.org/html/2612.09905v2",
-        "https://arxiv.org/pdf/2612.09905v2"
+        "https://arxiv.org/pdf/2612.09905v2",
+        "https://arxiv.org/html/2612.09905v3",
+        "https://arxiv.org/pdf/2612.09905v3"
       ],
       "status": "Date identifies the benchmark in the first preprint. The inspected release includes ten formal task directories and a separate smoke test. Its documentation points to external data sources and other managed artifacts. The evaluator package is public but is withheld from workers by the described harness.",
       "work_id": "researchworld",
@@ -6002,7 +6315,7 @@
       "year": 2026,
       "url": "https://arxiv.org/abs/2612.09905",
       "evidence": "preprint",
-      "checked": "2026-12-11",
+      "checked": "2026-12-15",
       "added_on": "2026-12-11",
       "summary": "ResearchWorld gives each research role a persistent workspace so that a different coding agent can resume its work from a shared checkpoint. On ten machine-learning and statistics tasks, automated judges inspecting code, results and run histories favored the eight-role system in nine Claude comparisons and seven GPT comparisons. A separate reviewer scoring only manuscripts favored single-agent Claude on average. The full system used more tokens, and no blinded domain-expert assessment was reported.",
       "tags": [
@@ -6022,9 +6335,11 @@
         "https://arxiv.org/pdf/2612.09905v2",
         "https://github.com/a-green-hand-jack/ResearchWorld",
         "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
-        "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/"
+        "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/",
+        "https://arxiv.org/html/2612.09905v3",
+        "https://arxiv.org/pdf/2612.09905v3"
       ],
-      "status": "Preprint v1 submitted 6 December 2026, revised 9 December 2026. The ten source questions derive from NeurIPS 2026 papers. No journal or proceedings record for ResearchWorld itself was verified.",
+      "status": "Technical report v3, revised 10 December 2026. The ten projects derive from published research questions. The authors report the main comparison on two model backbones and revised their skill-transfer results. No archival publication for ResearchWorld itself was verified.",
       "work_id": "researchworld",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#researchworld",
       "code_links": [
@@ -12319,6 +12634,50 @@
       ]
     },
     {
+      "id": "matscout-extraction-tool",
+      "name": "MatScout extraction pipeline",
+      "kind": "tool",
+      "category": "literature",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/ehs9nino/matscout/tree/dev",
+      "paper_url": "https://arxiv.org/abs/2612.16907",
+      "summary": "Processes a supplied directory of papers using bulk or two-dimensional material property schemas. The development branch includes scripts that save each paper’s prediction, merge fields, flag incomplete records and use passages labeled with file and page to attempt repairs. The public driver requires a reference record for its structural checks. Its input is a local document collection, so its availability does not establish release of the paper’s separate ranking agent.",
+      "evidence": "project",
+      "tags": [
+        "materials-science",
+        "literature-extraction",
+        "provenance",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/ehs9nino/matscout/tree/dev",
+        "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/README.md",
+        "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/run_material_pipeline.py",
+        "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/run_extraction.py",
+        "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/validate_predictions.py",
+        "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/repair_predictions.py",
+        "https://arxiv.org/abs/2612.16907",
+        "https://arxiv.org/pdf/2612.16907v2"
+      ],
+      "related": [
+        "matscout"
+      ],
+      "checked": "2026-12-15",
+      "added_on": "2026-12-15",
+      "status": "The first author’s public development branch contains a README, two schemas and pipeline scripts. The default branch has no implementation. No tagged public release was found. Documentation and source were inspected at 7bb072131271ca0b60c1027a5a6e96a14e6a8617.",
+      "work_id": "matscout",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#matscout-extraction-tool",
+      "code_links": [
+        "https://github.com/ehs9nino/matscout/tree/dev",
+        "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/README.md",
+        "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/run_material_pipeline.py",
+        "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/run_extraction.py",
+        "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/validate_predictions.py",
+        "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/repair_predictions.py"
+      ]
+    },
+    {
       "id": "muse-tool",
       "name": "MUSE",
       "kind": "tool",
@@ -12385,6 +12744,43 @@
       "code_links": [
         "https://github.com/GRIND-Lab-Core/night_owl_research_agent",
         "https://github.com/GRIND-Lab-Core/night_owl_research_agent/blob/5f7a2465abb62efbee19c6e32139d4a71c444014/README.md"
+      ]
+    },
+    {
+      "year": 2026,
+      "checked": "2026-12-15",
+      "added_on": "2026-12-15",
+      "id": "openphysics-benchmark",
+      "name": "OpenPhysics-Bench",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "date": "2026",
+      "url": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+      "paper_url": "https://arxiv.org/abs/2612.18501",
+      "related": [
+        "openphysics-bench"
+      ],
+      "summary": "Provides a harness for testing proposed physics results against task-specific reference values and verification rules. The full suite spans 50 tasks and the smaller suite covers 20. The repository documents how scores are computed and links to gated problem packages. Its leaderboard snapshot lists 21 configurations and 1,250 runs. The original paper evaluated 20 configurations in 1,200 runs.",
+      "evidence": "project",
+      "tags": [
+        "physics",
+        "code-available",
+        "research-evaluation",
+        "verification"
+      ],
+      "sources": [
+        "https://github.com/OpenRSI-Foundation/openphysics-bench",
+        "https://github.com/OpenRSI-Foundation/openphysics-bench/blob/9a842eb4f16b91a69af855ba56f23c50eaad7a2e/README.md",
+        "https://openrsi.foundation/openrsi-physics/",
+        "https://arxiv.org/abs/2612.18501",
+        "https://arxiv.org/pdf/2612.18501v1"
+      ],
+      "status": "The public repository documents the harness and access conditions. Complete problem packages require separate access. The release year is recorded with year precision.",
+      "work_id": "openphysics-bench",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#openphysics-benchmark",
+      "code_links": [
+        "https://github.com/OpenRSI-Foundation/openphysics-bench",
+        "https://github.com/OpenRSI-Foundation/openphysics-bench/blob/9a842eb4f16b91a69af855ba56f23c50eaad7a2e/README.md"
       ]
     },
     {
@@ -12600,6 +12996,45 @@
     },
     {
       "year": 2026,
+      "checked": "2026-12-15",
+      "added_on": "2026-12-15",
+      "id": "puk-scientific-tool-ports",
+      "name": "PUK scientific tool ports",
+      "kind": "tool",
+      "category": "infrastructure",
+      "date": "2026",
+      "url": "https://github.com/CFN-softbio/PUK",
+      "paper_url": "https://arxiv.org/abs/2612.15769",
+      "summary": "Exposes selected capabilities from AtomAgents, LAMMPS-Agents, DREAMS and VISION through Model Context Protocol servers. A coding agent can call the underlying simulation, analysis or command-generation tools while managing the sequence itself. The release documents per-case requirements, prompts and host configuration. Four selected experiments have documented runs under both Claude Code and Codex.",
+      "evidence": "project",
+      "tags": [
+        "code-available",
+        "scientific-software",
+        "tool-use",
+        "materials-science"
+      ],
+      "sources": [
+        "https://github.com/CFN-softbio/PUK",
+        "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/README.md",
+        "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/codex/README.md",
+        "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/vision/README.md",
+        "https://arxiv.org/abs/2612.15769"
+      ],
+      "related": [
+        "portable-units-of-knowledge"
+      ],
+      "status": "Author-linked public repository checked at 9ca5bb016e1e50ca2dac689650372d9b13866d10. Documentation and the file inventory confirm the four ports. A separate first public release date was not verified.",
+      "work_id": "portable-units-of-knowledge",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#puk-scientific-tool-ports",
+      "code_links": [
+        "https://github.com/CFN-softbio/PUK",
+        "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/README.md",
+        "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/codex/README.md",
+        "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/vision/README.md"
+      ]
+    },
+    {
+      "year": 2026,
       "added_on": "2026-12-08",
       "checked": "2026-12-08",
       "id": "repo2reproduce-system",
@@ -12760,7 +13195,7 @@
       "url": "https://github.com/a-green-hand-jack/ResearchWorld",
       "paper_url": "https://arxiv.org/abs/2612.09905",
       "evidence": "project",
-      "checked": "2026-12-11",
+      "checked": "2026-12-15",
       "added_on": "2026-12-11",
       "summary": "Provides a research workspace with eight persistent roles for ideas, critique, experiments, writing and related work. Each role owns its files and can request changes from neighbors. Replacing a coding agent preserves the role’s state, and branching a checkpoint lets researchers compare a change to one worker with a continuation of the original project. The author repository supplies the runtime and evaluation software. A separate dashboard presents outputs from reported runs.",
       "tags": [
@@ -12778,7 +13213,9 @@
         "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
         "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md",
         "https://arxiv.org/html/2612.09905v2",
-        "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/"
+        "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/",
+        "https://arxiv.org/html/2612.09905v3",
+        "https://arxiv.org/pdf/2612.09905v3"
       ],
       "status": "Public author repository inspected at 0b11917eef7cb9eaf23df8bdda0e992e1e47845a. The core runtime and evaluation suite are separate from the public results dashboard. The year identifies the inspected software. No tagged release or first public release day was established.",
       "work_id": "researchworld",
@@ -14828,12 +15265,12 @@
     {
       "id": "verification",
       "label": "Verification",
-      "count": 39
+      "count": 40
     },
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 34
+      "count": 37
     },
     {
       "id": "human-ai-collaboration",
@@ -14858,12 +15295,12 @@
     {
       "id": "provenance",
       "label": "Provenance",
-      "count": 18
+      "count": 19
     },
     {
       "id": "physics",
       "label": "Physics",
-      "count": 17
+      "count": 18
     },
     {
       "id": "llm-judge",
@@ -14906,6 +15343,11 @@
       "count": 10
     },
     {
+      "id": "scientific-software",
+      "label": "Scientific software",
+      "count": 10
+    },
+    {
       "id": "data-analysis",
       "label": "Data analysis",
       "count": 9
@@ -14918,11 +15360,6 @@
     {
       "id": "ideation",
       "label": "Ideation",
-      "count": 9
-    },
-    {
-      "id": "scientific-software",
-      "label": "Scientific software",
       "count": 9
     },
     {
@@ -14941,6 +15378,16 @@
       "count": 8
     },
     {
+      "id": "reproducibility",
+      "label": "Reproducibility",
+      "count": 8
+    },
+    {
+      "id": "tool-use",
+      "label": "Tool use",
+      "count": 8
+    },
+    {
       "id": "code-execution",
       "label": "Code execution",
       "count": 7
@@ -14951,11 +15398,6 @@
       "count": 7
     },
     {
-      "id": "reproducibility",
-      "label": "Reproducibility",
-      "count": 7
-    },
-    {
       "id": "research-integrity",
       "label": "Research integrity",
       "count": 7
@@ -14963,11 +15405,6 @@
     {
       "id": "retrieval",
       "label": "Retrieval",
-      "count": 7
-    },
-    {
-      "id": "tool-use",
-      "label": "Tool use",
       "count": 7
     },
     {
@@ -14996,6 +15433,11 @@
       "count": 5
     },
     {
+      "id": "materials-science",
+      "label": "Materials science",
+      "count": 5
+    },
+    {
       "id": "paper-generation",
       "label": "Paper writing",
       "count": 5
@@ -15008,6 +15450,11 @@
     {
       "id": "scientific-modeling",
       "label": "Scientific modeling",
+      "count": 5
+    },
+    {
+      "id": "self-improvement",
+      "label": "Self improvement",
       "count": 5
     },
     {
@@ -15033,11 +15480,6 @@
     {
       "id": "scientific-workflows",
       "label": "Scientific workflows",
-      "count": 4
-    },
-    {
-      "id": "self-improvement",
-      "label": "Self improvement",
       "count": 4
     },
     {
@@ -15078,11 +15520,6 @@
     {
       "id": "materials",
       "label": "Materials",
-      "count": 3
-    },
-    {
-      "id": "materials-science",
-      "label": "Materials science",
       "count": 3
     },
     {
@@ -15251,6 +15688,11 @@
       "count": 2
     },
     {
+      "id": "literature-extraction",
+      "label": "Literature extraction",
+      "count": 2
+    },
+    {
       "id": "literature-synthesis",
       "label": "Literature synthesis",
       "count": 2
@@ -15366,6 +15808,11 @@
       "count": 2
     },
     {
+      "id": "transfer",
+      "label": "Transfer",
+      "count": 2
+    },
+    {
       "id": "unit-tests",
       "label": "Unit tests",
       "count": 2
@@ -15428,6 +15875,11 @@
     {
       "id": "auto-research",
       "label": "Auto research",
+      "count": 1
+    },
+    {
+      "id": "autonomous-research",
+      "label": "Autonomous research",
       "count": 1
     },
     {
@@ -15811,11 +16263,6 @@
       "count": 1
     },
     {
-      "id": "literature-extraction",
-      "label": "Literature extraction",
-      "count": 1
-    },
-    {
       "id": "literature-reasoning",
       "label": "Literature reasoning",
       "count": 1
@@ -16171,6 +16618,11 @@
       "count": 1
     },
     {
+      "id": "scientific-discovery",
+      "label": "Scientific discovery",
+      "count": 1
+    },
+    {
       "id": "scientific-figures",
       "label": "Scientific figures",
       "count": 1
@@ -16338,11 +16790,6 @@
     {
       "id": "training-environments",
       "label": "Training environments",
-      "count": 1
-    },
-    {
-      "id": "transfer",
-      "label": "Transfer",
       "count": 1
     },
     {
@@ -18415,10 +18862,11 @@
           ]
         },
         "evaluation_setting": {
-          "text": "Ten CPU research tasks and two model backbones, with a common seven-day ceiling. Package audits favored the multi-role system in nine of ten Claude and seven of ten GPT comparisons. Actual token use differed substantially.",
+          "text": "Ten CPU research tasks with a shared seven-day ceiling. Automated package audits favored the multi-role system in nine Claude comparisons and seven GPT comparisons. Multi-role runs used more tokens on average.",
           "basis": "paper-report",
           "sources": [
-            "https://arxiv.org/pdf/2612.09905v2"
+            "https://arxiv.org/pdf/2612.09905v2",
+            "https://arxiv.org/pdf/2612.09905v3"
           ]
         }
       },
@@ -18443,9 +18891,14 @@
           "url": "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md",
           "label": "Pinned core system README",
           "locator": "Kernel and ResearchWorld Domain descriptions"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.09905v3",
+          "label": "V3 package evaluation and resource comparison",
+          "locator": "Section 4.2 and Table 2, with underlying effort in Appendix H"
         }
       ],
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "system_id": "gwagent-system",
