@@ -9,7 +9,7 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 184 |
+| Full text appraised | 187 |
 | Partial appraisal; access gaps | 9 |
 | Appraisal incomplete | 1 |
 
@@ -23,6 +23,8 @@ Order follows associated catalog dates; these are not inferred publication dates
 
 | Catalog date | Work | Reading coverage |
 | --- | --- | --- |
+| 2026-12-14 | [Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery](#lc-dft) | Full text |
+| 2026-12-14 | [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](#eartharena) | Full text |
 | 2026-12-11 | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](#openphysics-bench) | Full text |
 | 2026-12-11 | [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](#rsi-compass) | Full text |
 | 2026-12-10 | [FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation](#figarchitect) | Full text |
@@ -30,6 +32,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-12-10 | [Open-Ended Autonomous Model Research for Recommendation Systems](#recthry) | Full text |
 | 2026-12-09 | [Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification](#citation-grounded-claim-verification) | Full text |
 | 2026-12-09 | [Portable Units of Knowledge for Framework-Free Scientific Agent Systems](#portable-units-of-knowledge) | Full text |
+| 2026-12-08 | [A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](#dec-mem) | Full text |
 | 2026-12-08 | [Accelerating research through human-AI collaboration: A case study in quantum foundations](#opencontexts) | Full text |
 | 2026-12-08 | [AI4Sci-Bench: End-To-End Science Tasks for AI Agents](#ai4sci-bench) | Full text |
 | 2026-12-07 | [A Task-Level Analysis of Terminal-Bench-Science](#terminal-bench-science-analysis) | Full text |
@@ -151,7 +154,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-05-11 | [gwBenchmarks: Stress-Testing LLM Agents on High-Precision Gravitational Wave Astronomy](#gwbenchmarks) | Full text |
 | 2026-05-09 | [MDGYM: Benchmarking AI Agents on Molecular Simulations](#mdgym) | Full text |
 | 2026-05-03 | [NORA: A Harness-Engineered Autonomous Research Agent for End-to-End Spatial Data Science](#nora-spatial-research) | Full text |
-| 2026-04-06 | [PaperOrchestra](#paperorchestra-tool) | Full text |
+| 2026-04-06 | [PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing](#paperorchestra-tool) | Full text |
 | 2026-04-03 | [LitPivot: Developing Well-Situated Research Ideas Through Dynamic Contextualization and Critique within the Literature Landscape](#litpivot) | Partial |
 | 2026-03-25 | [Towards end-to-end automation of AI research](#ai-scientist-nature) | Full text |
 | 2026-03-18 | [An open agentic AI co-scientist for clinical and biomedical discovery](#openscientist) | Full text |
@@ -217,6 +220,38 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2023-05-23 | [SciMON: Scientific Inspiration Machines Optimized for Novelty](#scimon) | Full text |
 | 2021 | [ASReview LAB](#asreview-tool) | Full text |
 | 2009-04-03 | [The Automation of Science (Robot Scientist Adam)](#robot-scientist-adam) | Partial |
+
+<a id="lc-dft"></a>
+
+## Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery
+
+**Version:** arXiv:2612.21499v1, submitted 14 December 2026.. **Reading status:** Full text. **Recorded:** 2026-12-16. **Coverage:** Reviewed the complete 36-page v1 preprint, Sections 1–7, Figures 1–7, Tables 1–18 and Appendices A–O. The appendices document per-run scores, search trees, construction verification, evaluation protocols, allocation proofs, the parent-conditioned prompt and prior methods.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Each selected parent supplies a program or construction for 64 further attempts. Over 50 steps, eight parents per batch receive 25,600 attempts in total. DFT ranks candidates from their earlier batch maxima relative to historical rewards. LC-DFT uses the same quality score and favors parents with ancestry underrepresented in the current batch. The greedy guarantee applies to the one-step surrogate. The main experiments allow model updates. Two tasks also compare frozen and updated generators. |
+| Evaluation | With Qwen3-8B, adding lineage coverage improved the mean final score on six of nine tasks over three runs per method, tied on Circle-32 and lost on both GPU kernels. The fraction of batches reaching a shared median threshold fell on all nine. In one Erdős batch, 473 valid offspring used seven distinct inherited construction groups with coverage versus one with ranking. Overlap in constraints and search strategies alone was nearly identical. With Qwen3.8-27B, the best solution from one search per task matched or surpassed the cited 120B references on eight of ten at the stated reporting precision, with half or the same number of attempts. |
+| Interpretation and limits | AHC039 was omitted from the nine-task 8B comparison because that model found no improvement under the budget. The 27B literature comparison mixes models, initializations and published protocols. Attempt counts do not establish equal compute. Ancestry can miss equivalent solutions reached independently, and the detailed semantic analysis covers one selected batch from one run. An executable task score measures improvement on a specified objective and does not establish novelty of open-ended research ideas. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.21499) — v1 history, author list and publication metadata · [Complete v1 preprint](https://arxiv.org/pdf/2612.21499v1) — Sections 2–6, Figures 1–7, Tables 1–18 and Appendices A–O; page 1 names the code repository · [Versioned full text](https://arxiv.org/html/2612.21499v1) — Sections 4.1–4.4 and Appendices C–D, G.3–G.6 and K for per-run results, semantic categories, omitted task, budget and guarantee.
+
+Catalog: [Allocate, Don&#x27;t Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery](papers.md#lc-dft).
+
+<a id="eartharena"></a>
+
+## EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation
+
+**Version:** arXiv:2612.22462v1, submitted 14 December 2026 at 15:18:31 UTC.. **Reading status:** Full text. **Recorded:** 2026-12-16. **Coverage:** Reviewed the 28-page v1 paper and supplement, including Sections 1–6, all nine figures and twelve tables, and Appendices A–I on construction, source papers, grading, audit scope, environmental workflows and aggregation. No source datasets or research code were downloaded or run.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors screened 10,636 publications, narrowed 500 candidates to 100 for expert review after reference execution, and retained 36 cases comprising 129 tasks. An agent submits an answer and required files. A separate evaluator combines executable checks with model-based interpretation of text against frozen criteria. Where applicable, answers and artifact correctness each contribute half the task score. A score of 60/100 locks the submission for downstream tasks. After one unsuccessful submission the agent can revise once using screened feedback. A second failure gives remaining tasks zero in the case score. Some tasks analyze an archived environmental model output; new measurements require evidence that the computation was performed. |
+| Evaluation | Eighteen configurations combined six models with three harnesses. The largest reported case-averaged rubric score was 43.92/100 for GPT-6-Luna with the DeepSeek harness, compared with 32.16 in Codex and 15.13 in Claude Code for the same model. Table 2 uses 25–32 cases with valid reported scores per configuration. These are partial-credit scores, not rates of passing every task. In the ten-case Lite study, enabling image access improved the mean answer score but lowered the artifact-correctness score for both tested models. Three remote-sensing experts approved each retained case’s inputs, reference results, rubric and evaluator. A separate audit of earlier candidate scoring examined the answer branch of one task per sampled case and found eight differences from the median human scores. The additional review of 71 tasks in 16 cases used three instances of one model family, with authors reviewing those assessments. |
+| Interpretation and limits | Cases were deliberately selected for feasible reference execution, accessible observations and difficulty for two weaker models. Studies requiring fieldwork, proprietary observations or unavailable model inputs are underrepresented. Differing valid-case coverage and native harness behavior complicate model comparisons. Some cases use existing downstream model products, so successful analysis need not reproduce the original simulation or field measurements. The candidate-answer audit lacks a reported total sample denominator and excludes artifact and execution grading. One example exposed a numerical tolerance tighter than the stated reporting precision even though the initial automated and human scores agreed. Successful execution, correct conclusions and reusable downstream products therefore need separate evidence. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.22462) — v1 identity, date and manuscript links · [Full primary article](https://arxiv.org/html/2612.22462v1) — Sections 3–5 and Tables 2–4. Section 3.1 covers case construction, and Sections 3.3–3.4 specify expert review and execution. · [Illustrated primary PDF and supplementary material](https://arxiv.org/pdf/2612.22462v1) — Appendix A distinguishes processing archived results from rerunning simulations. Appendices C, E.2–E.4 and I cover scoring, human and model audits and valid-case denominators. Tables 8–10 document acceptance criteria..
+
+Catalog: [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](papers.md#eartharena).
 
 <a id="openphysics-bench"></a>
 
@@ -329,6 +364,22 @@ Catalog: [Beyond Hallucinated References: A Benchmark of RAG and Agentic Approac
 Sources: [arXiv record](https://arxiv.org/abs/2612.15769) — Submission history, v1, 9 December 2026 · [Versioned primary article](https://arxiv.org/html/2612.15769v1) — Sections 2.1–2.2 and conclusion on portability, construction and supervision · [Complete versioned PDF](https://arxiv.org/pdf/2612.15769v1) — Tables 1–17, Figures 1–10 and Appendices A–D, especially Table 8 and Appendix D Table 17 · [Pinned author repository documentation](https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/README.md) — Case study inventory, experiment records and acknowledgements · [Pinned second-host documentation](https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/codex/README.md) — Versions, case-study scope, initial prompts and translated configuration · [Pinned beamline port documentation](https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/vision/README.md) — Original components, code-generation interface and recorded experiments.
 
 Catalog: [Portable Units of Knowledge for Framework-Free Scientific Agent Systems](papers.md#portable-units-of-knowledge) · [PUK scientific tool ports](tools.md#puk-scientific-tool-ports).
+
+<a id="dec-mem"></a>
+
+## A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems
+
+**Version:** arXiv:2612.14007v1, submitted 8 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-16. **Coverage:** Reviewed the 36-page preprint, Figures 1–6, Tables 1–23 and Appendices A–L, including the definition of validity, injected faults, resource accounting, baseline adaptations and selected memory traces.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | After a negative episode, rules inspect its log and select additional checks according to expected diagnostic value and cost. The proposed memory distinguishes evidence against a hypothesis from evidence about the harness, allocation or measurement. Retrieval favors relevant and insufficiently explored hypotheses. For eight classification tasks the authors measured 12 interventions at four allocations using two metrics (384 experimental cells). In the controlled streams, agents chose from the intervention menu and received stored outcomes with perturbations and injected harness faults. Evaluation labels were withheld. |
+| Evaluation | Table 1 uses ten seeds and 30 episodes per stream on each of three named backbones. On DeepSeek, the fraction of at-risk task–hypothesis pairs never retried after a misleading failure was 0.392 with DEC-MEM versus 0.891 with AIDE-style memory in the same loop. Their cumulative positive gains were 0.396 and 0.389. Removing DEC-MEM’s retrieval rule increased the untried fraction to 0.790. In a separate author-run test with unrestricted hypothesis choices, AIDE with GPT-OSS-120B had higher mean medal scores with DEC-MEM on each of four MLE-bench Lite tasks, using five seeds per task and equal time limits. |
+| Interpretation and limits | The controlled definition calls a hypothesis valid if its best primary-metric improvement exceeds 0.002 at one of the tested allocations. Streams with no at-risk pairs are excluded from the lock-in average. The gain score sums positive outcomes and can reward repeated successes. The per-cause analysis had only one episode labeled as a measurement failure, which DEC-MEM misclassified. Supplementary reporting also differs across tables: Table 13 refers to four backbones, while Table 14 describes three. The open-choice comparison tested one backbone and four tasks. Independent replication was unverified. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.14007) — v1 date and author-provided code link · [Full versioned paper and appendices](https://arxiv.org/pdf/2612.14007v1) — Sections 3–5, Figures 1–6, Tables 1–23, Appendices E–H on task construction, resources, baselines and metrics, and I–L on attribution and traces · [Versioned primary text](https://arxiv.org/html/2612.14007v1) — Section 5.2 and Figure 3 on open-choice AIDE evaluation, Appendix E.3 on cached counterfactuals, and Tables 13–16 on denominators and component comparisons.
+
+Catalog: [A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](papers.md#dec-mem).
 
 <a id="opencontexts"></a>
 
@@ -2270,19 +2321,19 @@ Catalog: [NORA: A Harness-Engineered Autonomous Research Agent for End-to-End Sp
 
 <a id="paperorchestra-tool"></a>
 
-## PaperOrchestra
+## PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing
 
-**Version:** arXiv:2604.05018v1, 6 April 2026. **Reading status:** Full text. **Recorded:** 2026-11-09. **Coverage:** All main sections, Appendices A–F, tables, prompts, rubrics, input examples and methodological comparisons were read. Figure montages were inspected visually without independently appraising every embedded generated manuscript.
+**Version:** COLM 2026 proceedings paper and arXiv:2604.05018v2, revised 11 December 2026. First submitted 6 April.. **Reading status:** Full text. **Recorded:** 2026-12-16. **Coverage:** Reviewed the 62-page proceedings manuscript and revised arXiv text, including the human evaluation and its agreement statistics, limitations, costs, benchmark construction, illustrations and prompts in Appendices A–G. Verified the author-linked code and dataset documentation.
 
 | Aspect | Appraisal |
 | --- | --- |
 | Method | Specialized agents plan a manuscript, retrieve literature, generate visuals, draft LaTeX from supplied research materials, and refine presentation using automated review. Citation matching authenticates metadata identities, while a score-based acceptance rule controls successive revisions. |
-| Evaluation | A benchmark reconstructs inputs from 200 accepted papers. Eleven researchers provide 180 evaluations over 120 pairs from 40 sampled cases, favoring PaperOrchestra over two AI writing baselines. Separate automated measures assess citation coverage, presentation, and simulated acceptance. |
+| Evaluation | The authors reconstructed inputs for 200 accepted papers. On 40 sampled papers, 11 AI researchers supplied 180 blinded judgments covering 120 unique paper pairs. The reported overall-quality win-minus-loss margins against two AI writing baselines were 14–38 percentage points. The authors report Krippendorff’s alpha of 0.229 for literature-review quality and 0.311 for overall quality. Comparisons against human-written papers still favored the human manuscripts overall. Automated referee scores and simulated acceptance rates provide separate measures. |
 | Interpretation and limits | Published-paper reconstruction does not establish performance on naturally collected laboratory notes or eliminate contamination. Citation identity is distinct from claim verification, and figure hallucinations remain unchecked. Automated literature judgments correlate weakly with human preferences. The refinement prompt suppresses explicit limitations and ignores requests for new experiments, so improved manuscript ratings cannot establish scientific validity or submission readiness. |
 
-Sources: [Primary preprint](https://arxiv.org/html/2604.05018v1) — Sections 3–5; Appendix A; D.3–D.5; F.1; Figures 2–4; Tables 2–8.
+Sources: [Primary preprint](https://arxiv.org/html/2604.05018v1) — Sections 3–5; Appendix A; D.3–D.5; F.1; Figures 2–4; Tables 2–8 · [Individual archival proceedings record](https://proceedings.colm.cc/paper_files/paper/2026/hash/6546d4ab1e224ea9625c7c42ad25d6c8-Abstract-Conference.html) — COLM 2026, title and author list · [Complete proceedings manuscript](https://proceedings.colm.cc/paper_files/paper/2026/file/6546d4ab1e224ea9625c7c42ad25d6c8-Paper-Conference.pdf) — Sections 3–6, Tables 2–9, Figures 3–4 and Appendix E.6 on the human comparisons · [Current arXiv manuscript](https://arxiv.org/pdf/2604.05018v2) — Version 2, including Appendices A–G · [Pinned official dataset card](https://huggingface.co/datasets/yiwen-song/PaperWritingBench/blob/fbcfcafd042184ca954954b08dfcb92bd7942b51/README.md) — Dataset structure and test split metadata · [Pinned software README](https://github.com/google-research/paper-orchestra/blob/4e3c0c0a9a8407653d751ca9f44e77dd7498e01b/README.md) — Pipeline structure, dataset note and templates.
 
-Catalog: [PaperOrchestra](tools.md#paperorchestra-tool).
+Catalog: [PaperOrchestra](tools.md#paperorchestra-tool) · [PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing](papers.md#paperorchestra) · [PaperWritingBench](benchmarks.md#paperwritingbench).
 
 <a id="litpivot"></a>
 

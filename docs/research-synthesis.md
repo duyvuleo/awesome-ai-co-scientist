@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Capability and evidence matrix](capability-matrix.md) · [Reproducibility reports](reproducibility.md)
 
-**Evidence reviewed: 15 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
+**Evidence reviewed: 16 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
 
 ## 1. Autonomy depends on where human work enters
 
@@ -125,6 +125,8 @@ ScienceBuddy separates harness adaptation from model reinforcement learning. Its
 **Additional evidence.** OpenScientist’s expanded journal evaluation withholds its structured knowledge state while leaving agent-written logs and drafts available; agents reread those artifacts and preserve the main same-case result. Its network-isolated benchmark also retains an external inference exception and changes deployment snapshots. [OpenScientist journal Supplementary Information, Experiments 2 and 5](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM1_ESM.pdf). **Interpretation:** a memory ablation must account for alternate persistent records, and a network-access comparison must hold the rest of the deployment fixed. These tests do not demonstrate memory-free research, fully local inference or general transfer of same-case skill revisions.
 
 **Additional evidence.** RecurSciBench evaluated frozen agent states on 20 modeling tasks. After EvoScientist evolved on analysis tasks, it wrote a numerical checker in 38 of 60 test runs, up from 2 of 60. One checker exposed a bug that produced constant predictions. In an infrared reconstruction task, every evolved run checked its predictions and scored below every initial run. **Interpretation:** a checking procedure can transfer even when predictive accuracy falls. Report which behavior transferred and which individual tasks improved or regressed alongside the average score. [RecurSciBench, Tables 2–3 and section 5.4](https://arxiv.org/html/2611.32508v1).
+
+**Additional evidence.** DEC-MEM recorded possible causes of failed experiments and used those diagnoses to choose ideas to retry. In its controlled DeepSeek comparison, the share of eligible hypotheses left untried after a misleading failure fell from 89.1% with AIDE-style memory to 39.2%. The cumulative positive gain changed much less, from 0.389 to 0.396. **Interpretation.** When evaluating research memory, measure both which promising ideas receive another trial and what the extra trials produce. A change in search behavior can be substantial even when the final gain is small. [DEC-MEM, main controlled comparison and retrieval ablation](https://arxiv.org/pdf/2612.14007v1).
 
 ## 5. Benchmark scores require task and resource context
 

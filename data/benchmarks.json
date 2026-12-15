@@ -1892,5 +1892,37 @@
       "rsi-compass"
     ],
     "status": "The date records the benchmark introduction in the first preprint. The public repository contains Apache-2.0 framework code and evaluation documentation at f454e18410cea74191a9cf66df85175c35ef3b6c. Its README identifies six tasks with separately gated runtime assets. Task execution and published scores were not independently reproduced."
+  },
+  {
+    "year": 2026,
+    "date": "2026-04-06",
+    "checked": "2026-12-16",
+    "added_on": "2026-12-16",
+    "id": "paperwritingbench",
+    "name": "PaperWritingBench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "url": "https://huggingface.co/datasets/yiwen-song/PaperWritingBench",
+    "paper_url": "https://arxiv.org/abs/2604.05018",
+    "summary": "Provides writing inputs reconstructed from 100 CVPR 2025 papers and 100 ICLR 2025 papers. Each case supplies an idea summary and experimental records derived from the finished work. The benchmark supports comparison of generated manuscripts with the published papers. The reconstructed inputs and selection of accepted papers limit conclusions about writing from an unfinished investigation or incomplete laboratory notes.",
+    "evidence": "project",
+    "tags": [
+      "scientific-writing",
+      "research-evaluation",
+      "manuscript-generation"
+    ],
+    "sources": [
+      "https://huggingface.co/datasets/yiwen-song/PaperWritingBench",
+      "https://huggingface.co/datasets/yiwen-song/PaperWritingBench/blob/fbcfcafd042184ca954954b08dfcb92bd7942b51/README.md",
+      "https://yiwen-song.github.io/paper_orchestra/",
+      "https://proceedings.colm.cc/paper_files/paper/2026/hash/6546d4ab1e224ea9625c7c42ad25d6c8-Abstract-Conference.html",
+      "https://arxiv.org/abs/2604.05018",
+      "https://arxiv.org/pdf/2604.05018v2"
+    ],
+    "related": [
+      "paperorchestra",
+      "paperorchestra-tool"
+    ],
+    "status": "Date refers to the first preprint describing the benchmark. The separately hosted dataset card documents a downloadable archive and a metadata index for 200 papers."
   }
 ]

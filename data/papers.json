@@ -4144,5 +4144,114 @@
     "checked": "2026-12-15",
     "added_on": "2026-12-15",
     "status": "arXiv v2, revised 11 December 2026 after initial submission on 10 December. No journal or proceedings publication was verified."
+  },
+  {
+    "id": "eartharena",
+    "name": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-14",
+    "url": "https://arxiv.org/abs/2612.22462",
+    "summary": "Tests whether agents can carry intermediate results through 129 tasks from 36 Earth-observation studies, such as using glacier boundaries to calculate area change. Rubrics score both answers and required artifacts. Across six models and three agent harnesses, the best reported mean was 43.92/100, with valid scores for only 25–32 cases per configuration. Experts approved the case designs; direct human checking of candidate scores covered a narrower answer-only sample.",
+    "evidence": "preprint",
+    "tags": [
+      "earth-observation",
+      "research-workflows",
+      "scientific-computing",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.22462",
+      "https://arxiv.org/html/2612.22462v1",
+      "https://arxiv.org/pdf/2612.22462v1"
+    ],
+    "checked": "2026-12-16",
+    "added_on": "2026-12-16",
+    "status": "Preprint v1, submitted 14 December 2026. The paper and supplement describe the benchmark, rubrics and cases. No separately accessible author-released benchmark package or archival publication was verified."
+  },
+  {
+    "id": "lc-dft",
+    "name": "Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-14",
+    "url": "https://arxiv.org/abs/2612.21499",
+    "summary": "LC-DFT chooses which candidate programs or mathematical constructions receive another batch of attempts. It scores each candidate by the best results of its previous batches and discounts shared ancestry when allocating slots. Across three Qwen3-8B runs per method, the authors report better mean final scores than individual ranking on six of nine problems, a tie on one, and worse results on both GPU kernels. Every task had an executable scoring rule.",
+    "evidence": "preprint",
+    "tags": [
+      "test-time-search",
+      "budget-allocation",
+      "computational-science"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.21499",
+      "https://arxiv.org/pdf/2612.21499v1",
+      "https://arxiv.org/html/2612.21499v1"
+    ],
+    "checked": "2026-12-16",
+    "added_on": "2026-12-16"
+  },
+  {
+    "id": "dec-mem",
+    "name": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-08",
+    "url": "https://arxiv.org/abs/2612.14007",
+    "summary": "DEC-MEM checks whether poor ML experiment results stem from a hypothesis, its implementation, the compute allowance or the evaluation metric. It records that diagnosis and retrieves uncertain ideas for another trial. In controlled DeepSeek runs, 39.2% of eligible hypotheses went untried after their first misleading failure, compared with 89.1% for an AIDE-style memory. These rates depend on a fixed candidate set and known outcomes under alternative settings.",
+    "evidence": "preprint",
+    "tags": [
+      "research-memory",
+      "machine-learning",
+      "hypothesis-evaluation",
+      "experiment-tracking"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.14007",
+      "https://arxiv.org/pdf/2612.14007v1",
+      "https://arxiv.org/html/2612.14007v1"
+    ],
+    "related": [
+      "aide-tool",
+      "mle-bench"
+    ],
+    "checked": "2026-12-16",
+    "added_on": "2026-12-16",
+    "status": "arXiv v1, submitted 8 December 2026. The author-linked repository returned 404 on its public page and API. A usable software release or individual proceedings record was unverified."
+  },
+  {
+    "year": 2026,
+    "date": "2026-04-06",
+    "checked": "2026-12-16",
+    "added_on": "2026-12-16",
+    "id": "paperorchestra",
+    "name": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
+    "kind": "paper",
+    "category": "writing",
+    "url": "https://arxiv.org/abs/2604.05018",
+    "code_url": "https://github.com/google-research/paper-orchestra",
+    "summary": "Uses specialized agents to turn supplied research ideas and experiment logs into LaTeX manuscripts. The agents retrieve references, generate figures, draft sections and revise the paper using automated feedback. Eleven researchers judged 120 pairs of manuscripts from 40 reconstructed cases. They favored PaperOrchestra over two automated writing baselines. Those judgments assess the drafts produced from supplied results.",
+    "evidence": "peer-reviewed",
+    "tags": [
+      "scientific-writing",
+      "literature-synthesis",
+      "manuscript-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2604.05018",
+      "https://proceedings.colm.cc/paper_files/paper/2026/hash/6546d4ab1e224ea9625c7c42ad25d6c8-Abstract-Conference.html",
+      "https://proceedings.colm.cc/paper_files/paper/2026/file/6546d4ab1e224ea9625c7c42ad25d6c8-Paper-Conference.pdf",
+      "https://arxiv.org/pdf/2604.05018v2",
+      "https://yiwen-song.github.io/paper_orchestra/",
+      "https://github.com/google-research/paper-orchestra"
+    ],
+    "related": [
+      "paperorchestra-tool",
+      "paperwritingbench"
+    ],
+    "status": "Published in the Third Conference on Language Modeling (COLM 2026). First submitted to arXiv on 6 April 2026. Version 2 was posted on 11 December."
   }
 ]

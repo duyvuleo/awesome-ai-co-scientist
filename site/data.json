@@ -1,14 +1,69 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 149,
+    "paper": 153,
     "system": 26,
     "tool": 42,
-    "benchmark": 66
+    "benchmark": 67
   },
   "works": [
+    {
+      "id": "lc-dft",
+      "name": "Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery",
+      "date": "2026-12-14",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "LC-DFT chooses which candidate programs or mathematical constructions receive another batch of attempts. It scores each candidate by the best results of its previous batches and discounts shared ancestry when allocating slots. Across three Qwen3-8B runs per method, the authors report better mean final scores than individual ranking on six of nine problems, a tie on one, and worse results on both GPU kernels. Every task had an executable scoring rule.",
+      "entry_ids": [
+        "lc-dft"
+      ],
+      "themes": [
+        "budget-allocation",
+        "computational-science",
+        "test-time-search"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-16"
+    },
+    {
+      "id": "eartharena",
+      "name": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
+      "date": "2026-12-14",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether agents can carry intermediate results through 129 tasks from 36 Earth-observation studies, such as using glacier boundaries to calculate area change. Rubrics score both answers and required artifacts. Across six models and three agent harnesses, the best reported mean was 43.92/100, with valid scores for only 25–32 cases per configuration. Experts approved the case designs; direct human checking of candidate scores covered a narrower answer-only sample.",
+      "entry_ids": [
+        "eartharena"
+      ],
+      "themes": [
+        "earth-observation",
+        "research-evaluation",
+        "research-workflows",
+        "scientific-computing"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-16"
+    },
     {
       "id": "openphysics-bench",
       "name": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
@@ -214,6 +269,34 @@
       ],
       "has_code": true,
       "added_on": "2026-12-15"
+    },
+    {
+      "id": "dec-mem",
+      "name": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
+      "date": "2026-12-08",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "DEC-MEM checks whether poor ML experiment results stem from a hypothesis, its implementation, the compute allowance or the evaluation metric. It records that diagnosis and retrieves uncertain ideas for another trial. In controlled DeepSeek runs, 39.2% of eligible hypotheses went untried after their first misleading failure, compared with 89.1% for an AIDE-style memory. These rates depend on a fixed candidate set and known outcomes under alternative settings.",
+      "entry_ids": [
+        "dec-mem"
+      ],
+      "themes": [
+        "experiment-tracking",
+        "hypothesis-evaluation",
+        "machine-learning",
+        "research-memory"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-16"
     },
     {
       "id": "opencontexts",
@@ -3907,31 +3990,41 @@
       "added_on": "2026-11-09"
     },
     {
-      "id": "paperorchestra-tool",
-      "name": "PaperOrchestra",
+      "id": "paperorchestra",
+      "name": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
       "date": "2026-04-06",
       "year": 2026,
-      "kind": "tool",
-      "summary": "Turns supplied ideas and experimental records into LaTeX manuscripts using planning, literature, plotting, writing, and refinement agents. On a benchmark reconstructed from 200 accepted papers, human reviewers prefer its drafts to two writing baselines. These comparisons assess manuscript quality; citation-identity checks and simulated acceptance do not validate underlying science, and generated figures and model-driven refinement require independent review.",
+      "kind": "paper",
+      "summary": "Uses specialized agents to turn supplied research ideas and experiment logs into LaTeX manuscripts. The agents retrieve references, generate figures, draft sections and revise the paper using automated feedback. Eleven researchers judged 120 pairs of manuscripts from 40 reconstructed cases. They favored PaperOrchestra over two automated writing baselines. Those judgments assess the drafts produced from supplied results.",
       "entry_ids": [
+        "paperorchestra",
+        "paperwritingbench",
         "paperorchestra-tool"
       ],
       "themes": [
         "latex",
+        "literature-synthesis",
+        "manuscript-evaluation",
+        "manuscript-generation",
         "multi-agent",
-        "paper-generation"
+        "paper-generation",
+        "research-evaluation",
+        "scientific-writing"
       ],
       "kinds": [
+        "benchmark",
+        "paper",
         "tool"
       ],
       "years": [
         2026
       ],
       "categories": [
+        "benchmark",
         "writing"
       ],
       "has_code": true,
-      "added_on": "2026-10-22"
+      "added_on": "2026-12-16"
     },
     {
       "id": "litpivot",
@@ -5805,6 +5898,60 @@
   ],
   "records": [
     {
+      "id": "lc-dft",
+      "name": "Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21499",
+      "summary": "LC-DFT chooses which candidate programs or mathematical constructions receive another batch of attempts. It scores each candidate by the best results of its previous batches and discounts shared ancestry when allocating slots. Across three Qwen3-8B runs per method, the authors report better mean final scores than individual ranking on six of nine problems, a tie on one, and worse results on both GPU kernels. Every task had an executable scoring rule.",
+      "evidence": "preprint",
+      "tags": [
+        "test-time-search",
+        "budget-allocation",
+        "computational-science"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.21499",
+        "https://arxiv.org/pdf/2612.21499v1",
+        "https://arxiv.org/html/2612.21499v1"
+      ],
+      "checked": "2026-12-16",
+      "added_on": "2026-12-16",
+      "work_id": "lc-dft",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#lc-dft",
+      "code_links": []
+    },
+    {
+      "id": "eartharena",
+      "name": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22462",
+      "summary": "Tests whether agents can carry intermediate results through 129 tasks from 36 Earth-observation studies, such as using glacier boundaries to calculate area change. Rubrics score both answers and required artifacts. Across six models and three agent harnesses, the best reported mean was 43.92/100, with valid scores for only 25–32 cases per configuration. Experts approved the case designs; direct human checking of candidate scores covered a narrower answer-only sample.",
+      "evidence": "preprint",
+      "tags": [
+        "earth-observation",
+        "research-workflows",
+        "scientific-computing",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.22462",
+        "https://arxiv.org/html/2612.22462v1",
+        "https://arxiv.org/pdf/2612.22462v1"
+      ],
+      "checked": "2026-12-16",
+      "added_on": "2026-12-16",
+      "status": "Preprint v1, submitted 14 December 2026. The paper and supplement describe the benchmark, rubrics and cases. No separately accessible author-released benchmark package or archival publication was verified.",
+      "work_id": "eartharena",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#eartharena",
+      "code_links": []
+    },
+    {
       "year": 2026,
       "checked": "2026-12-15",
       "added_on": "2026-12-15",
@@ -6123,6 +6270,38 @@
         "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/README.md",
         "https://github.com/CFN-softbio/PUK/blob/9ca5bb016e1e50ca2dac689650372d9b13866d10/codex/README.md"
       ]
+    },
+    {
+      "id": "dec-mem",
+      "name": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.14007",
+      "summary": "DEC-MEM checks whether poor ML experiment results stem from a hypothesis, its implementation, the compute allowance or the evaluation metric. It records that diagnosis and retrieves uncertain ideas for another trial. In controlled DeepSeek runs, 39.2% of eligible hypotheses went untried after their first misleading failure, compared with 89.1% for an AIDE-style memory. These rates depend on a fixed candidate set and known outcomes under alternative settings.",
+      "evidence": "preprint",
+      "tags": [
+        "research-memory",
+        "machine-learning",
+        "hypothesis-evaluation",
+        "experiment-tracking"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14007",
+        "https://arxiv.org/pdf/2612.14007v1",
+        "https://arxiv.org/html/2612.14007v1"
+      ],
+      "related": [
+        "aide-tool",
+        "mle-bench"
+      ],
+      "checked": "2026-12-16",
+      "added_on": "2026-12-16",
+      "status": "arXiv v1, submitted 8 December 2026. The author-linked repository returned 404 on its public page and API. A usable software release or individual proceedings record was unverified.",
+      "work_id": "dec-mem",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#dec-mem",
+      "code_links": []
     },
     {
       "id": "opencontexts",
@@ -11482,8 +11661,8 @@
       "date": "2026-04-06",
       "url": "https://github.com/google-research/paper-orchestra",
       "paper_url": "https://arxiv.org/abs/2604.05018",
-      "summary": "Turns supplied ideas and experimental records into LaTeX manuscripts using planning, literature, plotting, writing, and refinement agents. On a benchmark reconstructed from 200 accepted papers, human reviewers prefer its drafts to two writing baselines. These comparisons assess manuscript quality; citation-identity checks and simulated acceptance do not validate underlying science, and generated figures and model-driven refinement require independent review.",
-      "evidence": "preprint",
+      "summary": "Generates LaTeX manuscripts from supplied research materials using agents for planning, literature search, plots, drafting and revision. The authors release the writing pipeline and link to a separate PaperWritingBench deposit. The tool checks citation identities and uses automated manuscript reviews during refinement. Its workflow relies on supplied experimental records, and its generated figures require scientific review.",
+      "evidence": "project",
       "tags": [
         "code-available",
         "latex",
@@ -11493,15 +11672,98 @@
       "sources": [
         "https://github.com/google-research/paper-orchestra",
         "https://arxiv.org/abs/2604.05018",
-        "https://arxiv.org/html/2604.05018v1"
+        "https://arxiv.org/html/2604.05018v1",
+        "https://proceedings.colm.cc/paper_files/paper/2026/hash/6546d4ab1e224ea9625c7c42ad25d6c8-Abstract-Conference.html",
+        "https://arxiv.org/pdf/2604.05018v2",
+        "https://github.com/google-research/paper-orchestra/blob/4e3c0c0a9a8407653d751ca9f44e77dd7498e01b/README.md",
+        "https://yiwen-song.github.io/paper_orchestra/",
+        "https://huggingface.co/datasets/yiwen-song/PaperWritingBench"
       ],
-      "checked": "2026-11-09",
+      "checked": "2026-12-16",
       "added_on": "2026-10-22",
-      "work_id": "paperorchestra-tool",
+      "related": [
+        "paperorchestra",
+        "paperwritingbench"
+      ],
+      "status": "Official software repository for the COLM 2026 paper. The benchmark materials are hosted separately at the dataset linked from the project site.",
+      "work_id": "paperorchestra",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#paperorchestra-tool",
+      "code_links": [
+        "https://github.com/google-research/paper-orchestra",
+        "https://github.com/google-research/paper-orchestra/blob/4e3c0c0a9a8407653d751ca9f44e77dd7498e01b/README.md"
+      ]
+    },
+    {
+      "year": 2026,
+      "date": "2026-04-06",
+      "checked": "2026-12-16",
+      "added_on": "2026-12-16",
+      "id": "paperorchestra",
+      "name": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
+      "kind": "paper",
+      "category": "writing",
+      "url": "https://arxiv.org/abs/2604.05018",
+      "code_url": "https://github.com/google-research/paper-orchestra",
+      "summary": "Uses specialized agents to turn supplied research ideas and experiment logs into LaTeX manuscripts. The agents retrieve references, generate figures, draft sections and revise the paper using automated feedback. Eleven researchers judged 120 pairs of manuscripts from 40 reconstructed cases. They favored PaperOrchestra over two automated writing baselines. Those judgments assess the drafts produced from supplied results.",
+      "evidence": "peer-reviewed",
+      "tags": [
+        "scientific-writing",
+        "literature-synthesis",
+        "manuscript-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2604.05018",
+        "https://proceedings.colm.cc/paper_files/paper/2026/hash/6546d4ab1e224ea9625c7c42ad25d6c8-Abstract-Conference.html",
+        "https://proceedings.colm.cc/paper_files/paper/2026/file/6546d4ab1e224ea9625c7c42ad25d6c8-Paper-Conference.pdf",
+        "https://arxiv.org/pdf/2604.05018v2",
+        "https://yiwen-song.github.io/paper_orchestra/",
+        "https://github.com/google-research/paper-orchestra"
+      ],
+      "related": [
+        "paperorchestra-tool",
+        "paperwritingbench"
+      ],
+      "status": "Published in the Third Conference on Language Modeling (COLM 2026). First submitted to arXiv on 6 April 2026. Version 2 was posted on 11 December.",
+      "work_id": "paperorchestra",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#paperorchestra",
       "code_links": [
         "https://github.com/google-research/paper-orchestra"
       ]
+    },
+    {
+      "year": 2026,
+      "date": "2026-04-06",
+      "checked": "2026-12-16",
+      "added_on": "2026-12-16",
+      "id": "paperwritingbench",
+      "name": "PaperWritingBench",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "url": "https://huggingface.co/datasets/yiwen-song/PaperWritingBench",
+      "paper_url": "https://arxiv.org/abs/2604.05018",
+      "summary": "Provides writing inputs reconstructed from 100 CVPR 2025 papers and 100 ICLR 2025 papers. Each case supplies an idea summary and experimental records derived from the finished work. The benchmark supports comparison of generated manuscripts with the published papers. The reconstructed inputs and selection of accepted papers limit conclusions about writing from an unfinished investigation or incomplete laboratory notes.",
+      "evidence": "project",
+      "tags": [
+        "scientific-writing",
+        "research-evaluation",
+        "manuscript-generation"
+      ],
+      "sources": [
+        "https://huggingface.co/datasets/yiwen-song/PaperWritingBench",
+        "https://huggingface.co/datasets/yiwen-song/PaperWritingBench/blob/fbcfcafd042184ca954954b08dfcb92bd7942b51/README.md",
+        "https://yiwen-song.github.io/paper_orchestra/",
+        "https://proceedings.colm.cc/paper_files/paper/2026/hash/6546d4ab1e224ea9625c7c42ad25d6c8-Abstract-Conference.html",
+        "https://arxiv.org/abs/2604.05018",
+        "https://arxiv.org/pdf/2604.05018v2"
+      ],
+      "related": [
+        "paperorchestra",
+        "paperorchestra-tool"
+      ],
+      "status": "Date refers to the first preprint describing the benchmark. The separately hosted dataset card documents a downloadable archive and a metadata index for 200 papers.",
+      "work_id": "paperorchestra",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#paperwritingbench",
+      "code_links": []
     },
     {
       "id": "litpivot",
@@ -15270,7 +15532,7 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 37
+      "count": 39
     },
     {
       "id": "human-ai-collaboration",
@@ -15280,7 +15542,7 @@
     {
       "id": "machine-learning",
       "label": "Machine learning",
-      "count": 26
+      "count": 27
     },
     {
       "id": "hypothesis-generation",
@@ -15303,6 +15565,11 @@
       "count": 18
     },
     {
+      "id": "research-memory",
+      "label": "Research memory",
+      "count": 14
+    },
+    {
       "id": "llm-judge",
       "label": "LLM evaluation",
       "count": 13
@@ -15310,11 +15577,6 @@
     {
       "id": "multidisciplinary",
       "label": "Multidisciplinary",
-      "count": 13
-    },
-    {
-      "id": "research-memory",
-      "label": "Research memory",
       "count": 13
     },
     {
@@ -15418,6 +15680,11 @@
       "count": 6
     },
     {
+      "id": "scientific-computing",
+      "label": "Scientific computing",
+      "count": 6
+    },
+    {
       "id": "autoresearch",
       "label": "Autoresearch",
       "count": 5
@@ -15443,11 +15710,6 @@
       "count": 5
     },
     {
-      "id": "scientific-computing",
-      "label": "Scientific computing",
-      "count": 5
-    },
-    {
       "id": "scientific-modeling",
       "label": "Scientific modeling",
       "count": 5
@@ -15465,6 +15727,11 @@
     {
       "id": "experience-reuse",
       "label": "Experience reuse",
+      "count": 4
+    },
+    {
+      "id": "experiment-tracking",
+      "label": "Experiment tracking",
       "count": 4
     },
     {
@@ -15488,6 +15755,11 @@
       "count": 3
     },
     {
+      "id": "computational-science",
+      "label": "Computational science",
+      "count": 3
+    },
+    {
       "id": "cross-domain",
       "label": "Cross domain",
       "count": 3
@@ -15495,11 +15767,6 @@
     {
       "id": "evidence",
       "label": "Evidence",
-      "count": 3
-    },
-    {
-      "id": "experiment-tracking",
-      "label": "Experiment tracking",
       "count": 3
     },
     {
@@ -15513,8 +15780,18 @@
       "count": 3
     },
     {
+      "id": "hypothesis-evaluation",
+      "label": "Hypothesis evaluation",
+      "count": 3
+    },
+    {
       "id": "literature-search",
       "label": "Literature search",
+      "count": 3
+    },
+    {
+      "id": "literature-synthesis",
+      "label": "Literature synthesis",
       "count": 3
     },
     {
@@ -15618,11 +15895,6 @@
       "count": 2
     },
     {
-      "id": "computational-science",
-      "label": "Computational science",
-      "count": 2
-    },
-    {
       "id": "compute-budget",
       "label": "Compute budget",
       "count": 2
@@ -15673,11 +15945,6 @@
       "count": 2
     },
     {
-      "id": "hypothesis-evaluation",
-      "label": "Hypothesis evaluation",
-      "count": 2
-    },
-    {
       "id": "integrity-audit",
       "label": "Integrity audit",
       "count": 2
@@ -15690,11 +15957,6 @@
     {
       "id": "literature-extraction",
       "label": "Literature extraction",
-      "count": 2
-    },
-    {
-      "id": "literature-synthesis",
-      "label": "Literature synthesis",
       "count": 2
     },
     {
@@ -15758,6 +16020,11 @@
       "count": 2
     },
     {
+      "id": "research-workflows",
+      "label": "Research workflows",
+      "count": 2
+    },
+    {
       "id": "robotics",
       "label": "Robotics",
       "count": 2
@@ -15780,6 +16047,11 @@
     {
       "id": "scientific-judgment",
       "label": "Scientific judgment",
+      "count": 2
+    },
+    {
+      "id": "scientific-writing",
+      "label": "Scientific writing",
       "count": 2
     },
     {
@@ -15910,6 +16182,11 @@
     {
       "id": "bioinformatics",
       "label": "Bioinformatics",
+      "count": 1
+    },
+    {
+      "id": "budget-allocation",
+      "label": "Budget allocation",
       "count": 1
     },
     {
@@ -16050,6 +16327,11 @@
     {
       "id": "drug-discovery",
       "label": "Drug discovery",
+      "count": 1
+    },
+    {
+      "id": "earth-observation",
+      "label": "Earth observation",
       "count": 1
     },
     {
@@ -16290,6 +16572,16 @@
     {
       "id": "magnetic-microscopy",
       "label": "Magnetic microscopy",
+      "count": 1
+    },
+    {
+      "id": "manuscript-evaluation",
+      "label": "Manuscript evaluation",
+      "count": 1
+    },
+    {
+      "id": "manuscript-generation",
+      "label": "Manuscript generation",
       "count": 1
     },
     {
@@ -16578,11 +16870,6 @@
       "count": 1
     },
     {
-      "id": "research-workflows",
-      "label": "Research workflows",
-      "count": 1
-    },
-    {
       "id": "resource-budgets",
       "label": "Resource budgets",
       "count": 1
@@ -16665,11 +16952,6 @@
     {
       "id": "scientific-visualization",
       "label": "Scientific visualization",
-      "count": 1
-    },
-    {
-      "id": "scientific-writing",
-      "label": "Scientific writing",
       "count": 1
     },
     {
@@ -16778,6 +17060,11 @@
       "count": 1
     },
     {
+      "id": "test-time-search",
+      "label": "Test time search",
+      "count": 1
+    },
+    {
       "id": "tool-creation",
       "label": "Tool creation",
       "count": 1
@@ -16867,6 +17154,17 @@
       ]
     },
     {
+      "source": "aide-tool",
+      "target": "dec-mem",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "aide-tool",
+          "dec-mem"
+        ]
+      ]
+    },
+    {
       "source": "black-hole-recoil-modeling",
       "target": "gwagent",
       "kind": "catalog-related",
@@ -16896,6 +17194,17 @@
         [
           "black-hole-recoil-modeling",
           "gwskills-library"
+        ]
+      ]
+    },
+    {
+      "source": "dec-mem",
+      "target": "mle-bench",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "dec-mem",
+          "mle-bench"
         ]
       ]
     },

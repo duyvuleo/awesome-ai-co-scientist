@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-16
+
+- Added the PaperOrchestra COLM proceedings record and its released PaperWritingBench benchmark. Updated the existing tool and reading notes to distinguish the 200 reconstructed cases from the 40 cases used in the human evaluation.
+- Added DEC-MEM and LC-DFT. DEC-MEM tests whether agents retry an idea after a misleading failure. LC-DFT tests how distributing attempts across candidate lineages changes the best result found.
+- Added EarthArena. Its leading result was 43.92 out of 100 rubric points. The published configurations had valid scores on different subsets of the 36 cases.
+
 ## 2026-12-15
 
 - Added the OpenPhysics-Bench and RSI-Compass papers and benchmarks. The OpenPhysics appraisal follows results from task scores through separate verification and literature checks. The RSI-Compass appraisal distinguishes the measured first round of self-improvement from a proposed second-round test.

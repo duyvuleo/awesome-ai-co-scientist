@@ -610,7 +610,9 @@
       "id": "paperorchestra-tool",
       "primary_source": "https://arxiv.org/abs/2604.05018",
       "record_ids": [
-        "paperorchestra-tool"
+        "paperorchestra-tool",
+        "paperorchestra",
+        "paperwritingbench"
       ]
     },
     {
@@ -1444,6 +1446,27 @@
       "record_ids": [
         "matscout",
         "matscout-extraction-tool"
+      ]
+    },
+    {
+      "id": "eartharena",
+      "primary_source": "https://arxiv.org/abs/2612.22462",
+      "record_ids": [
+        "eartharena"
+      ]
+    },
+    {
+      "id": "lc-dft",
+      "primary_source": "https://arxiv.org/abs/2612.21499",
+      "record_ids": [
+        "lc-dft"
+      ]
+    },
+    {
+      "id": "dec-mem",
+      "primary_source": "https://arxiv.org/abs/2612.14007",
+      "record_ids": [
+        "dec-mem"
       ]
     }
   ],
@@ -2668,25 +2691,53 @@
     },
     {
       "reading_status": "full-text",
-      "version": "arXiv:2604.05018v1, 6 April 2026",
-      "coverage": "All main sections, Appendices A–F, tables, prompts, rubrics, input examples and methodological comparisons were read. Figure montages were inspected visually without independently appraising every embedded generated manuscript.",
+      "version": "COLM 2026 proceedings paper and arXiv:2604.05018v2, revised 11 December 2026. First submitted 6 April.",
+      "coverage": "Reviewed the 62-page proceedings manuscript and revised arXiv text, including the human evaluation and its agreement statistics, limitations, costs, benchmark construction, illustrations and prompts in Appendices A–G. Verified the author-linked code and dataset documentation.",
       "methods": "Specialized agents plan a manuscript, retrieve literature, generate visuals, draft LaTeX from supplied research materials, and refine presentation using automated review. Citation matching authenticates metadata identities, while a score-based acceptance rule controls successive revisions.",
-      "evaluation": "A benchmark reconstructs inputs from 200 accepted papers. Eleven researchers provide 180 evaluations over 120 pairs from 40 sampled cases, favoring PaperOrchestra over two AI writing baselines. Separate automated measures assess citation coverage, presentation, and simulated acceptance.",
+      "evaluation": "The authors reconstructed inputs for 200 accepted papers. On 40 sampled papers, 11 AI researchers supplied 180 blinded judgments covering 120 unique paper pairs. The reported overall-quality win-minus-loss margins against two AI writing baselines were 14–38 percentage points. The authors report Krippendorff’s alpha of 0.229 for literature-review quality and 0.311 for overall quality. Comparisons against human-written papers still favored the human manuscripts overall. Automated referee scores and simulated acceptance rates provide separate measures.",
       "limitations": "Published-paper reconstruction does not establish performance on naturally collected laboratory notes or eliminate contamination. Citation identity is distinct from claim verification, and figure hallucinations remain unchecked. Automated literature judgments correlate weakly with human preferences. The refinement prompt suppresses explicit limitations and ignores requests for new experiments, so improved manuscript ratings cannot establish scientific validity or submission readiness.",
       "sources": [
         {
           "url": "https://arxiv.org/html/2604.05018v1",
           "label": "Primary preprint",
           "locator": "Sections 3–5; Appendix A; D.3–D.5; F.1; Figures 2–4; Tables 2–8"
+        },
+        {
+          "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/6546d4ab1e224ea9625c7c42ad25d6c8-Abstract-Conference.html",
+          "label": "Individual archival proceedings record",
+          "locator": "COLM 2026, title and author list"
+        },
+        {
+          "url": "https://proceedings.colm.cc/paper_files/paper/2026/file/6546d4ab1e224ea9625c7c42ad25d6c8-Paper-Conference.pdf",
+          "label": "Complete proceedings manuscript",
+          "locator": "Sections 3–6, Tables 2–9, Figures 3–4 and Appendix E.6 on the human comparisons"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2604.05018v2",
+          "label": "Current arXiv manuscript",
+          "locator": "Version 2, including Appendices A–G"
+        },
+        {
+          "url": "https://huggingface.co/datasets/yiwen-song/PaperWritingBench/blob/fbcfcafd042184ca954954b08dfcb92bd7942b51/README.md",
+          "label": "Pinned official dataset card",
+          "locator": "Dataset structure and test split metadata"
+        },
+        {
+          "url": "https://github.com/google-research/paper-orchestra/blob/4e3c0c0a9a8407653d751ca9f44e77dd7498e01b/README.md",
+          "label": "Pinned software README",
+          "locator": "Pipeline structure, dataset note and templates"
         }
       ],
       "id": "paperorchestra-tool",
-      "title": "PaperOrchestra",
+      "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
       "record_ids": [
-        "paperorchestra-tool"
+        "paperorchestra-tool",
+        "paperorchestra",
+        "paperwritingbench"
       ],
       "primary_source": "https://arxiv.org/abs/2604.05018",
-      "reviewed": "2026-11-09"
+      "reviewed": "2026-12-16",
+      "availability": "The official repository supplies the writing pipeline. The project site links separately to the public PaperWritingBench deposit. Its dataset card lists a metadata index and an archive of the two venue collections. Source and documentation were inspected without downloading benchmark data or generating manuscripts."
     },
     {
       "reading_status": "full-text",
@@ -7526,6 +7577,105 @@
           "url": "https://github.com/ehs9nino/matscout/blob/7bb072131271ca0b60c1027a5a6e96a14e6a8617/pipelines/repair_predictions.py",
           "label": "Pinned repair stage",
           "locator": "gather_relevant_text and run_repair"
+        }
+      ]
+    },
+    {
+      "id": "eartharena",
+      "primary_source": "https://arxiv.org/abs/2612.22462",
+      "record_ids": [
+        "eartharena"
+      ],
+      "title": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
+      "version": "arXiv:2612.22462v1, submitted 14 December 2026 at 15:18:31 UTC.",
+      "reviewed": "2026-12-16",
+      "reading_status": "full-text",
+      "coverage": "Reviewed the 28-page v1 paper and supplement, including Sections 1–6, all nine figures and twelve tables, and Appendices A–I on construction, source papers, grading, audit scope, environmental workflows and aggregation. No source datasets or research code were downloaded or run.",
+      "methods": "The authors screened 10,636 publications, narrowed 500 candidates to 100 for expert review after reference execution, and retained 36 cases comprising 129 tasks. An agent submits an answer and required files. A separate evaluator combines executable checks with model-based interpretation of text against frozen criteria. Where applicable, answers and artifact correctness each contribute half the task score. A score of 60/100 locks the submission for downstream tasks. After one unsuccessful submission the agent can revise once using screened feedback. A second failure gives remaining tasks zero in the case score. Some tasks analyze an archived environmental model output; new measurements require evidence that the computation was performed.",
+      "evaluation": "Eighteen configurations combined six models with three harnesses. The largest reported case-averaged rubric score was 43.92/100 for GPT-6-Luna with the DeepSeek harness, compared with 32.16 in Codex and 15.13 in Claude Code for the same model. Table 2 uses 25–32 cases with valid reported scores per configuration. These are partial-credit scores, not rates of passing every task. In the ten-case Lite study, enabling image access improved the mean answer score but lowered the artifact-correctness score for both tested models. Three remote-sensing experts approved each retained case’s inputs, reference results, rubric and evaluator. A separate audit of earlier candidate scoring examined the answer branch of one task per sampled case and found eight differences from the median human scores. The additional review of 71 tasks in 16 cases used three instances of one model family, with authors reviewing those assessments.",
+      "limitations": "Cases were deliberately selected for feasible reference execution, accessible observations and difficulty for two weaker models. Studies requiring fieldwork, proprietary observations or unavailable model inputs are underrepresented. Differing valid-case coverage and native harness behavior complicate model comparisons. Some cases use existing downstream model products, so successful analysis need not reproduce the original simulation or field measurements. The candidate-answer audit lacks a reported total sample denominator and excludes artifact and execution grading. One example exposed a numerical tolerance tighter than the stated reporting precision even though the initial automated and human scores agreed. Successful execution, correct conclusions and reusable downstream products therefore need separate evidence.",
+      "availability": "The preprint provides the source-paper inventory, review checklists, example rubrics and evaluator instructions. The manuscript has no author-linked public benchmark repository or separate task release that this review could verify. References to public task inputs describe their visibility to agents during evaluation. No implementation or independent reproduction is claimed.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.22462",
+          "label": "arXiv submission record",
+          "locator": "v1 identity, date and manuscript links"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.22462v1",
+          "label": "Full primary article",
+          "locator": "Sections 3–5 and Tables 2–4. Section 3.1 covers case construction, and Sections 3.3–3.4 specify expert review and execution."
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.22462v1",
+          "label": "Illustrated primary PDF and supplementary material",
+          "locator": "Appendix A distinguishes processing archived results from rerunning simulations. Appendices C, E.2–E.4 and I cover scoring, human and model audits and valid-case denominators. Tables 8–10 document acceptance criteria."
+        }
+      ]
+    },
+    {
+      "id": "lc-dft",
+      "primary_source": "https://arxiv.org/abs/2612.21499",
+      "record_ids": [
+        "lc-dft"
+      ],
+      "title": "Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery",
+      "version": "arXiv:2612.21499v1, submitted 14 December 2026.",
+      "reviewed": "2026-12-16",
+      "reading_status": "full-text",
+      "coverage": "Reviewed the complete 36-page v1 preprint, Sections 1–7, Figures 1–7, Tables 1–18 and Appendices A–O. The appendices document per-run scores, search trees, construction verification, evaluation protocols, allocation proofs, the parent-conditioned prompt and prior methods.",
+      "methods": "Each selected parent supplies a program or construction for 64 further attempts. Over 50 steps, eight parents per batch receive 25,600 attempts in total. DFT ranks candidates from their earlier batch maxima relative to historical rewards. LC-DFT uses the same quality score and favors parents with ancestry underrepresented in the current batch. The greedy guarantee applies to the one-step surrogate. The main experiments allow model updates. Two tasks also compare frozen and updated generators.",
+      "evaluation": "With Qwen3-8B, adding lineage coverage improved the mean final score on six of nine tasks over three runs per method, tied on Circle-32 and lost on both GPU kernels. The fraction of batches reaching a shared median threshold fell on all nine. In one Erdős batch, 473 valid offspring used seven distinct inherited construction groups with coverage versus one with ranking. Overlap in constraints and search strategies alone was nearly identical. With Qwen3.8-27B, the best solution from one search per task matched or surpassed the cited 120B references on eight of ten at the stated reporting precision, with half or the same number of attempts.",
+      "limitations": "AHC039 was omitted from the nine-task 8B comparison because that model found no improvement under the budget. The 27B literature comparison mixes models, initializations and published protocols. Attempt counts do not establish equal compute. Ancestry can miss equivalent solutions reached independently, and the detailed semantic analysis covers one selected batch from one run. An executable task score measures improvement on a specified objective and does not establish novelty of open-ended research ideas.",
+      "availability": "The manuscript names a GitHub repository for code. Both its public project page and repository metadata endpoint returned HTTP 404 on 16 December 2026. Public implementation and result availability could not be confirmed. The arXiv record identifies the work as a preprint.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.21499",
+          "label": "arXiv submission record",
+          "locator": "v1 history, author list and publication metadata"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.21499v1",
+          "label": "Complete v1 preprint",
+          "locator": "Sections 2–6, Figures 1–7, Tables 1–18 and Appendices A–O; page 1 names the code repository"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.21499v1",
+          "label": "Versioned full text",
+          "locator": "Sections 4.1–4.4 and Appendices C–D, G.3–G.6 and K for per-run results, semantic categories, omitted task, budget and guarantee"
+        }
+      ]
+    },
+    {
+      "id": "dec-mem",
+      "primary_source": "https://arxiv.org/abs/2612.14007",
+      "record_ids": [
+        "dec-mem"
+      ],
+      "title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
+      "version": "arXiv:2612.14007v1, submitted 8 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-16",
+      "coverage": "Reviewed the 36-page preprint, Figures 1–6, Tables 1–23 and Appendices A–L, including the definition of validity, injected faults, resource accounting, baseline adaptations and selected memory traces.",
+      "methods": "After a negative episode, rules inspect its log and select additional checks according to expected diagnostic value and cost. The proposed memory distinguishes evidence against a hypothesis from evidence about the harness, allocation or measurement. Retrieval favors relevant and insufficiently explored hypotheses. For eight classification tasks the authors measured 12 interventions at four allocations using two metrics (384 experimental cells). In the controlled streams, agents chose from the intervention menu and received stored outcomes with perturbations and injected harness faults. Evaluation labels were withheld.",
+      "evaluation": "Table 1 uses ten seeds and 30 episodes per stream on each of three named backbones. On DeepSeek, the fraction of at-risk task–hypothesis pairs never retried after a misleading failure was 0.392 with DEC-MEM versus 0.891 with AIDE-style memory in the same loop. Their cumulative positive gains were 0.396 and 0.389. Removing DEC-MEM’s retrieval rule increased the untried fraction to 0.790. In a separate author-run test with unrestricted hypothesis choices, AIDE with GPT-OSS-120B had higher mean medal scores with DEC-MEM on each of four MLE-bench Lite tasks, using five seeds per task and equal time limits.",
+      "limitations": "The controlled definition calls a hypothesis valid if its best primary-metric improvement exceeds 0.002 at one of the tested allocations. Streams with no at-risk pairs are excluded from the lock-in average. The gain score sums positive outcomes and can reward repeated successes. The per-cause analysis had only one episode labeled as a measurement failure, which DEC-MEM misclassified. Supplementary reporting also differs across tables: Table 13 refers to four backbones, while Table 14 describes three. The open-choice comparison tested one backbone and four tasks. Independent replication was unverified.",
+      "availability": "The paper supplies detector likelihoods, the controlled benchmark design, baseline adaptations, prompts, output schemas and illustrative traces. Its named public code repository and API returned 404 at review. The published specification was sufficient to inspect the method, while the implementation and its outputs remain unverified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14007",
+          "label": "arXiv submission record",
+          "locator": "v1 date and author-provided code link"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14007v1",
+          "label": "Full versioned paper and appendices",
+          "locator": "Sections 3–5, Figures 1–6, Tables 1–23, Appendices E–H on task construction, resources, baselines and metrics, and I–L on attribution and traces"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.14007v1",
+          "label": "Versioned primary text",
+          "locator": "Section 5.2 and Figure 3 on open-choice AIDE evaluation, Appendix E.3 on cached counterfactuals, and Tables 13–16 on denominators and component comparisons"
         }
       ]
     }
