@@ -3818,9 +3818,9 @@
     "year": 2026,
     "url": "https://arxiv.org/abs/2612.09905",
     "evidence": "preprint",
-    "checked": "2026-12-15",
+    "checked": "2026-12-17",
     "added_on": "2026-12-11",
-    "summary": "ResearchWorld gives each research role a persistent workspace so that a different coding agent can resume its work from a shared checkpoint. On ten machine-learning and statistics tasks, automated judges inspecting code, results and run histories favored the eight-role system in nine Claude comparisons and seven GPT comparisons. A separate reviewer scoring only manuscripts favored single-agent Claude on average. The full system used more tokens, and no blinded domain-expert assessment was reported.",
+    "summary": "Tests eight collaborating research roles on ten CPU-based machine-learning and statistics projects. In the primary Claude comparison an automated project audit favored the team nine times and tied once. Three team runs used smaller containers. Replacing those with runs under the same per-container allocation as the baseline yielded seven wins, two ties and one loss. Token use still differed between workflows.",
     "tags": [
       "research-agents",
       "checkpointing",
@@ -3840,9 +3840,11 @@
       "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
       "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/",
       "https://arxiv.org/html/2612.09905v3",
-      "https://arxiv.org/pdf/2612.09905v3"
+      "https://arxiv.org/pdf/2612.09905v3",
+      "https://arxiv.org/pdf/2612.09905v4",
+      "https://arxiv.org/html/2612.09905v4"
     ],
-    "status": "Technical report v3, revised 10 December 2026. The ten projects derive from published research questions. The authors report the main comparison on two model backbones and revised their skill-transfer results. No archival publication for ResearchWorld itself was verified."
+    "status": "Technical report v4, revised 15 December 2026. The authors now document a uniform-resource sensitivity analysis and additional single-agent controls. The main ten-project comparison uses automated judges."
   },
   {
     "year": 2026,
@@ -4253,5 +4255,113 @@
       "paperwritingbench"
     ],
     "status": "Published in the Third Conference on Language Modeling (COLM 2026). First submitted to arXiv on 6 April 2026. Version 2 was posted on 11 December."
+  },
+  {
+    "id": "audited-discovery",
+    "name": "Controlling False Discoveries via Auditing Scientific Agents",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.23740",
+    "summary": "Agents register candidate findings before an independent audit tests each claim on withheld data and corrects for multiple testing across the list. In 507 runs on synthetic and semi-synthetic tables, the authors report that the five configurations’ false discovery rates fell from 17.9–66.3% to 0.4–1.3% on the original holdout. Four configurations gave up some true findings. The statistical guarantee requires valid tests and a holdout kept out of exploration.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "statistical-inference",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.23740",
+      "https://arxiv.org/html/2612.23740v1",
+      "https://evalscience.org/2026fall-nyc/papers/",
+      "https://evalscience.org/2026fall-nyc/submissions/"
+    ],
+    "checked": "2026-12-17",
+    "added_on": "2026-12-17",
+    "status": "arXiv v1 submitted 15 December 2026. The 2026 Agent Evaluation Science Symposium lists this work as a lightning talk and designates submissions as non-archival."
+  },
+  {
+    "year": 2026,
+    "date": "2026-12-15",
+    "checked": "2026-12-17",
+    "added_on": "2026-12-17",
+    "id": "deeptb-pilot",
+    "name": "Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes",
+    "kind": "paper",
+    "category": "domain-science",
+    "url": "https://arxiv.org/abs/2612.24180",
+    "code_url": "https://github.com/DeePTB-Lab/dptb-pilot",
+    "related": [
+      "deeptb-pilot-system"
+    ],
+    "summary": "Coordinates electronic-structure and transport simulations and uses physical diagnostics to decide when to repeat a calculation. In one carbon nanotube, denser sampling near a suspected band crossing reduced an apparent gap from 125.5 to 2.7 meV. The authors report a simulated atlas of 569 nanotubes. Its predictions depend on their physical approximations, and the case study leaves performance on other materials open.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-computing",
+      "materials-science",
+      "verification",
+      "simulation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.24180",
+      "https://arxiv.org/pdf/2612.24180v1",
+      "https://github.com/DeePTB-Lab/dptb-pilot",
+      "https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md"
+    ],
+    "status": "First submitted 15 December 2026. The full main article is accessible. Its separate supporting-information document could not be verified."
+  },
+  {
+    "id": "owl-auraid-2",
+    "name": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-11",
+    "url": "https://arxiv.org/abs/2612.17965",
+    "summary": "Uses images and spectra to choose the next measurement and check its result on scientific instruments. The authors report three micro-CT centering runs on an aluminium-alloy rod, ending a mean 30.7 micrometres from the target. The microscopy demonstrations are individual cases. Of six X-ray diffraction records that passed the configured phase checks, two came from closed-loop runs and four used previously measured spectra.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-instruments",
+      "materials-science",
+      "microscopy",
+      "experiment-verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.17965",
+      "https://arxiv.org/pdf/2612.17965v1",
+      "https://arxiv.org/html/2612.17965v1"
+    ],
+    "checked": "2026-12-17",
+    "added_on": "2026-12-17",
+    "status": "arXiv v1, submitted 11 December 2026. An individual proceedings or journal record was unverified. The authors describe a successor to AuraID 1.0. A public release identifiable as the evaluated 2.0 instrument stack was unverified."
+  },
+  {
+    "id": "paperpush",
+    "name": "PaperPush: A Toolkit and AI Companion for Scientific Publishing",
+    "kind": "paper",
+    "category": "writing",
+    "year": 2026,
+    "date": "2026-12-11",
+    "url": "https://arxiv.org/abs/2612.19299",
+    "code_url": "https://github.com/pachterlab/paperpush",
+    "summary": "PaperPush uses venue-specific rules and agent skills to check manuscripts and extract submission metadata. With 41 held-out manuscripts containing planted errors, the authors report 96% detection with the validation skill versus 83% for Claude alone, alongside 5.8 versus 3.1 new false alarms per manuscript. A separate autofill study found that the skill preserved consent and licensing choices for the author.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-publishing",
+      "manuscript-validation",
+      "submission-metadata"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.19299",
+      "https://arxiv.org/pdf/2612.19299v1",
+      "https://arxiv.org/html/2612.19299v1",
+      "https://github.com/pachterlab/paperpush"
+    ],
+    "checked": "2026-12-17",
+    "added_on": "2026-12-17",
+    "related": [
+      "paperpush-tool"
+    ]
   }
 ]

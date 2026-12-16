@@ -1,14 +1,73 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 153,
-    "system": 26,
-    "tool": 42,
+    "paper": 157,
+    "system": 27,
+    "tool": 43,
     "benchmark": 67
   },
   "works": [
+    {
+      "id": "audited-discovery",
+      "name": "Controlling False Discoveries via Auditing Scientific Agents",
+      "date": "2026-12-15",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Agents register candidate findings before an independent audit tests each claim on withheld data and corrects for multiple testing across the list. In 507 runs on synthetic and semi-synthetic tables, the authors report that the five configurations’ false discovery rates fell from 17.9–66.3% to 0.4–1.3% on the original holdout. Four configurations gave up some true findings. The statistical guarantee requires valid tests and a holdout kept out of exploration.",
+      "entry_ids": [
+        "audited-discovery"
+      ],
+      "themes": [
+        "research-evaluation",
+        "statistical-inference",
+        "verification"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-17"
+    },
+    {
+      "id": "deeptb-pilot",
+      "name": "Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes",
+      "date": "2026-12-15",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Coordinates electronic-structure and transport simulations and uses physical diagnostics to decide when to repeat a calculation. In one carbon nanotube, denser sampling near a suspected band crossing reduced an apparent gap from 125.5 to 2.7 meV. The authors report a simulated atlas of 569 nanotubes. Its predictions depend on their physical approximations, and the case study leaves performance on other materials open.",
+      "entry_ids": [
+        "deeptb-pilot",
+        "deeptb-pilot-system"
+      ],
+      "themes": [
+        "experiment-tracking",
+        "materials-science",
+        "scientific-computing",
+        "simulation",
+        "verification"
+      ],
+      "kinds": [
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science",
+        "experimentation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-17"
+    },
     {
       "id": "lc-dft",
       "name": "Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery",
@@ -93,6 +152,63 @@
       ],
       "has_code": true,
       "added_on": "2026-12-15"
+    },
+    {
+      "id": "owl-auraid-2",
+      "name": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+      "date": "2026-12-11",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Uses images and spectra to choose the next measurement and check its result on scientific instruments. The authors report three micro-CT centering runs on an aluminium-alloy rod, ending a mean 30.7 micrometres from the target. The microscopy demonstrations are individual cases. Of six X-ray diffraction records that passed the configured phase checks, two came from closed-loop runs and four used previously measured spectra.",
+      "entry_ids": [
+        "owl-auraid-2"
+      ],
+      "themes": [
+        "experiment-verification",
+        "materials-science",
+        "microscopy",
+        "scientific-instruments"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-17"
+    },
+    {
+      "id": "paperpush",
+      "name": "PaperPush: A Toolkit and AI Companion for Scientific Publishing",
+      "date": "2026-12-11",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "PaperPush uses venue-specific rules and agent skills to check manuscripts and extract submission metadata. With 41 held-out manuscripts containing planted errors, the authors report 96% detection with the validation skill versus 83% for Claude alone, alongside 5.8 versus 3.1 new false alarms per manuscript. A separate autofill study found that the skill preserved consent and licensing choices for the author.",
+      "entry_ids": [
+        "paperpush",
+        "paperpush-tool"
+      ],
+      "themes": [
+        "manuscript-validation",
+        "scientific-publishing",
+        "submission-metadata"
+      ],
+      "kinds": [
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "writing"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-17"
     },
     {
       "id": "rsi-compass",
@@ -395,7 +511,7 @@
       "date": "2026-12-06",
       "year": 2026,
       "kind": "paper",
-      "summary": "ResearchWorld gives each research role a persistent workspace so that a different coding agent can resume its work from a shared checkpoint. On ten machine-learning and statistics tasks, automated judges inspecting code, results and run histories favored the eight-role system in nine Claude comparisons and seven GPT comparisons. A separate reviewer scoring only manuscripts favored single-agent Claude on average. The full system used more tokens, and no blinded domain-expert assessment was reported.",
+      "summary": "Tests eight collaborating research roles on ten CPU-based machine-learning and statistics projects. In the primary Claude comparison an automated project audit favored the team nine times and tied once. Three team runs used smaller containers. Replacing those with runs under the same per-container allocation as the baseline yielded seven wins, two ties and one loss. Token use still differed between workflows.",
       "entry_ids": [
         "researchworld",
         "researchworld-benchmark",
@@ -5898,6 +6014,106 @@
   ],
   "records": [
     {
+      "id": "audited-discovery",
+      "name": "Controlling False Discoveries via Auditing Scientific Agents",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.23740",
+      "summary": "Agents register candidate findings before an independent audit tests each claim on withheld data and corrects for multiple testing across the list. In 507 runs on synthetic and semi-synthetic tables, the authors report that the five configurations’ false discovery rates fell from 17.9–66.3% to 0.4–1.3% on the original holdout. Four configurations gave up some true findings. The statistical guarantee requires valid tests and a holdout kept out of exploration.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "statistical-inference",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.23740",
+        "https://arxiv.org/html/2612.23740v1",
+        "https://evalscience.org/2026fall-nyc/papers/",
+        "https://evalscience.org/2026fall-nyc/submissions/"
+      ],
+      "checked": "2026-12-17",
+      "added_on": "2026-12-17",
+      "status": "arXiv v1 submitted 15 December 2026. The 2026 Agent Evaluation Science Symposium lists this work as a lightning talk and designates submissions as non-archival.",
+      "work_id": "audited-discovery",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#audited-discovery",
+      "code_links": []
+    },
+    {
+      "year": 2026,
+      "date": "2026-12-15",
+      "checked": "2026-12-17",
+      "added_on": "2026-12-17",
+      "id": "deeptb-pilot-system",
+      "name": "DeePTB-Pilot",
+      "kind": "system",
+      "category": "experimentation",
+      "url": "https://github.com/DeePTB-Lab/dptb-pilot",
+      "paper_url": "https://arxiv.org/abs/2612.24180",
+      "related": [
+        "deeptb-pilot"
+      ],
+      "summary": "Builds a plan from a researcher’s objective and connects simulation tools through declared inputs and outputs. It stores jobs, intermediate results and diagnostics so a failed or numerically suspect step can be revisited. Researchers can review the plan and sensitive parameter choices. The public repository documents both a service-backed interface and a plugin that runs in a coding-agent workspace.",
+      "evidence": "project",
+      "tags": [
+        "scientific-computing",
+        "materials-science",
+        "experiment-tracking",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/DeePTB-Lab/dptb-pilot",
+        "https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md",
+        "https://arxiv.org/abs/2612.24180",
+        "https://arxiv.org/pdf/2612.24180v1"
+      ],
+      "status": "Date refers to the primary paper describing the evaluated system. The source tree and documentation were inspected at efa06669b2a6b0dd451c2df8832b8b1140437bdd.",
+      "work_id": "deeptb-pilot",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#deeptb-pilot-system",
+      "code_links": [
+        "https://github.com/DeePTB-Lab/dptb-pilot",
+        "https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md"
+      ]
+    },
+    {
+      "year": 2026,
+      "date": "2026-12-15",
+      "checked": "2026-12-17",
+      "added_on": "2026-12-17",
+      "id": "deeptb-pilot",
+      "name": "Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes",
+      "kind": "paper",
+      "category": "domain-science",
+      "url": "https://arxiv.org/abs/2612.24180",
+      "code_url": "https://github.com/DeePTB-Lab/dptb-pilot",
+      "related": [
+        "deeptb-pilot-system"
+      ],
+      "summary": "Coordinates electronic-structure and transport simulations and uses physical diagnostics to decide when to repeat a calculation. In one carbon nanotube, denser sampling near a suspected band crossing reduced an apparent gap from 125.5 to 2.7 meV. The authors report a simulated atlas of 569 nanotubes. Its predictions depend on their physical approximations, and the case study leaves performance on other materials open.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-computing",
+        "materials-science",
+        "verification",
+        "simulation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.24180",
+        "https://arxiv.org/pdf/2612.24180v1",
+        "https://github.com/DeePTB-Lab/dptb-pilot",
+        "https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md"
+      ],
+      "status": "First submitted 15 December 2026. The full main article is accessible. Its separate supporting-information document could not be verified.",
+      "work_id": "deeptb-pilot",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#deeptb-pilot",
+      "code_links": [
+        "https://github.com/DeePTB-Lab/dptb-pilot",
+        "https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md"
+      ]
+    },
+    {
       "id": "lc-dft",
       "name": "Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery",
       "kind": "paper",
@@ -5986,6 +6202,67 @@
       "code_links": [
         "https://github.com/OpenRSI-Foundation/openphysics-bench",
         "https://github.com/OpenRSI-Foundation/openphysics-bench/blob/9a842eb4f16b91a69af855ba56f23c50eaad7a2e/README.md"
+      ]
+    },
+    {
+      "id": "owl-auraid-2",
+      "name": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.17965",
+      "summary": "Uses images and spectra to choose the next measurement and check its result on scientific instruments. The authors report three micro-CT centering runs on an aluminium-alloy rod, ending a mean 30.7 micrometres from the target. The microscopy demonstrations are individual cases. Of six X-ray diffraction records that passed the configured phase checks, two came from closed-loop runs and four used previously measured spectra.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-instruments",
+        "materials-science",
+        "microscopy",
+        "experiment-verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.17965",
+        "https://arxiv.org/pdf/2612.17965v1",
+        "https://arxiv.org/html/2612.17965v1"
+      ],
+      "checked": "2026-12-17",
+      "added_on": "2026-12-17",
+      "status": "arXiv v1, submitted 11 December 2026. An individual proceedings or journal record was unverified. The authors describe a successor to AuraID 1.0. A public release identifiable as the evaluated 2.0 instrument stack was unverified.",
+      "work_id": "owl-auraid-2",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#owl-auraid-2",
+      "code_links": []
+    },
+    {
+      "id": "paperpush",
+      "name": "PaperPush: A Toolkit and AI Companion for Scientific Publishing",
+      "kind": "paper",
+      "category": "writing",
+      "year": 2026,
+      "date": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.19299",
+      "code_url": "https://github.com/pachterlab/paperpush",
+      "summary": "PaperPush uses venue-specific rules and agent skills to check manuscripts and extract submission metadata. With 41 held-out manuscripts containing planted errors, the authors report 96% detection with the validation skill versus 83% for Claude alone, alongside 5.8 versus 3.1 new false alarms per manuscript. A separate autofill study found that the skill preserved consent and licensing choices for the author.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-publishing",
+        "manuscript-validation",
+        "submission-metadata"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.19299",
+        "https://arxiv.org/pdf/2612.19299v1",
+        "https://arxiv.org/html/2612.19299v1",
+        "https://github.com/pachterlab/paperpush"
+      ],
+      "checked": "2026-12-17",
+      "added_on": "2026-12-17",
+      "related": [
+        "paperpush-tool"
+      ],
+      "work_id": "paperpush",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#paperpush",
+      "code_links": [
+        "https://github.com/pachterlab/paperpush"
       ]
     },
     {
@@ -6454,7 +6731,7 @@
       "url": "https://github.com/a-green-hand-jack/ResearchWorld/tree/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e",
       "paper_url": "https://arxiv.org/abs/2612.09905",
       "evidence": "project",
-      "checked": "2026-12-15",
+      "checked": "2026-12-17",
       "added_on": "2026-12-11",
       "summary": "Supplies ten CPU research tasks derived from prior papers in machine learning and statistics. Each provides a question, earlier literature, public data sources and a deliverable contract. Evaluator materials identify the withheld paper and scoring criteria. The suite supports manuscript review and comparison of code, output files and run histories. The ten formal tasks are distinct from a smoke test and from eight external role benchmarks used for training and evaluation.",
       "tags": [
@@ -6474,7 +6751,9 @@
         "https://arxiv.org/html/2612.09905v2",
         "https://arxiv.org/pdf/2612.09905v2",
         "https://arxiv.org/html/2612.09905v3",
-        "https://arxiv.org/pdf/2612.09905v3"
+        "https://arxiv.org/pdf/2612.09905v3",
+        "https://arxiv.org/pdf/2612.09905v4",
+        "https://arxiv.org/html/2612.09905v4"
       ],
       "status": "Date identifies the benchmark in the first preprint. The inspected release includes ten formal task directories and a separate smoke test. Its documentation points to external data sources and other managed artifacts. The evaluator package is public but is withheld from workers by the described harness.",
       "work_id": "researchworld",
@@ -6494,9 +6773,9 @@
       "year": 2026,
       "url": "https://arxiv.org/abs/2612.09905",
       "evidence": "preprint",
-      "checked": "2026-12-15",
+      "checked": "2026-12-17",
       "added_on": "2026-12-11",
-      "summary": "ResearchWorld gives each research role a persistent workspace so that a different coding agent can resume its work from a shared checkpoint. On ten machine-learning and statistics tasks, automated judges inspecting code, results and run histories favored the eight-role system in nine Claude comparisons and seven GPT comparisons. A separate reviewer scoring only manuscripts favored single-agent Claude on average. The full system used more tokens, and no blinded domain-expert assessment was reported.",
+      "summary": "Tests eight collaborating research roles on ten CPU-based machine-learning and statistics projects. In the primary Claude comparison an automated project audit favored the team nine times and tied once. Three team runs used smaller containers. Replacing those with runs under the same per-container allocation as the baseline yielded seven wins, two ties and one loss. Token use still differed between workflows.",
       "tags": [
         "research-agents",
         "checkpointing",
@@ -6516,9 +6795,11 @@
         "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
         "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/",
         "https://arxiv.org/html/2612.09905v3",
-        "https://arxiv.org/pdf/2612.09905v3"
+        "https://arxiv.org/pdf/2612.09905v3",
+        "https://arxiv.org/pdf/2612.09905v4",
+        "https://arxiv.org/html/2612.09905v4"
       ],
-      "status": "Technical report v3, revised 10 December 2026. The ten projects derive from published research questions. The authors report the main comparison on two model backbones and revised their skill-transfer results. No archival publication for ResearchWorld itself was verified.",
+      "status": "Technical report v4, revised 15 December 2026. The authors now document a uniform-resource sensitivity analysis and additional single-agent controls. The main ten-project comparison uses automated judges.",
       "work_id": "researchworld",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#researchworld",
       "code_links": [
@@ -10962,6 +11243,47 @@
       ]
     },
     {
+      "id": "paperpush-tool",
+      "name": "PaperPush publication toolkit",
+      "kind": "tool",
+      "category": "writing",
+      "year": 2026,
+      "date": "2026-07-29",
+      "url": "https://github.com/pachterlab/paperpush",
+      "paper_url": "https://arxiv.org/abs/2612.19299",
+      "summary": "Collects submission metadata in an editable file that coauthors can share. Its Python tools and agent skills check venue requirements, propose values from manuscript files, and populate supported submission forms for author review. The authors document a CLI, an MCP server and a web interface. Portal filling stops before submission. Published validation and autofill results use version 0.7.0.",
+      "evidence": "project",
+      "tags": [
+        "scientific-publishing",
+        "manuscript-validation",
+        "submission-metadata"
+      ],
+      "sources": [
+        "https://github.com/pachterlab/paperpush",
+        "https://pypi.org/project/paperpush/0.1.0/",
+        "https://github.com/pachterlab/paperpush/releases/tag/v0.7.3",
+        "https://github.com/pachterlab/paperpush/blob/d17a0efef5f5e2617a8fcb90302a776ba49d6da8/README.md",
+        "https://github.com/pachterlab/paperpush/blob/879e4c0ca148127f3c45f48c5006190bf88c7faf/pyproject.toml",
+        "https://github.com/pachterlab/paperpush/blob/d17a0efef5f5e2617a8fcb90302a776ba49d6da8/pyproject.toml",
+        "https://arxiv.org/abs/2612.19299"
+      ],
+      "checked": "2026-12-17",
+      "added_on": "2026-12-17",
+      "related": [
+        "paperpush"
+      ],
+      "status": "The first PyPI release, 0.1.0, dates to 29 July 2026. Version 0.7.3 was publicly released on 4 December. The evaluated 0.7.0 package declared BSD-2-Clause. The 0.7.3 release declares GPL-3.0-only for the toolkit and separate terms for bundled fonts.",
+      "work_id": "paperpush",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#paperpush-tool",
+      "code_links": [
+        "https://github.com/pachterlab/paperpush",
+        "https://github.com/pachterlab/paperpush/releases/tag/v0.7.3",
+        "https://github.com/pachterlab/paperpush/blob/d17a0efef5f5e2617a8fcb90302a776ba49d6da8/README.md",
+        "https://github.com/pachterlab/paperpush/blob/879e4c0ca148127f3c45f48c5006190bf88c7faf/pyproject.toml",
+        "https://github.com/pachterlab/paperpush/blob/d17a0efef5f5e2617a8fcb90302a776ba49d6da8/pyproject.toml"
+      ]
+    },
+    {
       "id": "hypothesis-evolution-protocol",
       "name": "Toward Auditable AI Scientists: A Hypothesis Evolution Protocol for LLM Agents",
       "kind": "paper",
@@ -13457,7 +13779,7 @@
       "url": "https://github.com/a-green-hand-jack/ResearchWorld",
       "paper_url": "https://arxiv.org/abs/2612.09905",
       "evidence": "project",
-      "checked": "2026-12-15",
+      "checked": "2026-12-17",
       "added_on": "2026-12-11",
       "summary": "Provides a research workspace with eight persistent roles for ideas, critique, experiments, writing and related work. Each role owns its files and can request changes from neighbors. Replacing a coding agent preserves the role’s state, and branching a checkpoint lets researchers compare a change to one worker with a continuation of the original project. The author repository supplies the runtime and evaluation software. A separate dashboard presents outputs from reported runs.",
       "tags": [
@@ -13477,15 +13799,20 @@
         "https://arxiv.org/html/2612.09905v2",
         "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/",
         "https://arxiv.org/html/2612.09905v3",
-        "https://arxiv.org/pdf/2612.09905v3"
+        "https://arxiv.org/pdf/2612.09905v3",
+        "https://arxiv.org/pdf/2612.09905v4",
+        "https://arxiv.org/html/2612.09905v4",
+        "https://github.com/a-green-hand-jack/ResearchWorld/tree/v1.0.0",
+        "https://api.github.com/repos/a-green-hand-jack/ResearchWorld/git/tags/d9b4635a1803120e0cea07c7b8783d1d7f7da91d"
       ],
-      "status": "Public author repository inspected at 0b11917eef7cb9eaf23df8bdda0e992e1e47845a. The core runtime and evaluation suite are separate from the public results dashboard. The year identifies the inspected software. No tagged release or first public release day was established.",
+      "status": "The annotated v1.0.0 tag is dated 8 December 2026 and identifies the inspected revision 0b11917eef7cb9eaf23df8bdda0e992e1e47845a. The runtime, evaluation suite and generated-results dashboard serve distinct purposes.",
       "work_id": "researchworld",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#researchworld-system",
       "code_links": [
         "https://github.com/a-green-hand-jack/ResearchWorld",
         "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
-        "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md"
+        "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md",
+        "https://github.com/a-green-hand-jack/ResearchWorld/tree/v1.0.0"
       ]
     },
     {
@@ -15527,12 +15854,12 @@
     {
       "id": "verification",
       "label": "Verification",
-      "count": 40
+      "count": 42
     },
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 39
+      "count": 40
     },
     {
       "id": "human-ai-collaboration",
@@ -15655,6 +15982,11 @@
       "count": 7
     },
     {
+      "id": "materials-science",
+      "label": "Materials science",
+      "count": 7
+    },
+    {
       "id": "novelty",
       "label": "Novelty",
       "count": 7
@@ -15670,6 +16002,11 @@
       "count": 7
     },
     {
+      "id": "scientific-computing",
+      "label": "Scientific computing",
+      "count": 7
+    },
+    {
       "id": "evolutionary-search",
       "label": "Evolutionary search",
       "count": 6
@@ -15677,11 +16014,6 @@
     {
       "id": "mathematics",
       "label": "Mathematics",
-      "count": 6
-    },
-    {
-      "id": "scientific-computing",
-      "label": "Scientific computing",
       "count": 6
     },
     {
@@ -15695,13 +16027,13 @@
       "count": 5
     },
     {
-      "id": "formal-verification",
-      "label": "Formal verification",
+      "id": "experiment-tracking",
+      "label": "Experiment tracking",
       "count": 5
     },
     {
-      "id": "materials-science",
-      "label": "Materials science",
+      "id": "formal-verification",
+      "label": "Formal verification",
       "count": 5
     },
     {
@@ -15730,11 +16062,6 @@
       "count": 4
     },
     {
-      "id": "experiment-tracking",
-      "label": "Experiment tracking",
-      "count": 4
-    },
-    {
       "id": "held-out-evaluation",
       "label": "Held out evaluation",
       "count": 4
@@ -15747,6 +16074,11 @@
     {
       "id": "scientific-workflows",
       "label": "Scientific workflows",
+      "count": 4
+    },
+    {
+      "id": "statistical-inference",
+      "label": "Statistical inference",
       "count": 4
     },
     {
@@ -15820,8 +16152,8 @@
       "count": 3
     },
     {
-      "id": "statistical-inference",
-      "label": "Statistical inference",
+      "id": "simulation",
+      "label": "Simulation",
       "count": 3
     },
     {
@@ -16052,11 +16384,6 @@
     {
       "id": "scientific-writing",
       "label": "Scientific writing",
-      "count": 2
-    },
-    {
-      "id": "simulation",
-      "label": "Simulation",
       "count": 2
     },
     {
@@ -16375,6 +16702,11 @@
       "count": 1
     },
     {
+      "id": "experiment-verification",
+      "label": "Experiment verification",
+      "count": 1
+    },
+    {
       "id": "experimental-validation",
       "label": "Experimental validation",
       "count": 1
@@ -16585,6 +16917,11 @@
       "count": 1
     },
     {
+      "id": "manuscript-validation",
+      "label": "Manuscript validation",
+      "count": 1
+    },
+    {
       "id": "measurement",
       "label": "Measurement",
       "count": 1
@@ -16602,6 +16939,11 @@
     {
       "id": "methodological-soundness",
       "label": "Methodological soundness",
+      "count": 1
+    },
+    {
+      "id": "microscopy",
+      "label": "Microscopy",
       "count": 1
     },
     {
@@ -16920,6 +17262,11 @@
       "count": 1
     },
     {
+      "id": "scientific-instruments",
+      "label": "Scientific instruments",
+      "count": 1
+    },
+    {
       "id": "scientific-optimization",
       "label": "Scientific optimization",
       "count": 1
@@ -16927,6 +17274,11 @@
     {
       "id": "scientific-practice",
       "label": "Scientific practice",
+      "count": 1
+    },
+    {
+      "id": "scientific-publishing",
+      "label": "Scientific publishing",
       "count": 1
     },
     {
@@ -17027,6 +17379,11 @@
     {
       "id": "statistics",
       "label": "Statistics",
+      "count": 1
+    },
+    {
+      "id": "submission-metadata",
+      "label": "Submission metadata",
       "count": 1
     },
     {
@@ -19163,23 +19520,25 @@
           ]
         },
         "available_code": {
-          "text": "The public release contains the research runtime and a separate evaluation suite. The README identifies external data and dependencies for auxiliary skill-training benchmarks.",
+          "text": "The public v1.0.0 tag identifies the inspected research runtime and evaluation suite. The documentation identifies external assets for auxiliary benchmarks.",
           "basis": "project-documentation",
           "sources": [
             "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
-            "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md"
+            "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md",
+            "https://github.com/a-green-hand-jack/ResearchWorld/tree/v1.0.0"
           ]
         },
         "evaluation_setting": {
-          "text": "Ten CPU research tasks with a shared seven-day ceiling. Automated package audits favored the multi-role system in nine Claude comparisons and seven GPT comparisons. Multi-role runs used more tokens on average.",
+          "text": "Ten research tasks. The team scored 9–1–0 against Claude Code in the primary project audit and 7–2–1 after three early team runs were replaced under uniform per-container limits (wins–ties–losses).",
           "basis": "paper-report",
           "sources": [
             "https://arxiv.org/pdf/2612.09905v2",
-            "https://arxiv.org/pdf/2612.09905v3"
+            "https://arxiv.org/pdf/2612.09905v3",
+            "https://arxiv.org/pdf/2612.09905v4"
           ]
         }
       },
-      "limitations": "One counted run per full-project cell and automated judging constrain inference. The study compares research packages within ten related technical tasks. Its matched single-agent runs used considerably fewer tokens.",
+      "limitations": "One counted run per primary comparison, automated judges and unequal actual token use. The four-task expanded-baseline study reuses tasks and does not match token consumption.",
       "sources": [
         {
           "url": "https://arxiv.org/pdf/2612.09905v2",
@@ -19205,9 +19564,19 @@
           "url": "https://arxiv.org/pdf/2612.09905v3",
           "label": "V3 package evaluation and resource comparison",
           "locator": "Section 4.2 and Table 2, with underlying effort in Appendix H"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.09905v4",
+          "label": "V4 evaluation and resource comparisons",
+          "locator": "Table 2, Table 15, Appendices E.2 and G.1"
+        },
+        {
+          "url": "https://github.com/a-green-hand-jack/ResearchWorld/tree/v1.0.0",
+          "label": "Tagged public source",
+          "locator": "v1.0.0 tag and repository inventory"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "system_id": "gwagent-system",
@@ -19285,6 +19654,75 @@
           "basis": "paper-report",
           "sources": [
             "https://arxiv.org/pdf/2605.11280v2"
+          ]
+        }
+      }
+    },
+    {
+      "system_id": "deeptb-pilot-system",
+      "short_name": "DeePTB-Pilot",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.24180v1",
+          "label": "Main v1 article",
+          "locator": "Section 2, Table 1, Figures 1–7, discussion and Supporting Information Available statement"
+        },
+        {
+          "url": "https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md",
+          "label": "Pinned official project README",
+          "locator": "Project overview, service and plugin architecture, approval, task execution and stored outputs"
+        }
+      ],
+      "limitations": "Evidence comes from author-reported computational case studies. Expert modeling choices and physical approximations constrain the predictions. The separate supporting document describing detailed traces remains unverified.",
+      "dimensions": {
+        "human_involvement": {
+          "text": "The researcher sets the objective and can review the workflow and parameters. The authors retain expert responsibility for the choice of functional, pseudopotentials, basis and other foundational approximations.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.24180v1"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The paper shows diagnosis of suspect results and assessment of scaling relationships in a specified materials problem. It does not evaluate open-ended generation of research hypotheses.",
+          "basis": "not-established",
+          "sources": [
+            "https://arxiv.org/pdf/2612.24180v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "A dependency graph coordinates local or remote simulation steps. Diagnostic checks can trigger parameter refinement and re-execution of an affected calculation.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.24180v1"
+          ]
+        },
+        "memory": {
+          "text": "The runtime persists workflow state, job logs and result records. The documented workspace supports resuming work and inspecting earlier outputs.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md"
+          ]
+        },
+        "verification": {
+          "text": "Checks compare physical observables with expected behavior. Figure 2 shows an apparent gap shrinking after a band crossing was sampled more densely.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.24180v1"
+          ]
+        },
+        "available_code": {
+          "text": "The official repository supplies a backend, scientific tool interfaces, plugins and documentation for running the workflow locally or remotely.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The authors studied nanotube band gaps and transport in simulation. Results cover 569 nanotubes in the atlas and 102 structures in the low-temperature device analysis.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.24180v1"
           ]
         }
       }

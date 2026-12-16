@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-17",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -1871,23 +1871,25 @@
           ]
         },
         "available_code": {
-          "text": "The public release contains the research runtime and a separate evaluation suite. The README identifies external data and dependencies for auxiliary skill-training benchmarks.",
+          "text": "The public v1.0.0 tag identifies the inspected research runtime and evaluation suite. The documentation identifies external assets for auxiliary benchmarks.",
           "basis": "project-documentation",
           "sources": [
             "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md",
-            "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md"
+            "https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md",
+            "https://github.com/a-green-hand-jack/ResearchWorld/tree/v1.0.0"
           ]
         },
         "evaluation_setting": {
-          "text": "Ten CPU research tasks with a shared seven-day ceiling. Automated package audits favored the multi-role system in nine Claude comparisons and seven GPT comparisons. Multi-role runs used more tokens on average.",
+          "text": "Ten research tasks. The team scored 9–1–0 against Claude Code in the primary project audit and 7–2–1 after three early team runs were replaced under uniform per-container limits (wins–ties–losses).",
           "basis": "paper-report",
           "sources": [
             "https://arxiv.org/pdf/2612.09905v2",
-            "https://arxiv.org/pdf/2612.09905v3"
+            "https://arxiv.org/pdf/2612.09905v3",
+            "https://arxiv.org/pdf/2612.09905v4"
           ]
         }
       },
-      "limitations": "One counted run per full-project cell and automated judging constrain inference. The study compares research packages within ten related technical tasks. Its matched single-agent runs used considerably fewer tokens.",
+      "limitations": "One counted run per primary comparison, automated judges and unequal actual token use. The four-task expanded-baseline study reuses tasks and does not match token consumption.",
       "sources": [
         {
           "url": "https://arxiv.org/pdf/2612.09905v2",
@@ -1913,9 +1915,19 @@
           "url": "https://arxiv.org/pdf/2612.09905v3",
           "label": "V3 package evaluation and resource comparison",
           "locator": "Section 4.2 and Table 2, with underlying effort in Appendix H"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.09905v4",
+          "label": "V4 evaluation and resource comparisons",
+          "locator": "Table 2, Table 15, Appendices E.2 and G.1"
+        },
+        {
+          "url": "https://github.com/a-green-hand-jack/ResearchWorld/tree/v1.0.0",
+          "label": "Tagged public source",
+          "locator": "v1.0.0 tag and repository inventory"
         }
       ],
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "system_id": "gwagent-system",
@@ -1993,6 +2005,75 @@
           "basis": "paper-report",
           "sources": [
             "https://arxiv.org/pdf/2605.11280v2"
+          ]
+        }
+      }
+    },
+    {
+      "system_id": "deeptb-pilot-system",
+      "short_name": "DeePTB-Pilot",
+      "checked": "2026-12-17",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.24180v1",
+          "label": "Main v1 article",
+          "locator": "Section 2, Table 1, Figures 1–7, discussion and Supporting Information Available statement"
+        },
+        {
+          "url": "https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md",
+          "label": "Pinned official project README",
+          "locator": "Project overview, service and plugin architecture, approval, task execution and stored outputs"
+        }
+      ],
+      "limitations": "Evidence comes from author-reported computational case studies. Expert modeling choices and physical approximations constrain the predictions. The separate supporting document describing detailed traces remains unverified.",
+      "dimensions": {
+        "human_involvement": {
+          "text": "The researcher sets the objective and can review the workflow and parameters. The authors retain expert responsibility for the choice of functional, pseudopotentials, basis and other foundational approximations.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.24180v1"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The paper shows diagnosis of suspect results and assessment of scaling relationships in a specified materials problem. It does not evaluate open-ended generation of research hypotheses.",
+          "basis": "not-established",
+          "sources": [
+            "https://arxiv.org/pdf/2612.24180v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "A dependency graph coordinates local or remote simulation steps. Diagnostic checks can trigger parameter refinement and re-execution of an affected calculation.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.24180v1"
+          ]
+        },
+        "memory": {
+          "text": "The runtime persists workflow state, job logs and result records. The documented workspace supports resuming work and inspecting earlier outputs.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md"
+          ]
+        },
+        "verification": {
+          "text": "Checks compare physical observables with expected behavior. Figure 2 shows an apparent gap shrinking after a band crossing was sampled more densely.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.24180v1"
+          ]
+        },
+        "available_code": {
+          "text": "The official repository supplies a backend, scientific tool interfaces, plugins and documentation for running the workflow locally or remotely.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The authors studied nanotube band gaps and transport in simulation. Results cover 569 nanotubes in the atlas and 102 structures in the low-temperature device analysis.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.24180v1"
           ]
         }
       }

@@ -2,7 +2,7 @@
 
 [← Overview](../README.md) · [Research synthesis](research-synthesis.md) · [Local reproducibility reports](reproducibility.md)
 
-**26 systems · Sources reviewed 2026-12-15.** Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.
+**27 systems · Sources reviewed 2026-12-17.** Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.
 
 Each cell cites a paper, project document, or inspected code section. Numbered sources and evidence notes appear below each system. The matrix does not assign an overall ranking.
 
@@ -14,6 +14,7 @@ Rows follow release dates, newest first; year-only records follow dated records 
 
 | System | Human involvement | Hypothesis generation | Experiment execution | Memory |
 | --- | --- | --- | --- | --- |
+| [DeePTB-Pilot](#deeptb-pilot-system)<br>2026-12-15 | The researcher sets the objective and can review the workflow and parameters. The authors retain expert responsibility for the choice of functional, pseudopotentials, basis and other foundational approximations. [1](#deeptb-pilot-system-sources) | The paper shows diagnosis of suspect results and assessment of scaling relationships in a specified materials problem. It does not evaluate open-ended generation of research hypotheses. [1](#deeptb-pilot-system-sources) | A dependency graph coordinates local or remote simulation steps. Diagnostic checks can trigger parameter refinement and re-execution of an affected calculation. [1](#deeptb-pilot-system-sources) | The runtime persists workflow state, job logs and result records. The documented workspace supports resuming work and inspecting earlier outputs. [2](#deeptb-pilot-system-sources) |
 | [DiscoveryRSI](#discoveryrsi-system)<br>2026-10-16 | Researchers supply domain evidence; human reviewers assess proposals. Independent scientific validation remains necessary. [1](#discoveryrsi-system-sources) | Evolutionary search develops proposals through revision, repair, crossover, and restart. [1](#discoveryrsi-system-sources) | Compiles selected plans into Harbor tasks; readiness and execution checks are separate from scientific validation. [1](#discoveryrsi-system-sources) | Versioned hypothesis graphs link evidence, revisions, contributor histories, and execution records. [1](#discoveryrsi-system-sources) |
 | [Agentic Scientist](#agentic-scientist-system)<br>2026-10-13 | Researchers define tasks and rubrics; the conference case included human result verification and manuscript editing. [1](#agentic-scientist-system-sources) | Ideation agents propose falsifiable hypotheses with implementation plans and explicit rubric targets. [1](#agentic-scientist-system-sources) | Coding agents run bounded experiments, followed by baselines, ablations, and separate final evaluation. [1,2](#agentic-scientist-system-sources) | Worker histories and distilled shared conclusions persist across research cycles; optional pruning archives earlier context. [1](#agentic-scientist-system-sources) |
 | [ScientistTwo](#scientisttwo-system)<br>2026-09-17 | Starts from human-defined research problems and existing baselines; subsequent research cycles are described as autonomous. [1](#scientisttwo-system-sources) | Extracts baseline limitations, checks candidate novelty, and evolves ideas from successful and failed experiments. [1](#scientisttwo-system-sources) | Screens on subsets, escalates to full benchmarks, and adds ablation and rebuttal experiments. [1](#scientisttwo-system-sources) | Aggregates historical execution traces, including unsuccessful attempts, to guide subsequent idea evolution. [1](#scientisttwo-system-sources) |
@@ -45,6 +46,7 @@ Rows follow release dates, newest first; year-only records follow dated records 
 
 | System | Verification | Available code | Evaluation setting |
 | --- | --- | --- | --- |
+| [DeePTB-Pilot](#deeptb-pilot-system)<br>2026-12-15 | Checks compare physical observables with expected behavior. Figure 2 shows an apparent gap shrinking after a band crossing was sampled more densely. [1](#deeptb-pilot-system-sources) | The official repository supplies a backend, scientific tool interfaces, plugins and documentation for running the workflow locally or remotely. [2](#deeptb-pilot-system-sources) | The authors studied nanotube band gaps and transport in simulation. Results cover 569 nanotubes in the atlas and 102 structures in the low-temperature device analysis. [1](#deeptb-pilot-system-sources) |
 | [DiscoveryRSI](#discoveryrsi-system)<br>2026-10-16 | Blinded critique and development-set checks; independent calibration of automated scientific scores remains pending. [1](#discoveryrsi-system-sources) | Public harness, adapters, role prompts, replay store, benchmark runner, and model checkpoint; private campaign traces excluded. [2,3,4](#discoveryrsi-system-sources) | Life-science evaluations and a battery extension; automated scoring, human proposal review, and retrospective literature matching. [1](#discoveryrsi-system-sources) |
 | [Agentic Scientist](#agentic-scientist-system)<br>2026-10-13 | Evaluator checks, rubric gates, evidence maps, and model audits; human audits still found evaluation-protocol violations. [1](#agentic-scientist-system-sources) | Public orchestration implementation, example evaluators, presets, and run-inspection interface. [2](#agentic-scientist-system-sources) | Author-run computational task and model comparisons, plus a separately human-supervised ALIFE research case. [1](#agentic-scientist-system-sources) |
 | [ScientistTwo](#scientisttwo-system)<br>2026-09-17 | Combines experimental comparisons, artifact integrity audits, and simulated peer review; the paper also reports human manuscript evaluation. [1,2](#scientisttwo-system-sources) | Generated research artifacts are presented; a release of the complete orchestration framework is not established by the project page. [2](#scientisttwo-system-sources) | 107 publication-derived problems yield 86 successful improvements; most score and review comparisons condition on those successes. A separate human study assesses 33 papers. [1](#scientisttwo-system-sources) |
@@ -61,7 +63,7 @@ Rows follow release dates, newest first; year-only records follow dated records 
 | [OpenScientist](#openscientist-system)<br>2026 | Citation validation matches quoted snippets against stored abstracts. This establishes textual correspondence, not the correctness of analyses or scientific conclusions. [5](#openscientist-system-sources) | Public Apache-2.0 source supports self-hosting; pinned code was inspected without installation or runtime validation. [1](#openscientist-system-sources) | Five featured and three supplementary biomedical cases, a 93-attempt development denominator, and separate hidden-survival, external-cohort/control, repeated-run and prespecified blinded comparisons. Selection and heterogeneous implementations remain explicit. [8,9](#openscientist-system-sources) |
 | [Repo2Reproduce](#repo2reproduce-system)<br>2026 | Compares the measured value, metric, protocol, aggregation and relevant baseline advantage with the frozen target. Sections 5 and 8 give different scalar tolerances. [2](#repo2reproduce-system-sources) | AMD provides the framework and documents its stages, dependencies and AMD GPU requirements. The public benchmark README lists 22 paper–repository pairs. [3,4](#repo2reproduce-system-sources) | Same-model comparison on 25 selected paper claims. The structured workflow matched 21 and the general coding agent matched 13. The aggregate assesses the complete system. [1](#repo2reproduce-system-sources) |
 | [Repo2ROCm](#repo2rocm-system)<br>2026 | Functional verification requires runtime evidence of GPU-backed work. A separate metric verifier compares outputs with explicit target values and tolerances. [1](#repo2rocm-system-sources) | The public repository documents the migration system, benchmark harness, operating modes and artifact formats. [2](#repo2rocm-system-sources) | The paper reports 60 functional migrations, a ten-repository same-model comparison, a 20-repository paired memory ablation and two paper-metric case studies. [1](#repo2rocm-system-sources) |
-| [ResearchWorld](#researchworld-system)<br>2026 | Internal review can send work back for revision. In the evaluation, order-swapped model judges audited manuscripts against code, output files and histories on four criteria. [2](#researchworld-system-sources) | The public release contains the research runtime and a separate evaluation suite. The README identifies external data and dependencies for auxiliary skill-training benchmarks. [3,4](#researchworld-system-sources) | Ten CPU research tasks with a shared seven-day ceiling. Automated package audits favored the multi-role system in nine Claude comparisons and seven GPT comparisons. Multi-role runs used more tokens on average. [1,5](#researchworld-system-sources) |
+| [ResearchWorld](#researchworld-system)<br>2026 | Internal review can send work back for revision. In the evaluation, order-swapped model judges audited manuscripts against code, output files and histories on four criteria. [2](#researchworld-system-sources) | The public v1.0.0 tag identifies the inspected research runtime and evaluation suite. The documentation identifies external assets for auxiliary benchmarks. [3,4,7](#researchworld-system-sources) | Ten research tasks. The team scored 9–1–0 against Claude Code in the primary project audit and 7–2–1 after three early team runs were replaced under uniform per-container limits (wins–ties–losses). [1,5,6](#researchworld-system-sources) |
 | [ScienceDB AI dataset Q&A](#sciencedb-dataset-qa-system)<br>2025-12-31 | An LLM validator checks reads, joins and dependency order. A trace verifier checks the dataset, cited variables and support from generated code before returning the answer. [1](#sciencedb-dataset-qa-system-sources) | CNIC documents a hosted Q&A service and the paper describes its backend. A public release of the implementation was not established. [3,1](#sciencedb-dataset-qa-system-sources) | The authors compare eight baselines on 25,846 generated questions with unanswerable probes and report a separate weighted comparison from online session logs. [2](#sciencedb-dataset-qa-system-sources) |
 | [Kosmos](#kosmos-system)<br>2025-11-04 | Reports link claims to papers or notebooks; expert reanalysis checks 102 sampled statements, with weaker interpretation accuracy than analysis accuracy. [3](#kosmos-system-sources) | Hosted access is documented; a complete public framework source release is not established by the examined announcement. [2](#kosmos-system-sources) | Seven discovery case studies across data-rich fields; statement accuracy assessed on 102 statements from three reports. [1](#kosmos-system-sources) |
 | [AI Scientist v2](#ai-scientist-v2-system)<br>2025-04-10 | Replications, ablations, and visual/model review are supplemented by workshop review; internal audits still find leakage and claim–code mismatches. [1](#ai-scientist-v2-system-sources) | Public tree-search workflow, configuration, ideation, and manuscript-generation source. [2](#ai-scientist-v2-system-sources) | Three human-selected workshop submissions from multiple runs; one received an acceptance-worthy decision and all were withdrawn under the evaluation agreement. [1](#ai-scientist-v2-system-sources) |
@@ -73,6 +75,29 @@ Rows follow release dates, newest first; year-only records follow dated records 
 | [Coscientist](#coscientist-system)<br>2023 | Reports measured reaction products, lookup-table yield optimization, and cloud-lab quality-control failures. [1](#coscientist-system-sources) | Supporting data and simplified implementation are public; Apache 2.0 with Commons Clause restricts commercial use. [2](#coscientist-system-sources) | Six chemistry and automation tasks, including physical synthesis and optimization over previously measured reaction datasets. [1](#coscientist-system-sources) |
 
 ## Evidence notes
+
+<a id="deeptb-pilot-system"></a>
+
+### DeePTB-Pilot
+
+[Catalog entry](systems.md#deeptb-pilot-system) · Source check: 2026-12-17.
+
+Evidence comes from author-reported computational case studies. Expert modeling choices and physical approximations constrain the predictions. The separate supporting document describing detailed traces remains unverified.
+
+| Dimension | Evidence basis | Sources |
+| --- | --- | --- |
+| Human involvement | Paper report | [1](https://arxiv.org/pdf/2612.24180v1) |
+| Hypothesis generation | Not established | [1](https://arxiv.org/pdf/2612.24180v1) |
+| Experiment execution | Paper report | [1](https://arxiv.org/pdf/2612.24180v1) |
+| Memory | Project documentation | [2](https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md) |
+| Verification | Paper report | [1](https://arxiv.org/pdf/2612.24180v1) |
+| Available code | Project documentation | [2](https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md) |
+| Evaluation setting | Paper report | [1](https://arxiv.org/pdf/2612.24180v1) |
+
+<a id="deeptb-pilot-system-sources"></a>
+
+1. [Main v1 article](https://arxiv.org/pdf/2612.24180v1) — Section 2, Table 1, Figures 1–7, discussion and Supporting Information Available statement.
+2. [Pinned official project README](https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md) — Project overview, service and plugin architecture, approval, task execution and stored outputs.
 
 <a id="discoveryrsi-system"></a>
 
@@ -472,9 +497,9 @@ Scientific metric verification was limited to two cases. A single automatic judg
 
 ### ResearchWorld
 
-[Catalog entry](systems.md#researchworld-system) · Source check: 2026-12-15.
+[Catalog entry](systems.md#researchworld-system) · Source check: 2026-12-17.
 
-One counted run per full-project cell and automated judging constrain inference. The study compares research packages within ten related technical tasks. Its matched single-agent runs used considerably fewer tokens.
+One counted run per primary comparison, automated judges and unequal actual token use. The four-task expanded-baseline study reuses tasks and does not match token consumption.
 
 | Dimension | Evidence basis | Sources |
 | --- | --- | --- |
@@ -483,8 +508,8 @@ One counted run per full-project cell and automated judging constrain inference.
 | Experiment execution | Paper report | [1](https://arxiv.org/pdf/2612.09905v2) |
 | Memory | Project documentation | [4](https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md) |
 | Verification | Paper report | [2](https://arxiv.org/html/2612.09905v2) |
-| Available code | Project documentation | [3](https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md) · [4](https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md) |
-| Evaluation setting | Paper report | [1](https://arxiv.org/pdf/2612.09905v2) · [5](https://arxiv.org/pdf/2612.09905v3) |
+| Available code | Project documentation | [3](https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md) · [4](https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md) · [7](https://github.com/a-green-hand-jack/ResearchWorld/tree/v1.0.0) |
+| Evaluation setting | Paper report | [1](https://arxiv.org/pdf/2612.09905v2) · [5](https://arxiv.org/pdf/2612.09905v3) · [6](https://arxiv.org/pdf/2612.09905v4) |
 
 <a id="researchworld-system-sources"></a>
 
@@ -493,6 +518,8 @@ One counted run per full-project cell and automated judging constrain inference.
 3. [Public release README at inspected commit](https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md) — Repository Structure, Prerequisites, External Benchmark Datasets.
 4. [Pinned core system README](https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md) — Kernel and ResearchWorld Domain descriptions.
 5. [V3 package evaluation and resource comparison](https://arxiv.org/pdf/2612.09905v3) — Section 4.2 and Table 2, with underlying effort in Appendix H.
+6. [V4 evaluation and resource comparisons](https://arxiv.org/pdf/2612.09905v4) — Table 2, Table 15, Appendices E.2 and G.1.
+7. [Tagged public source](https://github.com/a-green-hand-jack/ResearchWorld/tree/v1.0.0) — v1.0.0 tag and repository inventory.
 
 <a id="sciencedb-dataset-qa-system"></a>
 

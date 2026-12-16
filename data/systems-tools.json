@@ -1814,7 +1814,7 @@
     "url": "https://github.com/a-green-hand-jack/ResearchWorld",
     "paper_url": "https://arxiv.org/abs/2612.09905",
     "evidence": "project",
-    "checked": "2026-12-15",
+    "checked": "2026-12-17",
     "added_on": "2026-12-11",
     "summary": "Provides a research workspace with eight persistent roles for ideas, critique, experiments, writing and related work. Each role owns its files and can request changes from neighbors. Replacing a coding agent preserves the role’s state, and branching a checkpoint lets researchers compare a change to one worker with a continuation of the original project. The author repository supplies the runtime and evaluation software. A separate dashboard presents outputs from reported runs.",
     "tags": [
@@ -1834,9 +1834,13 @@
       "https://arxiv.org/html/2612.09905v2",
       "https://a-green-hand-jack.github.io/researchworld-eval-dashboard/",
       "https://arxiv.org/html/2612.09905v3",
-      "https://arxiv.org/pdf/2612.09905v3"
+      "https://arxiv.org/pdf/2612.09905v3",
+      "https://arxiv.org/pdf/2612.09905v4",
+      "https://arxiv.org/html/2612.09905v4",
+      "https://github.com/a-green-hand-jack/ResearchWorld/tree/v1.0.0",
+      "https://api.github.com/repos/a-green-hand-jack/ResearchWorld/git/tags/d9b4635a1803120e0cea07c7b8783d1d7f7da91d"
     ],
-    "status": "Public author repository inspected at 0b11917eef7cb9eaf23df8bdda0e992e1e47845a. The core runtime and evaluation suite are separate from the public results dashboard. The year identifies the inspected software. No tagged release or first public release day was established."
+    "status": "The annotated v1.0.0 tag is dated 8 December 2026 and identifies the inspected revision 0b11917eef7cb9eaf23df8bdda0e992e1e47845a. The runtime, evaluation suite and generated-results dashboard serve distinct purposes."
   },
   {
     "year": 2026,
@@ -2031,5 +2035,67 @@
     "checked": "2026-12-15",
     "added_on": "2026-12-15",
     "status": "The first author’s public development branch contains a README, two schemas and pipeline scripts. The default branch has no implementation. No tagged public release was found. Documentation and source were inspected at 7bb072131271ca0b60c1027a5a6e96a14e6a8617."
+  },
+  {
+    "year": 2026,
+    "date": "2026-12-15",
+    "checked": "2026-12-17",
+    "added_on": "2026-12-17",
+    "id": "deeptb-pilot-system",
+    "name": "DeePTB-Pilot",
+    "kind": "system",
+    "category": "experimentation",
+    "url": "https://github.com/DeePTB-Lab/dptb-pilot",
+    "paper_url": "https://arxiv.org/abs/2612.24180",
+    "related": [
+      "deeptb-pilot"
+    ],
+    "summary": "Builds a plan from a researcher’s objective and connects simulation tools through declared inputs and outputs. It stores jobs, intermediate results and diagnostics so a failed or numerically suspect step can be revisited. Researchers can review the plan and sensitive parameter choices. The public repository documents both a service-backed interface and a plugin that runs in a coding-agent workspace.",
+    "evidence": "project",
+    "tags": [
+      "scientific-computing",
+      "materials-science",
+      "experiment-tracking",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/DeePTB-Lab/dptb-pilot",
+      "https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md",
+      "https://arxiv.org/abs/2612.24180",
+      "https://arxiv.org/pdf/2612.24180v1"
+    ],
+    "status": "Date refers to the primary paper describing the evaluated system. The source tree and documentation were inspected at efa06669b2a6b0dd451c2df8832b8b1140437bdd."
+  },
+  {
+    "id": "paperpush-tool",
+    "name": "PaperPush publication toolkit",
+    "kind": "tool",
+    "category": "writing",
+    "year": 2026,
+    "date": "2026-07-29",
+    "url": "https://github.com/pachterlab/paperpush",
+    "paper_url": "https://arxiv.org/abs/2612.19299",
+    "summary": "Collects submission metadata in an editable file that coauthors can share. Its Python tools and agent skills check venue requirements, propose values from manuscript files, and populate supported submission forms for author review. The authors document a CLI, an MCP server and a web interface. Portal filling stops before submission. Published validation and autofill results use version 0.7.0.",
+    "evidence": "project",
+    "tags": [
+      "scientific-publishing",
+      "manuscript-validation",
+      "submission-metadata"
+    ],
+    "sources": [
+      "https://github.com/pachterlab/paperpush",
+      "https://pypi.org/project/paperpush/0.1.0/",
+      "https://github.com/pachterlab/paperpush/releases/tag/v0.7.3",
+      "https://github.com/pachterlab/paperpush/blob/d17a0efef5f5e2617a8fcb90302a776ba49d6da8/README.md",
+      "https://github.com/pachterlab/paperpush/blob/879e4c0ca148127f3c45f48c5006190bf88c7faf/pyproject.toml",
+      "https://github.com/pachterlab/paperpush/blob/d17a0efef5f5e2617a8fcb90302a776ba49d6da8/pyproject.toml",
+      "https://arxiv.org/abs/2612.19299"
+    ],
+    "checked": "2026-12-17",
+    "added_on": "2026-12-17",
+    "related": [
+      "paperpush"
+    ],
+    "status": "The first PyPI release, 0.1.0, dates to 29 July 2026. Version 0.7.3 was publicly released on 4 December. The evaluated 0.7.0 package declared BSD-2-Clause. The 0.7.3 release declares GPL-3.0-only for the toolkit and separate terms for bundled fonts."
   }
 ]

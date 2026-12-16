@@ -9,8 +9,8 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 187 |
-| Partial appraisal; access gaps | 9 |
+| Full text appraised | 190 |
+| Partial appraisal; access gaps | 10 |
 | Appraisal incomplete | 1 |
 
 **Full text** covers the stated version’s methods, results, tables, figures, and substantive attached appendices. Coverage notes identify unavailable supplements, publication-version differences, and excluded raw artifacts. Reading is not execution or independent reproduction.
@@ -23,9 +23,13 @@ Order follows associated catalog dates; these are not inferred publication dates
 
 | Catalog date | Work | Reading coverage |
 | --- | --- | --- |
+| 2026-12-15 | [Controlling False Discoveries via Auditing Scientific Agents](#audited-discovery) | Full text |
+| 2026-12-15 | [Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes](#deeptb-pilot) | Partial |
 | 2026-12-14 | [Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery](#lc-dft) | Full text |
 | 2026-12-14 | [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](#eartharena) | Full text |
 | 2026-12-11 | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](#openphysics-bench) | Full text |
+| 2026-12-11 | [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](#owl-auraid-2) | Full text |
+| 2026-12-11 | [PaperPush: A Toolkit and AI Companion for Scientific Publishing](#paperpush) | Full text |
 | 2026-12-11 | [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](#rsi-compass) | Full text |
 | 2026-12-10 | [FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation](#figarchitect) | Full text |
 | 2026-12-10 | [MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature](#matscout) | Full text |
@@ -221,6 +225,38 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2021 | [ASReview LAB](#asreview-tool) | Full text |
 | 2009-04-03 | [The Automation of Science (Robot Scientist Adam)](#robot-scientist-adam) | Partial |
 
+<a id="audited-discovery"></a>
+
+## Controlling False Discoveries via Auditing Scientific Agents
+
+**Version:** arXiv:2612.23740v1. **Reading status:** Full text. **Recorded:** 2026-12-17. **Coverage:** Sections 1–6, Figures 1–7, Tables 1–22 and Appendices A–F cover the audit protocol, test validity, population oracles, agent interfaces, reporting rules, additional experiments and expert study.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | An agent explores one split, registers 300 ranked claims and declares its reporting cutoff. The default audit tests all registered claims once on a separate split using prespecified tests appropriate to the sampling unit. Benjamini–Yekutieli correction handles dependence among valid tests. Known-truth experiments count unresolved or below-resolution effects as false. |
+| Evaluation | The authors compare reporting rules on the same candidate lists in 507 runs across five synthetic and eight semi-synthetic settings. At a 5% target, audited false discovery rates were 0.4–1.3% on the original holdout and 0.36–0.57% averaged over 20 fresh holdouts. Relative to their own uncontrolled reports, ShinkaEvolve gained 63% more true discoveries and the other four configurations lost 5.5–35%. In one real neuroscience study, three blinded scientists rated a stratified sample of 110 of 427 distinct claims. Weighted belief that a claim was real was 57% for audit-retained claims versus 21% for claims that passed only an individual holdout test. |
+| Interpretation and limits | The guarantee concerns the expected false fraction under valid null tests and fresh data from the same population. Some tests are only asymptotically valid. Smaller holdouts reduce power, and the free-form pilot depends on a valid shuffle for each kind of claim. Comparisons at a matched observed error rate chose thresholds retrospectively using known truth. Expert ratings had modest agreement on the shared items and showed no consistent ordering of scientific interest. |
+
+Sources: [Full manuscript and appendices](https://arxiv.org/html/2612.23740v1) — Sections 3–6, Figures 1–7, Tables 1–22 and Appendices A–F. Appendix D distinguishes the original holdout from the 20-draw averages. Appendix F gives the sampling and rating design. · [Symposium program](https://evalscience.org/2026fall-nyc/papers/) — Accepted papers, lightning talk 12. · [Symposium submission policy](https://evalscience.org/2026fall-nyc/submissions/) — FAQ on archival status of short papers and extended abstracts. · [Author response on software availability](https://openreview.net/forum?id=P9bJmoIx5X&noteId=PgcVIVkgkN) — Response to Reviewer 66Zy (1/4), W2 and Q2, 14 November 2026. The authors distinguish the OSF review copy from the planned public release..
+
+Catalog: [Controlling False Discoveries via Auditing Scientific Agents](papers.md#audited-discovery).
+
+<a id="deeptb-pilot"></a>
+
+## Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes
+
+**Version:** arXiv:2612.24180v1, submitted 15 December 2026. **Reading status:** Partial. **Recorded:** 2026-12-17. **Coverage:** Read the complete 20-page main article, including the seven figures, Table 1, methods, limitations and availability statements. The separately listed supporting information (Sections S1–S13) was not verified. This limits appraisal of the detailed run traces and validation protocols.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The agent builds a dependency graph for the requested simulations. Researchers review the proposed workflow, and configured checks can pause sensitive operations. Intermediate physical results can trigger local refinements of otherwise completed calculations. The study combines first-principles calculations with learned interatomic potentials and Hamiltonians for carbon nanotubes across different geometries. |
+| Evaluation | The authors report band-gap results across 569 simulated nanotubes and a low-temperature transport analysis across 102 device configurations. In the Figure 2 example, coarse sampling of a band crossing gave an apparent 125.5 meV gap. Local refinement reduced it to 2.7 meV. A separate example documents a numerically suspect transmission value that a normal solver exit would have missed. |
+| Interpretation and limits | Demonstrations from one materials family establish how selected diagnostics behaved, while leaving the overall frequency of missed errors unmeasured. Researchers chose foundational modeling assumptions and verified the conclusions. The semilocal single-particle calculations exclude many-body corrections, and matching a simulated trend does not establish agreement with experimental measurements. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.24180) — Title, version and date · [Main v1 article](https://arxiv.org/pdf/2612.24180v1) — Section 2, Table 1, Figures 1–7, discussion and Supporting Information Available statement · [Pinned official project README](https://github.com/DeePTB-Lab/dptb-pilot/blob/efa06669b2a6b0dd451c2df8832b8b1140437bdd/README.md) — Project overview, service and plugin architecture, approval, task execution and stored outputs.
+
+Catalog: [Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes](papers.md#deeptb-pilot) · [DeePTB-Pilot](systems.md#deeptb-pilot-system).
+
 <a id="lc-dft"></a>
 
 ## Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery
@@ -268,6 +304,38 @@ Catalog: [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific
 Sources: [arXiv version record](https://arxiv.org/abs/2612.18501) — Submission date and author-linked resources · [Complete v1 study](https://arxiv.org/pdf/2612.18501v1) — Sections 2–5, Figures 1–9 and Appendices A–E, especially Tables 4, 6 and 7 · [Pinned official harness README](https://github.com/OpenRSI-Foundation/openphysics-bench/blob/9a842eb4f16b91a69af855ba56f23c50eaad7a2e/README.md) — Full and Lite suites, leaderboard counts and gated problem packages · [Official project site](https://openrsi.foundation/openrsi-physics/) — Leaderboard and benchmark overview.
 
 Catalog: [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](papers.md#openphysics-bench) · [OpenPhysics-Bench](benchmarks.md#openphysics-benchmark).
+
+<a id="owl-auraid-2"></a>
+
+## Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation
+
+**Version:** arXiv:2612.17965v1, submitted 11 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-17. **Coverage:** Reviewed the 21-page v1 paper, Sections 1–5, Figures 1–6, Tables 1–3 and references. The paper has no separate appendix. Checked the public repository identified by the predecessor paper for a release matching the 2.0 study.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | A workflow manager tracks the experiment goal, prior actions and instrument state. Images, projections or diffraction patterns inform the choice of a region or next acquisition. A device-specific interface applies the action and returns new evidence. Two scanning electron microscope cases use different interfaces for the same overview-to-detail workflow. The authors also report micro-CT centering, particle tracking through compositional imaging, and diffraction analysis that can recommend rescanning. |
+| Evaluation | All three micro-CT centering runs finished. Their final offsets were 30, 35 and 27 micrometres, with a mean of 137.7 operations and 10 minutes 22 seconds per run. The scanning and transmission electron microscopy cases document acquisition sequences without repeated estimates of target retention or registration error. Table 3 distinguishes two closed-loop diffraction runs from four analyses of existing spectra. All six passed the authors’ configured phase checks. |
+| Interpretation and limits | The introduction cites one human-expert comparison, but the centering results give no repeated expert series under documented matched starting conditions. The paper does not supply a numerical centering acceptance tolerance, so completion cannot establish a general scientific success rate. The phase checks also do not measure improvement against a fixed scanning protocol. Broader specimen testing, common instrument-adapter specifications and repeated quality comparisons are proposed work. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.17965) — v1 submission history · [Complete v1 paper](https://arxiv.org/pdf/2612.17965v1) — Sections 3.5–3.6 and 4.5–4.9, Figures 1–6, Tables 1–3 and Section 5 · [Versioned primary text](https://arxiv.org/html/2612.17965v1) — Section 4.6 for micro-CT runs, Sections 4.7–4.8 for microscopy and diffraction evidence, and Sections 5.1–5.3 for future evaluation and integration · [Distinct AuraID 1.0 paper](https://arxiv.org/abs/2603.29828) — Predecessor in reference 15 of the 2.0 paper, with the earlier project link · [Earlier AuraID repository at inspected revision](https://github.com/OpenOwlab/AuraID/tree/44bbd6fd9739e68bfe3e80d49f83b3122ea7d4a9) — Repository inventory and main README. No identified 2.0 instrument release..
+
+Catalog: [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](papers.md#owl-auraid-2).
+
+<a id="paperpush"></a>
+
+## PaperPush: A Toolkit and AI Companion for Scientific Publishing
+
+**Version:** arXiv:2612.19299v1, submitted 11 December 2026.. **Reading status:** Full text. **Recorded:** 2026-12-17. **Coverage:** Reviewed the 10-page preprint, Sections 1–5, Figures 1–4, Tables 1–5, limitations, ethical considerations and Appendix A.1–A.4. Checked the tagged software, package metadata and first public package release.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The v0.7.0 toolkit separates venue rules from portal fields and uses deterministic checks alongside model judgments. Its autofill writer reserves designated fields for the author. For validation, the authors split 62 LaTeX manuscripts into 21 for development and 41 for testing across 12 venues. Each test manuscript had three modified versions with eight planted errors apiece. Claude Opus 5.5 matched findings to planted errors, with 93% agreement on 100 first-round judgments checked by a blinded human. |
+| Evaluation | Claude with the skill detected 96% of planted errors versus 83% without it. New false alarms rose from 3.1 to 5.8 per manuscript and median run time from 2.4 to 12.2 minutes. In a retrospective ICLR 2026 analysis, the toolkit flagged every stated reason for 829 of 852 eligible desk rejections. Targeted AI checks supplied 264 of the 829 matches after deterministic screening. In 34 autofill cases drawn from 17 manuscripts, with two runs per case, the skill preserved author-only fields in every run. Claude alone filled one or more such fields in 63% of runs. |
+| Interpretation and limits | The ICLR analysis excluded 56 of 908 desk rejections because the reasons were outside the PDF, the chairs did not identify the particular references, or the PDF had changed. The authors knew which check to rerun when the deterministic pass missed a stated reason. The other cohorts used later manuscript versions. This design cannot estimate how many rejections the tool would prevent. Autofill used synthetic author metadata and excluded manuscripts with interrupted runs. Successful real-world submissions and time saved across the publication process were not measured. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.19299) — v1 history and author metadata · [Complete v1 paper](https://arxiv.org/pdf/2612.19299v1) — Sections 3–5, Figures 1–4, Tables 1–5, limitations and Appendix A.1–A.4 · [Versioned full text](https://arxiv.org/html/2612.19299v1) — Sections 4.1–4.3 and Appendix A.2–A.4 on planted errors, rejection criteria, field scoring and exclusions · [Version 0.7.3 project documentation](https://github.com/pachterlab/paperpush/blob/d17a0efef5f5e2617a8fcb90302a776ba49d6da8/README.md) — Supported interfaces and venues, final author submission and licensing · [Earliest PyPI release](https://pypi.org/project/paperpush/0.1.0/) — 0.1.0 release date · [Tagged software release](https://github.com/pachterlab/paperpush/releases/tag/v0.7.3) — Version 0.7.3 and release history · [Evaluated version’s package metadata](https://github.com/pachterlab/paperpush/blob/879e4c0ca148127f3c45f48c5006190bf88c7faf/pyproject.toml) — Project license in version 0.7.0 · [Version 0.7.3 package metadata](https://github.com/pachterlab/paperpush/blob/d17a0efef5f5e2617a8fcb90302a776ba49d6da8/pyproject.toml) — Project license expression and included license files.
+
+Catalog: [PaperPush: A Toolkit and AI Companion for Scientific Publishing](papers.md#paperpush) · [PaperPush publication toolkit](tools.md#paperpush-tool).
 
 <a id="rsi-compass"></a>
 
@@ -433,15 +501,15 @@ Catalog: [A Task-Level Analysis of Terminal-Bench-Science](papers.md#terminal-be
 
 ## ResearchWorld: Evaluating and Improving AI Research Agents
 
-**Version:** arXiv:2612.09905v3, revised 10 December 2026. The first version was submitted 6 December.. **Reading status:** Full text. **Recorded:** 2026-12-15. **Coverage:** Reviewed the 75-page v3 manuscript against v2, including its main tables, figures and appendices on worker interventions, resources and skill transfer. The earlier v2 source links identify historical comparisons. The public software and evaluation inventories were previously inspected at the pinned revision below.
+**Version:** arXiv:2612.09905v4, revised 15 December 2026. First submitted 6 December.. **Reading status:** Full text. **Recorded:** 2026-12-17. **Coverage:** Reviewed the 77-page v4 report against v3, including the main comparisons, revised resource accounting, transfer analyses and Appendices E, G, H and J. Earlier version links preserve comparisons specific to the preceding manuscripts. Checked the public repository tag against the previously inspected source revision.
 
 | Aspect | Appraisal |
 | --- | --- |
 | Method | Eight roles own persistent project files and collaborate over 15 fixed links. A role’s coding agent can be replaced while preserving its contract, state and outstanding requests. Ten tasks derived from NeurIPS 2026 papers ask agents to conduct CPU-based ML or statistical investigations and deliver a manuscript, code and results. Date-limited literature access and source-paper blocklists restrict what runs can retrieve. The authors compare automated PDF scores with a second assessment that traces claims to code, results and execution records. The latter judges novelty, soundness, results and consistency, with presentations in both orders. Sixteen worker-change continuations across four tasks measure local and final effects separately. |
-| Evaluation | The primary automated package judge scored ResearchWorld against matched single agents at nine wins, one tie and zero losses under Claude Sonnet 5.5, and seven wins, one tie and two losses under GPT-6.2 Sol. Under Claude, mean PDF-only scores favored the single agent, 6.92 to 6.77. Three model judges each detected 15 of 16 deliberately planted defects on a calibration set. Mean tokens per counted project were 139.7 million versus 42.6 million under Claude and 71.5 million versus 4.1 million under GPT. In the v3 transfer study, single-agent Pi with dual-source skills won six and lost four comparisons on held-out projects across two folds (exact two-sided p = 0.7539). Numerical claims traceable to a source increased from 178/300 to 199/276. This check measures traceability within project files. |
-| Interpretation and limits | The same CPU, memory and wall-time ceilings allowed very different actual resources. The four-task capped-budget comparison in v2 Appendix H.4 and the two eight-role GPT skill-transfer rows in v2 Table 4 are absent from v3. The primary full-project evaluation counted one run per task and condition, with replacement rules for infrastructure failures or superseded runs. Worker-change arms were each run once per checkpoint, so model sampling and asynchronous timing can affect differences. No blinded human domain panel evaluated the projects. A source-relative PDF score and agreement with generated result files measure different outcomes from independently establishing original science. The authors identify possible prior model exposure to two older source preprints. The eight-project sensitivity analysis preserves the direction of the main automated comparisons. |
+| Evaluation | The original automated project audits give the team nine wins, one tie and zero losses on Claude, and seven wins, one tie and two losses on GPT. Rerunning the three early Claude projects in larger containers changes the ten-task tally to seven wins, two ties and one loss. Mean PDF-only scores on Claude were 6.92 for the single worker and 6.77 for the team. Across three expanded single-agent controls on the same four tasks, the team won nine comparisons, tied one and lost two. GPT skill transfer to single-agent Pi won six and lost four with the primary judge but won four, tied one and lost five with a second judge. In the primary comparison source-traceable numerical claims rose from 178/300 to 199/276. |
+| Interpretation and limits | Three early Claude team runs used two CPUs and 4 GB per container instead of four CPUs and 16 GB. The uniform-container analysis addresses this difference, while token use and total effort still vary. The twelve expanded-baseline comparisons reuse four projects. V2 capped the team’s budget in a separate four-task experiment. V4 instead expands the single-agent controls. One counted project run per primary cell, automated judgments, possible prior exposure to older papers and limited technical domains constrain generalization. Matching a number to a project file establishes traceability only. |
 
-Sources: [arXiv version history](https://arxiv.org/abs/2612.09905) — v1 and v2 dates and canonical title · [Complete v2 primary manuscript](https://arxiv.org/pdf/2612.09905v2) — Sections 3–5, Tables 2–4 and Figures 3–5. Appendices D–F describe tasks and judges, G–H compare results and cost, and I–J report interventions and skill transfer. · [Versioned primary full text](https://arxiv.org/html/2612.09905v2) — Sections 4.1–4.5 and Tables 7, 14, 17–19 and 23, including task boundaries, capped-budget comparison and transfer losses. · [Pinned author release overview](https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md) — Repository structure, prerequisites, external assets and evaluation suite · [Pinned runtime documentation](https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md) — Kernel, checkpoints and research role architecture · [Pinned evaluation package documentation](https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e/README.md) — Candidate/evaluator split, formal task list and smoke test · [Author-linked evaluation dashboard](https://a-green-hand-jack.github.io/researchworld-eval-dashboard/) — Results presentation, separate from runtime source · [Current v3 full manuscript](https://arxiv.org/pdf/2612.09905v3) — Sections 4–5, Tables 2 and 4, Appendices D.4, H and J.2–J.3 · [Current versioned article](https://arxiv.org/html/2612.09905v3) — Full-project comparisons, limitations and single-agent skill transfer.
+Sources: [arXiv version history](https://arxiv.org/abs/2612.09905) — v1 and v2 dates and canonical title · [Complete v2 primary manuscript](https://arxiv.org/pdf/2612.09905v2) — Sections 3–5, Tables 2–4 and Figures 3–5. Appendices D–F describe tasks and judges, G–H compare results and cost, and I–J report interventions and skill transfer. · [Versioned primary full text](https://arxiv.org/html/2612.09905v2) — Sections 4.1–4.5 and Tables 7, 14, 17–19 and 23, including task boundaries, capped-budget comparison and transfer losses. · [Pinned author release overview](https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/README.md) — Repository structure, prerequisites, external assets and evaluation suite · [Pinned runtime documentation](https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/researchworld/README.md) — Kernel, checkpoints and research role architecture · [Pinned evaluation package documentation](https://github.com/a-green-hand-jack/ResearchWorld/blob/0b11917eef7cb9eaf23df8bdda0e992e1e47845a/eval/src/tasks/e2e/README.md) — Candidate/evaluator split, formal task list and smoke test · [Author-linked evaluation dashboard](https://a-green-hand-jack.github.io/researchworld-eval-dashboard/) — Results presentation, separate from runtime source · [Current v3 full manuscript](https://arxiv.org/pdf/2612.09905v3) — Sections 4–5, Tables 2 and 4, Appendices D.4, H and J.2–J.3 · [Current versioned article](https://arxiv.org/html/2612.09905v3) — Full-project comparisons, limitations and single-agent skill transfer · [Current v4 full report](https://arxiv.org/pdf/2612.09905v4) — Tables 2 and 15, Appendices E.2, G.1, H.1 and J.3 on resources, comparisons and skill transfer · [Current v4 article](https://arxiv.org/html/2612.09905v4) — Main evaluation and limitations · [Annotated v1.0.0 tag](https://api.github.com/repos/a-green-hand-jack/ResearchWorld/git/tags/d9b4635a1803120e0cea07c7b8783d1d7f7da91d) — Tag date and target commit.
 
 Catalog: [ResearchWorld: Evaluating and Improving AI Research Agents](papers.md#researchworld) · [ResearchWorld](systems.md#researchworld-system) · [ResearchWorld end-to-end research tasks](benchmarks.md#researchworld-benchmark).
 

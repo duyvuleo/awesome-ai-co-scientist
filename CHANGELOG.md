@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-17
+
+- Updated ResearchWorld to v4. With uniform per-container hardware, its ten-task Claude comparison yielded seven wins, two ties and one loss. The original comparison yielded nine wins and one tie. Verified the v1.0.0 software tag.
+- Added the scientific-agent auditing paper and PaperPush, including the released publication-preparation tool. The appraisals distinguish statistical error control from the number of true findings retained, and planted-error detection from actual journal decisions.
+- Added Owl-AuraID 2.0, the DeePTB-Pilot study and the DeePTB-Pilot framework. The former combines new measurements and reanalysis. The latter reports simulations, and its separate supporting-information document remains unverified.
+
 ## 2026-12-16
 
 - Added the PaperOrchestra COLM proceedings record and its released PaperWritingBench benchmark. Updated the existing tool and reading notes to distinguish the 200 reconstructed cases from the 40 cases used in the human evaluation.
