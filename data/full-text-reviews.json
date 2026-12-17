@@ -1459,7 +1459,8 @@
       "id": "lc-dft",
       "primary_source": "https://arxiv.org/abs/2612.21499",
       "record_ids": [
-        "lc-dft"
+        "lc-dft",
+        "discovery-frontier-tool"
       ]
     },
     {
@@ -1497,6 +1498,36 @@
       "record_ids": [
         "paperpush",
         "paperpush-tool"
+      ]
+    },
+    {
+      "id": "sci-align",
+      "primary_source": "https://arxiv.org/abs/2612.25625",
+      "record_ids": [
+        "sci-align"
+      ]
+    },
+    {
+      "id": "evidence-driven-discovery-loops",
+      "primary_source": "https://arxiv.org/abs/2612.26017",
+      "record_ids": [
+        "evidence-driven-discovery-loops",
+        "edl-system"
+      ]
+    },
+    {
+      "id": "archi-scientific-computing-evaluation",
+      "primary_source": "https://arxiv.org/abs/2612.21129",
+      "record_ids": [
+        "archi-scientific-computing-evaluation",
+        "archi-operations-framework"
+      ]
+    },
+    {
+      "id": "wireless-researchers-ai-use-survey",
+      "primary_source": "https://arxiv.org/abs/2612.22136",
+      "record_ids": [
+        "wireless-researchers-ai-use-survey"
       ]
     }
   ],
@@ -7662,7 +7693,8 @@
       "id": "lc-dft",
       "primary_source": "https://arxiv.org/abs/2612.21499",
       "record_ids": [
-        "lc-dft"
+        "lc-dft",
+        "discovery-frontier-tool"
       ],
       "title": "Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery",
       "version": "arXiv:2612.21499v1, submitted 14 December 2026.",
@@ -7672,7 +7704,7 @@
       "methods": "Each selected parent supplies a program or construction for 64 further attempts. Over 50 steps, eight parents per batch receive 25,600 attempts in total. DFT ranks candidates from their earlier batch maxima relative to historical rewards. LC-DFT uses the same quality score and favors parents with ancestry underrepresented in the current batch. The greedy guarantee applies to the one-step surrogate. The main experiments allow model updates. Two tasks also compare frozen and updated generators.",
       "evaluation": "With Qwen3-8B, adding lineage coverage improved the mean final score on six of nine tasks over three runs per method, tied on Circle-32 and lost on both GPU kernels. The fraction of batches reaching a shared median threshold fell on all nine. In one Erdős batch, 473 valid offspring used seven distinct inherited construction groups with coverage versus one with ranking. Overlap in constraints and search strategies alone was nearly identical. With Qwen3.8-27B, the best solution from one search per task matched or surpassed the cited 120B references on eight of ten at the stated reporting precision, with half or the same number of attempts.",
       "limitations": "AHC039 was omitted from the nine-task 8B comparison because that model found no improvement under the budget. The 27B literature comparison mixes models, initializations and published protocols. Attempt counts do not establish equal compute. Ancestry can miss equivalent solutions reached independently, and the detailed semantic analysis covers one selected batch from one run. An executable task score measures improvement on a specified objective and does not establish novelty of open-ended research ideas.",
-      "availability": "The manuscript names a GitHub repository for code. Both its public project page and repository metadata endpoint returned HTTP 404 on 16 December 2026. Public implementation and result availability could not be confirmed. The arXiv record identifies the work as a preprint.",
+      "availability": "The author-linked Discovery Frontier repository was publicly accessible on 18 December 2026. Its pinned source tree contains DFT and LC-DFT configurations, selector diagnostics, tests and selected best programs. These are distinct from an independent replication of the paper’s results.",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.21499",
@@ -7688,6 +7720,11 @@
           "url": "https://arxiv.org/html/2612.21499v1",
           "label": "Versioned full text",
           "locator": "Sections 4.1–4.4 and Appendices C–D, G.3–G.6 and K for per-run results, semantic categories, omitted task, budget and guarantee"
+        },
+        {
+          "url": "https://github.com/test-time-search/discovery-frontier/blob/98ad26a5c35206e747b7944dc887afb397f2544d/README.md",
+          "label": "Pinned Discovery Frontier README",
+          "locator": "Framework overview, selection methods, result artifacts and traces"
         }
       ]
     },
@@ -7698,10 +7735,10 @@
         "dec-mem"
       ],
       "title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
-      "version": "arXiv:2612.14007v1, submitted 8 December 2026",
+      "version": "arXiv:2612.14007v2, revised 16 December 2026. First submitted 8 December.",
       "reading_status": "full-text",
-      "reviewed": "2026-12-16",
-      "coverage": "Reviewed the 36-page preprint, Figures 1–6, Tables 1–23 and Appendices A–L, including the definition of validity, injected faults, resource accounting, baseline adaptations and selected memory traces.",
+      "reviewed": "2026-12-18",
+      "coverage": "Reviewed the 36-page preprint, Figures 1–6, Tables 1–23 and Appendices A–L, including the definition of validity, injected faults, resource accounting, baseline adaptations and selected memory traces. Compared the complete v2 manuscript with v1. The revision changes front matter and typesetting. The reported methods, tables and experimental outcomes agree.",
       "methods": "After a negative episode, rules inspect its log and select additional checks according to expected diagnostic value and cost. The proposed memory distinguishes evidence against a hypothesis from evidence about the harness, allocation or measurement. Retrieval favors relevant and insufficiently explored hypotheses. For eight classification tasks the authors measured 12 interventions at four allocations using two metrics (384 experimental cells). In the controlled streams, agents chose from the intervention menu and received stored outcomes with perturbations and injected harness faults. Evaluation labels were withheld.",
       "evaluation": "Table 1 uses ten seeds and 30 episodes per stream on each of three named backbones. On DeepSeek, the fraction of at-risk task–hypothesis pairs never retried after a misleading failure was 0.392 with DEC-MEM versus 0.891 with AIDE-style memory in the same loop. Their cumulative positive gains were 0.396 and 0.389. Removing DEC-MEM’s retrieval rule increased the untried fraction to 0.790. In a separate author-run test with unrestricted hypothesis choices, AIDE with GPT-OSS-120B had higher mean medal scores with DEC-MEM on each of four MLE-bench Lite tasks, using five seeds per task and equal time limits.",
       "limitations": "The controlled definition calls a hypothesis valid if its best primary-metric improvement exceeds 0.002 at one of the tested allocations. Streams with no at-risk pairs are excluded from the lock-in average. The gain score sums positive outcomes and can reward repeated successes. The per-cause analysis had only one episode labeled as a measurement failure, which DEC-MEM misclassified. Supplementary reporting also differs across tables: Table 13 refers to four backbones, while Table 14 describes three. The open-choice comparison tested one backbone and four tasks. Independent replication was unverified.",
@@ -7721,6 +7758,11 @@
           "url": "https://arxiv.org/html/2612.14007v1",
           "label": "Versioned primary text",
           "locator": "Section 5.2 and Figure 3 on open-choice AIDE evaluation, Appendix E.3 on cached counterfactuals, and Tables 13–16 on denominators and component comparisons"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14007v2",
+          "label": "Revised full manuscript",
+          "locator": "V2 title page, Table 1, open-choice comparisons and Appendices A–L"
         }
       ]
     },
@@ -7895,6 +7937,160 @@
           "url": "https://github.com/pachterlab/paperpush/blob/d17a0efef5f5e2617a8fcb90302a776ba49d6da8/pyproject.toml",
           "label": "Version 0.7.3 package metadata",
           "locator": "Project license expression and included license files"
+        }
+      ]
+    },
+    {
+      "id": "sci-align",
+      "primary_source": "https://arxiv.org/abs/2612.25625",
+      "record_ids": [
+        "sci-align"
+      ],
+      "title": "Aligning scientific language-model agents at methodological decision points",
+      "version": "arXiv:2612.25625v1",
+      "reviewed": "2026-12-18",
+      "reading_status": "full-text",
+      "coverage": "The 60-page PDF includes the main text, Methods, Figures 1–4 and Supplementary Sections S1–S6, with Figures S1–S18 and Tables S1–S46 on tool competition, reference calculations, training, transfer and extraction of decision rules.",
+      "methods": "For nine computational method choices and their reversed conditions, the authors derive decision tables from published procedures. When an agent chooses an unsuitable tool, they keep the preceding context, supply the required tool name, resample its arguments and check the call. Fine-tuning uses an expert-written sentence about the deciding condition. Separate expert-written checks grade each policy’s first action.",
+      "evaluation": "The mined checks labeled 280 of 300 evaluation contexts and matched expert checks on all 5,600 graded actions in those contexts. On the nine main decisions, each Qwen3-4B policy made 3,840 attempts across unseen history lengths of 0, 16k and 64k tokens. Branch resampling averaged 97.6% correct across three seeds, versus 45.1% for repeated rejection sampling and 33.9% for the base model. On twelve held-out decisions, the primary adapter achieved 55.3% balanced accuracy across main and reversed conditions versus 54.7% for the base model.",
+      "limitations": "Episodes ended at the first action. Completed reference calculations illustrate the consequences of choosing a method, while the agent tests measure selection under specified conditions. Results on nineteen additional trained decisions used task-specified labels. The principal repeated-training comparison used 720 optimizer steps for branch resampling and 756 for rejection sampling. Where literature rules identified a default only by excluding alternatives, automated rationales often fell short of expert-written ones.",
+      "availability": "The supplement documents evaluation tasks, reference calculations, grading, training and ablations. The project page, public GitHub repository API and raw README returned 404 on 18 December 2026. A separately downloadable implementation or benchmark was unverified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25625",
+          "label": "Version and author-linked resources",
+          "locator": "Submission history and Comments with project and code links."
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.25625v1",
+          "label": "Main paper and full supplement",
+          "locator": "Methods and Figures 1–4. S1–S2 describe the evaluation, including first-action grading and reference calculations. S3.1 gives optimizer steps. Tables S12–S17 give training counts and main/reversed results. S4.7 and Table S24 distinguish zero-shot transfer from the additional training in S5.3 and Table S41. Tables S44–S46 give rule coverage, agreement and rationale ablations."
+        }
+      ]
+    },
+    {
+      "id": "evidence-driven-discovery-loops",
+      "primary_source": "https://arxiv.org/abs/2612.26017",
+      "record_ids": [
+        "evidence-driven-discovery-loops",
+        "edl-system"
+      ],
+      "title": "Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions",
+      "version": "arXiv:2612.26017v1, submitted 16 December 2026.",
+      "reviewed": "2026-12-18",
+      "reading_status": "full-text",
+      "coverage": "Reviewed the complete 32-page paper, Figures 1–16, Tables 1–11, references and Appendices A–D, including the fixed-operation study, controller interface and supplementary evaluations. Checked the dedicated source directory, implementation guides and metadata for the authors’ MLE-Lite search records.",
+      "methods": "The outer loop links each trial’s source code, intended change, execution result, validation score and cost, including failures. Fixed rules group similar implementations. An inner language-model controller selects what history and code to inspect and proposes changes, source roles and repeat counts. The worker implements the committed experiments, then their outcomes update the next round’s evidence without changing controller parameters. Researchers supply the task, evaluator and budget.",
+      "evaluation": "MLE-Lite used 22 tasks and three searches per task and condition, with a 12-hour sandbox limit and an 18-hour combined model and sandbox limit per search. With Kimi K2.6, EDL and OpenMLE-Evo earned medals in 72.73% and 66.67% of runs, respectively. They averaged 1.49M and 0.69M tokens per task-run. In a DeepSeek ablation with the same code eligibility rule, adaptive history retrieval reached 74.24% medals versus 69.70% with histories supplied in advance. EDL had the highest mean normalized rank across ten NatureBench Lite tasks on each of three backbones. The paper also evaluates nanoGPT optimization and eight AI4AI-Bench tasks.",
+      "limitations": "The shared time limits allowed different token use and numbers of attempts. In the DeepSeek comparison, the full controller used 33.5% more tokens than the variant given a fixed evidence bundle. Trial grouping was developed on MLE-Lite and required adaptation for new settings. The NatureBench rank depends on the comparison set. Benchmark gains measure improvements to supplied computational objectives. Comparisons to published results on other hardware or under other time limits cannot isolate the search policy.",
+      "availability": "FrontisAI publishes EDL implementations for MLE-Lite, AI4AI-Bench and nanoGPT within OpenRSI. The authors document the NatureBench-specific launcher as outside that release. Their separate trajectory card describes 198 searches and 4,974 steps. Its DeepSeek split is the single-slot, single-implementation variant (74.24% medals), distinct from the full controller in Table 1 (75.76%). The card records interrupted searches and their recovery. The published traces are author artifacts.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.26017",
+          "label": "arXiv submission record",
+          "locator": "v1 publication history and authors"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.26017v1",
+          "label": "Complete v1 manuscript",
+          "locator": "Sections 3–5, Figures 1–16, Tables 1–11 and Appendices A–D"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.26017v1",
+          "label": "Versioned full text",
+          "locator": "Sections 5.1–5.4, Tables 1–4, Appendices A, D.1 and D.3–D.7 for budgets, costs, comparisons and ablations"
+        },
+        {
+          "url": "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md",
+          "label": "Pinned EDL component documentation",
+          "locator": "Public implementations, NatureBench launcher boundary, example and reported results"
+        },
+        {
+          "url": "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/discovery/README.md",
+          "label": "Pinned MLE-Lite implementation guide",
+          "locator": "Validation search, final submission evaluation, released model configurations"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Rich740804/EDL-MLE-Lite-Trajectories/blob/8e996a078f456c794d961ce5adf71df7e112f1b1/README.md",
+          "label": "Author-generated MLE-Lite trajectory card",
+          "locator": "Model configurations, search counts, scores and DeepSeek recovery notes"
+        }
+      ]
+    },
+    {
+      "id": "archi-scientific-computing-evaluation",
+      "primary_source": "https://arxiv.org/abs/2612.21129",
+      "record_ids": [
+        "archi-scientific-computing-evaluation",
+        "archi-operations-framework"
+      ],
+      "title": "Evaluating AI Assistants for Scientific Computing with Archi",
+      "version": "arXiv:2612.21129v1, submitted 13 December 2026",
+      "reviewed": "2026-12-18",
+      "reading_status": "full-text",
+      "coverage": "Read the 13-page preprint, Sections 1–8 and Appendices A–C, including Figures 1–8 and Tables 1–4. Checked public framework documentation, release metadata and the evaluation repository’s availability statement.",
+      "methods": "The authors consolidated each deployment’s operational sources and exposed the same records through five retrieval interfaces. Experts selected questions with checkable answers and approved each reference fact. An automated judge scored five attempts per question and configuration. Recall averages the fraction of stated facts within each question, counting failures as zero. The contradiction rate counts answered attempts with at least one contradicted reference fact. The two CMS systems provided read-only live tools, while MIT SubMIT used static sources.",
+      "evaluation": "CMS Computing Operations contributed 42 questions with 225 facts, CRAB 58 with 143 facts, and SubMIT 27 with 75 facts. The best grounded configurations reported 81–90% recall across deployments. No search interface consistently led on the common records. In CompOps, moving from GPT-6-Luna to Sol added about nine recall points at eleven times the commercial API cost. Moving from Sol to Astra added about two points at four times the cost. The authors report token use for open-weight models served locally. These figures do not measure total infrastructure or staffing costs.",
+      "limitations": "The benchmarks exclude requests without a documented answer and need not represent all incoming work. References were approved by experts, while the primary fact-level judge was cross-checked against other models. A human checked a sample of flagged statements outside the references in CompOps only. Small question sets leave modest differences unresolved. Private corpora and changing live state limit external replication. The tasks evaluate operational support in scientific computing, without measuring scientific-discovery quality or successful remediation.",
+      "availability": "The framework and the separate evaluation harness have public source repositories. The latter documents reusable grading code and example configuration. Its question sets, reference answers, knowledge-base contents and run outputs remain private. The framework documents human approval of action proposals. The paper’s comparative results concern read-only answers.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.21129",
+          "label": "arXiv submission record",
+          "locator": "v1 and submission history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.21129v1",
+          "label": "Complete versioned evaluation",
+          "locator": "Sections 3–7, Figures 1–8, Tables 1–4, and Appendices A–C on grading, paired comparisons and confidence intervals"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.21129v1",
+          "label": "Versioned primary text",
+          "locator": "Sections 5.1–5.5 on case selection, references, scoring and denominators, Section 6 on recall and cost, and Section 7.4 on scope"
+        },
+        {
+          "url": "https://github.com/archi-physics/archi/blob/3fff3b886cfaf062e12adfab6cda28ca97bf2716/README.md",
+          "label": "Pinned Archi framework README",
+          "locator": "How it works and the documented human approval boundary"
+        },
+        {
+          "url": "https://github.com/archi-physics/archi-eval/blob/27652c8e392b771c4a87451edd44b87cbea6ce21/README.md",
+          "label": "Pinned authors’ evaluation repository",
+          "locator": "Code and configuration inventory, private evaluation materials and version statement"
+        }
+      ]
+    },
+    {
+      "id": "wireless-researchers-ai-use-survey",
+      "primary_source": "https://arxiv.org/abs/2612.22136",
+      "record_ids": [
+        "wireless-researchers-ai-use-survey"
+      ],
+      "title": "Wireless Communication Researchers in the Era of AI Agents: An Analysis of Online Survey Results",
+      "version": "arXiv:2612.22136v1, submitted 14 December 2026.",
+      "reviewed": "2026-12-18",
+      "reading_status": "full-text",
+      "coverage": "Reviewed the complete six-page v1 paper, Sections I–VI, Figures 1–5, Table I, Equation 1 and references. The paper contains no appendix. The aggregate counts cover all nine questionnaire items.",
+      "methods": "In October 2026 the authors circulated an anonymous, voluntary questionnaire through LinkedIn, chat groups and email. All nine items had 310 valid responses. Five allowed one choice and four allowed multiple choices. Each percentage uses all 310 respondents as its denominator. Without linked individual answers, the authors computed minimum and maximum possible overlaps between groups from the marginal totals.",
+      "evaluation": "Of the 310 respondents, 211 worked primarily in wireless and mobile communications. Frequent AI use, defined as almost daily or more, was reported by 235. A multiple-choice question recorded 141 users of AI for ideation. A separate single-choice item found 21 who considered topic selection and idea generation the most helpful stage. Thus at least 120 of the 141 chose a different stage or none. A total of 218 selected hallucinations as a concern, implying at least 143 of the 235 frequent users shared that concern. Identifying meaningful research directions was the most commonly selected researcher role (215).",
+      "limitations": "The invitation went to the researchers’ networks and the number reached is unknown. East Asia contributed 152 responses and 140 respondents were PhD students or postdocs. Use frequency combines conversational assistants with agents. Respondents reported their activities, concerns and perceived benefits. The survey did not observe research outcomes, unaided competence, or changes over time. Aggregate bounds cannot establish individual associations, and a forced choice about greatest help says little about satisfaction with other stages.",
+      "availability": "The preprint reports item counts and percentages, selected free-text responses and the overlap calculation. The authors state that the respondent-level answer matrix was unavailable. Their suggestions for verification and researcher training are proposals. No separate software or benchmark release was identified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.22136",
+          "label": "arXiv submission record",
+          "locator": "Author metadata, v1 date and submission history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.22136v1",
+          "label": "Complete survey paper",
+          "locator": "Section III and Equation 1 on recruitment, denominators and overlap bounds; Figures 1–5 and Table I on results; Sections V–VI on proposed practices and limits"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.22136v1",
+          "label": "Versioned primary text",
+          "locator": "Sections IV.A–C and Table I on self-reported use, forced-choice benefits and researcher roles"
         }
       ]
     }

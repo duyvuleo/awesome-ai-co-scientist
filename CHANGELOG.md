@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-18
+
+- Verified the public Discovery Frontier implementation and added a tool entry linked to LC-DFT. Updated DEC-MEM to v2 after checking the experimental results against v1.
+- Added the Sci-Align decision-point study and Evidence-Driven Discovery Loops. The reviews document what transferred to unfamiliar decisions and the resources used in the model-search comparisons.
+- Added the Archi scientific computing evaluation and the wireless research survey. The former tested answers to operational questions. The latter asked volunteers how they used AI and where they found it most helpful.
+
 ## 2026-12-17
 
 - Updated ResearchWorld to v4. With uniform per-container hardware, its ten-task Claude comparison yielded seven wins, two ties and one loss. The original comparison yielded nine wins and one tie. Verified the v1.0.0 software tag.

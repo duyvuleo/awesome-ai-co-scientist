@@ -1,14 +1,70 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 157,
-    "system": 27,
-    "tool": 43,
+    "paper": 161,
+    "system": 28,
+    "tool": 45,
     "benchmark": 67
   },
   "works": [
+    {
+      "id": "evidence-driven-discovery-loops",
+      "name": "Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions",
+      "date": "2026-12-16",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "An agent records which code changes succeeded or failed, then inspects selected histories before choosing its next experiment. On 22 MLE-Lite tasks with common time limits, the authors report that Kimi K2.6 earned medals in 72.73% of runs with this approach versus 66.67% with OpenMLE-Evo. Evidence inspection and planning used additional inference: the two methods averaged 1.49 million and 0.69 million tokens per task-run, respectively.",
+      "entry_ids": [
+        "evidence-driven-discovery-loops",
+        "edl-system"
+      ],
+      "themes": [
+        "experiment-planning",
+        "experimental-feedback",
+        "machine-learning-engineering"
+      ],
+      "kinds": [
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-18"
+    },
+    {
+      "id": "sci-align",
+      "name": "Aligning scientific language-model agents at methodological decision points",
+      "date": "2026-12-15",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "The authors fine-tune a scientific agent at the point where it chooses a method. Checks derived from papers identify acceptable tool calls, and failed attempts supply training examples after correction. On nine trained decisions at new context lengths, mean first-action accuracy reached 97.6% across three seeds versus 45.1% for repeated rejection sampling. On twelve unfamiliar decisions, balanced accuracy was 55.3% versus 54.7% for the base model.",
+      "entry_ids": [
+        "sci-align"
+      ],
+      "themes": [
+        "materials-science",
+        "research-evaluation",
+        "tool-selection"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-18"
+    },
     {
       "id": "audited-discovery",
       "name": "Controlling False Discoveries via Auditing Scientific Agents",
@@ -76,15 +132,20 @@
       "kind": "paper",
       "summary": "LC-DFT chooses which candidate programs or mathematical constructions receive another batch of attempts. It scores each candidate by the best results of its previous batches and discounts shared ancestry when allocating slots. Across three Qwen3-8B runs per method, the authors report better mean final scores than individual ranking on six of nine problems, a tie on one, and worse results on both GPU kernels. Every task had an executable scoring rule.",
       "entry_ids": [
-        "lc-dft"
+        "lc-dft",
+        "discovery-frontier-tool"
       ],
       "themes": [
         "budget-allocation",
         "computational-science",
+        "experiment-tracking",
+        "scientific-computing",
+        "search",
         "test-time-search"
       ],
       "kinds": [
-        "paper"
+        "paper",
+        "tool"
       ],
       "years": [
         2026
@@ -92,8 +153,8 @@
       "categories": [
         "experimentation"
       ],
-      "has_code": false,
-      "added_on": "2026-12-16"
+      "has_code": true,
+      "added_on": "2026-12-18"
     },
     {
       "id": "eartharena",
@@ -122,6 +183,64 @@
       ],
       "has_code": false,
       "added_on": "2026-12-16"
+    },
+    {
+      "id": "wireless-researchers-ai-use-survey",
+      "name": "Wireless Communication Researchers in the Era of AI Agents: An Analysis of Online Survey Results",
+      "date": "2026-12-14",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "An anonymous survey asked 310 volunteers from a communications research community how they use AI and where it helps most. Of these, 141 selected idea generation among their uses, while 21 chose topic selection and idea generation as the most helpful stage. Another question found that 215 saw identifying meaningful research directions as a researcher role. The questionnaire grouped conversational assistants and agents, leaving the contribution of autonomous delegation unresolved.",
+      "entry_ids": [
+        "wireless-researchers-ai-use-survey"
+      ],
+      "themes": [
+        "human-ai-collaboration",
+        "ideation",
+        "research-workflows",
+        "wireless-communications"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "survey"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-18"
+    },
+    {
+      "id": "archi-scientific-computing-evaluation",
+      "name": "Evaluating AI Assistants for Scientific Computing with Archi",
+      "date": "2026-12-13",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Compares five ways for assistants to search the same operational records at three scientific computing deployments. Experts approved reference facts for 127 support questions. With access to relevant records and, where available, live services, the best setups recalled 81–90% of those facts. No retrieval interface consistently led across deployments. The evaluation measures answers to selected support requests. It leaves the correctness of actions taken on those answers untested.",
+      "entry_ids": [
+        "archi-scientific-computing-evaluation",
+        "archi-operations-framework"
+      ],
+      "themes": [
+        "research-evaluation",
+        "research-infrastructure",
+        "retrieval",
+        "scientific-computing"
+      ],
+      "kinds": [
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "infrastructure"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-18"
     },
     {
       "id": "openphysics-bench",
@@ -6014,6 +6133,68 @@
   ],
   "records": [
     {
+      "id": "evidence-driven-discovery-loops",
+      "name": "Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26017",
+      "code_url": "https://github.com/FrontisAI/OpenRSI/tree/main/EDL",
+      "summary": "An agent records which code changes succeeded or failed, then inspects selected histories before choosing its next experiment. On 22 MLE-Lite tasks with common time limits, the authors report that Kimi K2.6 earned medals in 72.73% of runs with this approach versus 66.67% with OpenMLE-Evo. Evidence inspection and planning used additional inference: the two methods averaged 1.49 million and 0.69 million tokens per task-run, respectively.",
+      "evidence": "preprint",
+      "tags": [
+        "experiment-planning",
+        "machine-learning-engineering",
+        "experimental-feedback"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.26017",
+        "https://arxiv.org/pdf/2612.26017v1",
+        "https://arxiv.org/html/2612.26017v1",
+        "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md",
+        "https://huggingface.co/datasets/Rich740804/EDL-MLE-Lite-Trajectories/blob/8e996a078f456c794d961ce5adf71df7e112f1b1/README.md"
+      ],
+      "checked": "2026-12-18",
+      "added_on": "2026-12-18",
+      "related": [
+        "edl-system"
+      ],
+      "work_id": "evidence-driven-discovery-loops",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#evidence-driven-discovery-loops",
+      "code_links": [
+        "https://github.com/FrontisAI/OpenRSI/tree/main/EDL",
+        "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md"
+      ]
+    },
+    {
+      "id": "sci-align",
+      "name": "Aligning scientific language-model agents at methodological decision points",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.25625",
+      "summary": "The authors fine-tune a scientific agent at the point where it chooses a method. Checks derived from papers identify acceptable tool calls, and failed attempts supply training examples after correction. On nine trained decisions at new context lengths, mean first-action accuracy reached 97.6% across three seeds versus 45.1% for repeated rejection sampling. On twelve unfamiliar decisions, balanced accuracy was 55.3% versus 54.7% for the base model.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "tool-selection",
+        "materials-science"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.25625",
+        "https://arxiv.org/pdf/2612.25625v1",
+        "https://arxiv.org/html/2612.25625v1"
+      ],
+      "checked": "2026-12-18",
+      "added_on": "2026-12-18",
+      "status": "arXiv v1 submitted 15 December 2026. The author-linked project page and public GitHub API returned 404 when checked on 18 December. Public code and a separately released benchmark remain unverified.",
+      "work_id": "sci-align",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#sci-align",
+      "code_links": []
+    },
+    {
       "id": "audited-discovery",
       "name": "Controlling False Discoveries via Auditing Scientific Agents",
       "kind": "paper",
@@ -6131,13 +6312,23 @@
       "sources": [
         "https://arxiv.org/abs/2612.21499",
         "https://arxiv.org/pdf/2612.21499v1",
-        "https://arxiv.org/html/2612.21499v1"
+        "https://arxiv.org/html/2612.21499v1",
+        "https://github.com/test-time-search/discovery-frontier",
+        "https://github.com/test-time-search/discovery-frontier/blob/98ad26a5c35206e747b7944dc887afb397f2544d/README.md"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "added_on": "2026-12-16",
+      "code_url": "https://github.com/test-time-search/discovery-frontier",
+      "status": "Preprint v1. The author-linked Discovery Frontier repository was verified on 18 December 2026. It documents both the DFT ranking method and the LC-DFT allocation method.",
+      "related": [
+        "discovery-frontier-tool"
+      ],
       "work_id": "lc-dft",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#lc-dft",
-      "code_links": []
+      "code_links": [
+        "https://github.com/test-time-search/discovery-frontier",
+        "https://github.com/test-time-search/discovery-frontier/blob/98ad26a5c35206e747b7944dc887afb397f2544d/README.md"
+      ]
     },
     {
       "id": "eartharena",
@@ -6166,6 +6357,72 @@
       "work_id": "eartharena",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#eartharena",
       "code_links": []
+    },
+    {
+      "id": "wireless-researchers-ai-use-survey",
+      "name": "Wireless Communication Researchers in the Era of AI Agents: An Analysis of Online Survey Results",
+      "kind": "paper",
+      "category": "survey",
+      "year": 2026,
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22136",
+      "summary": "An anonymous survey asked 310 volunteers from a communications research community how they use AI and where it helps most. Of these, 141 selected idea generation among their uses, while 21 chose topic selection and idea generation as the most helpful stage. Another question found that 215 saw identifying meaningful research directions as a researcher role. The questionnaire grouped conversational assistants and agents, leaving the contribution of autonomous delegation unresolved.",
+      "evidence": "preprint",
+      "tags": [
+        "research-workflows",
+        "human-ai-collaboration",
+        "ideation",
+        "wireless-communications"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.22136",
+        "https://arxiv.org/pdf/2612.22136v1",
+        "https://arxiv.org/html/2612.22136v1"
+      ],
+      "checked": "2026-12-18",
+      "added_on": "2026-12-18",
+      "work_id": "wireless-researchers-ai-use-survey",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#wireless-researchers-ai-use-survey",
+      "code_links": []
+    },
+    {
+      "id": "archi-scientific-computing-evaluation",
+      "name": "Evaluating AI Assistants for Scientific Computing with Archi",
+      "kind": "paper",
+      "category": "infrastructure",
+      "year": 2026,
+      "date": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.21129",
+      "code_url": "https://github.com/archi-physics/archi-eval",
+      "summary": "Compares five ways for assistants to search the same operational records at three scientific computing deployments. Experts approved reference facts for 127 support questions. With access to relevant records and, where available, live services, the best setups recalled 81–90% of those facts. No retrieval interface consistently led across deployments. The evaluation measures answers to selected support requests. It leaves the correctness of actions taken on those answers untested.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-computing",
+        "research-infrastructure",
+        "retrieval",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.21129",
+        "https://arxiv.org/pdf/2612.21129v1",
+        "https://arxiv.org/html/2612.21129v1",
+        "https://github.com/archi-physics/archi-eval",
+        "https://github.com/archi-physics/archi-eval/blob/27652c8e392b771c4a87451edd44b87cbea6ce21/README.md",
+        "https://github.com/archi-physics/archi"
+      ],
+      "related": [
+        "archi-operations-framework"
+      ],
+      "status": "arXiv v1, submitted 13 December 2026. No archival publication for this evaluation was verified. The authors publicly document the harness and withhold the operational question sets, references, corpora and run outputs.",
+      "checked": "2026-12-18",
+      "added_on": "2026-12-18",
+      "work_id": "archi-scientific-computing-evaluation",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#archi-scientific-computing-evaluation",
+      "code_links": [
+        "https://github.com/archi-physics/archi-eval",
+        "https://github.com/archi-physics/archi-eval/blob/27652c8e392b771c4a87451edd44b87cbea6ce21/README.md",
+        "https://github.com/archi-physics/archi"
+      ]
     },
     {
       "year": 2026,
@@ -6567,15 +6824,16 @@
       "sources": [
         "https://arxiv.org/abs/2612.14007",
         "https://arxiv.org/pdf/2612.14007v1",
-        "https://arxiv.org/html/2612.14007v1"
+        "https://arxiv.org/html/2612.14007v1",
+        "https://arxiv.org/pdf/2612.14007v2"
       ],
       "related": [
         "aide-tool",
         "mle-bench"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-18",
       "added_on": "2026-12-16",
-      "status": "arXiv v1, submitted 8 December 2026. The author-linked repository returned 404 on its public page and API. A usable software release or individual proceedings record was unverified.",
+      "status": "First submitted 8 December 2026 and revised 16 December. Comparing the two manuscripts confirmed the same experimental results in v2. The named public code repository remained unavailable on 18 December.",
       "work_id": "dec-mem",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#dec-mem",
       "code_links": []
@@ -8452,6 +8710,46 @@
       "work_id": "re-search",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#re-search",
       "code_links": []
+    },
+    {
+      "id": "archi-operations-framework",
+      "name": "Archi scientific computing operations framework",
+      "kind": "tool",
+      "category": "infrastructure",
+      "year": 2026,
+      "date": "2026-11-09",
+      "url": "https://github.com/archi-physics/archi",
+      "paper_url": "https://arxiv.org/abs/2612.21129",
+      "summary": "Gives scientific computing support teams a common knowledge base and interfaces for asking questions about facility operations. The public framework documents assistants that retrieve supporting material and draft proposals for a person to approve. A separate evaluation harness grades answers against reference facts supplied by the operator. The paper tested question answering at CMS and MIT facilities. Operational changes themselves were outside that evaluation.",
+      "evidence": "project",
+      "tags": [
+        "research-infrastructure",
+        "scientific-computing",
+        "retrieval",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/archi-physics/archi",
+        "https://github.com/archi-physics/archi/blob/3fff3b886cfaf062e12adfab6cda28ca97bf2716/README.md",
+        "https://github.com/archi-physics/archi/releases/tag/v3.0.2",
+        "https://github.com/archi-physics/archi-eval/blob/27652c8e392b771c4a87451edd44b87cbea6ce21/README.md",
+        "https://arxiv.org/abs/2612.21129",
+        "https://arxiv.org/pdf/2612.21129v1"
+      ],
+      "related": [
+        "archi-scientific-computing-evaluation"
+      ],
+      "checked": "2026-12-18",
+      "added_on": "2026-12-18",
+      "status": "Date identifies the public v3.0.2 release. The framework README was checked at 3fff3b886cfaf062e12adfab6cda28ca97bf2716. The paper’s evaluation harness is a separate public snapshot. The study does not specify that this framework revision was installed at all three deployments.",
+      "work_id": "archi-scientific-computing-evaluation",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#archi-operations-framework",
+      "code_links": [
+        "https://github.com/archi-physics/archi",
+        "https://github.com/archi-physics/archi/blob/3fff3b886cfaf062e12adfab6cda28ca97bf2716/README.md",
+        "https://github.com/archi-physics/archi/releases/tag/v3.0.2",
+        "https://github.com/archi-physics/archi-eval/blob/27652c8e392b771c4a87451edd44b87cbea6ce21/README.md"
+      ]
     },
     {
       "id": "autohrs-benchmark",
@@ -12732,6 +13030,41 @@
       ]
     },
     {
+      "id": "discovery-frontier-tool",
+      "name": "Discovery Frontier",
+      "kind": "tool",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/test-time-search/discovery-frontier",
+      "paper_url": "https://arxiv.org/abs/2612.21499",
+      "summary": "Lets researchers compare how search methods allocate a batch of new attempts across candidate solutions. DFT ranks candidates using the outcomes of earlier attempts. LC-DFT also discounts candidates with shared ancestry when filling the batch. The public repository provides method configurations, search diagnostics and selected programs produced by the experiments.",
+      "evidence": "project",
+      "tags": [
+        "search",
+        "experiment-tracking",
+        "scientific-computing",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/test-time-search/discovery-frontier",
+        "https://github.com/test-time-search/discovery-frontier/blob/98ad26a5c35206e747b7944dc887afb397f2544d/README.md",
+        "https://arxiv.org/abs/2612.21499"
+      ],
+      "related": [
+        "lc-dft"
+      ],
+      "checked": "2026-12-18",
+      "added_on": "2026-12-18",
+      "status": "Public Apache-2.0 repository inspected at 98ad26a5c35206e747b7944dc887afb397f2544d. The paper reports the experimental outcomes. The code and diagnostic tools were inspected without running a search.",
+      "work_id": "lc-dft",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#discovery-frontier-tool",
+      "code_links": [
+        "https://github.com/test-time-search/discovery-frontier",
+        "https://github.com/test-time-search/discovery-frontier/blob/98ad26a5c35206e747b7944dc887afb397f2544d/README.md"
+      ]
+    },
+    {
       "year": 2026,
       "added_on": "2026-12-11",
       "checked": "2026-12-11",
@@ -12898,6 +13231,47 @@
         "https://github.com/tianyi-lab/EpiCompass/blob/84f2dd61daf147947c0f51671df0d44c64a4389e/epicompass/session.py",
         "https://github.com/tianyi-lab/EpiCompass/blob/84f2dd61daf147947c0f51671df0d44c64a4389e/epicompass/selection.py",
         "https://github.com/tianyi-lab/EpiCompass/blob/84f2dd61daf147947c0f51671df0d44c64a4389e/epicompass/explore.py"
+      ]
+    },
+    {
+      "id": "edl-system",
+      "name": "Evidence-Driven Discovery Loop (EDL)",
+      "kind": "system",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/FrontisAI/OpenRSI/tree/main/EDL",
+      "paper_url": "https://arxiv.org/abs/2612.26017",
+      "summary": "Searches for better implementations of a supplied ML task. It groups previous trials by algorithmic approach and links each change to its outcome and cost. A controller reads selected histories and code, then chooses which implementation to refine, combine or replace. The public release includes MLE-Lite, AI4AI-Bench and nanoGPT implementations. The authors provide their MLE-Lite search records separately.",
+      "evidence": "project",
+      "tags": [
+        "experiment-planning",
+        "machine-learning-engineering",
+        "experimental-feedback"
+      ],
+      "sources": [
+        "https://github.com/FrontisAI/OpenRSI/tree/main/EDL",
+        "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md",
+        "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/discovery/README.md",
+        "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/ai4ai-bench/README.md",
+        "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/nanogpt/README.md",
+        "https://huggingface.co/datasets/Rich740804/EDL-MLE-Lite-Trajectories/blob/8e996a078f456c794d961ce5adf71df7e112f1b1/README.md",
+        "https://arxiv.org/abs/2612.26017"
+      ],
+      "checked": "2026-12-18",
+      "added_on": "2026-12-18",
+      "related": [
+        "evidence-driven-discovery-loops"
+      ],
+      "status": "The OpenRSI repository contains a distinct EDL component at revision 796f97fe727ecca29b5f4a72f0c722fa5ad8141d. Its documentation identifies the NatureBench Lite launcher as outside the release. The first EDL commit is dated 9 December 2026. Its public release day was not independently established.",
+      "work_id": "evidence-driven-discovery-loops",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#edl-system",
+      "code_links": [
+        "https://github.com/FrontisAI/OpenRSI/tree/main/EDL",
+        "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md",
+        "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/discovery/README.md",
+        "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/ai4ai-bench/README.md",
+        "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/nanogpt/README.md"
       ]
     },
     {
@@ -15852,19 +16226,19 @@
   ],
   "themes": [
     {
+      "id": "research-evaluation",
+      "label": "Research evaluation",
+      "count": 42
+    },
+    {
       "id": "verification",
       "label": "Verification",
       "count": 42
     },
     {
-      "id": "research-evaluation",
-      "label": "Research evaluation",
-      "count": 40
-    },
-    {
       "id": "human-ai-collaboration",
       "label": "Human–AI collaboration",
-      "count": 28
+      "count": 29
     },
     {
       "id": "machine-learning",
@@ -15932,6 +16306,11 @@
       "count": 10
     },
     {
+      "id": "ideation",
+      "label": "Ideation",
+      "count": 10
+    },
+    {
       "id": "scientific-software",
       "label": "Scientific software",
       "count": 10
@@ -15947,8 +16326,8 @@
       "count": 9
     },
     {
-      "id": "ideation",
-      "label": "Ideation",
+      "id": "scientific-computing",
+      "label": "Scientific computing",
       "count": 9
     },
     {
@@ -15967,8 +16346,18 @@
       "count": 8
     },
     {
+      "id": "materials-science",
+      "label": "Materials science",
+      "count": 8
+    },
+    {
       "id": "reproducibility",
       "label": "Reproducibility",
+      "count": 8
+    },
+    {
+      "id": "retrieval",
+      "label": "Retrieval",
       "count": 8
     },
     {
@@ -15982,11 +16371,6 @@
       "count": 7
     },
     {
-      "id": "materials-science",
-      "label": "Materials science",
-      "count": 7
-    },
-    {
       "id": "novelty",
       "label": "Novelty",
       "count": 7
@@ -15997,18 +16381,13 @@
       "count": 7
     },
     {
-      "id": "retrieval",
-      "label": "Retrieval",
-      "count": 7
-    },
-    {
-      "id": "scientific-computing",
-      "label": "Scientific computing",
-      "count": 7
-    },
-    {
       "id": "evolutionary-search",
       "label": "Evolutionary search",
+      "count": 6
+    },
+    {
+      "id": "experiment-tracking",
+      "label": "Experiment tracking",
       "count": 6
     },
     {
@@ -16024,11 +16403,6 @@
     {
       "id": "experiment-design",
       "label": "Experiment design",
-      "count": 5
-    },
-    {
-      "id": "experiment-tracking",
-      "label": "Experiment tracking",
       "count": 5
     },
     {
@@ -16149,6 +16523,11 @@
     {
       "id": "reinforcement-learning",
       "label": "Reinforcement learning",
+      "count": 3
+    },
+    {
+      "id": "research-workflows",
+      "label": "Research workflows",
       "count": 3
     },
     {
@@ -16337,6 +16716,11 @@
       "count": 2
     },
     {
+      "id": "research-infrastructure",
+      "label": "Research infrastructure",
+      "count": 2
+    },
+    {
       "id": "research-lifecycle",
       "label": "Research lifecycle",
       "count": 2
@@ -16349,11 +16733,6 @@
     {
       "id": "research-workflow",
       "label": "Research workflow",
-      "count": 2
-    },
-    {
-      "id": "research-workflows",
-      "label": "Research workflows",
       "count": 2
     },
     {
@@ -16702,8 +17081,18 @@
       "count": 1
     },
     {
+      "id": "experiment-planning",
+      "label": "Experiment planning",
+      "count": 1
+    },
+    {
       "id": "experiment-verification",
       "label": "Experiment verification",
+      "count": 1
+    },
+    {
+      "id": "experimental-feedback",
+      "label": "Experimental feedback",
       "count": 1
     },
     {
@@ -16899,6 +17288,11 @@
     {
       "id": "long-horizon",
       "label": "Long horizon",
+      "count": 1
+    },
+    {
+      "id": "machine-learning-engineering",
+      "label": "Machine learning engineering",
       "count": 1
     },
     {
@@ -17177,11 +17571,6 @@
       "count": 1
     },
     {
-      "id": "research-infrastructure",
-      "label": "Research infrastructure",
-      "count": 1
-    },
-    {
       "id": "research-ingestion",
       "label": "Research ingestion",
       "count": 1
@@ -17312,6 +17701,11 @@
       "count": 1
     },
     {
+      "id": "search",
+      "label": "Search",
+      "count": 1
+    },
+    {
       "id": "self-driving-laboratories",
       "label": "Self driving laboratories",
       "count": 1
@@ -17427,6 +17821,11 @@
       "count": 1
     },
     {
+      "id": "tool-selection",
+      "label": "Tool selection",
+      "count": 1
+    },
+    {
       "id": "training",
       "label": "Training",
       "count": 1
@@ -17469,6 +17868,11 @@
     {
       "id": "web-research",
       "label": "Web research",
+      "count": 1
+    },
+    {
+      "id": "wireless-communications",
+      "label": "Wireless communications",
       "count": 1
     },
     {
@@ -19726,6 +20130,86 @@
           ]
         }
       }
+    },
+    {
+      "system_id": "edl-system",
+      "short_name": "EDL",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers provide the task, evaluator, resource limits and environment. The controller selects the next experiments within those limits.",
+          "sources": [
+            "https://arxiv.org/pdf/2612.26017v1"
+          ],
+          "basis": "paper-report"
+        },
+        "hypothesis_generation": {
+          "text": "The controller proposes a concrete code change and its intended mechanism, chooses source implementations and specifies what to preserve or check.",
+          "sources": [
+            "https://arxiv.org/html/2612.26017v1"
+          ],
+          "basis": "paper-report"
+        },
+        "experiment_execution": {
+          "text": "The outer loop passes plans to coding workers and records implementation, evaluation and repair. Results from the committed experiments inform the next round.",
+          "sources": [
+            "https://arxiv.org/html/2612.26017v1"
+          ],
+          "basis": "paper-report"
+        },
+        "memory": {
+          "text": "A trial journal retains successes, failures and costs, indexed by algorithmic direction. The next controller can retrieve detailed histories behind the summaries.",
+          "sources": [
+            "https://arxiv.org/html/2612.26017v1"
+          ],
+          "basis": "paper-report"
+        },
+        "verification": {
+          "text": "The planner checks proposed source roles and available execution slots. Validation scores guide search, followed by separate final submission evaluations on MLE-Lite.",
+          "sources": [
+            "https://arxiv.org/html/2612.26017v1",
+            "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/discovery/README.md"
+          ],
+          "basis": "paper-report"
+        },
+        "available_code": {
+          "text": "Public implementations and guides cover MLE-Lite, AI4AI-Bench and nanoGPT. The authors document the NatureBench Lite launcher as outside the release.",
+          "sources": [
+            "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md"
+          ],
+          "basis": "project-documentation"
+        },
+        "evaluation_setting": {
+          "text": "Author comparisons span 22 MLE-Lite tasks, ten selected NatureBench tasks, a nanoGPT speedrun and eight AI4AI-Bench tasks, with different budgets for each setting.",
+          "sources": [
+            "https://arxiv.org/pdf/2612.26017v1"
+          ],
+          "basis": "paper-report"
+        }
+      },
+      "limitations": "Results depend on executable task objectives and task-specific grouping. Equal search-time caps can permit substantial differences in token consumption.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.26017v1",
+          "label": "Complete v1 paper",
+          "locator": "Sections 3–5 and Appendix D.1 on tasks, resource limits and final submission evaluation"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.26017v1",
+          "label": "Versioned v1 methods and appendices",
+          "locator": "Sections 4.1–4.2, Appendices C.1–C.4 and D.1 on trial storage, planning and feedback"
+        },
+        {
+          "url": "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md",
+          "label": "Pinned EDL release README",
+          "locator": "Run an experiment and Follow a planning round"
+        },
+        {
+          "url": "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/discovery/README.md",
+          "label": "MLE-Lite guide at the reviewed revision",
+          "locator": "Prepare the benchmark input and Run an experiment"
+        }
+      ],
+      "checked": "2026-12-18"
     }
   ]
 }

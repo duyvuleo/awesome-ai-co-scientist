@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-17",
+  "reviewed": "2026-12-18",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -2077,6 +2077,86 @@
           ]
         }
       }
+    },
+    {
+      "system_id": "edl-system",
+      "short_name": "EDL",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers provide the task, evaluator, resource limits and environment. The controller selects the next experiments within those limits.",
+          "sources": [
+            "https://arxiv.org/pdf/2612.26017v1"
+          ],
+          "basis": "paper-report"
+        },
+        "hypothesis_generation": {
+          "text": "The controller proposes a concrete code change and its intended mechanism, chooses source implementations and specifies what to preserve or check.",
+          "sources": [
+            "https://arxiv.org/html/2612.26017v1"
+          ],
+          "basis": "paper-report"
+        },
+        "experiment_execution": {
+          "text": "The outer loop passes plans to coding workers and records implementation, evaluation and repair. Results from the committed experiments inform the next round.",
+          "sources": [
+            "https://arxiv.org/html/2612.26017v1"
+          ],
+          "basis": "paper-report"
+        },
+        "memory": {
+          "text": "A trial journal retains successes, failures and costs, indexed by algorithmic direction. The next controller can retrieve detailed histories behind the summaries.",
+          "sources": [
+            "https://arxiv.org/html/2612.26017v1"
+          ],
+          "basis": "paper-report"
+        },
+        "verification": {
+          "text": "The planner checks proposed source roles and available execution slots. Validation scores guide search, followed by separate final submission evaluations on MLE-Lite.",
+          "sources": [
+            "https://arxiv.org/html/2612.26017v1",
+            "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/discovery/README.md"
+          ],
+          "basis": "paper-report"
+        },
+        "available_code": {
+          "text": "Public implementations and guides cover MLE-Lite, AI4AI-Bench and nanoGPT. The authors document the NatureBench Lite launcher as outside the release.",
+          "sources": [
+            "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md"
+          ],
+          "basis": "project-documentation"
+        },
+        "evaluation_setting": {
+          "text": "Author comparisons span 22 MLE-Lite tasks, ten selected NatureBench tasks, a nanoGPT speedrun and eight AI4AI-Bench tasks, with different budgets for each setting.",
+          "sources": [
+            "https://arxiv.org/pdf/2612.26017v1"
+          ],
+          "basis": "paper-report"
+        }
+      },
+      "limitations": "Results depend on executable task objectives and task-specific grouping. Equal search-time caps can permit substantial differences in token consumption.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.26017v1",
+          "label": "Complete v1 paper",
+          "locator": "Sections 3–5 and Appendix D.1 on tasks, resource limits and final submission evaluation"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.26017v1",
+          "label": "Versioned v1 methods and appendices",
+          "locator": "Sections 4.1–4.2, Appendices C.1–C.4 and D.1 on trial storage, planning and feedback"
+        },
+        {
+          "url": "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md",
+          "label": "Pinned EDL release README",
+          "locator": "Run an experiment and Follow a planning round"
+        },
+        {
+          "url": "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/discovery/README.md",
+          "label": "MLE-Lite guide at the reviewed revision",
+          "locator": "Prepare the benchmark input and Run an experiment"
+        }
+      ],
+      "checked": "2026-12-18"
     }
   ]
 }

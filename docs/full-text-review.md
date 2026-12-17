@@ -9,7 +9,7 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 190 |
+| Full text appraised | 194 |
 | Partial appraisal; access gaps | 10 |
 | Appraisal incomplete | 1 |
 
@@ -23,10 +23,14 @@ Order follows associated catalog dates; these are not inferred publication dates
 
 | Catalog date | Work | Reading coverage |
 | --- | --- | --- |
+| 2026-12-16 | [Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions](#evidence-driven-discovery-loops) | Full text |
+| 2026-12-15 | [Aligning scientific language-model agents at methodological decision points](#sci-align) | Full text |
 | 2026-12-15 | [Controlling False Discoveries via Auditing Scientific Agents](#audited-discovery) | Full text |
 | 2026-12-15 | [Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes](#deeptb-pilot) | Partial |
 | 2026-12-14 | [Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery](#lc-dft) | Full text |
 | 2026-12-14 | [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](#eartharena) | Full text |
+| 2026-12-14 | [Wireless Communication Researchers in the Era of AI Agents: An Analysis of Online Survey Results](#wireless-researchers-ai-use-survey) | Full text |
+| 2026-12-13 | [Evaluating AI Assistants for Scientific Computing with Archi](#archi-scientific-computing-evaluation) | Full text |
 | 2026-12-11 | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](#openphysics-bench) | Full text |
 | 2026-12-11 | [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](#owl-auraid-2) | Full text |
 | 2026-12-11 | [PaperPush: A Toolkit and AI Companion for Scientific Publishing](#paperpush) | Full text |
@@ -225,6 +229,38 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2021 | [ASReview LAB](#asreview-tool) | Full text |
 | 2009-04-03 | [The Automation of Science (Robot Scientist Adam)](#robot-scientist-adam) | Partial |
 
+<a id="evidence-driven-discovery-loops"></a>
+
+## Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions
+
+**Version:** arXiv:2612.26017v1, submitted 16 December 2026.. **Reading status:** Full text. **Recorded:** 2026-12-18. **Coverage:** Reviewed the complete 32-page paper, Figures 1–16, Tables 1–11, references and Appendices A–D, including the fixed-operation study, controller interface and supplementary evaluations. Checked the dedicated source directory, implementation guides and metadata for the authors’ MLE-Lite search records.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The outer loop links each trial’s source code, intended change, execution result, validation score and cost, including failures. Fixed rules group similar implementations. An inner language-model controller selects what history and code to inspect and proposes changes, source roles and repeat counts. The worker implements the committed experiments, then their outcomes update the next round’s evidence without changing controller parameters. Researchers supply the task, evaluator and budget. |
+| Evaluation | MLE-Lite used 22 tasks and three searches per task and condition, with a 12-hour sandbox limit and an 18-hour combined model and sandbox limit per search. With Kimi K2.6, EDL and OpenMLE-Evo earned medals in 72.73% and 66.67% of runs, respectively. They averaged 1.49M and 0.69M tokens per task-run. In a DeepSeek ablation with the same code eligibility rule, adaptive history retrieval reached 74.24% medals versus 69.70% with histories supplied in advance. EDL had the highest mean normalized rank across ten NatureBench Lite tasks on each of three backbones. The paper also evaluates nanoGPT optimization and eight AI4AI-Bench tasks. |
+| Interpretation and limits | The shared time limits allowed different token use and numbers of attempts. In the DeepSeek comparison, the full controller used 33.5% more tokens than the variant given a fixed evidence bundle. Trial grouping was developed on MLE-Lite and required adaptation for new settings. The NatureBench rank depends on the comparison set. Benchmark gains measure improvements to supplied computational objectives. Comparisons to published results on other hardware or under other time limits cannot isolate the search policy. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.26017) — v1 publication history and authors · [Complete v1 manuscript](https://arxiv.org/pdf/2612.26017v1) — Sections 3–5, Figures 1–16, Tables 1–11 and Appendices A–D · [Versioned full text](https://arxiv.org/html/2612.26017v1) — Sections 5.1–5.4, Tables 1–4, Appendices A, D.1 and D.3–D.7 for budgets, costs, comparisons and ablations · [Pinned EDL component documentation](https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md) — Public implementations, NatureBench launcher boundary, example and reported results · [Pinned MLE-Lite implementation guide](https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/discovery/README.md) — Validation search, final submission evaluation, released model configurations · [Author-generated MLE-Lite trajectory card](https://huggingface.co/datasets/Rich740804/EDL-MLE-Lite-Trajectories/blob/8e996a078f456c794d961ce5adf71df7e112f1b1/README.md) — Model configurations, search counts, scores and DeepSeek recovery notes.
+
+Catalog: [Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions](papers.md#evidence-driven-discovery-loops) · [Evidence-Driven Discovery Loop (EDL)](systems.md#edl-system).
+
+<a id="sci-align"></a>
+
+## Aligning scientific language-model agents at methodological decision points
+
+**Version:** arXiv:2612.25625v1. **Reading status:** Full text. **Recorded:** 2026-12-18. **Coverage:** The 60-page PDF includes the main text, Methods, Figures 1–4 and Supplementary Sections S1–S6, with Figures S1–S18 and Tables S1–S46 on tool competition, reference calculations, training, transfer and extraction of decision rules.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | For nine computational method choices and their reversed conditions, the authors derive decision tables from published procedures. When an agent chooses an unsuitable tool, they keep the preceding context, supply the required tool name, resample its arguments and check the call. Fine-tuning uses an expert-written sentence about the deciding condition. Separate expert-written checks grade each policy’s first action. |
+| Evaluation | The mined checks labeled 280 of 300 evaluation contexts and matched expert checks on all 5,600 graded actions in those contexts. On the nine main decisions, each Qwen3-4B policy made 3,840 attempts across unseen history lengths of 0, 16k and 64k tokens. Branch resampling averaged 97.6% correct across three seeds, versus 45.1% for repeated rejection sampling and 33.9% for the base model. On twelve held-out decisions, the primary adapter achieved 55.3% balanced accuracy across main and reversed conditions versus 54.7% for the base model. |
+| Interpretation and limits | Episodes ended at the first action. Completed reference calculations illustrate the consequences of choosing a method, while the agent tests measure selection under specified conditions. Results on nineteen additional trained decisions used task-specified labels. The principal repeated-training comparison used 720 optimizer steps for branch resampling and 756 for rejection sampling. Where literature rules identified a default only by excluding alternatives, automated rationales often fell short of expert-written ones. |
+
+Sources: [Version and author-linked resources](https://arxiv.org/abs/2612.25625) — Submission history and Comments with project and code links. · [Main paper and full supplement](https://arxiv.org/pdf/2612.25625v1) — Methods and Figures 1–4. S1–S2 describe the evaluation, including first-action grading and reference calculations. S3.1 gives optimizer steps. Tables S12–S17 give training counts and main/reversed results. S4.7 and Table S24 distinguish zero-shot transfer from the additional training in S5.3 and Table S41. Tables S44–S46 give rule coverage, agreement and rationale ablations..
+
+Catalog: [Aligning scientific language-model agents at methodological decision points](papers.md#sci-align).
+
 <a id="audited-discovery"></a>
 
 ## Controlling False Discoveries via Auditing Scientific Agents
@@ -269,9 +305,9 @@ Catalog: [Self-Iterating Scientific Agent for Electronic-Structure and Quantum-T
 | Evaluation | With Qwen3-8B, adding lineage coverage improved the mean final score on six of nine tasks over three runs per method, tied on Circle-32 and lost on both GPU kernels. The fraction of batches reaching a shared median threshold fell on all nine. In one Erdős batch, 473 valid offspring used seven distinct inherited construction groups with coverage versus one with ranking. Overlap in constraints and search strategies alone was nearly identical. With Qwen3.8-27B, the best solution from one search per task matched or surpassed the cited 120B references on eight of ten at the stated reporting precision, with half or the same number of attempts. |
 | Interpretation and limits | AHC039 was omitted from the nine-task 8B comparison because that model found no improvement under the budget. The 27B literature comparison mixes models, initializations and published protocols. Attempt counts do not establish equal compute. Ancestry can miss equivalent solutions reached independently, and the detailed semantic analysis covers one selected batch from one run. An executable task score measures improvement on a specified objective and does not establish novelty of open-ended research ideas. |
 
-Sources: [arXiv submission record](https://arxiv.org/abs/2612.21499) — v1 history, author list and publication metadata · [Complete v1 preprint](https://arxiv.org/pdf/2612.21499v1) — Sections 2–6, Figures 1–7, Tables 1–18 and Appendices A–O; page 1 names the code repository · [Versioned full text](https://arxiv.org/html/2612.21499v1) — Sections 4.1–4.4 and Appendices C–D, G.3–G.6 and K for per-run results, semantic categories, omitted task, budget and guarantee.
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.21499) — v1 history, author list and publication metadata · [Complete v1 preprint](https://arxiv.org/pdf/2612.21499v1) — Sections 2–6, Figures 1–7, Tables 1–18 and Appendices A–O; page 1 names the code repository · [Versioned full text](https://arxiv.org/html/2612.21499v1) — Sections 4.1–4.4 and Appendices C–D, G.3–G.6 and K for per-run results, semantic categories, omitted task, budget and guarantee · [Pinned Discovery Frontier README](https://github.com/test-time-search/discovery-frontier/blob/98ad26a5c35206e747b7944dc887afb397f2544d/README.md) — Framework overview, selection methods, result artifacts and traces.
 
-Catalog: [Allocate, Don&#x27;t Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery](papers.md#lc-dft).
+Catalog: [Allocate, Don&#x27;t Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery](papers.md#lc-dft) · [Discovery Frontier](tools.md#discovery-frontier-tool).
 
 <a id="eartharena"></a>
 
@@ -288,6 +324,38 @@ Catalog: [Allocate, Don&#x27;t Just Rank: Reducing Redundancy in Test-Time Searc
 Sources: [arXiv submission record](https://arxiv.org/abs/2612.22462) — v1 identity, date and manuscript links · [Full primary article](https://arxiv.org/html/2612.22462v1) — Sections 3–5 and Tables 2–4. Section 3.1 covers case construction, and Sections 3.3–3.4 specify expert review and execution. · [Illustrated primary PDF and supplementary material](https://arxiv.org/pdf/2612.22462v1) — Appendix A distinguishes processing archived results from rerunning simulations. Appendices C, E.2–E.4 and I cover scoring, human and model audits and valid-case denominators. Tables 8–10 document acceptance criteria..
 
 Catalog: [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](papers.md#eartharena).
+
+<a id="wireless-researchers-ai-use-survey"></a>
+
+## Wireless Communication Researchers in the Era of AI Agents: An Analysis of Online Survey Results
+
+**Version:** arXiv:2612.22136v1, submitted 14 December 2026.. **Reading status:** Full text. **Recorded:** 2026-12-18. **Coverage:** Reviewed the complete six-page v1 paper, Sections I–VI, Figures 1–5, Table I, Equation 1 and references. The paper contains no appendix. The aggregate counts cover all nine questionnaire items.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | In October 2026 the authors circulated an anonymous, voluntary questionnaire through LinkedIn, chat groups and email. All nine items had 310 valid responses. Five allowed one choice and four allowed multiple choices. Each percentage uses all 310 respondents as its denominator. Without linked individual answers, the authors computed minimum and maximum possible overlaps between groups from the marginal totals. |
+| Evaluation | Of the 310 respondents, 211 worked primarily in wireless and mobile communications. Frequent AI use, defined as almost daily or more, was reported by 235. A multiple-choice question recorded 141 users of AI for ideation. A separate single-choice item found 21 who considered topic selection and idea generation the most helpful stage. Thus at least 120 of the 141 chose a different stage or none. A total of 218 selected hallucinations as a concern, implying at least 143 of the 235 frequent users shared that concern. Identifying meaningful research directions was the most commonly selected researcher role (215). |
+| Interpretation and limits | The invitation went to the researchers’ networks and the number reached is unknown. East Asia contributed 152 responses and 140 respondents were PhD students or postdocs. Use frequency combines conversational assistants with agents. Respondents reported their activities, concerns and perceived benefits. The survey did not observe research outcomes, unaided competence, or changes over time. Aggregate bounds cannot establish individual associations, and a forced choice about greatest help says little about satisfaction with other stages. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.22136) — Author metadata, v1 date and submission history · [Complete survey paper](https://arxiv.org/pdf/2612.22136v1) — Section III and Equation 1 on recruitment, denominators and overlap bounds; Figures 1–5 and Table I on results; Sections V–VI on proposed practices and limits · [Versioned primary text](https://arxiv.org/html/2612.22136v1) — Sections IV.A–C and Table I on self-reported use, forced-choice benefits and researcher roles.
+
+Catalog: [Wireless Communication Researchers in the Era of AI Agents: An Analysis of Online Survey Results](papers.md#wireless-researchers-ai-use-survey).
+
+<a id="archi-scientific-computing-evaluation"></a>
+
+## Evaluating AI Assistants for Scientific Computing with Archi
+
+**Version:** arXiv:2612.21129v1, submitted 13 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-18. **Coverage:** Read the 13-page preprint, Sections 1–8 and Appendices A–C, including Figures 1–8 and Tables 1–4. Checked public framework documentation, release metadata and the evaluation repository’s availability statement.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors consolidated each deployment’s operational sources and exposed the same records through five retrieval interfaces. Experts selected questions with checkable answers and approved each reference fact. An automated judge scored five attempts per question and configuration. Recall averages the fraction of stated facts within each question, counting failures as zero. The contradiction rate counts answered attempts with at least one contradicted reference fact. The two CMS systems provided read-only live tools, while MIT SubMIT used static sources. |
+| Evaluation | CMS Computing Operations contributed 42 questions with 225 facts, CRAB 58 with 143 facts, and SubMIT 27 with 75 facts. The best grounded configurations reported 81–90% recall across deployments. No search interface consistently led on the common records. In CompOps, moving from GPT-6-Luna to Sol added about nine recall points at eleven times the commercial API cost. Moving from Sol to Astra added about two points at four times the cost. The authors report token use for open-weight models served locally. These figures do not measure total infrastructure or staffing costs. |
+| Interpretation and limits | The benchmarks exclude requests without a documented answer and need not represent all incoming work. References were approved by experts, while the primary fact-level judge was cross-checked against other models. A human checked a sample of flagged statements outside the references in CompOps only. Small question sets leave modest differences unresolved. Private corpora and changing live state limit external replication. The tasks evaluate operational support in scientific computing, without measuring scientific-discovery quality or successful remediation. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.21129) — v1 and submission history · [Complete versioned evaluation](https://arxiv.org/pdf/2612.21129v1) — Sections 3–7, Figures 1–8, Tables 1–4, and Appendices A–C on grading, paired comparisons and confidence intervals · [Versioned primary text](https://arxiv.org/html/2612.21129v1) — Sections 5.1–5.5 on case selection, references, scoring and denominators, Section 6 on recall and cost, and Section 7.4 on scope · [Pinned Archi framework README](https://github.com/archi-physics/archi/blob/3fff3b886cfaf062e12adfab6cda28ca97bf2716/README.md) — How it works and the documented human approval boundary · [Pinned authors’ evaluation repository](https://github.com/archi-physics/archi-eval/blob/27652c8e392b771c4a87451edd44b87cbea6ce21/README.md) — Code and configuration inventory, private evaluation materials and version statement.
+
+Catalog: [Evaluating AI Assistants for Scientific Computing with Archi](papers.md#archi-scientific-computing-evaluation) · [Archi scientific computing operations framework](tools.md#archi-operations-framework).
 
 <a id="openphysics-bench"></a>
 
@@ -437,7 +505,7 @@ Catalog: [Portable Units of Knowledge for Framework-Free Scientific Agent System
 
 ## A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems
 
-**Version:** arXiv:2612.14007v1, submitted 8 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-16. **Coverage:** Reviewed the 36-page preprint, Figures 1–6, Tables 1–23 and Appendices A–L, including the definition of validity, injected faults, resource accounting, baseline adaptations and selected memory traces.
+**Version:** arXiv:2612.14007v2, revised 16 December 2026. First submitted 8 December.. **Reading status:** Full text. **Recorded:** 2026-12-18. **Coverage:** Reviewed the 36-page preprint, Figures 1–6, Tables 1–23 and Appendices A–L, including the definition of validity, injected faults, resource accounting, baseline adaptations and selected memory traces. Compared the complete v2 manuscript with v1. The revision changes front matter and typesetting. The reported methods, tables and experimental outcomes agree.
 
 | Aspect | Appraisal |
 | --- | --- |
@@ -445,7 +513,7 @@ Catalog: [Portable Units of Knowledge for Framework-Free Scientific Agent System
 | Evaluation | Table 1 uses ten seeds and 30 episodes per stream on each of three named backbones. On DeepSeek, the fraction of at-risk task–hypothesis pairs never retried after a misleading failure was 0.392 with DEC-MEM versus 0.891 with AIDE-style memory in the same loop. Their cumulative positive gains were 0.396 and 0.389. Removing DEC-MEM’s retrieval rule increased the untried fraction to 0.790. In a separate author-run test with unrestricted hypothesis choices, AIDE with GPT-OSS-120B had higher mean medal scores with DEC-MEM on each of four MLE-bench Lite tasks, using five seeds per task and equal time limits. |
 | Interpretation and limits | The controlled definition calls a hypothesis valid if its best primary-metric improvement exceeds 0.002 at one of the tested allocations. Streams with no at-risk pairs are excluded from the lock-in average. The gain score sums positive outcomes and can reward repeated successes. The per-cause analysis had only one episode labeled as a measurement failure, which DEC-MEM misclassified. Supplementary reporting also differs across tables: Table 13 refers to four backbones, while Table 14 describes three. The open-choice comparison tested one backbone and four tasks. Independent replication was unverified. |
 
-Sources: [arXiv submission record](https://arxiv.org/abs/2612.14007) — v1 date and author-provided code link · [Full versioned paper and appendices](https://arxiv.org/pdf/2612.14007v1) — Sections 3–5, Figures 1–6, Tables 1–23, Appendices E–H on task construction, resources, baselines and metrics, and I–L on attribution and traces · [Versioned primary text](https://arxiv.org/html/2612.14007v1) — Section 5.2 and Figure 3 on open-choice AIDE evaluation, Appendix E.3 on cached counterfactuals, and Tables 13–16 on denominators and component comparisons.
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.14007) — v1 date and author-provided code link · [Full versioned paper and appendices](https://arxiv.org/pdf/2612.14007v1) — Sections 3–5, Figures 1–6, Tables 1–23, Appendices E–H on task construction, resources, baselines and metrics, and I–L on attribution and traces · [Versioned primary text](https://arxiv.org/html/2612.14007v1) — Section 5.2 and Figure 3 on open-choice AIDE evaluation, Appendix E.3 on cached counterfactuals, and Tables 13–16 on denominators and component comparisons · [Revised full manuscript](https://arxiv.org/pdf/2612.14007v2) — V2 title page, Table 1, open-choice comparisons and Appendices A–L.
 
 Catalog: [A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](papers.md#dec-mem).
 

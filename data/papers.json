@@ -4190,10 +4190,17 @@
     "sources": [
       "https://arxiv.org/abs/2612.21499",
       "https://arxiv.org/pdf/2612.21499v1",
-      "https://arxiv.org/html/2612.21499v1"
+      "https://arxiv.org/html/2612.21499v1",
+      "https://github.com/test-time-search/discovery-frontier",
+      "https://github.com/test-time-search/discovery-frontier/blob/98ad26a5c35206e747b7944dc887afb397f2544d/README.md"
     ],
-    "checked": "2026-12-16",
-    "added_on": "2026-12-16"
+    "checked": "2026-12-18",
+    "added_on": "2026-12-16",
+    "code_url": "https://github.com/test-time-search/discovery-frontier",
+    "status": "Preprint v1. The author-linked Discovery Frontier repository was verified on 18 December 2026. It documents both the DFT ranking method and the LC-DFT allocation method.",
+    "related": [
+      "discovery-frontier-tool"
+    ]
   },
   {
     "id": "dec-mem",
@@ -4214,15 +4221,16 @@
     "sources": [
       "https://arxiv.org/abs/2612.14007",
       "https://arxiv.org/pdf/2612.14007v1",
-      "https://arxiv.org/html/2612.14007v1"
+      "https://arxiv.org/html/2612.14007v1",
+      "https://arxiv.org/pdf/2612.14007v2"
     ],
     "related": [
       "aide-tool",
       "mle-bench"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-18",
     "added_on": "2026-12-16",
-    "status": "arXiv v1, submitted 8 December 2026. The author-linked repository returned 404 on its public page and API. A usable software release or individual proceedings record was unverified."
+    "status": "First submitted 8 December 2026 and revised 16 December. Comparing the two manuscripts confirmed the same experimental results in v2. The named public code repository remained unavailable on 18 December."
   },
   {
     "year": 2026,
@@ -4363,5 +4371,114 @@
     "related": [
       "paperpush-tool"
     ]
+  },
+  {
+    "id": "sci-align",
+    "name": "Aligning scientific language-model agents at methodological decision points",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.25625",
+    "summary": "The authors fine-tune a scientific agent at the point where it chooses a method. Checks derived from papers identify acceptable tool calls, and failed attempts supply training examples after correction. On nine trained decisions at new context lengths, mean first-action accuracy reached 97.6% across three seeds versus 45.1% for repeated rejection sampling. On twelve unfamiliar decisions, balanced accuracy was 55.3% versus 54.7% for the base model.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "tool-selection",
+      "materials-science"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.25625",
+      "https://arxiv.org/pdf/2612.25625v1",
+      "https://arxiv.org/html/2612.25625v1"
+    ],
+    "checked": "2026-12-18",
+    "added_on": "2026-12-18",
+    "status": "arXiv v1 submitted 15 December 2026. The author-linked project page and public GitHub API returned 404 when checked on 18 December. Public code and a separately released benchmark remain unverified."
+  },
+  {
+    "id": "evidence-driven-discovery-loops",
+    "name": "Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.26017",
+    "code_url": "https://github.com/FrontisAI/OpenRSI/tree/main/EDL",
+    "summary": "An agent records which code changes succeeded or failed, then inspects selected histories before choosing its next experiment. On 22 MLE-Lite tasks with common time limits, the authors report that Kimi K2.6 earned medals in 72.73% of runs with this approach versus 66.67% with OpenMLE-Evo. Evidence inspection and planning used additional inference: the two methods averaged 1.49 million and 0.69 million tokens per task-run, respectively.",
+    "evidence": "preprint",
+    "tags": [
+      "experiment-planning",
+      "machine-learning-engineering",
+      "experimental-feedback"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.26017",
+      "https://arxiv.org/pdf/2612.26017v1",
+      "https://arxiv.org/html/2612.26017v1",
+      "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md",
+      "https://huggingface.co/datasets/Rich740804/EDL-MLE-Lite-Trajectories/blob/8e996a078f456c794d961ce5adf71df7e112f1b1/README.md"
+    ],
+    "checked": "2026-12-18",
+    "added_on": "2026-12-18",
+    "related": [
+      "edl-system"
+    ]
+  },
+  {
+    "id": "archi-scientific-computing-evaluation",
+    "name": "Evaluating AI Assistants for Scientific Computing with Archi",
+    "kind": "paper",
+    "category": "infrastructure",
+    "year": 2026,
+    "date": "2026-12-13",
+    "url": "https://arxiv.org/abs/2612.21129",
+    "code_url": "https://github.com/archi-physics/archi-eval",
+    "summary": "Compares five ways for assistants to search the same operational records at three scientific computing deployments. Experts approved reference facts for 127 support questions. With access to relevant records and, where available, live services, the best setups recalled 81–90% of those facts. No retrieval interface consistently led across deployments. The evaluation measures answers to selected support requests. It leaves the correctness of actions taken on those answers untested.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-computing",
+      "research-infrastructure",
+      "retrieval",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.21129",
+      "https://arxiv.org/pdf/2612.21129v1",
+      "https://arxiv.org/html/2612.21129v1",
+      "https://github.com/archi-physics/archi-eval",
+      "https://github.com/archi-physics/archi-eval/blob/27652c8e392b771c4a87451edd44b87cbea6ce21/README.md",
+      "https://github.com/archi-physics/archi"
+    ],
+    "related": [
+      "archi-operations-framework"
+    ],
+    "status": "arXiv v1, submitted 13 December 2026. No archival publication for this evaluation was verified. The authors publicly document the harness and withhold the operational question sets, references, corpora and run outputs.",
+    "checked": "2026-12-18",
+    "added_on": "2026-12-18"
+  },
+  {
+    "id": "wireless-researchers-ai-use-survey",
+    "name": "Wireless Communication Researchers in the Era of AI Agents: An Analysis of Online Survey Results",
+    "kind": "paper",
+    "category": "survey",
+    "year": 2026,
+    "date": "2026-12-14",
+    "url": "https://arxiv.org/abs/2612.22136",
+    "summary": "An anonymous survey asked 310 volunteers from a communications research community how they use AI and where it helps most. Of these, 141 selected idea generation among their uses, while 21 chose topic selection and idea generation as the most helpful stage. Another question found that 215 saw identifying meaningful research directions as a researcher role. The questionnaire grouped conversational assistants and agents, leaving the contribution of autonomous delegation unresolved.",
+    "evidence": "preprint",
+    "tags": [
+      "research-workflows",
+      "human-ai-collaboration",
+      "ideation",
+      "wireless-communications"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.22136",
+      "https://arxiv.org/pdf/2612.22136v1",
+      "https://arxiv.org/html/2612.22136v1"
+    ],
+    "checked": "2026-12-18",
+    "added_on": "2026-12-18"
   }
 ]

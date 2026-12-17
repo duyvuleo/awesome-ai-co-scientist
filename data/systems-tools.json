@@ -2097,5 +2097,98 @@
       "paperpush"
     ],
     "status": "The first PyPI release, 0.1.0, dates to 29 July 2026. Version 0.7.3 was publicly released on 4 December. The evaluated 0.7.0 package declared BSD-2-Clause. The 0.7.3 release declares GPL-3.0-only for the toolkit and separate terms for bundled fonts."
+  },
+  {
+    "id": "edl-system",
+    "name": "Evidence-Driven Discovery Loop (EDL)",
+    "kind": "system",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/FrontisAI/OpenRSI/tree/main/EDL",
+    "paper_url": "https://arxiv.org/abs/2612.26017",
+    "summary": "Searches for better implementations of a supplied ML task. It groups previous trials by algorithmic approach and links each change to its outcome and cost. A controller reads selected histories and code, then chooses which implementation to refine, combine or replace. The public release includes MLE-Lite, AI4AI-Bench and nanoGPT implementations. The authors provide their MLE-Lite search records separately.",
+    "evidence": "project",
+    "tags": [
+      "experiment-planning",
+      "machine-learning-engineering",
+      "experimental-feedback"
+    ],
+    "sources": [
+      "https://github.com/FrontisAI/OpenRSI/tree/main/EDL",
+      "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md",
+      "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/discovery/README.md",
+      "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/ai4ai-bench/README.md",
+      "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/nanogpt/README.md",
+      "https://huggingface.co/datasets/Rich740804/EDL-MLE-Lite-Trajectories/blob/8e996a078f456c794d961ce5adf71df7e112f1b1/README.md",
+      "https://arxiv.org/abs/2612.26017"
+    ],
+    "checked": "2026-12-18",
+    "added_on": "2026-12-18",
+    "related": [
+      "evidence-driven-discovery-loops"
+    ],
+    "status": "The OpenRSI repository contains a distinct EDL component at revision 796f97fe727ecca29b5f4a72f0c722fa5ad8141d. Its documentation identifies the NatureBench Lite launcher as outside the release. The first EDL commit is dated 9 December 2026. Its public release day was not independently established."
+  },
+  {
+    "id": "archi-operations-framework",
+    "name": "Archi scientific computing operations framework",
+    "kind": "tool",
+    "category": "infrastructure",
+    "year": 2026,
+    "date": "2026-11-09",
+    "url": "https://github.com/archi-physics/archi",
+    "paper_url": "https://arxiv.org/abs/2612.21129",
+    "summary": "Gives scientific computing support teams a common knowledge base and interfaces for asking questions about facility operations. The public framework documents assistants that retrieve supporting material and draft proposals for a person to approve. A separate evaluation harness grades answers against reference facts supplied by the operator. The paper tested question answering at CMS and MIT facilities. Operational changes themselves were outside that evaluation.",
+    "evidence": "project",
+    "tags": [
+      "research-infrastructure",
+      "scientific-computing",
+      "retrieval",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/archi-physics/archi",
+      "https://github.com/archi-physics/archi/blob/3fff3b886cfaf062e12adfab6cda28ca97bf2716/README.md",
+      "https://github.com/archi-physics/archi/releases/tag/v3.0.2",
+      "https://github.com/archi-physics/archi-eval/blob/27652c8e392b771c4a87451edd44b87cbea6ce21/README.md",
+      "https://arxiv.org/abs/2612.21129",
+      "https://arxiv.org/pdf/2612.21129v1"
+    ],
+    "related": [
+      "archi-scientific-computing-evaluation"
+    ],
+    "checked": "2026-12-18",
+    "added_on": "2026-12-18",
+    "status": "Date identifies the public v3.0.2 release. The framework README was checked at 3fff3b886cfaf062e12adfab6cda28ca97bf2716. The paper’s evaluation harness is a separate public snapshot. The study does not specify that this framework revision was installed at all three deployments."
+  },
+  {
+    "id": "discovery-frontier-tool",
+    "name": "Discovery Frontier",
+    "kind": "tool",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/test-time-search/discovery-frontier",
+    "paper_url": "https://arxiv.org/abs/2612.21499",
+    "summary": "Lets researchers compare how search methods allocate a batch of new attempts across candidate solutions. DFT ranks candidates using the outcomes of earlier attempts. LC-DFT also discounts candidates with shared ancestry when filling the batch. The public repository provides method configurations, search diagnostics and selected programs produced by the experiments.",
+    "evidence": "project",
+    "tags": [
+      "search",
+      "experiment-tracking",
+      "scientific-computing",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/test-time-search/discovery-frontier",
+      "https://github.com/test-time-search/discovery-frontier/blob/98ad26a5c35206e747b7944dc887afb397f2544d/README.md",
+      "https://arxiv.org/abs/2612.21499"
+    ],
+    "related": [
+      "lc-dft"
+    ],
+    "checked": "2026-12-18",
+    "added_on": "2026-12-18",
+    "status": "Public Apache-2.0 repository inspected at 98ad26a5c35206e747b7944dc887afb397f2544d. The paper reports the experimental outcomes. The code and diagnostic tools were inspected without running a search."
   }
 ]
