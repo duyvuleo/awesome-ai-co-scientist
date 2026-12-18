@@ -1,14 +1,98 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 161,
+    "paper": 165,
     "system": 28,
     "tool": 45,
-    "benchmark": 67
+    "benchmark": 68
   },
   "works": [
+    {
+      "id": "earthdatabench",
+      "name": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
+      "date": "2026-12-17",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Agents build Earth-science data products from supplied inputs in 40 paper-derived tasks. Expert-reference quality requires agreement with a reference product and comparable performance on withheld validation data. Across 1,000 outcomes with methods prescribed, the authors report 592 passing scientific-consistency checks and 150 reaching reference quality or higher. Seven exceeded the reference on two tasks, terrestrial water storage and forest height. None met the strictest improvement criteria.",
+      "entry_ids": [
+        "earthdatabench",
+        "earthdatabench-cases"
+      ],
+      "themes": [
+        "earth-observation",
+        "research-evaluation",
+        "scientific-computing"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-19"
+    },
+    {
+      "id": "estimand-aligned-hypothesis-discovery",
+      "name": "Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution",
+      "date": "2026-12-17",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Researchers specify the population quantity they want to estimate before a model proposes patterns in text. The method screens candidates, fixes the selected claims and tests them on held-out papers. In a study of ICLR submissions and reviews, human and model measurements gave the same effect direction for 23 of 24 hypotheses. The judgments concern how authors and reviewers described the research. Scientific merit requires separate assessment.",
+      "entry_ids": [
+        "estimand-aligned-hypothesis-discovery"
+      ],
+      "themes": [
+        "hypothesis-generation",
+        "peer-review",
+        "research-evaluation",
+        "statistical-inference"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "hypothesis"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-19"
+    },
+    {
+      "id": "cosmological-wavefunction-research-teams",
+      "name": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
+      "date": "2026-12-16",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "A physicist reconstructs how Codex teams investigated two cosmological wavefunctions. After an unexpected six-photon result, the researcher selected a sector for further study. Agents derived a formula for any even number of photons in that sector, explained it through electromagnetic duality and checked it at eight and ten photons. In a Yang–Mills case, dialogue about what would make a recursion useful guided the agent’s choice of construction. The evidence comes from selected episodes in two human-directed investigations.",
+      "entry_ids": [
+        "cosmological-wavefunction-research-teams"
+      ],
+      "themes": [
+        "human-ai-collaboration",
+        "theoretical-physics",
+        "verification"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-19"
+    },
     {
       "id": "evidence-driven-discovery-loops",
       "name": "Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions",
@@ -37,6 +121,34 @@
       ],
       "has_code": true,
       "added_on": "2026-12-18"
+    },
+    {
+      "id": "sciprogrambench",
+      "name": "SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?",
+      "date": "2026-12-16",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether coding agents can rebuild 25 scientific programs from documentation, with or without permission to query the original executable. Hidden checks distinguish interface behavior from scientific outputs. With executable access, the strongest configuration passed 62.8% of cases averaged across products, yet returned incorrect results in 3,196 of 19,106 science cases it answered. Most science cases use the original program as the reference. A subset uses independent evidence.",
+      "entry_ids": [
+        "sciprogrambench"
+      ],
+      "themes": [
+        "code-generation",
+        "numerical-validation",
+        "research-evaluation",
+        "scientific-software"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-19"
     },
     {
       "id": "sci-align",
@@ -6133,6 +6245,91 @@
   ],
   "records": [
     {
+      "id": "earthdatabench",
+      "name": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29183",
+      "summary": "Agents build Earth-science data products from supplied inputs in 40 paper-derived tasks. Expert-reference quality requires agreement with a reference product and comparable performance on withheld validation data. Across 1,000 outcomes with methods prescribed, the authors report 592 passing scientific-consistency checks and 150 reaching reference quality or higher. Seven exceeded the reference on two tasks, terrestrial water storage and forest height. None met the strictest improvement criteria.",
+      "evidence": "preprint",
+      "tags": [
+        "earth-observation",
+        "scientific-computing",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.29183",
+        "https://arxiv.org/html/2612.29183v1",
+        "https://arxiv.org/pdf/2612.29183v1",
+        "https://openreview.net/forum?id=9phg9cFsPx"
+      ],
+      "checked": "2026-12-19",
+      "added_on": "2026-12-19",
+      "related": [
+        "earthdatabench-cases"
+      ],
+      "status": "arXiv v1 submitted 17 December 2026. The authors report acceptance at ICLR 2027. The public OpenReview record identified the work as a conference submission when checked.",
+      "work_id": "earthdatabench",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#earthdatabench",
+      "code_links": []
+    },
+    {
+      "id": "estimand-aligned-hypothesis-discovery",
+      "name": "Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution",
+      "kind": "paper",
+      "year": 2026,
+      "date": "2026-12-17",
+      "added_on": "2026-12-19",
+      "checked": "2026-12-19",
+      "category": "hypothesis",
+      "url": "https://arxiv.org/abs/2612.28704",
+      "summary": "Researchers specify the population quantity they want to estimate before a model proposes patterns in text. The method screens candidates, fixes the selected claims and tests them on held-out papers. In a study of ICLR submissions and reviews, human and model measurements gave the same effect direction for 23 of 24 hypotheses. The judgments concern how authors and reviewers described the research. Scientific merit requires separate assessment.",
+      "evidence": "preprint",
+      "tags": [
+        "hypothesis-generation",
+        "statistical-inference",
+        "peer-review",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.28704",
+        "https://arxiv.org/pdf/2612.28704v1",
+        "https://arxiv.org/html/2612.28704v1"
+      ],
+      "status": "The authors identify the paper with ICLR 2027. An individual proceedings record remains unverified. The named repository had no public commits at review.",
+      "work_id": "estimand-aligned-hypothesis-discovery",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#estimand-aligned-hypothesis-discovery",
+      "code_links": []
+    },
+    {
+      "id": "cosmological-wavefunction-research-teams",
+      "name": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27063",
+      "summary": "A physicist reconstructs how Codex teams investigated two cosmological wavefunctions. After an unexpected six-photon result, the researcher selected a sector for further study. Agents derived a formula for any even number of photons in that sector, explained it through electromagnetic duality and checked it at eight and ten photons. In a Yang–Mills case, dialogue about what would make a recursion useful guided the agent’s choice of construction. The evidence comes from selected episodes in two human-directed investigations.",
+      "evidence": "preprint",
+      "tags": [
+        "theoretical-physics",
+        "human-ai-collaboration",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.27063",
+        "https://arxiv.org/pdf/2612.27063v1",
+        "https://arxiv.org/html/2612.27063v1"
+      ],
+      "checked": "2026-12-19",
+      "added_on": "2026-12-19",
+      "work_id": "cosmological-wavefunction-research-teams",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#cosmological-wavefunction-research-teams",
+      "code_links": []
+    },
+    {
       "id": "evidence-driven-discovery-loops",
       "name": "Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions",
       "kind": "paper",
@@ -6166,6 +6363,37 @@
         "https://github.com/FrontisAI/OpenRSI/tree/main/EDL",
         "https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md"
       ]
+    },
+    {
+      "id": "sciprogrambench",
+      "name": "SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26678",
+      "summary": "Tests whether coding agents can rebuild 25 scientific programs from documentation, with or without permission to query the original executable. Hidden checks distinguish interface behavior from scientific outputs. With executable access, the strongest configuration passed 62.8% of cases averaged across products, yet returned incorrect results in 3,196 of 19,106 science cases it answered. Most science cases use the original program as the reference. A subset uses independent evidence.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-software",
+        "research-evaluation",
+        "numerical-validation",
+        "code-generation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.26678",
+        "https://arxiv.org/html/2612.26678v1",
+        "https://arxiv.org/pdf/2612.26678v1"
+      ],
+      "related": [
+        "scienceagentbench"
+      ],
+      "checked": "2026-12-19",
+      "added_on": "2026-12-19",
+      "status": "arXiv v1, submitted 16 December 2026. The authors describe product-specific redistribution terms. A public benchmark package or dataset linked to this paper was unverified, as was an archival publication.",
+      "work_id": "sciprogrambench",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#sciprogrambench",
+      "code_links": []
     },
     {
       "id": "sci-align",
@@ -8340,6 +8568,41 @@
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#discoveryagent-scientist-centric",
       "code_links": [
         "https://github.com/owencqueen/DiscoveryAgent-code"
+      ]
+    },
+    {
+      "id": "earthdatabench-cases",
+      "name": "EarthDataBench representative cases",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-11-16",
+      "url": "https://github.com/justchenhao/EarthDataBench_Case_Samples",
+      "paper_url": "https://arxiv.org/abs/2612.29183",
+      "summary": "Seven worked cases document how to run and grade Earth-science data-production tasks. Each supplies inputs, two prompt variants, an output contract, an evaluator and reference materials that must stay outside the agent’s environment. A separate public collection lists input packages for 40 cases. The seven-case release lets researchers inspect scoring and thresholds directly. A comparable public release of the scoring materials for all 40 cases was unverified.",
+      "evidence": "project",
+      "tags": [
+        "earth-observation",
+        "scientific-computing",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://github.com/justchenhao/EarthDataBench_Case_Samples",
+        "https://github.com/justchenhao/EarthDataBench_Case_Samples/blob/1c41486aa9e29f26e0cfbd9ddc551a39b333a488/README.md",
+        "https://huggingface.co/datasets/justchenhao/EarthDataBench_pub/tree/fe2d94ec10e920210672e7a8f1986a54c64e27b0/pub",
+        "https://arxiv.org/abs/2612.29183"
+      ],
+      "checked": "2026-12-19",
+      "added_on": "2026-12-19",
+      "related": [
+        "earthdatabench"
+      ],
+      "status": "The sample repository README is dated 16 November 2026. The seven cases have individual runtime requirements. The input collection and the sample evaluators are separate artifacts.",
+      "work_id": "earthdatabench",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#earthdatabench-cases",
+      "code_links": [
+        "https://github.com/justchenhao/EarthDataBench_Case_Samples",
+        "https://github.com/justchenhao/EarthDataBench_Case_Samples/blob/1c41486aa9e29f26e0cfbd9ddc551a39b333a488/README.md"
       ]
     },
     {
@@ -16228,17 +16491,17 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 42
+      "count": 45
     },
     {
       "id": "verification",
       "label": "Verification",
-      "count": 42
+      "count": 43
     },
     {
       "id": "human-ai-collaboration",
       "label": "Human–AI collaboration",
-      "count": 29
+      "count": 30
     },
     {
       "id": "machine-learning",
@@ -16248,7 +16511,7 @@
     {
       "id": "hypothesis-generation",
       "label": "Hypothesis generation",
-      "count": 21
+      "count": 22
     },
     {
       "id": "multi-agent",
@@ -16301,6 +16564,11 @@
       "count": 11
     },
     {
+      "id": "scientific-software",
+      "label": "Scientific software",
+      "count": 11
+    },
+    {
       "id": "biomedicine",
       "label": "Biomedicine",
       "count": 10
@@ -16311,8 +16579,8 @@
       "count": 10
     },
     {
-      "id": "scientific-software",
-      "label": "Scientific software",
+      "id": "scientific-computing",
+      "label": "Scientific computing",
       "count": 10
     },
     {
@@ -16323,11 +16591,6 @@
     {
       "id": "experimentation",
       "label": "Experimentation",
-      "count": 9
-    },
-    {
-      "id": "scientific-computing",
-      "label": "Scientific computing",
       "count": 9
     },
     {
@@ -16426,6 +16689,11 @@
       "count": 5
     },
     {
+      "id": "statistical-inference",
+      "label": "Statistical inference",
+      "count": 5
+    },
+    {
       "id": "biology",
       "label": "Biology",
       "count": 4
@@ -16448,11 +16716,6 @@
     {
       "id": "scientific-workflows",
       "label": "Scientific workflows",
-      "count": 4
-    },
-    {
-      "id": "statistical-inference",
-      "label": "Statistical inference",
       "count": 4
     },
     {
@@ -16621,6 +16884,11 @@
       "count": 2
     },
     {
+      "id": "earth-observation",
+      "label": "Earth observation",
+      "count": 2
+    },
+    {
       "id": "evidence-grounding",
       "label": "Evidence grounding",
       "count": 2
@@ -16693,6 +16961,11 @@
     {
       "id": "orchestration",
       "label": "Orchestration",
+      "count": 2
+    },
+    {
+      "id": "peer-review",
+      "label": "Peer review",
       "count": 2
     },
     {
@@ -16936,6 +17209,11 @@
       "count": 1
     },
     {
+      "id": "code-generation",
+      "label": "Code generation",
+      "count": 1
+    },
+    {
       "id": "code-unreleased",
       "label": "Code unreleased",
       "count": 1
@@ -17033,11 +17311,6 @@
     {
       "id": "drug-discovery",
       "label": "Drug discovery",
-      "count": 1
-    },
-    {
-      "id": "earth-observation",
-      "label": "Earth observation",
       "count": 1
     },
     {
@@ -17401,6 +17674,11 @@
       "count": 1
     },
     {
+      "id": "numerical-validation",
+      "label": "Numerical validation",
+      "count": 1
+    },
+    {
       "id": "objective-evaluation",
       "label": "Objective evaluation",
       "count": 1
@@ -17443,11 +17721,6 @@
     {
       "id": "pdf",
       "label": "PDF",
-      "count": 1
-    },
-    {
-      "id": "peer-review",
-      "label": "Peer review",
       "count": 1
     },
     {
@@ -17816,6 +18089,11 @@
       "count": 1
     },
     {
+      "id": "theoretical-physics",
+      "label": "Theoretical physics",
+      "count": 1
+    },
+    {
       "id": "tool-creation",
       "label": "Tool creation",
       "count": 1
@@ -18036,6 +18314,17 @@
         [
           "repo2reproduce",
           "repo2rocm"
+        ]
+      ]
+    },
+    {
+      "source": "scienceagentbench",
+      "target": "sciprogrambench",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "scienceagentbench",
+          "sciprogrambench"
         ]
       ]
     },

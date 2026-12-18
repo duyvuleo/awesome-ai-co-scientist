@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Capability and evidence matrix](capability-matrix.md) · [Reproducibility reports](reproducibility.md)
 
-**Evidence reviewed: 18 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
+**Evidence reviewed: 19 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
 
 ## 1. Autonomy depends on where human work enters
 
@@ -99,6 +99,8 @@ There is also a practical tension: a single-seed runtime-coordination study foun
 **Additional evidence.** In the black-hole recoil study, agents using expert guidance underestimated their precessing-spin prediction error in one of nine reports. Raising the nine unguided estimates by 10% yielded the same count while preserving every prediction. The instructions themselves advised an upward adjustment. **Interpretation.** A decrease in underestimates alone gives limited evidence that an agent can tell which fits are accurate. Compare the size and direction of its errors against a fixed adjustment and check whether its estimates distinguish better fits from worse ones. [Recoil study, Figure 9 and Section VI-E](https://arxiv.org/html/2612.10544v1).
 
 **Additional evidence.** RECTHRY recorded the hypothesis, proposed intervention and code changes for each candidate. That history exposed an attribution error when an agent credited a retrieval gain to a scaling factor that equaled one throughout the experiment. The candidate’s measured score survived the check, but its explanation did not. **Interpretation.** After selecting a candidate that improves a metric, verify that the proposed mechanism actually changed in the executed code. A targeted comparison is still needed to measure how much that change contributed. [RECTHRY, Section 6](https://arxiv.org/pdf/2612.16576v1).
+
+**Additional evidence.** SciProgramBench tested how rebuilt software affected a second agent working on 217 tasks. The agent failed 16 tasks with the original software and 60 with the rebuilds. On 29 of the 46 tasks solved only with the originals, the agent reported an incorrect result from the rebuild as correct. The study used one downstream agent and one attempt per task and condition. **Interpretation.** A tool can return a plausible answer that survives the next agent’s checks. When evaluating replacement software, count incorrect answers that downstream users accept alongside execution failures and agreement with the original. [SciProgramBench, downstream evaluation and Appendix C.5](https://arxiv.org/pdf/2612.26678v1).
 
 ## 4. Memory, workflow adaptation, and model learning need separate tests
 

@@ -1926,5 +1926,34 @@
       "paperorchestra-tool"
     ],
     "status": "Date refers to the first preprint describing the benchmark. The separately hosted dataset card documents a downloadable archive and a metadata index for 200 papers."
+  },
+  {
+    "id": "earthdatabench-cases",
+    "name": "EarthDataBench representative cases",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-11-16",
+    "url": "https://github.com/justchenhao/EarthDataBench_Case_Samples",
+    "paper_url": "https://arxiv.org/abs/2612.29183",
+    "summary": "Seven worked cases document how to run and grade Earth-science data-production tasks. Each supplies inputs, two prompt variants, an output contract, an evaluator and reference materials that must stay outside the agent’s environment. A separate public collection lists input packages for 40 cases. The seven-case release lets researchers inspect scoring and thresholds directly. A comparable public release of the scoring materials for all 40 cases was unverified.",
+    "evidence": "project",
+    "tags": [
+      "earth-observation",
+      "scientific-computing",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://github.com/justchenhao/EarthDataBench_Case_Samples",
+      "https://github.com/justchenhao/EarthDataBench_Case_Samples/blob/1c41486aa9e29f26e0cfbd9ddc551a39b333a488/README.md",
+      "https://huggingface.co/datasets/justchenhao/EarthDataBench_pub/tree/fe2d94ec10e920210672e7a8f1986a54c64e27b0/pub",
+      "https://arxiv.org/abs/2612.29183"
+    ],
+    "checked": "2026-12-19",
+    "added_on": "2026-12-19",
+    "related": [
+      "earthdatabench"
+    ],
+    "status": "The sample repository README is dated 16 November 2026. The seven cases have individual runtime requirements. The input collection and the sample evaluators are separate artifacts."
   }
 ]

@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-19
+
+- Added EarthDataBench, its seven-case public release and SciProgramBench. The reviews cover how agents produce scientific datasets and how errors in rebuilt software affect later analyses.
+- Added a study of hypothesis discovery from ICLR reviews and submissions. It evaluates proposed claims on held-out papers and checks the direction of the estimated effects against expert annotations.
+- Added two cosmological wavefunction investigations reported in one paper. The appraisal records which questions the researcher selected, which calculations the agents checked and where they shared code.
+
 ## 2026-12-18
 
 - Verified the public Discovery Frontier implementation and added a tool entry linked to LC-DFT. Updated DEC-MEM to v2 after checking the experimental results against v1.

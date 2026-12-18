@@ -4480,5 +4480,109 @@
     ],
     "checked": "2026-12-18",
     "added_on": "2026-12-18"
+  },
+  {
+    "id": "earthdatabench",
+    "name": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-17",
+    "url": "https://arxiv.org/abs/2612.29183",
+    "summary": "Agents build Earth-science data products from supplied inputs in 40 paper-derived tasks. Expert-reference quality requires agreement with a reference product and comparable performance on withheld validation data. Across 1,000 outcomes with methods prescribed, the authors report 592 passing scientific-consistency checks and 150 reaching reference quality or higher. Seven exceeded the reference on two tasks, terrestrial water storage and forest height. None met the strictest improvement criteria.",
+    "evidence": "preprint",
+    "tags": [
+      "earth-observation",
+      "scientific-computing",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.29183",
+      "https://arxiv.org/html/2612.29183v1",
+      "https://arxiv.org/pdf/2612.29183v1",
+      "https://openreview.net/forum?id=9phg9cFsPx"
+    ],
+    "checked": "2026-12-19",
+    "added_on": "2026-12-19",
+    "related": [
+      "earthdatabench-cases"
+    ],
+    "status": "arXiv v1 submitted 17 December 2026. The authors report acceptance at ICLR 2027. The public OpenReview record identified the work as a conference submission when checked."
+  },
+  {
+    "id": "estimand-aligned-hypothesis-discovery",
+    "name": "Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution",
+    "kind": "paper",
+    "year": 2026,
+    "date": "2026-12-17",
+    "added_on": "2026-12-19",
+    "checked": "2026-12-19",
+    "category": "hypothesis",
+    "url": "https://arxiv.org/abs/2612.28704",
+    "summary": "Researchers specify the population quantity they want to estimate before a model proposes patterns in text. The method screens candidates, fixes the selected claims and tests them on held-out papers. In a study of ICLR submissions and reviews, human and model measurements gave the same effect direction for 23 of 24 hypotheses. The judgments concern how authors and reviewers described the research. Scientific merit requires separate assessment.",
+    "evidence": "preprint",
+    "tags": [
+      "hypothesis-generation",
+      "statistical-inference",
+      "peer-review",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.28704",
+      "https://arxiv.org/pdf/2612.28704v1",
+      "https://arxiv.org/html/2612.28704v1"
+    ],
+    "status": "The authors identify the paper with ICLR 2027. An individual proceedings record remains unverified. The named repository had no public commits at review."
+  },
+  {
+    "id": "cosmological-wavefunction-research-teams",
+    "name": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.27063",
+    "summary": "A physicist reconstructs how Codex teams investigated two cosmological wavefunctions. After an unexpected six-photon result, the researcher selected a sector for further study. Agents derived a formula for any even number of photons in that sector, explained it through electromagnetic duality and checked it at eight and ten photons. In a Yang–Mills case, dialogue about what would make a recursion useful guided the agent’s choice of construction. The evidence comes from selected episodes in two human-directed investigations.",
+    "evidence": "preprint",
+    "tags": [
+      "theoretical-physics",
+      "human-ai-collaboration",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.27063",
+      "https://arxiv.org/pdf/2612.27063v1",
+      "https://arxiv.org/html/2612.27063v1"
+    ],
+    "checked": "2026-12-19",
+    "added_on": "2026-12-19"
+  },
+  {
+    "id": "sciprogrambench",
+    "name": "SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-16",
+    "url": "https://arxiv.org/abs/2612.26678",
+    "summary": "Tests whether coding agents can rebuild 25 scientific programs from documentation, with or without permission to query the original executable. Hidden checks distinguish interface behavior from scientific outputs. With executable access, the strongest configuration passed 62.8% of cases averaged across products, yet returned incorrect results in 3,196 of 19,106 science cases it answered. Most science cases use the original program as the reference. A subset uses independent evidence.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-software",
+      "research-evaluation",
+      "numerical-validation",
+      "code-generation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.26678",
+      "https://arxiv.org/html/2612.26678v1",
+      "https://arxiv.org/pdf/2612.26678v1"
+    ],
+    "related": [
+      "scienceagentbench"
+    ],
+    "checked": "2026-12-19",
+    "added_on": "2026-12-19",
+    "status": "arXiv v1, submitted 16 December 2026. The authors describe product-specific redistribution terms. A public benchmark package or dataset linked to this paper was unverified, as was an archival publication."
   }
 ]

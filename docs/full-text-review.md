@@ -9,7 +9,7 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 194 |
+| Full text appraised | 198 |
 | Partial appraisal; access gaps | 10 |
 | Appraisal incomplete | 1 |
 
@@ -23,7 +23,11 @@ Order follows associated catalog dates; these are not inferred publication dates
 
 | Catalog date | Work | Reading coverage |
 | --- | --- | --- |
+| 2026-12-17 | [EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production](#earthdatabench) | Full text |
+| 2026-12-17 | [Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution](#estimand-aligned-hypothesis-discovery) | Full text |
+| 2026-12-16 | [Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory](#cosmological-wavefunction-research-teams) | Full text |
 | 2026-12-16 | [Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions](#evidence-driven-discovery-loops) | Full text |
+| 2026-12-16 | [SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?](#sciprogrambench) | Full text |
 | 2026-12-15 | [Aligning scientific language-model agents at methodological decision points](#sci-align) | Full text |
 | 2026-12-15 | [Controlling False Discoveries via Auditing Scientific Agents](#audited-discovery) | Full text |
 | 2026-12-15 | [Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes](#deeptb-pilot) | Partial |
@@ -229,6 +233,54 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2021 | [ASReview LAB](#asreview-tool) | Full text |
 | 2009-04-03 | [The Automation of Science (Robot Scientist Adam)](#robot-scientist-adam) | Partial |
 
+<a id="earthdatabench"></a>
+
+## EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production
+
+**Version:** arXiv:2612.29183v1. **Reading status:** Full text. **Recorded:** 2026-12-19. **Coverage:** Main text, Figures 1–3, Tables 1–12 and Appendices A–E, including all 40 task briefs, cumulative scoring criteria, repeated evaluations, failures, seven illustrated output comparisons and per-task resource limits.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Agents use existing inputs in an offline environment to produce files such as gridded estimates and station time series. Experts helped select feasible studies, verify reconstructions and set task-specific thresholds before the model comparison. Reference quality requires both fidelity to an expert product and comparable performance against the same withheld validation data. A higher score additionally requires a prespecified improvement. The snow-cover case uses a reconstructed reference because original predictions and weights were unavailable. |
+| Evaluation | Seventeen configurations using eleven models produced 1,000 outcomes across 25 runs of 40 prescribed-method tasks. Of 860 delivered outputs, 41 failed minimum scientific checks. Across all 1,000 outcomes, 592 passed scientific consistency and 150 reached or exceeded reference quality. Six water-storage reconstructions and one forest-height map exceeded the reference on the first improvement tier. None reached the highest tier. Four configurations ran three times each. Across six Codex models, prescribing the method increased scientific consistency by 8.1 percentage points while reference-level attainment fell by 2.5 points. |
+| Interpretation and limits | The researchers selected tasks with accessible inputs, validation records and feasible compute. The independent data test submitted products within the authors’ evaluation. The comparisons reuse the same 40 tasks, and the seven improving outcomes correspond to two tasks. The study does not establish a new scientific method or performance on newly collected observations. Agents may have seen source papers during training. |
+
+Sources: [Full paper and task specifications](https://arxiv.org/pdf/2612.29183v1) — Sections 3–4 and Tables 2–4. Appendix A.1–A.40 covers inputs, reference products and thresholds, B covers repeated runs and method guidance, C.1–C.3 gives outcome counts, D compares sample outputs and E specifies the offline runtime. · [Representative case release](https://github.com/justchenhao/EarthDataBench_Case_Samples/blob/1c41486aa9e29f26e0cfbd9ddc551a39b333a488/README.md) — README, seven listed cases, directory roles, scoring structure and integrity. · [Public case input collection](https://huggingface.co/datasets/justchenhao/EarthDataBench_pub/tree/fe2d94ec10e920210672e7a8f1986a54c64e27b0/pub) — Seven domain directories containing 40 case directories with data and manifests. · [Conference submission](https://openreview.net/forum?id=9phg9cFsPx) — ICLR 2027 submission 31274, with the same title. The arXiv Comments field reports acceptance..
+
+Catalog: [EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production](papers.md#earthdatabench) · [EarthDataBench representative cases](benchmarks.md#earthdatabench-cases).
+
+<a id="estimand-aligned-hypothesis-discovery"></a>
+
+## Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution
+
+**Version:** arXiv:2612.28704v1, submitted 17 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-19. **Coverage:** Read the 28-page manuscript, including Figures 1–14, Tables 1–7 and Appendices A–K covering the splits, statistical assumptions, measurement checks, sensitivity analyses and expert annotation protocol.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | A researcher declares the population, target quantity and design checks. A language model proposes statements that can be tested against individual documents. The authors screen those statements on validation data and freeze the chosen statements, measurement rules, directions and estimators before confirmation. They group reviews from the same paper together across splits and adjust bounds for multiple comparisons. The temporal study estimates shifts in contribution and review language. The predictive study tests how much specific judgments add to a model using rating and year. |
+| Evaluation | The ICLR panel spans 2017–2026 and contains 42,123 accepted or rejected submissions and 161,469 reviews. Ten experts supplied 3,840 initial judgments on 1,920 text–statement pairs. Effect directions agreed with the automated estimates in 23 of 24 cases, and 18 automated estimates fell within the corresponding human 95% intervals. In a separate retrospective analysis, the authors shuffled a fixed pool of 1,544 candidates 200 times. At a cosine similarity threshold of 0.85, reaching a match for each of the three highest-ranked reference statements took a median of 426 candidates, versus 1,311 for all eight. |
+| Interpretation and limits | Recovery depends on the similarity threshold and a reference set chosen from the same pool. The analysis cannot estimate how many valid discoveries were absent from that pool. Reviewer language, submission mix and scoring conventions may shift over time. Temporal associations cannot identify causal effects of AI use. The statistical bounds are conditional on the measurement rules, and expert agreement on a text label cannot establish the truth of the underlying research claim. |
+
+Sources: [Submission and author-reported venue](https://arxiv.org/abs/2612.28704) — v1 history and ICLR 2027 comment · [Full v1 manuscript and appendices](https://arxiv.org/pdf/2612.28704v1) — Sections 3 and 4, Figures 7–9, Table 1 and Appendices H.6–H.7 and K · [Versioned methods and results](https://arxiv.org/html/2612.28704v1) — Sections 3.2 and 4.4 on confirmation and annotation.
+
+Catalog: [Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution](papers.md#estimand-aligned-hypothesis-discovery).
+
+<a id="cosmological-wavefunction-research-teams"></a>
+
+## Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory
+
+**Version:** arXiv:2612.27063v1, submitted 16 December 2026.. **Reading status:** Full text. **Recorded:** 2026-12-19. **Coverage:** Reviewed all 29 pages, Sections 1–7, Figures 1–4, Tables 1–3, the data availability statement and Appendices A–B. Appendix A fixes the spinor conventions and path normalization. Appendix B records unsuccessful approaches, researcher interventions, checks and acceptance decisions.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The sole author retrospectively selected episodes from dialogues, agent sessions, research briefs, reviews and calculations. The researcher used ChatGPT Pro to develop the questions and judged when a result met the objective. After earlier four- and six-photon calculations, the researcher selected the two-negative-helicity Born–Infeld sector. A coordinator supplied those results, conventions and code. Three Codex specialists pursued the symmetry argument, a general expression and a separate check. |
+| Evaluation | The paper derives a tree-level formula at arbitrary even multiplicity for that sector in four-dimensional de Sitter space. The team compared it with calculations from the action for 19 eight-point and five ten-point configurations. One eight-point discrepancy fell from about 2.4 × 10⁻⁷ to 1.24 × 10⁻¹⁵ at higher precision. In the Yang–Mills case, the lead agent proposed a residue and uniqueness argument for a single-branch recursion of the reduced single-minus coefficient and sent it for criticism. The researcher requested examples and proof clarification before accepting the result. |
+| Interpretation and limits | The numerical checks share conventions and polarization routines with the formula calculation. They supplement the general derivation and were performed within the same team. The two-minus run records no further human physics guidance after the brief, but the researcher selected its target and supplied earlier work through the coordinator. These selected cases provide neither a controlled comparison of workflows nor an estimate of success frequency. The detailed Yang–Mills derivation is cited as work in preparation. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.27063) — v1 date, authorship and listed publication status · [Complete v1 manuscript](https://arxiv.org/pdf/2612.27063v1) — Sections 2.2–5.4, Figures 1–4, Tables 1–3, Appendices A and B.1–B.5 · [Versioned primary text](https://arxiv.org/html/2612.27063v1) — Sections 3.3, 4.1–4.2 and 5.1–5.4, acknowledgments, data availability statement, Appendix B.5 and Reference 22.
+
+Catalog: [Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory](papers.md#cosmological-wavefunction-research-teams).
+
 <a id="evidence-driven-discovery-loops"></a>
 
 ## Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions
@@ -244,6 +296,22 @@ Order follows associated catalog dates; these are not inferred publication dates
 Sources: [arXiv submission record](https://arxiv.org/abs/2612.26017) — v1 publication history and authors · [Complete v1 manuscript](https://arxiv.org/pdf/2612.26017v1) — Sections 3–5, Figures 1–16, Tables 1–11 and Appendices A–D · [Versioned full text](https://arxiv.org/html/2612.26017v1) — Sections 5.1–5.4, Tables 1–4, Appendices A, D.1 and D.3–D.7 for budgets, costs, comparisons and ablations · [Pinned EDL component documentation](https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/README.md) — Public implementations, NatureBench launcher boundary, example and reported results · [Pinned MLE-Lite implementation guide](https://github.com/FrontisAI/OpenRSI/blob/796f97fe727ecca29b5f4a72f0c722fa5ad8141d/EDL/discovery/README.md) — Validation search, final submission evaluation, released model configurations · [Author-generated MLE-Lite trajectory card](https://huggingface.co/datasets/Rich740804/EDL-MLE-Lite-Trajectories/blob/8e996a078f456c794d961ce5adf71df7e112f1b1/README.md) — Model configurations, search counts, scores and DeepSeek recovery notes.
 
 Catalog: [Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions](papers.md#evidence-driven-discovery-loops) · [Evidence-Driven Discovery Loop (EDL)](systems.md#edl-system).
+
+<a id="sciprogrambench"></a>
+
+## SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?
+
+**Version:** arXiv:2612.26678v1, submitted 16 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-19. **Coverage:** Reviewed the 22-page manuscript, Figures 1–21, Tables 1–6, and Appendices A–D on benchmark construction, harness settings, further analyses, usability and limitations.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Fifteen model-and-harness combinations each started with an empty repository, a specification and documentation for each of 25 software products. The two main conditions allowed documentation alone or additional execution-only queries to the original product. Offline graders applied prespecified numerical tolerances and checked behavior against pinned releases. Of 32,708 scored cases over 1,886 capabilities, 6,072 test program behavior and 26,636 test scientific outputs. Within the science cases, 4,825 use independent implementations, published references, analytic results or relations that the output should satisfy. The other 21,811 check agreement with the original release. |
+| Evaluation | With access to the original executable, Claude Opus 5.5 had the highest mean product-level pass rate at 62.8%, followed by GPT-6 Astra at 59.0%. The separate wrong-answer rate pools science cases that returned answers. Opus was wrong on 3,196 of 19,106 such cases (16.7%). In a downstream evaluation, one user agent attempted 217 public tasks with each original product and the best available rebuild for that product. Failures rose from 16 to 60. Of the 46 tasks solved only with the original, 29 produced a wrong answer with the rebuild that the user agent reported as correct. |
+| Interpretation and limits | Each model had one main run per product and condition. The bootstrap intervals describe variation across the product sample. The tasks cover selected features of pinned releases, and the graders test finite inputs. Agreement with the original can preserve its errors. Downstream usability was measured with one agent and one attempt per task and condition. Some public examples could have been present in model training data. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.26678) — v1 date and publication metadata · [Complete versioned paper](https://arxiv.org/pdf/2612.26678v1) — Sections 3–6, especially Tables 2–3 and Figures 3 and 6; Appendices A–D and the impact statement · [Versioned primary text](https://arxiv.org/html/2612.26678v1) — Sections 3.2–3.3 and 4.2 on independent and release-relative grading; Section 6.4 and Appendix C.5 on downstream usage, including the ScienceAgentBench tasks.
+
+Catalog: [SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?](papers.md#sciprogrambench).
 
 <a id="sci-align"></a>
 

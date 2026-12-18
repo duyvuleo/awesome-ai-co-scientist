@@ -1529,6 +1529,35 @@
       "record_ids": [
         "wireless-researchers-ai-use-survey"
       ]
+    },
+    {
+      "id": "earthdatabench",
+      "primary_source": "https://arxiv.org/abs/2612.29183",
+      "record_ids": [
+        "earthdatabench",
+        "earthdatabench-cases"
+      ]
+    },
+    {
+      "id": "estimand-aligned-hypothesis-discovery",
+      "primary_source": "https://arxiv.org/abs/2612.28704",
+      "record_ids": [
+        "estimand-aligned-hypothesis-discovery"
+      ]
+    },
+    {
+      "id": "cosmological-wavefunction-research-teams",
+      "primary_source": "https://arxiv.org/abs/2612.27063",
+      "record_ids": [
+        "cosmological-wavefunction-research-teams"
+      ]
+    },
+    {
+      "id": "sciprogrambench",
+      "primary_source": "https://arxiv.org/abs/2612.26678",
+      "record_ids": [
+        "sciprogrambench"
+      ]
     }
   ],
   "reviews": [
@@ -8091,6 +8120,144 @@
           "url": "https://arxiv.org/html/2612.22136v1",
           "label": "Versioned primary text",
           "locator": "Sections IV.A–C and Table I on self-reported use, forced-choice benefits and researcher roles"
+        }
+      ]
+    },
+    {
+      "id": "earthdatabench",
+      "primary_source": "https://arxiv.org/abs/2612.29183",
+      "record_ids": [
+        "earthdatabench",
+        "earthdatabench-cases"
+      ],
+      "title": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
+      "version": "arXiv:2612.29183v1",
+      "reviewed": "2026-12-19",
+      "reading_status": "full-text",
+      "coverage": "Main text, Figures 1–3, Tables 1–12 and Appendices A–E, including all 40 task briefs, cumulative scoring criteria, repeated evaluations, failures, seven illustrated output comparisons and per-task resource limits.",
+      "methods": "Agents use existing inputs in an offline environment to produce files such as gridded estimates and station time series. Experts helped select feasible studies, verify reconstructions and set task-specific thresholds before the model comparison. Reference quality requires both fidelity to an expert product and comparable performance against the same withheld validation data. A higher score additionally requires a prespecified improvement. The snow-cover case uses a reconstructed reference because original predictions and weights were unavailable.",
+      "evaluation": "Seventeen configurations using eleven models produced 1,000 outcomes across 25 runs of 40 prescribed-method tasks. Of 860 delivered outputs, 41 failed minimum scientific checks. Across all 1,000 outcomes, 592 passed scientific consistency and 150 reached or exceeded reference quality. Six water-storage reconstructions and one forest-height map exceeded the reference on the first improvement tier. None reached the highest tier. Four configurations ran three times each. Across six Codex models, prescribing the method increased scientific consistency by 8.1 percentage points while reference-level attainment fell by 2.5 points.",
+      "limitations": "The researchers selected tasks with accessible inputs, validation records and feasible compute. The independent data test submitted products within the authors’ evaluation. The comparisons reuse the same 40 tasks, and the seven improving outcomes correspond to two tasks. The study does not establish a new scientific method or performance on newly collected observations. Agents may have seen source papers during training.",
+      "availability": "The author's GitHub release documents seven complete inspection cases with evaluators and reference material. The pinned Hugging Face collection lists 40 case directories with input data and manifests. Public scoring materials for all 40 tasks were unverified. Source-data access and licensing vary by case.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.29183v1",
+          "label": "Full paper and task specifications",
+          "locator": "Sections 3–4 and Tables 2–4. Appendix A.1–A.40 covers inputs, reference products and thresholds, B covers repeated runs and method guidance, C.1–C.3 gives outcome counts, D compares sample outputs and E specifies the offline runtime."
+        },
+        {
+          "url": "https://github.com/justchenhao/EarthDataBench_Case_Samples/blob/1c41486aa9e29f26e0cfbd9ddc551a39b333a488/README.md",
+          "label": "Representative case release",
+          "locator": "README, seven listed cases, directory roles, scoring structure and integrity."
+        },
+        {
+          "url": "https://huggingface.co/datasets/justchenhao/EarthDataBench_pub/tree/fe2d94ec10e920210672e7a8f1986a54c64e27b0/pub",
+          "label": "Public case input collection",
+          "locator": "Seven domain directories containing 40 case directories with data and manifests."
+        },
+        {
+          "url": "https://openreview.net/forum?id=9phg9cFsPx",
+          "label": "Conference submission",
+          "locator": "ICLR 2027 submission 31274, with the same title. The arXiv Comments field reports acceptance."
+        }
+      ]
+    },
+    {
+      "id": "estimand-aligned-hypothesis-discovery",
+      "primary_source": "https://arxiv.org/abs/2612.28704",
+      "record_ids": [
+        "estimand-aligned-hypothesis-discovery"
+      ],
+      "title": "Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution",
+      "version": "arXiv:2612.28704v1, submitted 17 December 2026",
+      "reviewed": "2026-12-19",
+      "reading_status": "full-text",
+      "coverage": "Read the 28-page manuscript, including Figures 1–14, Tables 1–7 and Appendices A–K covering the splits, statistical assumptions, measurement checks, sensitivity analyses and expert annotation protocol.",
+      "methods": "A researcher declares the population, target quantity and design checks. A language model proposes statements that can be tested against individual documents. The authors screen those statements on validation data and freeze the chosen statements, measurement rules, directions and estimators before confirmation. They group reviews from the same paper together across splits and adjust bounds for multiple comparisons. The temporal study estimates shifts in contribution and review language. The predictive study tests how much specific judgments add to a model using rating and year.",
+      "evaluation": "The ICLR panel spans 2017–2026 and contains 42,123 accepted or rejected submissions and 161,469 reviews. Ten experts supplied 3,840 initial judgments on 1,920 text–statement pairs. Effect directions agreed with the automated estimates in 23 of 24 cases, and 18 automated estimates fell within the corresponding human 95% intervals. In a separate retrospective analysis, the authors shuffled a fixed pool of 1,544 candidates 200 times. At a cosine similarity threshold of 0.85, reaching a match for each of the three highest-ranked reference statements took a median of 426 candidates, versus 1,311 for all eight.",
+      "limitations": "Recovery depends on the similarity threshold and a reference set chosen from the same pool. The analysis cannot estimate how many valid discoveries were absent from that pool. Reviewer language, submission mix and scoring conventions may shift over time. Temporal associations cannot identify causal effects of AI use. The statistical bounds are conditional on the measurement rules, and expert agreement on a text label cannot establish the truth of the underlying research claim.",
+      "availability": "The paper specifies the models, statistical procedures and prompts. Its linked EA-Hypo project was publicly identifiable on GitHub but returned an empty branch list and no accessible implementation. The public OpenReview index lists a conference submission. The individual forum required browser verification.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.28704",
+          "label": "Submission and author-reported venue",
+          "locator": "v1 history and ICLR 2027 comment"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.28704v1",
+          "label": "Full v1 manuscript and appendices",
+          "locator": "Sections 3 and 4, Figures 7–9, Table 1 and Appendices H.6–H.7 and K"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.28704v1",
+          "label": "Versioned methods and results",
+          "locator": "Sections 3.2 and 4.4 on confirmation and annotation"
+        }
+      ]
+    },
+    {
+      "id": "cosmological-wavefunction-research-teams",
+      "primary_source": "https://arxiv.org/abs/2612.27063",
+      "record_ids": [
+        "cosmological-wavefunction-research-teams"
+      ],
+      "title": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
+      "version": "arXiv:2612.27063v1, submitted 16 December 2026.",
+      "reviewed": "2026-12-19",
+      "reading_status": "full-text",
+      "coverage": "Reviewed all 29 pages, Sections 1–7, Figures 1–4, Tables 1–3, the data availability statement and Appendices A–B. Appendix A fixes the spinor conventions and path normalization. Appendix B records unsuccessful approaches, researcher interventions, checks and acceptance decisions.",
+      "methods": "The sole author retrospectively selected episodes from dialogues, agent sessions, research briefs, reviews and calculations. The researcher used ChatGPT Pro to develop the questions and judged when a result met the objective. After earlier four- and six-photon calculations, the researcher selected the two-negative-helicity Born–Infeld sector. A coordinator supplied those results, conventions and code. Three Codex specialists pursued the symmetry argument, a general expression and a separate check.",
+      "evaluation": "The paper derives a tree-level formula at arbitrary even multiplicity for that sector in four-dimensional de Sitter space. The team compared it with calculations from the action for 19 eight-point and five ten-point configurations. One eight-point discrepancy fell from about 2.4 × 10⁻⁷ to 1.24 × 10⁻¹⁵ at higher precision. In the Yang–Mills case, the lead agent proposed a residue and uniqueness argument for a single-branch recursion of the reduced single-minus coefficient and sent it for criticism. The researcher requested examples and proof clarification before accepting the result.",
+      "limitations": "The numerical checks share conventions and polarization routines with the formula calculation. They supplement the general derivation and were performed within the same team. The two-minus run records no further human physics guidance after the brief, but the researcher selected its target and supplied earlier work through the coordinator. These selected cases provide neither a controlled comparison of workflows nor an estimate of success frequency. The detailed Yang–Mills derivation is cited as work in preparation.",
+      "availability": "The preprint contains the Born–Infeld derivation and accounts of the team’s work. Its data statement describes a preserved research archive intended for submission with the manuscript. A public deposit of the original conversations, session logs and verification artifacts, or a dedicated software release, could not be verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.27063",
+          "label": "arXiv submission record",
+          "locator": "v1 date, authorship and listed publication status"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.27063v1",
+          "label": "Complete v1 manuscript",
+          "locator": "Sections 2.2–5.4, Figures 1–4, Tables 1–3, Appendices A and B.1–B.5"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.27063v1",
+          "label": "Versioned primary text",
+          "locator": "Sections 3.3, 4.1–4.2 and 5.1–5.4, acknowledgments, data availability statement, Appendix B.5 and Reference 22"
+        }
+      ]
+    },
+    {
+      "id": "sciprogrambench",
+      "primary_source": "https://arxiv.org/abs/2612.26678",
+      "record_ids": [
+        "sciprogrambench"
+      ],
+      "title": "SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?",
+      "version": "arXiv:2612.26678v1, submitted 16 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-19",
+      "coverage": "Reviewed the 22-page manuscript, Figures 1–21, Tables 1–6, and Appendices A–D on benchmark construction, harness settings, further analyses, usability and limitations.",
+      "methods": "Fifteen model-and-harness combinations each started with an empty repository, a specification and documentation for each of 25 software products. The two main conditions allowed documentation alone or additional execution-only queries to the original product. Offline graders applied prespecified numerical tolerances and checked behavior against pinned releases. Of 32,708 scored cases over 1,886 capabilities, 6,072 test program behavior and 26,636 test scientific outputs. Within the science cases, 4,825 use independent implementations, published references, analytic results or relations that the output should satisfy. The other 21,811 check agreement with the original release.",
+      "evaluation": "With access to the original executable, Claude Opus 5.5 had the highest mean product-level pass rate at 62.8%, followed by GPT-6 Astra at 59.0%. The separate wrong-answer rate pools science cases that returned answers. Opus was wrong on 3,196 of 19,106 such cases (16.7%). In a downstream evaluation, one user agent attempted 217 public tasks with each original product and the best available rebuild for that product. Failures rose from 16 to 60. Of the 46 tasks solved only with the original, 29 produced a wrong answer with the rebuild that the user agent reported as correct.",
+      "limitations": "Each model had one main run per product and condition. The bootstrap intervals describe variation across the product sample. The tasks cover selected features of pinned releases, and the graders test finite inputs. Agreement with the original can preserve its errors. Downstream usability was measured with one agent and one attempt per task and condition. Some public examples could have been present in model training data.",
+      "availability": "The paper specifies product versions, case counts, grading rules and constraints on redistribution. It describes providing only the grader and results for one product whose binary cannot be redistributed. No separate author-linked release of the benchmark harness, hidden cases or dataset was verified from the public paper or artifact registries.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.26678",
+          "label": "arXiv submission record",
+          "locator": "v1 date and publication metadata"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.26678v1",
+          "label": "Complete versioned paper",
+          "locator": "Sections 3–6, especially Tables 2–3 and Figures 3 and 6; Appendices A–D and the impact statement"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.26678v1",
+          "label": "Versioned primary text",
+          "locator": "Sections 3.2–3.3 and 4.2 on independent and release-relative grading; Section 6.4 and Appendix C.5 on downstream usage, including the ScienceAgentBench tasks"
         }
       ]
     }
