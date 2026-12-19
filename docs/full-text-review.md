@@ -9,7 +9,7 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 198 |
+| Full text appraised | 202 |
 | Partial appraisal; access gaps | 10 |
 | Appraisal incomplete | 1 |
 
@@ -25,10 +25,13 @@ Order follows associated catalog dates; these are not inferred publication dates
 | --- | --- | --- |
 | 2026-12-17 | [EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production](#earthdatabench) | Full text |
 | 2026-12-17 | [Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution](#estimand-aligned-hypothesis-discovery) | Full text |
+| 2026-12-17 | [From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents](#texagent) | Full text |
 | 2026-12-16 | [Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory](#cosmological-wavefunction-research-teams) | Full text |
 | 2026-12-16 | [Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions](#evidence-driven-discovery-loops) | Full text |
 | 2026-12-16 | [SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?](#sciprogrambench) | Full text |
+| 2026-12-15 | [A cloud-based scientific agentic system for geophysics analysis](#geophysics-agent) | Full text |
 | 2026-12-15 | [Aligning scientific language-model agents at methodological decision points](#sci-align) | Full text |
+| 2026-12-15 | [Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics](#bayesian-agentic-equation-discovery) | Full text |
 | 2026-12-15 | [Controlling False Discoveries via Auditing Scientific Agents](#audited-discovery) | Full text |
 | 2026-12-15 | [Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes](#deeptb-pilot) | Partial |
 | 2026-12-14 | [Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery](#lc-dft) | Full text |
@@ -50,6 +53,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-12-07 | [A Task-Level Analysis of Terminal-Bench-Science](#terminal-bench-science-analysis) | Full text |
 | 2026-12-06 | [ResearchWorld: Evaluating and Improving AI Research Agents](#researchworld) | Full text |
 | 2026-12-04 | [Discovery Net: Aligning Incentives for Open, Cumulative AI Research](#discovery-net) | Full text |
+| 2026-12-04 | [How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones](#stormdesk) | Full text |
 | 2026-12-04 | [Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm](#repo2reproduce) | Full text |
 | 2026-12-02 | ["Alongside us and not against us": Scientists on How Scientific AI Agents Can be Developed Responsibly](#scientists-responsible-agent-development) | Full text |
 | 2026-12-02 | [AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning](#automodelx) | Full text |
@@ -265,6 +269,22 @@ Sources: [Submission and author-reported venue](https://arxiv.org/abs/2612.28704
 
 Catalog: [Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution](papers.md#estimand-aligned-hypothesis-discovery).
 
+<a id="texagent"></a>
+
+## From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents
+
+**Version:** arXiv:2612.28517v1, submitted 17 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-20. **Coverage:** Read all nine pages, including Figures 1–7, Tables 1–2 and the references. The paper has no appendix. Checked the authors’ benchmark, evaluation and runtime documentation.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors used recurring failures to revise instructions, change the order of checks or automate a check. They split 240 LaTeX development cases by repository into 120 for revision, 60 for screening and 60 for comparing frozen skills. The separate 750 test cases use 323 arXiv repositories and five DOCX fixtures. Each case scores applicable requirements for the build, consistency across files, delivery and preservation of valid content. Two task families use deterministic checks alone. The other four also use a model judge. |
+| Evaluation | The authors ran each test case three times per condition with Kimi Code and K2.6, OpenCode and DeepSeek V4 Pro, and Codex and DeepSeek V4 Pro. Mean weighted Completion rose from 0.614 without skills to 0.856 with TexAgent-Skills. In a separate blinded review of 60 test cases, two LaTeX experts gave adjudicated scores of 0.691 without skills and 0.856 with TexAgent-Skills. With Kimi Code, solver tokens per Completion point fell for build repair and rose for typesetting. |
+| Interpretation and limits | A high score can conceal a critical error such as a breach of anonymity. Token accounting omits compilation and grading. The skill revision comparison covers five rounds. Transfer varied across 80 external cases under Kimi Code and K2.6. On ten DaTikZ-v3 cases, TexAgent-Skills improved visual similarity over the matched skill but had worse TeX edit distance. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.28517) — Submission history and author comment on AAAI 2027 · [Versioned paper](https://arxiv.org/pdf/2612.28517v1) — Abstract, Sections 3–6, Figures 3–7 and Table 2, including the separate human evaluation in Section 5.2 · [TexAgentBench release](https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/README.md) — Task families, Skills and evaluation, and Repository structure · [Benchmark limitations](https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/docs/limitations.md) — Scope of the end-to-end submission reviews · [Runtime package](https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/skills/runtime/README.md) — Task roles, shared workflow and omitted development tools.
+
+Catalog: [From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents](papers.md#texagent) · [TexAgentBench](benchmarks.md#texagentbench) · [TexAgent-Skills](tools.md#texagent-skills).
+
 <a id="cosmological-wavefunction-research-teams"></a>
 
 ## Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory
@@ -313,6 +333,22 @@ Sources: [arXiv submission record](https://arxiv.org/abs/2612.26678) — v1 date
 
 Catalog: [SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?](papers.md#sciprogrambench).
 
+<a id="geophysics-agent"></a>
+
+## A cloud-based scientific agentic system for geophysics analysis
+
+**Version:** arXiv:2612.25607v1, submitted 15 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-20. **Coverage:** Reviewed all 19 pages, including Figures 1–9, Tables 1–3, Listing 1, the availability statement and references. The manuscript has no separate appendix. Also inspected the public project documentation, agent and modeling service source, and synthetic test notes.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | A researcher supplies spectra and experimental metadata. A ReAct agent calls tools that return fitted values, uncertainty estimates and flags for unresolved parameters. The paper illustrates a live request to check, fit and plot a stored series. For a separate zinc bromide experiment, scripts jointly fit transport and electrical models using outflow chemistry and spectral measurements from three electrode pairs. The reference model links electrical changes to transport at 1 Hz. The new model allows the response to vary with frequency. |
+| Evaluation | The author reports 583 test functions, 131 mutations and four synthetic scenarios. In the live example the assistant declined to attribute a conductivity rise to fluid or surface changes without pore-water data. For the scripted fit, Table 3 gives root mean square errors in imaginary conductivity change at held-out frequencies of 0.076, 0.086 and 0.117 µS/cm for the top, middle and bottom pairs, respectively. The published model gave 0.210, 0.233 and 0.147 µS/cm. When the author withheld hours 48–62 from the new model’s fit, it also had lower error than the reference at all three pairs. Both models missed the initial spike during flushing. |
+| Interpretation and limits | The comparison tests the modeling functions. Section 5.5 says the author ran the fits outside the deployed agent. The new model has more electrical parameters, and the author used held-out performance to choose modeling changes. All electrode pairs came from one column. Tests on two other salts reused the column and refit species-specific exchange constants. The results cannot identify a unique sorption mechanism or isolate the contribution of agent planning. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2612.25607) — Submission history, comments and author code link · [Complete versioned paper](https://arxiv.org/pdf/2612.25607v1) — Sections 3.1–3.7, Figure 5 and Listing 1 on interaction, history and checks. Sections 4–5, especially Tables 2–3, Figure 9 and the final paragraph of Section 5.5 on page 16. Sections 6.2–6.4 on evaluation limits. · [Pinned project README](https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/README.md) — Layout, Running, Case-study data and Not included · [Modeling service at the reviewed revision](https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/Modeling-tool/mcp_server.py) — Modeling-tool/mcp_server.py, lines 46–55 and 215–252, imports and registrations for transport and spectral coupling · [Synthetic column checks](https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/report/synthetic/README.md) — Result and After the fixes tables on the four scenarios, extra relaxation and flags.
+
+Catalog: [A cloud-based scientific agentic system for geophysics analysis](papers.md#geophysics-agent) · [Geophysics Agent](systems.md#geophysics-agent-system).
+
 <a id="sci-align"></a>
 
 ## Aligning scientific language-model agents at methodological decision points
@@ -328,6 +364,22 @@ Catalog: [SciProgramBench: Can Coding Agents Rebuild Scientific Software from Sc
 Sources: [Version and author-linked resources](https://arxiv.org/abs/2612.25625) — Submission history and Comments with project and code links. · [Main paper and full supplement](https://arxiv.org/pdf/2612.25625v1) — Methods and Figures 1–4. S1–S2 describe the evaluation, including first-action grading and reference calculations. S3.1 gives optimizer steps. Tables S12–S17 give training counts and main/reversed results. S4.7 and Table S24 distinguish zero-shot transfer from the additional training in S5.3 and Table S41. Tables S44–S46 give rule coverage, agreement and rationale ablations..
 
 Catalog: [Aligning scientific language-model agents at methodological decision points](papers.md#sci-align).
+
+<a id="bayesian-agentic-equation-discovery"></a>
+
+## Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics
+
+**Version:** arXiv:2612.25370v1, submitted 15 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-20. **Coverage:** Read the 29-page preprint, including Figures 1–10, Tables I–IV and Appendices A–I. The earlier ML4PS poster reports 60 trials and one varying coefficient. The workshop manuscript was inaccessible. The results below use the later arXiv study.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Fresh Claude Opus 5.5 agents read previous equations, scores and residuals before proposing a change. Physical checks screened the forms. Five seeds and 65 new equations entered the ranking. Each fold fitted three CAMELS simulation suites at redshift zero and pooled their coefficients into a prior for the fourth. The authors integrated over candidate coefficients separately for each held-out box and allowed another coefficient to vary only when the gain in log predictive evidence exceeded the scatter across folds. |
+| Evaluation | Across 3,726 boxes, the leading equation had a pooled mean chi-squared loss of 54.7 at the prior mean, close to the random forest’s 58.3. Fitting the scale and amplitude of distant gas ejection to each box under the learned prior lowered the equation’s loss to 7.8. The forest had no adapted comparison. SIMBA accounted for much of the separation between equations. A flat prior changed which second coefficient varied, even though the rankings under the two priors had a Spearman correlation of 0.864. |
+| Interpretation and limits | The agents saw scores from all four suites while choosing the equation. Each fold held out a suite for estimating the coefficient prior, leaving no untouched suite for evaluating the final form. The authors ran the search once under the final scoring rule. The five leading families fell within one fold standard deviation. Shared omissions in the simulators could persist in a fit to observational data. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2612.25370) — Submission history, workshop note and author repository link · [Versioned manuscript](https://arxiv.org/pdf/2612.25370v1) — Sections III–V, Figures 2–4 and Tables I–III on search, fitting and pooled losses. Sections VI–VII and Appendices A–I cover physical interpretation, priors, comparisons and search variability. · [ML4PS 2026 program](https://ml4physicalsciences.github.io/2026/) — Contribution 127, earlier title and authors · [Earlier workshop poster](https://ml4physicalsciences.github.io/2026/files/posters/ML4PS_2026_127_poster.pdf) — Methods and promotion ladder for the 60-trial study · [ML4PS submission guidelines](https://ml4physicalsciences.github.io/2026/guidelines.html) — General guidelines on non-archival status and proceedings · [Author repository at the inspected revision](https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology/blob/69b4afc345588419f5c799426a0a3ddecdbfc3a1/README.md) — CAMELS data, Agent prompts and search records, and Results · [Rescoring script](https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology/blob/69b4afc345588419f5c799426a0a3ddecdbfc3a1/reproduce.sh) — Build requirements and the score branch for a single equation under both priors.
+
+Catalog: [Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics](papers.md#bayesian-agentic-equation-discovery) · [Bayesian agentic equation discovery for subgrid physics](tools.md#subgrid-equation-scorer).
 
 <a id="audited-discovery"></a>
 
@@ -664,6 +716,22 @@ Catalog: [ResearchWorld: Evaluating and Improving AI Research Agents](papers.md#
 Sources: [Canonical arXiv record](https://arxiv.org/abs/2612.06715) — v1 submission history and code link · [Versioned primary article](https://arxiv.org/html/2612.06715v1) — Sections 2.1–2.2 on infrastructure, 3.1–3.3 on the pilot and 4.1–4.2 on limitations · [Complete 12-page v1 PDF](https://arxiv.org/pdf/2612.06715v1) — Figures 1–4 and Tables 1–3, especially the denominators, overlap and cluster filters in Tables 2–3 · [Pinned reference-implementation README](https://github.com/njallskarp/discovery_net/blob/f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d/README.md) — Starting a validator, joining a network and license.
 
 Catalog: [Discovery Net: Aligning Incentives for Open, Cumulative AI Research](papers.md#discovery-net) · [Discovery Net research ledger](tools.md#discovery-net-ledger).
+
+<a id="stormdesk"></a>
+
+## How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones
+
+**Version:** arXiv:2612.07644v2, revised 10 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-20. **Coverage:** Read all 27 pages, including Figures 1–8, Tables 1–3, the analysis plan and manifest, supplementary sections A–L, Figures S1–S4 and Tables S1–S9. Checked the public repository tree, release notes and scoring scripts.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | StormDesk uses five model calls to weigh guidance, adjust intensity, audit a draft and issue a forecast. Code constrains the adjustments. Comparisons include a single agent with five calls, fixed and basin-specific blends, and a supervised model that predicts each member’s error. Zero-shot refers to frozen model weights. The study still uses calibration from 2018–2020. The 2021–2022 pool has 1,433 cycles from 180 storms. Requiring common forecasts and observations leaves 1,282, 1,102 and 907 cycles at 24, 48 and 72 hours. |
+| Evaluation | The authors report that the 14B agent team met track equivalence margins of ±10, ±15 and ±20 km against the static blend. Intensity equivalence held only at 24 and 48 hours. At 72 hours the team averaged 209.7 km of track error, the static blend 213.7 km and the bounded supervised model 179.5 km. The team exceeded the supervised model’s error by 30.2 km on paired cases (90% storm bootstrap interval 15.6–47.1 km). An exploratory track-only model trained to imitate the supervised weights achieved 180.6 km. |
+| Interpretation and limits | The study uses historical reanalysis and best-track data. Removing names and shifting dates cannot rule out recognition of familiar trajectories. For 72-hour track error the supervised model’s 34.1 km advantage over the static blend has a 90% bootstrap interval excluding zero, while Table S5 reports a Holm-adjusted p-value of 0.0660. The evaluation script adjusts across references for each method. The supplementary table script groups tests by both method and reference. The two scripts therefore apply different corrections for multiple comparisons. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.07644) — Version dates and comments on acceptance and supplementary material · [Versioned article and supplement](https://arxiv.org/pdf/2612.07644v2) — Related Work on the Virtual Lab design, Figures 1–8, Tables 2–3, supplementary analysis manifest, sections C, E5, F, G and L.3, Tables S2 and S5 · [StormDesk release](https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/README.md) — Layout, Reproducing the paper and Data · [Paired bootstrap and equivalence](https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/paper/compute_stats.py) — Lines 63–79 and 224–247 on storm resampling, paired error differences and margins · [Evaluation script](https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/scripts/07_evaluate.py) — Lines 129–151 on paired tests and Holm adjustment per target · [Supplementary table generator](https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/paper/make_supp_tables.py) — Lines 81–108 on filtering comparisons and recomputing Holm adjustment by target and reference.
+
+Catalog: [How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones](papers.md#stormdesk) · [StormDesk](benchmarks.md#stormdesk-benchmark).
 
 <a id="repo2reproduce"></a>
 
@@ -2575,7 +2643,7 @@ Catalog: [Towards end-to-end automation of AI research](papers.md#ai-scientist-n
 
 ## An open agentic AI co-scientist for clinical and biomedical discovery
 
-**Version:** Nature Medicine Accelerated Article Preview, DOI 10.1038/s41591-026-04808-6; accepted 10 November and published 16 November 2026, pending final Version of Record; complete journal scientific supplement and reporting summary; earlier medRxiv v1 appraised 9 November 2026. **Reading status:** Full text. **Recorded:** 2026-11-22. **Coverage:** Complete accepted article, Results Cases 1–5, Methods, Table 1, all five main figures, three Extended Data figures and three Extended Data tables in the 40-page PDF. Complete 28-page scientific supplement, including Cases 6–8, Experiments 1–5, all ten tables and Supplementary Figure 1, read. Figure panels were visually inspected. The three-page scanned reporting summary was read; it is also appended to the main PDF. Source-data spreadsheets, participant datasets and execution archives were not downloaded, and no research code or systems were executed. Cited studies were not recursively reviewed.
+**Version:** Nature Medicine Accelerated Article Preview, DOI 10.1038/s41591-026-04808-6, accepted 10 November and published 16 November 2026. Includes the scientific supplement and reporting summary. Earlier medRxiv v1 appraised 9 November 2026. The journal posted the version of record on 15 December. This appraisal covers the November text.. **Reading status:** Full text. **Recorded:** 2026-11-22. **Coverage:** Complete accepted article, Results Cases 1–5, Methods, Table 1, all five main figures, three Extended Data figures and three Extended Data tables in the 40-page PDF. Complete 28-page scientific supplement, including Cases 6–8, Experiments 1–5, all ten tables and Supplementary Figure 1, read. Figure panels were visually inspected. The three-page scanned reporting summary was read; it is also appended to the main PDF. Source-data spreadsheets, participant datasets and execution archives were not downloaded, and no research code or systems were executed. Cited studies were not recursively reviewed.
 
 | Aspect | Appraisal |
 | --- | --- |
@@ -2583,7 +2651,7 @@ Catalog: [Towards end-to-end automation of AI research](papers.md#ai-scientist-n
 | Evaluation | The development denominator is 93 attempts, 88 completions and 66 data analyses; cases were selected partly by engagement and expert-review completion. The expanded article has five main and three supplementary cases. A separate strict survival rerun froze a six-protein score before evaluation on 176 withheld participants with 17 deaths from the same deduplicated cohort (c-index 0.826), distinct from the original 500-person internal-split analysis. A prespecified human–AI comparison uses one independent blinded expert: 19 findings, three shared, thirteen human-only and three AI-only; both agree on the primary FDR-null conclusion. Separate Case Study 3 experiments test repeatability, model/deployment configurations, ad hoc skill revision, iteration depth and knowledge-state withholding; some controls are shared and totals must not be added as independent experiments. |
 | Interpretation and limits | Human prompt/data refinement, selected cases and expert interpretation limit general discovery and controlled productivity claims. The strict survival result is a hidden within-cohort holdout, not external prospective clinical validation. Only one of two preregistered proteomic datasets was adjudicated; report style complicated blinding. Myeloma label randomization still yields 582 DEGs and 40% of stage comparisons above the initial 50-DEG threshold; later permutation estimates use different denominators. Corrections computed during a run can be omitted from its report. Transcriptomic mechanisms require direct functional testing. Shared-gene direction agreement coexists with low report-level gene overlap. Network-isolated benchmarks retain external Azure inference and differ in commits/images, so fully local inference and a causal network-access effect were not demonstrated. Withholding the structured knowledge state leaves logs and drafts available; same-case skill gains do not establish transfer. No independent reproduction was performed for this collection. |
 
-Sources: [Full text](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13015679/fullTextXML) — Methods; Results cases 1–4; Supplement 1 cases 5–7; Table 1 · [Supplement 1](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13015679/supplementaryFiles) — Cases 5–7, post-audit rerun and Supplementary Table 1 · [Primary article identity](https://doi.org/10.64898/2026.03.15.26348338) — medRxiv v1; complete article read through Europe PMC · [Official journal publication and version record](https://www.nature.com/articles/s41591-026-04808-6) — Title, authors, early peer-reviewed accepted-manuscript notice; About this article: accepted 10 November, published 16 November 2026 · [Complete accepted manuscript](https://www.nature.com/articles/s41591-026-04808-6_reference.pdf) — Results Cases 1–5 and Discussion, PDF pp. 8–16; Table 1, pp. 17–18; Methods, pp. 22–25; main Figures 1–5, pp. 27–31; Extended Data Figures 1–3, pp. 32–34 and Tables 1–3, pp. 35–37; appended reporting summary, pp. 38–40 · [Complete scientific Supplementary Information](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM1_ESM.pdf) — Tables 1–10; Figure 1, p. 13; Case Study 3 Experiments 1–5, pp. 12–17 (external-inference exception and deployment confounds, pp. 13–14; skills, p. 14; iteration, p. 15; KSDS, pp. 16–17); Cases 6–8, pp. 19–27 · [Reporting summary](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM2_ESM.pdf) — All three scanned pages: cohorts, exclusions, repetition, randomization, blinding, and data/code availability. Also appended to the main PDF. · [Official repository publication pointer](https://github.com/openscientist-io/openscientist/blob/fec8ffd6b44f6a66b9938979d2ff8c7f1cec9058/README.md) — README links the Nature Medicine article; matched authors, core case trajectories, 93/88/66 denominator and shared Zenodo concept support the reviewed preprint/journal equivalence. Publisher metadata has no explicit DOI relation..
+Sources: [Full text](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13015679/fullTextXML) — Methods; Results cases 1–4; Supplement 1 cases 5–7; Table 1 · [Supplement 1](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13015679/supplementaryFiles) — Cases 5–7, post-audit rerun and Supplementary Table 1 · [Primary article identity](https://doi.org/10.64898/2026.03.15.26348338) — medRxiv v1; complete article read through Europe PMC · [Official journal publication and version record](https://www.nature.com/articles/s41591-026-04808-6) — About this article, publication history. Accepted 10 November, first published 16 November, version of record 15 December 2026. · [Accepted manuscript reviewed in November (link now redirects to final PDF)](https://www.nature.com/articles/s41591-026-04808-6_reference.pdf) — Page numbers refer to the November preview. Results Cases 1–5 and Discussion, PDF pp. 8–16; Table 1, pp. 17–18; Methods, pp. 22–25; main Figures 1–5, pp. 27–31; Extended Data Figures 1–3, pp. 32–34 and Tables 1–3, pp. 35–37; appended reporting summary, pp. 38–40 · [Complete scientific Supplementary Information](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM1_ESM.pdf) — Tables 1–10; Figure 1, p. 13; Case Study 3 Experiments 1–5, pp. 12–17 (external-inference exception and deployment confounds, pp. 13–14; skills, p. 14; iteration, p. 15; KSDS, pp. 16–17); Cases 6–8, pp. 19–27 · [Reporting summary](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM2_ESM.pdf) — All three scanned pages: cohorts, exclusions, repetition, randomization, blinding, and data/code availability. Also appended to the main PDF. · [Official repository publication pointer](https://github.com/openscientist-io/openscientist/blob/fec8ffd6b44f6a66b9938979d2ff8c7f1cec9058/README.md) — README links the Nature Medicine article; matched authors, core case trajectories, 93/88/66 denominator and shared Zenodo concept support the reviewed preprint/journal equivalence. Publisher metadata has no explicit DOI relation..
 
 Catalog: [An open agentic AI co-scientist for clinical and biomedical discovery](papers.md#openscientist) · [OpenScientist](systems.md#openscientist-system).
 

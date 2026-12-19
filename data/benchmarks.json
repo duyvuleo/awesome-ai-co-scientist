@@ -1955,5 +1955,67 @@
       "earthdatabench"
     ],
     "status": "The sample repository README is dated 16 November 2026. The seven cases have individual runtime requirements. The input collection and the sample evaluators are separate artifacts."
+  },
+  {
+    "id": "texagentbench",
+    "name": "TexAgentBench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-17",
+    "url": "https://github.com/xrh917/Texagent-aaai",
+    "paper_url": "https://arxiv.org/abs/2612.28517",
+    "summary": "Evaluates whether agents can edit or inspect an entire LaTeX project. Task-specific checks score final files, build logs, rendered pages or answers and preservation of existing content. The release includes 750 prompts, evaluators and six examples with source snapshots and scoring configurations. Its end-to-end tasks ask agents to review submission readiness without changing the manuscript.",
+    "evidence": "project",
+    "tags": [
+      "scientific-writing",
+      "latex",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://github.com/xrh917/Texagent-aaai",
+      "https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/README.md",
+      "https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/docs/limitations.md",
+      "https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/docs/reproducibility.md",
+      "https://arxiv.org/abs/2612.28517"
+    ],
+    "related": [
+      "texagent",
+      "texagent-skills"
+    ],
+    "checked": "2026-12-20",
+    "added_on": "2026-12-20",
+    "status": "Date refers to the first preprint. The public repository documents one worked compilation repair. The authors provide six configured examples. Availability of the other source snapshots and scoring configurations remains unverified."
+  },
+  {
+    "id": "stormdesk-benchmark",
+    "name": "StormDesk",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-04",
+    "url": "https://github.com/USTC-AI4EEE/StormDesk",
+    "paper_url": "https://arxiv.org/abs/2612.07644",
+    "summary": "Provides a fixed set of tropical cyclone forecasts for testing how agents combine weather guidance. The release includes derived inputs, forecasts, agent transcripts, baselines and scoring code. A manifest identifies the shared cases at each forecast horizon. Researchers can compare methods on the same storms, with separate scores for position, wind speed and rapid intensification. Rebuilding the inputs requires external weather archives.",
+    "evidence": "project",
+    "tags": [
+      "weather-forecasting",
+      "research-evaluation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/USTC-AI4EEE/StormDesk",
+      "https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/README.md",
+      "https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/paper/compute_stats.py",
+      "https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/scripts/07_evaluate.py",
+      "https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/paper/make_supp_tables.py",
+      "https://arxiv.org/abs/2612.07644"
+    ],
+    "related": [
+      "stormdesk"
+    ],
+    "checked": "2026-12-20",
+    "added_on": "2026-12-20",
+    "status": "Date refers to the first preprint. Repository inspected at 0dc9de6e543f68ed5d5501ad750a660f83016a49. The authors link the fine-tuned adapters separately. The review involved code inspection only."
   }
 ]

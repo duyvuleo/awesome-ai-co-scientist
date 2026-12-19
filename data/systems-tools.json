@@ -2190,5 +2190,98 @@
     "checked": "2026-12-18",
     "added_on": "2026-12-18",
     "status": "Public Apache-2.0 repository inspected at 98ad26a5c35206e747b7944dc887afb397f2544d. The paper reports the experimental outcomes. The code and diagnostic tools were inspected without running a search."
+  },
+  {
+    "id": "texagent-skills",
+    "name": "TexAgent-Skills",
+    "kind": "tool",
+    "category": "writing",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/xrh917/Texagent-aaai/tree/71670e9fb46f1612ae8c1a7092724989bc5f4890/skills/runtime",
+    "paper_url": "https://arxiv.org/abs/2612.28517",
+    "summary": "A shared workflow routes a coding agent to one of six LaTeX tasks. For example, the consistency skill follows a changed value through the manuscript and checks that unrelated occurrences stay intact. The authors publish the runtime instructions and checks. Their tools for creating cases and improving skills from failed attempts are outside the release.",
+    "evidence": "project",
+    "tags": [
+      "scientific-writing",
+      "latex",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/xrh917/Texagent-aaai/tree/71670e9fb46f1612ae8c1a7092724989bc5f4890/skills/runtime",
+      "https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/skills/runtime/README.md",
+      "https://github.com/xrh917/Texagent-aaai",
+      "https://arxiv.org/abs/2612.28517"
+    ],
+    "related": [
+      "texagent",
+      "texagentbench"
+    ],
+    "checked": "2026-12-20",
+    "added_on": "2026-12-20",
+    "status": "Runtime package inspected at 71670e9fb46f1612ae8c1a7092724989bc5f4890. No separate public release date was verified. No agent was run."
+  },
+  {
+    "id": "geophysics-agent-system",
+    "name": "Geophysics Agent",
+    "kind": "system",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/ChaoZeng-pnnl/Geophysics-Agent",
+    "paper_url": "https://arxiv.org/abs/2612.25607",
+    "summary": "Researchers upload laboratory spectra and measurement details. The assistant calls separate services for spectral checks, physical modeling and literature search. Fit results include warnings about parameters the measurements cannot resolve. The project records exclusions and tool calls so researchers can trace a reported value back to its inputs. The paper describes an internal cloud deployment.",
+    "evidence": "project",
+    "tags": [
+      "geophysics",
+      "code-available",
+      "scientific-modeling",
+      "provenance"
+    ],
+    "sources": [
+      "https://github.com/ChaoZeng-pnnl/Geophysics-Agent",
+      "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/README.md",
+      "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/Agentic-systems/agents/geophysics_agent.py",
+      "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/Modeling-tool/mcp_server.py",
+      "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/report/synthetic/README.md",
+      "https://arxiv.org/abs/2612.25607",
+      "https://arxiv.org/pdf/2612.25607v1"
+    ],
+    "related": [
+      "geophysics-agent"
+    ],
+    "checked": "2026-12-20",
+    "added_on": "2026-12-20",
+    "status": "Public source at revision aeefaef55418fee9c0824e10ac8b299541d3dec5. The repository includes deployment code and omits the literature PDFs. The public release day and independent operation of the cloud system remain unverified."
+  },
+  {
+    "id": "subgrid-equation-scorer",
+    "name": "Bayesian agentic equation discovery for subgrid physics",
+    "kind": "tool",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology",
+    "paper_url": "https://arxiv.org/abs/2612.25370",
+    "summary": "The authors provide code to rescore proposed cosmological equations under Gaussian and flat priors. Researchers can inspect the agents’ proposals, shared notebook and scoring logic separately from the stored results used for figures. Rescoring requires external CAMELS spectra and halo measurements. The authors provide the latter on request. A new search also needs an agent runtime.",
+    "evidence": "project",
+    "tags": [
+      "astrophysics",
+      "scientific-modeling",
+      "equation-discovery",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology",
+      "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology/blob/69b4afc345588419f5c799426a0a3ddecdbfc3a1/README.md",
+      "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology/blob/69b4afc345588419f5c799426a0a3ddecdbfc3a1/reproduce.sh",
+      "https://arxiv.org/abs/2612.25370"
+    ],
+    "related": [
+      "bayesian-agentic-equation-discovery"
+    ],
+    "checked": "2026-12-20",
+    "added_on": "2026-12-20",
+    "status": "MIT-licensed research code inspected at 69b4afc345588419f5c799426a0a3ddecdbfc3a1. No scoring or search was run."
   }
 ]

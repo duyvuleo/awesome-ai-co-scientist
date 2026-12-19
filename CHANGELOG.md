@@ -2,6 +2,13 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-20
+
+- Corrected the OpenScientist publication status. Nature Medicine posted the version of record on 15 December. The reading notes and matrix still identify the November manuscript used for the appraisal.
+- Added four full-text reviews. TexAgentBench and its runtime skills cover LaTeX revisions across files. StormDesk compares agent forecasts with fixed and supervised methods on the same storms.
+- Added Geophysics Agent and its evidence matrix entry. The author ran the main model comparison by script, separately from the live assistant demonstration.
+- Added the study and scoring code for Bayesian equation discovery in cosmology. The review distinguishes testing coefficients on held-out simulations from choosing an equation using all four simulation suites.
+
 ## 2026-12-19
 
 - Added EarthDataBench, its seven-case public release and SciProgramBench. The reviews cover how agents produce scientific datasets and how errors in rebuilt software affect later analyses.

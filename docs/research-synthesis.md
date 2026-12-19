@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Capability and evidence matrix](capability-matrix.md) · [Reproducibility reports](reproducibility.md)
 
-**Evidence reviewed: 19 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
+**Evidence reviewed: 20 December 2026.** This synthesis compares findings and open questions using primary papers, with journal versions where available. **Reported findings** describe author observations; **interpretation** denotes our analysis. The [full-text notes](full-text-review.md) record versions and access gaps. Reading does not constitute independent experimental reproduction; a mathematical check is explicitly labelled below.
 
 ## 1. Autonomy depends on where human work enters
 
@@ -101,6 +101,8 @@ There is also a practical tension: a single-seed runtime-coordination study foun
 **Additional evidence.** RECTHRY recorded the hypothesis, proposed intervention and code changes for each candidate. That history exposed an attribution error when an agent credited a retrieval gain to a scaling factor that equaled one throughout the experiment. The candidate’s measured score survived the check, but its explanation did not. **Interpretation.** After selecting a candidate that improves a metric, verify that the proposed mechanism actually changed in the executed code. A targeted comparison is still needed to measure how much that change contributed. [RECTHRY, Section 6](https://arxiv.org/pdf/2612.16576v1).
 
 **Additional evidence.** SciProgramBench tested how rebuilt software affected a second agent working on 217 tasks. The agent failed 16 tasks with the original software and 60 with the rebuilds. On 29 of the 46 tasks solved only with the originals, the agent reported an incorrect result from the rebuild as correct. The study used one downstream agent and one attempt per task and condition. **Interpretation.** A tool can return a plausible answer that survives the next agent’s checks. When evaluating replacement software, count incorrect answers that downstream users accept alongside execution failures and agreement with the original. [SciProgramBench, downstream evaluation and Appendix C.5](https://arxiv.org/pdf/2612.26678v1).
+
+**Additional evidence.** Two studies show why a held-out result needs a description of what the researchers chose with it. In [Bayesian equation discovery, Section IV and Figure 4](https://arxiv.org/pdf/2612.25370v1), agents saw scores from all four simulation suites when choosing an equation. Each fold withheld one suite when estimating the prior for its coefficients. In [the geophysics study, Sections 4–5 and Table 3](https://arxiv.org/pdf/2612.25607v1), the author withheld frequencies when fitting a model but consulted held-out errors to decide which modeling changes to keep. **Interpretation.** These tests inform how a model transfers across conditions. To estimate how well the selection process generalizes, reserve a new suite or column until the equation and fitting procedure are fixed.
 
 ## 4. Memory, workflow adaptation, and model learning need separate tests
 

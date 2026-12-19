@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 165,
-    "system": 28,
-    "tool": 45,
-    "benchmark": 68
+    "paper": 169,
+    "system": 29,
+    "tool": 47,
+    "benchmark": 70
   },
   "works": [
     {
@@ -65,6 +65,40 @@
       ],
       "has_code": false,
       "added_on": "2026-12-19"
+    },
+    {
+      "id": "texagent",
+      "name": "From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents",
+      "date": "2026-12-17",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether LaTeX agents can revise a manuscript without leaving stale numbers, broken references or submission errors elsewhere. TexAgent-Skills guides agents to trace dependencies, rebuild the paper and inspect the PDF. Across 750 cases and three agent configurations, the authors report that the average weighted score rose from 0.614 to 0.856 with the skills. The score gives partial credit and can hide a missed requirement.",
+      "entry_ids": [
+        "texagent",
+        "texagentbench",
+        "texagent-skills"
+      ],
+      "themes": [
+        "latex",
+        "manuscript-evaluation",
+        "research-evaluation",
+        "scientific-writing",
+        "skill-evolution"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "writing"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-20"
     },
     {
       "id": "cosmological-wavefunction-research-teams",
@@ -151,6 +185,36 @@
       "added_on": "2026-12-19"
     },
     {
+      "id": "geophysics-agent",
+      "name": "A cloud-based scientific agentic system for geophysics analysis",
+      "date": "2026-12-15",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "A geophysics assistant checks spectral induced polarization measurements and flags cases where the data cannot distinguish changes in pore water from changes at mineral surfaces. The author reports lower prediction errors than a published single-frequency model on held-out frequencies from one sand column. Scripts called the modeling functions directly for this comparison. The deployed assistant handled a separate analysis and plotting example.",
+      "entry_ids": [
+        "geophysics-agent",
+        "geophysics-agent-system"
+      ],
+      "themes": [
+        "geophysics",
+        "provenance",
+        "scientific-modeling",
+        "uncertainty"
+      ],
+      "kinds": [
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-20"
+    },
+    {
       "id": "sci-align",
       "name": "Aligning scientific language-model agents at methodological decision points",
       "date": "2026-12-15",
@@ -176,6 +240,36 @@
       ],
       "has_code": false,
       "added_on": "2026-12-18"
+    },
+    {
+      "id": "bayesian-agentic-equation-discovery",
+      "name": "Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics",
+      "date": "2026-12-15",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Agents use a shared notebook of earlier fits to propose equations for how ordinary matter changes cosmic clustering. A Bayesian model ranks equations and selects which coefficients may vary across simulations. The authors report that fitting two coefficients per simulation box cut the leading equation’s average loss roughly sevenfold. Each fold tests coefficient transfer, but all four simulation suites influenced the choice of equation.",
+      "entry_ids": [
+        "bayesian-agentic-equation-discovery",
+        "subgrid-equation-scorer"
+      ],
+      "themes": [
+        "astrophysics",
+        "equation-discovery",
+        "held-out-evaluation",
+        "scientific-modeling"
+      ],
+      "kinds": [
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-20"
     },
     {
       "id": "audited-discovery",
@@ -801,6 +895,36 @@
       ],
       "has_code": true,
       "added_on": "2026-12-11"
+    },
+    {
+      "id": "stormdesk",
+      "name": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+      "date": "2026-12-04",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests what a language model adds when forecasting tools disagree about a tropical cyclone. The authors compared agents and statistical methods using the same forecasts and limits on adjustments. Their zero-shot 14B team matched a fixed blend within prespecified track-error margins at all three horizons. A supervised model that reweighted forecasts for each case predicted tracks more accurately than the team. The evaluation covers two historical seasons.",
+      "entry_ids": [
+        "stormdesk",
+        "stormdesk-benchmark"
+      ],
+      "themes": [
+        "multi-agent",
+        "research-evaluation",
+        "tool-use",
+        "weather-forecasting"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-20"
     },
     {
       "id": "repo2reproduce",
@@ -6304,6 +6428,81 @@
       "code_links": []
     },
     {
+      "id": "texagent",
+      "name": "From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents",
+      "kind": "paper",
+      "category": "writing",
+      "year": 2026,
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28517",
+      "code_url": "https://github.com/xrh917/Texagent-aaai",
+      "summary": "Tests whether LaTeX agents can revise a manuscript without leaving stale numbers, broken references or submission errors elsewhere. TexAgent-Skills guides agents to trace dependencies, rebuild the paper and inspect the PDF. Across 750 cases and three agent configurations, the authors report that the average weighted score rose from 0.614 to 0.856 with the skills. The score gives partial credit and can hide a missed requirement.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-writing",
+        "latex",
+        "manuscript-evaluation",
+        "skill-evolution"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.28517",
+        "https://arxiv.org/pdf/2612.28517v1",
+        "https://github.com/xrh917/Texagent-aaai"
+      ],
+      "related": [
+        "texagentbench",
+        "texagent-skills",
+        "paperwritingbench"
+      ],
+      "checked": "2026-12-20",
+      "added_on": "2026-12-20",
+      "status": "The arXiv v1 comments report AAAI 2027 acceptance. An archival proceedings record was unverified.",
+      "work_id": "texagent",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#texagent",
+      "code_links": [
+        "https://github.com/xrh917/Texagent-aaai"
+      ]
+    },
+    {
+      "id": "texagentbench",
+      "name": "TexAgentBench",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-17",
+      "url": "https://github.com/xrh917/Texagent-aaai",
+      "paper_url": "https://arxiv.org/abs/2612.28517",
+      "summary": "Evaluates whether agents can edit or inspect an entire LaTeX project. Task-specific checks score final files, build logs, rendered pages or answers and preservation of existing content. The release includes 750 prompts, evaluators and six examples with source snapshots and scoring configurations. Its end-to-end tasks ask agents to review submission readiness without changing the manuscript.",
+      "evidence": "project",
+      "tags": [
+        "scientific-writing",
+        "latex",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://github.com/xrh917/Texagent-aaai",
+        "https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/README.md",
+        "https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/docs/limitations.md",
+        "https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/docs/reproducibility.md",
+        "https://arxiv.org/abs/2612.28517"
+      ],
+      "related": [
+        "texagent",
+        "texagent-skills"
+      ],
+      "checked": "2026-12-20",
+      "added_on": "2026-12-20",
+      "status": "Date refers to the first preprint. The public repository documents one worked compilation repair. The authors provide six configured examples. Availability of the other source snapshots and scoring configurations remains unverified.",
+      "work_id": "texagent",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#texagentbench",
+      "code_links": [
+        "https://github.com/xrh917/Texagent-aaai",
+        "https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/README.md",
+        "https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/docs/limitations.md",
+        "https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/docs/reproducibility.md"
+      ]
+    },
+    {
       "id": "cosmological-wavefunction-research-teams",
       "name": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
       "kind": "paper",
@@ -6396,6 +6595,43 @@
       "code_links": []
     },
     {
+      "id": "geophysics-agent",
+      "name": "A cloud-based scientific agentic system for geophysics analysis",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.25607",
+      "code_url": "https://github.com/ChaoZeng-pnnl/Geophysics-Agent",
+      "summary": "A geophysics assistant checks spectral induced polarization measurements and flags cases where the data cannot distinguish changes in pore water from changes at mineral surfaces. The author reports lower prediction errors than a published single-frequency model on held-out frequencies from one sand column. Scripts called the modeling functions directly for this comparison. The deployed assistant handled a separate analysis and plotting example.",
+      "evidence": "preprint",
+      "tags": [
+        "geophysics",
+        "scientific-modeling",
+        "uncertainty",
+        "provenance"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.25607",
+        "https://arxiv.org/pdf/2612.25607v1",
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/README.md",
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/report/synthetic/README.md"
+      ],
+      "related": [
+        "geophysics-agent-system"
+      ],
+      "checked": "2026-12-20",
+      "added_on": "2026-12-20",
+      "status": "arXiv v1, submitted 15 December 2026. Section 5.5 states that the tools coupling column transport to the electrical spectra had yet to be deployed for the study.",
+      "work_id": "geophysics-agent",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#geophysics-agent",
+      "code_links": [
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent",
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/README.md",
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/report/synthetic/README.md"
+      ]
+    },
+    {
       "id": "sci-align",
       "name": "Aligning scientific language-model agents at methodological decision points",
       "kind": "paper",
@@ -6421,6 +6657,44 @@
       "work_id": "sci-align",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#sci-align",
       "code_links": []
+    },
+    {
+      "id": "bayesian-agentic-equation-discovery",
+      "name": "Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.25370",
+      "code_url": "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology",
+      "summary": "Agents use a shared notebook of earlier fits to propose equations for how ordinary matter changes cosmic clustering. A Bayesian model ranks equations and selects which coefficients may vary across simulations. The authors report that fitting two coefficients per simulation box cut the leading equation’s average loss roughly sevenfold. Each fold tests coefficient transfer, but all four simulation suites influenced the choice of equation.",
+      "evidence": "preprint",
+      "tags": [
+        "astrophysics",
+        "scientific-modeling",
+        "equation-discovery",
+        "held-out-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.25370",
+        "https://arxiv.org/pdf/2612.25370v1",
+        "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology",
+        "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology/blob/69b4afc345588419f5c799426a0a3ddecdbfc3a1/README.md",
+        "https://ml4physicalsciences.github.io/2026/",
+        "https://ml4physicalsciences.github.io/2026/guidelines.html"
+      ],
+      "related": [
+        "subgrid-equation-scorer"
+      ],
+      "checked": "2026-12-20",
+      "added_on": "2026-12-20",
+      "status": "arXiv v1, submitted 15 December 2026. ML4PS 2026 listed an earlier version as contribution 127. The workshop has no archival proceedings.",
+      "work_id": "bayesian-agentic-equation-discovery",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#bayesian-agentic-equation-discovery",
+      "code_links": [
+        "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology",
+        "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology/blob/69b4afc345588419f5c799426a0a3ddecdbfc3a1/README.md"
+      ]
     },
     {
       "id": "audited-discovery",
@@ -7331,6 +7605,41 @@
       ]
     },
     {
+      "id": "stormdesk",
+      "name": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07644",
+      "code_url": "https://github.com/USTC-AI4EEE/StormDesk",
+      "summary": "Tests what a language model adds when forecasting tools disagree about a tropical cyclone. The authors compared agents and statistical methods using the same forecasts and limits on adjustments. Their zero-shot 14B team matched a fixed blend within prespecified track-error margins at all three horizons. A supervised model that reweighted forecasts for each case predicted tracks more accurately than the team. The evaluation covers two historical seasons.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "weather-forecasting",
+        "multi-agent",
+        "tool-use"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.07644",
+        "https://arxiv.org/pdf/2612.07644v2",
+        "https://github.com/USTC-AI4EEE/StormDesk"
+      ],
+      "related": [
+        "stormdesk-benchmark",
+        "virtual-lab"
+      ],
+      "checked": "2026-12-20",
+      "added_on": "2026-12-20",
+      "status": "The authors report AAAI 2027 acceptance in the arXiv record. Version 2 adds the supplement. No archival proceedings record was verified.",
+      "work_id": "stormdesk",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#stormdesk",
+      "code_links": [
+        "https://github.com/USTC-AI4EEE/StormDesk"
+      ]
+    },
+    {
       "year": 2026,
       "added_on": "2026-12-08",
       "checked": "2026-12-08",
@@ -7404,6 +7713,46 @@
       "code_links": [
         "https://github.com/AMD-AGI/Repo2Reproduce/tree/main/dataset",
         "https://github.com/AMD-AGI/Repo2Reproduce/blob/6b767860b6fec56398142dea9458b6548294b2c8/dataset/README.md"
+      ]
+    },
+    {
+      "id": "stormdesk-benchmark",
+      "name": "StormDesk",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-04",
+      "url": "https://github.com/USTC-AI4EEE/StormDesk",
+      "paper_url": "https://arxiv.org/abs/2612.07644",
+      "summary": "Provides a fixed set of tropical cyclone forecasts for testing how agents combine weather guidance. The release includes derived inputs, forecasts, agent transcripts, baselines and scoring code. A manifest identifies the shared cases at each forecast horizon. Researchers can compare methods on the same storms, with separate scores for position, wind speed and rapid intensification. Rebuilding the inputs requires external weather archives.",
+      "evidence": "project",
+      "tags": [
+        "weather-forecasting",
+        "research-evaluation",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/USTC-AI4EEE/StormDesk",
+        "https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/README.md",
+        "https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/paper/compute_stats.py",
+        "https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/scripts/07_evaluate.py",
+        "https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/paper/make_supp_tables.py",
+        "https://arxiv.org/abs/2612.07644"
+      ],
+      "related": [
+        "stormdesk"
+      ],
+      "checked": "2026-12-20",
+      "added_on": "2026-12-20",
+      "status": "Date refers to the first preprint. Repository inspected at 0dc9de6e543f68ed5d5501ad750a660f83016a49. The authors link the fine-tuned adapters separately. The review involved code inspection only.",
+      "work_id": "stormdesk",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#stormdesk-benchmark",
+      "code_links": [
+        "https://github.com/USTC-AI4EEE/StormDesk",
+        "https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/README.md",
+        "https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/paper/compute_stats.py",
+        "https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/scripts/07_evaluate.py",
+        "https://github.com/USTC-AI4EEE/StormDesk/blob/0dc9de6e543f68ed5d5501ad750a660f83016a49/paper/make_supp_tables.py"
       ]
     },
     {
@@ -12738,12 +13087,12 @@
         "https://github.com/openscientist-io/openscientist/blob/fec8ffd6b44f6a66b9938979d2ff8c7f1cec9058/README.md"
       ],
       "code_url": "https://github.com/openscientist-io/openscientist",
-      "checked": "2026-11-22",
+      "checked": "2026-12-20",
       "added_on": "2026-10-26",
       "related": [
         "openscientist-system"
       ],
-      "status": "Nature Medicine peer-reviewed accepted manuscript published 16 November 2026, pending final Version of Record. The catalog date preserves the original 18 March medRxiv posting. The expanded journal evaluation was read in full; this source review is not independent experimental reproduction.",
+      "status": "Nature Medicine first published the accepted manuscript on 16 November 2026 and posted the version of record on 15 December. The catalog date preserves the 18 March medRxiv posting. The full-text appraisal covers the accepted manuscript and its supplements. The December check verified publication metadata only.",
       "work_id": "openscientist",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#openscientist",
       "code_links": [
@@ -13110,6 +13459,43 @@
       "work_id": "verification-gap-survey",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#verification-gap-survey",
       "code_links": []
+    },
+    {
+      "id": "subgrid-equation-scorer",
+      "name": "Bayesian agentic equation discovery for subgrid physics",
+      "kind": "tool",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology",
+      "paper_url": "https://arxiv.org/abs/2612.25370",
+      "summary": "The authors provide code to rescore proposed cosmological equations under Gaussian and flat priors. Researchers can inspect the agents’ proposals, shared notebook and scoring logic separately from the stored results used for figures. Rescoring requires external CAMELS spectra and halo measurements. The authors provide the latter on request. A new search also needs an agent runtime.",
+      "evidence": "project",
+      "tags": [
+        "astrophysics",
+        "scientific-modeling",
+        "equation-discovery",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology",
+        "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology/blob/69b4afc345588419f5c799426a0a3ddecdbfc3a1/README.md",
+        "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology/blob/69b4afc345588419f5c799426a0a3ddecdbfc3a1/reproduce.sh",
+        "https://arxiv.org/abs/2612.25370"
+      ],
+      "related": [
+        "bayesian-agentic-equation-discovery"
+      ],
+      "checked": "2026-12-20",
+      "added_on": "2026-12-20",
+      "status": "MIT-licensed research code inspected at 69b4afc345588419f5c799426a0a3ddecdbfc3a1. No scoring or search was run.",
+      "work_id": "bayesian-agentic-equation-discovery",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#subgrid-equation-scorer",
+      "code_links": [
+        "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology",
+        "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology/blob/69b4afc345588419f5c799426a0a3ddecdbfc3a1/README.md",
+        "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology/blob/69b4afc345588419f5c799426a0a3ddecdbfc3a1/reproduce.sh"
+      ]
     },
     {
       "id": "brilliance-system",
@@ -13662,6 +14048,48 @@
         "https://github.com/google-deepmind/formal-quantum-computation/blob/489edc7039aa4cdded53724b39ea90e33d2c88b4/lakefile.toml",
         "https://github.com/google-deepmind/formal-quantum-computation/blob/489edc7039aa4cdded53724b39ea90e33d2c88b4/lean-toolchain",
         "https://github.com/google-deepmind/formal-quantum-computation/blob/a88de8ff65d78af564b2373088ca369dc95f6547/QuantumComputationDiscoveries/README.md"
+      ]
+    },
+    {
+      "id": "geophysics-agent-system",
+      "name": "Geophysics Agent",
+      "kind": "system",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/ChaoZeng-pnnl/Geophysics-Agent",
+      "paper_url": "https://arxiv.org/abs/2612.25607",
+      "summary": "Researchers upload laboratory spectra and measurement details. The assistant calls separate services for spectral checks, physical modeling and literature search. Fit results include warnings about parameters the measurements cannot resolve. The project records exclusions and tool calls so researchers can trace a reported value back to its inputs. The paper describes an internal cloud deployment.",
+      "evidence": "project",
+      "tags": [
+        "geophysics",
+        "code-available",
+        "scientific-modeling",
+        "provenance"
+      ],
+      "sources": [
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent",
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/README.md",
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/Agentic-systems/agents/geophysics_agent.py",
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/Modeling-tool/mcp_server.py",
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/report/synthetic/README.md",
+        "https://arxiv.org/abs/2612.25607",
+        "https://arxiv.org/pdf/2612.25607v1"
+      ],
+      "related": [
+        "geophysics-agent"
+      ],
+      "checked": "2026-12-20",
+      "added_on": "2026-12-20",
+      "status": "Public source at revision aeefaef55418fee9c0824e10ac8b299541d3dec5. The repository includes deployment code and omits the literature PDFs. The public release day and independent operation of the cloud system remain unverified.",
+      "work_id": "geophysics-agent",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#geophysics-agent-system",
+      "code_links": [
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent",
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/README.md",
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/Agentic-systems/agents/geophysics_agent.py",
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/Modeling-tool/mcp_server.py",
+        "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/report/synthetic/README.md"
       ]
     },
     {
@@ -14487,6 +14915,43 @@
       "code_links": [
         "https://github.com/TZHU64/SpectralColorLab",
         "https://github.com/TZHU64/SpectralColorLab/blob/255a2f896040e7325513290dac507a5a85b13ab7/README.md"
+      ]
+    },
+    {
+      "id": "texagent-skills",
+      "name": "TexAgent-Skills",
+      "kind": "tool",
+      "category": "writing",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/xrh917/Texagent-aaai/tree/71670e9fb46f1612ae8c1a7092724989bc5f4890/skills/runtime",
+      "paper_url": "https://arxiv.org/abs/2612.28517",
+      "summary": "A shared workflow routes a coding agent to one of six LaTeX tasks. For example, the consistency skill follows a changed value through the manuscript and checks that unrelated occurrences stay intact. The authors publish the runtime instructions and checks. Their tools for creating cases and improving skills from failed attempts are outside the release.",
+      "evidence": "project",
+      "tags": [
+        "scientific-writing",
+        "latex",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/xrh917/Texagent-aaai/tree/71670e9fb46f1612ae8c1a7092724989bc5f4890/skills/runtime",
+        "https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/skills/runtime/README.md",
+        "https://github.com/xrh917/Texagent-aaai",
+        "https://arxiv.org/abs/2612.28517"
+      ],
+      "related": [
+        "texagent",
+        "texagentbench"
+      ],
+      "checked": "2026-12-20",
+      "added_on": "2026-12-20",
+      "status": "Runtime package inspected at 71670e9fb46f1612ae8c1a7092724989bc5f4890. No separate public release date was verified. No agent was run.",
+      "work_id": "texagent",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#texagent-skills",
+      "code_links": [
+        "https://github.com/xrh917/Texagent-aaai/tree/71670e9fb46f1612ae8c1a7092724989bc5f4890/skills/runtime",
+        "https://github.com/xrh917/Texagent-aaai/blob/71670e9fb46f1612ae8c1a7092724989bc5f4890/skills/runtime/README.md",
+        "https://github.com/xrh917/Texagent-aaai"
       ]
     },
     {
@@ -16491,7 +16956,7 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 45
+      "count": 47
     },
     {
       "id": "verification",
@@ -16516,12 +16981,12 @@
     {
       "id": "multi-agent",
       "label": "Multi-agent systems",
-      "count": 19
+      "count": 20
     },
     {
       "id": "provenance",
       "label": "Provenance",
-      "count": 19
+      "count": 20
     },
     {
       "id": "physics",
@@ -16594,6 +17059,11 @@
       "count": 9
     },
     {
+      "id": "tool-use",
+      "label": "Tool use",
+      "count": 9
+    },
+    {
       "id": "chemistry",
       "label": "Chemistry",
       "count": 8
@@ -16624,11 +17094,6 @@
       "count": 8
     },
     {
-      "id": "tool-use",
-      "label": "Tool use",
-      "count": 8
-    },
-    {
       "id": "code-execution",
       "label": "Code execution",
       "count": 7
@@ -16641,6 +17106,11 @@
     {
       "id": "research-integrity",
       "label": "Research integrity",
+      "count": 7
+    },
+    {
+      "id": "scientific-modeling",
+      "label": "Scientific modeling",
       "count": 7
     },
     {
@@ -16674,13 +17144,13 @@
       "count": 5
     },
     {
-      "id": "paper-generation",
-      "label": "Paper writing",
+      "id": "held-out-evaluation",
+      "label": "Held out evaluation",
       "count": 5
     },
     {
-      "id": "scientific-modeling",
-      "label": "Scientific modeling",
+      "id": "paper-generation",
+      "label": "Paper writing",
       "count": 5
     },
     {
@@ -16704,11 +17174,6 @@
       "count": 4
     },
     {
-      "id": "held-out-evaluation",
-      "label": "Held out evaluation",
-      "count": 4
-    },
-    {
       "id": "reproduction",
       "label": "Reproduction",
       "count": 4
@@ -16721,6 +17186,11 @@
     {
       "id": "agent-skills",
       "label": "Agent skills",
+      "count": 3
+    },
+    {
+      "id": "astrophysics",
+      "label": "Astrophysics",
       "count": 3
     },
     {
@@ -16794,6 +17264,11 @@
       "count": 3
     },
     {
+      "id": "scientific-writing",
+      "label": "Scientific writing",
+      "count": 3
+    },
+    {
       "id": "simulation",
       "label": "Simulation",
       "count": 3
@@ -16821,11 +17296,6 @@
     {
       "id": "astronomy",
       "label": "Astronomy",
-      "count": 2
-    },
-    {
-      "id": "astrophysics",
-      "label": "Astrophysics",
       "count": 2
     },
     {
@@ -16899,6 +17369,11 @@
       "count": 2
     },
     {
+      "id": "geophysics",
+      "label": "Geophysics",
+      "count": 2
+    },
+    {
       "id": "geoscience",
       "label": "Geoscience",
       "count": 2
@@ -16934,8 +17409,18 @@
       "count": 2
     },
     {
+      "id": "latex",
+      "label": "LaTeX",
+      "count": 2
+    },
+    {
       "id": "literature-extraction",
       "label": "Literature extraction",
+      "count": 2
+    },
+    {
+      "id": "manuscript-evaluation",
+      "label": "Manuscript evaluation",
       "count": 2
     },
     {
@@ -17034,8 +17519,8 @@
       "count": 2
     },
     {
-      "id": "scientific-writing",
-      "label": "Scientific writing",
+      "id": "skill-evolution",
+      "label": "Skill evolution",
       "count": 2
     },
     {
@@ -17061,6 +17546,11 @@
     {
       "id": "transfer",
       "label": "Transfer",
+      "count": 2
+    },
+    {
+      "id": "uncertainty",
+      "label": "Uncertainty",
       "count": 2
     },
     {
@@ -17339,6 +17829,11 @@
       "count": 1
     },
     {
+      "id": "equation-discovery",
+      "label": "Equation discovery",
+      "count": 1
+    },
+    {
       "id": "evaluation-validity",
       "label": "Evaluation validity",
       "count": 1
@@ -17406,11 +17901,6 @@
     {
       "id": "genetic-perturbation",
       "label": "Genetic perturbation",
-      "count": 1
-    },
-    {
-      "id": "geophysics",
-      "label": "Geophysics",
       "count": 1
     },
     {
@@ -17524,11 +18014,6 @@
       "count": 1
     },
     {
-      "id": "latex",
-      "label": "LaTeX",
-      "count": 1
-    },
-    {
       "id": "literature",
       "label": "Literature",
       "count": 1
@@ -17571,11 +18056,6 @@
     {
       "id": "magnetic-microscopy",
       "label": "Magnetic microscopy",
-      "count": 1
-    },
-    {
-      "id": "manuscript-evaluation",
-      "label": "Manuscript evaluation",
       "count": 1
     },
     {
@@ -17994,11 +18474,6 @@
       "count": 1
     },
     {
-      "id": "skill-evolution",
-      "label": "Skill evolution",
-      "count": 1
-    },
-    {
       "id": "skill-selection",
       "label": "Skill selection",
       "count": 1
@@ -18114,11 +18589,6 @@
       "count": 1
     },
     {
-      "id": "uncertainty",
-      "label": "Uncertainty",
-      "count": 1
-    },
-    {
       "id": "uncertainty-quantification",
       "label": "Uncertainty quantification",
       "count": 1
@@ -18141,6 +18611,11 @@
     {
       "id": "visualization",
       "label": "Visualization",
+      "count": 1
+    },
+    {
+      "id": "weather-forecasting",
+      "label": "Weather forecasting",
       "count": 1
     },
     {
@@ -18296,6 +18771,17 @@
       ]
     },
     {
+      "source": "paperorchestra",
+      "target": "texagent",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "paperwritingbench",
+          "texagent"
+        ]
+      ]
+    },
+    {
       "source": "recursive-eureka-machine-system",
       "target": "recursive-flint-tool",
       "kind": "catalog-related",
@@ -18340,6 +18826,17 @@
         [
           "scienceboard",
           "sciencecua"
+        ]
+      ]
+    },
+    {
+      "source": "stormdesk",
+      "target": "virtual-lab",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "stormdesk",
+          "virtual-lab"
         ]
       ]
     }
@@ -19544,12 +20041,12 @@
         {
           "url": "https://www.nature.com/articles/s41591-026-04808-6",
           "label": "Official journal publication and version record",
-          "locator": "Title, authors, early peer-reviewed accepted-manuscript notice; About this article: accepted 10 November, published 16 November 2026"
+          "locator": "About this article, publication history. Accepted 10 November, first published 16 November, version of record 15 December 2026."
         },
         {
           "url": "https://www.nature.com/articles/s41591-026-04808-6_reference.pdf",
-          "label": "Complete accepted manuscript",
-          "locator": "Results Cases 1–5 and Discussion, PDF pp. 8–16; Table 1, pp. 17–18; Methods, pp. 22–25; main Figures 1–5, pp. 27–31; Extended Data Figures 1–3, pp. 32–34 and Tables 1–3, pp. 35–37; appended reporting summary, pp. 38–40"
+          "label": "Accepted manuscript reviewed in November (link now redirects to final PDF)",
+          "locator": "Page numbers refer to the November preview. Results Cases 1–5 and Discussion, PDF pp. 8–16; Table 1, pp. 17–18; Methods, pp. 22–25; main Figures 1–5, pp. 27–31; Extended Data Figures 1–3, pp. 32–34 and Tables 1–3, pp. 35–37; appended reporting summary, pp. 38–40"
         },
         {
           "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM1_ESM.pdf",
@@ -20499,6 +20996,81 @@
         }
       ],
       "checked": "2026-12-18"
+    },
+    {
+      "system_id": "geophysics-agent-system",
+      "short_name": "Geophysics Agent",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers upload spectra, supply measurement conditions and cell geometry, and ask analysis questions. The assistant identifies additional measurements that could resolve ambiguity.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.25607v1"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The workflow considers predefined explanations for an observed shift, including changes in pore water or at mineral surfaces. It can leave the cause undetermined.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.25607v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "The deployed assistant calls tools to check and fit spectra and plot results. The author ran the joint transport and spectral fits separately by script.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.25607v1"
+          ]
+        },
+        "memory": {
+          "text": "The agent retains the last six user turns and associated tool calls in context. The project also stores raw measurements, provenance records and conversation traces.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.25607v1"
+          ]
+        },
+        "verification": {
+          "text": "Tools flag unresolved estimates and log exclusions. Verification includes contract and mutation tests, synthetic cases and replay of conversations against the deployment.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.25607v1"
+          ]
+        },
+        "available_code": {
+          "text": "Public source includes the ReAct loop, tool loading and registration of functions that couple transport to spectra. These registrations alone do not show which functions ran in the deployment.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/Agentic-systems/agents/geophysics_agent.py",
+            "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/Modeling-tool/mcp_server.py"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The author illustrates a live analysis request and separately compares mechanistic models on one sand column. The comparison withholds frequencies and, in a separate fit, a flushing interval.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.25607v1"
+          ]
+        }
+      },
+      "limitations": "The modeling comparison uses a more flexible electrical model than the 1 Hz reference. No electrode pair or independent column was held out, and the scripted fits do not measure end-to-end agent performance.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.25607v1",
+          "label": "Complete versioned paper",
+          "locator": "Sections 3.1–3.7, Figure 5 and Listing 1 on interaction, history and checks. Sections 4–5, especially Tables 2–3, Figure 9 and the final paragraph of Section 5.5 on page 16. Sections 6.2–6.4 on evaluation limits."
+        },
+        {
+          "url": "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/Agentic-systems/agents/geophysics_agent.py",
+          "label": "Agent implementation at the reviewed revision",
+          "locator": "Agentic-systems/agents/geophysics_agent.py, _run_agent and geophysics_agent_node, lines 543–625"
+        },
+        {
+          "url": "https://github.com/ChaoZeng-pnnl/Geophysics-Agent/blob/aeefaef55418fee9c0824e10ac8b299541d3dec5/Modeling-tool/mcp_server.py",
+          "label": "Modeling service at the reviewed revision",
+          "locator": "Modeling-tool/mcp_server.py, lines 46–55 and 215–252, imports and registrations for transport and spectral coupling"
+        }
+      ],
+      "checked": "2026-12-20"
     }
   ]
 }
