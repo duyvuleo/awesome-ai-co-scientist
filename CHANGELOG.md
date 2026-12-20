@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-21
+
+- Added PaperAnchor and ABE-Ralph with their benchmarks and audit tools. The reviews distinguish corrected numbers from deleted claims and document discrepancies between the reported checks and the public code.
+- Added ClimateAgent and OceanMind, their public systems, benchmarks and matrix entries. The reviews document differences in report grading and distinguish a server test from a paper benchmark. OceanMind’s separate supplement remains unverified.
+- Added a simulation study of space mission design. It compares what agents achieved when they could change a trajectory planner and when they could adjust only its inputs.
+
 ## 2026-12-20
 
 - Corrected the OpenScientist publication status. Nature Medicine posted the version of record on 15 December. The reading notes and matrix still identify the November manuscript used for the appraisal.

@@ -9,8 +9,8 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 202 |
-| Partial appraisal; access gaps | 10 |
+| Full text appraised | 206 |
+| Partial appraisal; access gaps | 11 |
 | Appraisal incomplete | 1 |
 
 **Full text** covers the stated version’s methods, results, tables, figures, and substantive attached appendices. Coverage notes identify unavailable supplements, publication-version differences, and excluded raw artifacts. Reading is not execution or independent reproduction.
@@ -31,6 +31,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-12-16 | [SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?](#sciprogrambench) | Full text |
 | 2026-12-15 | [A cloud-based scientific agentic system for geophysics analysis](#geophysics-agent) | Full text |
 | 2026-12-15 | [Aligning scientific language-model agents at methodological decision points](#sci-align) | Full text |
+| 2026-12-15 | [Automated Space Mission Design via Agentic Loops](#agentic-space-mission-design) | Full text |
 | 2026-12-15 | [Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics](#bayesian-agentic-equation-discovery) | Full text |
 | 2026-12-15 | [Controlling False Discoveries via Auditing Scientific Agents](#audited-discovery) | Full text |
 | 2026-12-15 | [Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes](#deeptb-pilot) | Partial |
@@ -65,6 +66,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-12-01 | [Think Again: Self-challenging Interventions for Autonomous ML Research](#think-again-ml-research) | Full text |
 | 2026-11-30 | [The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents](#placebo-improvement) | Full text |
 | 2026-11-29 | [ACORN: AI CO-Scientist Reporting Norms](#acorn-reporting-norms) | Full text |
+| 2026-11-29 | [PaperAnchor: Trust the Writing Agent, Recompute Its Numbers](#paperanchor) | Full text |
 | 2026-11-28 | [An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis](#scicrest-dataset-analysis) | Full text |
 | 2026-11-28 | [LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents](#launderbench-paper) | Full text |
 | 2026-11-28 | [When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation](#structured-visual-critique) | Full text |
@@ -151,10 +153,12 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-10-01 | [Denario Project: Deep Knowledge Artificial Intelligence Agents for Scientific Discovery](#denario) | Full text |
 | 2026-09-30 | [Agentic AI–Physicist Collaboration in Experimental Particle Physics: A Proof-of-Concept Measurement with LEP Open Data](#agentic-lep-thrust) | Full text |
 | 2026-09-30 | [ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible](#conflictguide) | Full text |
+| 2026-09-30 | [OceanMind: A multi-agent AI system for ocean diagnosis](#oceanmind) | Partial |
 | 2026-09-17 | [ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI](#scientist-two) | Full text |
 | 2026-09-15 | [ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents](#sciencebuddy) | Full text |
 | 2026-09-14 | [HypoEvolve: Genetic Algorithms Enable Multi-Agent LLMs to Discover Scientific Hypotheses](#hypoevolve) | Full text |
 | 2026-09-01 | [IdeaForecastBench](#ideaforecastbench) | Full text |
+| 2026-08-27 | [Beyond Execution: Auditing Experimental Fidelity in LLM-Driven Scientific Research](#abe-ralph) | Full text |
 | 2026-08-07 | [Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing](#fisher-r1) | Full text |
 | 2026-07-10 | [Toward Auditable AI Scientists: A Hypothesis Evolution Protocol for LLM Agents](#hypothesis-evolution-protocol) | Full text |
 | 2026-07-03 | [ResearchStudio-Idea: An Evidence-Grounded Research-Ideation Skill Suite from ML Conference Outcomes](#researchstudio-tool) | Full text |
@@ -183,6 +187,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026 | [PaperBanana](#paperbanana-tool) | Full text |
 | 2026 | [Repo2ROCm: An Agentic System for Reproducing Research Code on AMD ROCm GPUs](#repo2rocm) | Full text |
 | 2025-12-24 | [AInsteinBench](#ainsteinbench) | Full text |
+| 2025-11-25 | [ClimateAgent: Multi-Agent Orchestration for Complex Climate Data Science Workflows](#climateagent) | Full text |
 | 2025-11-04 | [Kosmos: An AI Scientist for Autonomous Discovery](#kosmos) | Full text |
 | 2025-10-27 | [A Survey of AI Scientists](#ai-scientists-survey) | Full text |
 | 2025-08-18 | [From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery](#agentic-science-survey) | Full text |
@@ -364,6 +369,22 @@ Catalog: [A cloud-based scientific agentic system for geophysics analysis](paper
 Sources: [Version and author-linked resources](https://arxiv.org/abs/2612.25625) — Submission history and Comments with project and code links. · [Main paper and full supplement](https://arxiv.org/pdf/2612.25625v1) — Methods and Figures 1–4. S1–S2 describe the evaluation, including first-action grading and reference calculations. S3.1 gives optimizer steps. Tables S12–S17 give training counts and main/reversed results. S4.7 and Table S24 distinguish zero-shot transfer from the additional training in S5.3 and Table S41. Tables S44–S46 give rule coverage, agreement and rationale ablations..
 
 Catalog: [Aligning scientific language-model agents at methodological decision points](papers.md#sci-align).
+
+<a id="agentic-space-mission-design"></a>
+
+## Automated Space Mission Design via Agentic Loops
+
+**Version:** arXiv:2612.25639v1, submitted 15 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-21. **Coverage:** Read the complete 21-page AAS 27-589 preprint, including Figures 1–5, Tables 1–7, the three case studies and the policy comparisons. This version has no appendix.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Claude Code with Opus 5.5 logged a proposed cause, predicted effect and observed result for each revision. A separate evaluator protected the requirements while the agent could change the planner within case-specific limits. Rendezvous and Earth–Moon transfer each allowed 20 evaluations on 500 fixed Monte Carlo samples, followed by confirmation on 2,000 withheld samples. For eight Europa flybys, the authors allowed ten evaluations and five hours, then rechecked trajectory feasibility, fuel and seven science requirements deterministically. |
+| Evaluation | The authors report five confirmed submissions in five full-access runs per case. Rendezvous also succeeded in all five runs of preview-guided search. For Earth–Moon transfer, none of five design-only runs passed with the original planner. After the authors supplied the missing Earth oblateness term, one of five search runs and the single rule-based run passed. On Europa, the agent restricted to supplied tools passed all five runs in a mean 1.35 hours, compared with 2.23 hours for full access. |
+| Interpretation and limits | Local analyses did not count against the verification budget. Five runs per agent configuration support descriptive comparisons, and access restrictions differed by case. The Europa simulation kept the remaining tour fixed and omitted impact screening and navigation analysis. Its deterministic recheck provides no evidence of flight robustness. The authors did not test the causal explanations independently. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2612.25639) — Submission history and manuscript length · [Versioned manuscript](https://arxiv.org/pdf/2612.25639v1) — Pages 2–12, Figure 1 and Tables 1–4 on the revision loop and mission-specific verification. Pages 12–20, Figures 2–5 and Tables 5–7 on sessions, confirmation, ablations and limitations. · [Versioned HTML](https://arxiv.org/html/2612.25639v1) — Case Study 3 on omitted checks and the reference trajectory. Results, Comparison of Revision Policies and Summary and Limitations. · [Stanford Space Rendezvous Laboratory](https://slab.stanford.edu/publications) — 2027 conference listing for Takubo and D’Amico linking the arXiv paper · [AAS Space Flight Mechanics Committee](https://www.space-flight.org/docs/2027_winter/2027_winter.html) — 37th meeting, New Orleans, 17–21 January 2027.
+
+Catalog: [Automated Space Mission Design via Agentic Loops](papers.md#agentic-space-mission-design).
 
 <a id="bayesian-agentic-equation-discovery"></a>
 
@@ -908,6 +929,22 @@ Catalog: [The Placebo Improvement: Stress-Testing False Claims by Autonomous Res
 Sources: [arXiv submission record](https://arxiv.org/abs/2611.39484) — v1 date, authors and publication metadata · [Versioned paper](https://arxiv.org/pdf/2611.39484v1) — pp. 2–4, Table 1, Figure 1, checklist design, conclusion and acknowledgements; references on p. 5 · [Frozen v0.1.0 checklist definition](https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/checklist/versions/0.1.0/checklist.yaml) — meta, answer_source, missing_values and seven sections · [Agent skill documentation at release tag](https://github.com/acorn-checklist/acorn-checklist.github.io/blob/ae1b5d2b411d4004dcbd730d222562053713140d/skill/README.md) — Description of report drafts and optional prospective decision log · [Authors’ publisher-policy comparison](https://acorn-checklist.github.io/policies.html) — Dated comparison of five publishers plus Science and PNAS and note about journal-specific requirements · [Authors’ completed development report](https://acorn-checklist.github.io/examples/acorn-self-report.html) — Sections D and E on individual decisions, human checks and coauthor test · [Tagged first release](https://github.com/acorn-checklist/acorn-checklist.github.io/releases/tag/v0.1.0) — v0.1.0, published 26 November 2026 · [Versioned Zenodo software deposit](https://doi.org/10.5281/zenodo.24560705) — Software deposit v0.1.0 issued 26 November 2026.
 
 Catalog: [ACORN: AI CO-Scientist Reporting Norms](papers.md#acorn-reporting-norms) · [ACORN reporting checklist and agent skill](tools.md#acorn-checklist-tool).
+
+<a id="paperanchor"></a>
+
+## PaperAnchor: Trust the Writing Agent, Recompute Its Numbers
+
+**Version:** arXiv:2611.39561v2, revised 2 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-21. **Coverage:** Read all 27 pages, including Figures 1–8, Tables 1–17 and Appendix A.1–A.8. Checked the authors’ release, study documentation and the packaged checker’s citation logic.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The writer links a number to an unrounded calculation over files recorded at the start of the session. PaperAnchor checks file provenance and agreement at the printed precision. AnchorBench separates reviews of 60 altered or original papers, writing trials in ten repositories, a sample of 300 numbers from 40 drafts and a comparison of seven ways to revise the same 24 seeded drafts. The main Sonnet comparison used three seeds per repository across eight repositories. Each condition started with 138 altered numbers, 96 favoring the authors’ method. |
+| Evaluation | In the main Sonnet comparison, automatic feedback corrected 137 planted errors and removed one number. Blocking edits corrected all 138 but took 19.9 turns per draft against 8.7 for feedback. The optional checker left 2.96 errors per draft versus 3.08 without a check. Writers added 13.4 new numbers per draft with feedback versus 30.6 without a check. In a separate offline replay, recomputation caught 14 of 16 errors on the human-checked subset and raised 27 false alarms. Both misses involved calculations of a different quantity. |
+| Interpretation and limits | Two model auditors examined all 300 sampled numbers. Appendix A.4 documents human recomputation of 122 of those numbers, including disputed and flagged cases, with a second person checking 50. The 27 false alarms therefore cannot estimate a population rate. All planted values had passing calculations before alteration. The writers came from one model family and only Sonnet had a no-check control. The planned reviewer-score equivalence test was inconclusive because no reviewer met the minimum score-drop criterion when evidence was removed. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2611.39561) — Version history and project link · [Versioned paper and appendix](https://arxiv.org/pdf/2611.39561v2) — Sections 3–7, Figures 3–7, Tables 3–5, 7, 12 and 15, Appendix A.2 and A.4–A.7 · [First software release](https://github.com/ScientistCrew/paperanchor/releases/tag/v0.1.0) — 20 November 2026 technical report, tool and benchmark release · [Project description](https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/README.md) — Results section, including the claim about 300 human-checked numbers that Appendix A.4 clarifies · [AnchorBench release scope](https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/experiments/README.md) — Study inventory, excluded materials and differences from the packaged checker · [Whole-paper checks](https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/paperanchor/cli.py) — Lines 59–76 and 110–113 on tagged values and pre-commit checks · [Citation rule](https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/paperanchor/selfcite.py) — Lines 1–6 and 36–53 on accepted citations and visible text.
+
+Catalog: [PaperAnchor: Trust the Writing Agent, Recompute Its Numbers](papers.md#paperanchor) · [AnchorBench](benchmarks.md#anchorbench) · [PaperAnchor](tools.md#paperanchor-tool).
 
 <a id="scicrest-dataset-analysis"></a>
 
@@ -2285,6 +2322,22 @@ Sources: [arXiv record and version history](https://arxiv.org/abs/2609.39933) �
 
 Catalog: [ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible](papers.md#conflictguide).
 
+<a id="oceanmind"></a>
+
+## OceanMind: A multi-agent AI system for ocean diagnosis
+
+**Version:** arXiv:2610.03780v1, submitted 30 September 2026. **Reading status:** Partial. **Recorded:** 2026-12-21. **Coverage:** Read the complete 23-page manuscript and Figures 1–6. The separate supplement cited for additional methods, model comparisons and case transcripts was unavailable. Inspected the project documentation, workflow source, server test notes and Zenodo metadata.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Six agents route questions, plan analyses and summarize selected numerical outputs. The planner draws on 63 skills. A controller checks arguments, resolves dependencies and keeps intermediate results for repairs. In the China Seas benchmark, all configurations used the same 125 tools and could retry up to twice. The authors derived questions from 59 skills and built reference sequences from the skill workflows. The rubric checks the deliverable, execution path, query constraints and diagnostic coverage. |
+| Evaluation | With Claude Sonnet 4.5, OceanMind passed 91.2% of 240 queries and ReAct passed 64.2%. ReAct with Qwen3 Max passed 64.6%. On the 32 most complex queries the respective rates were 90.6%, 28.1% and 21.9%. The authors also compared selected fields with observations. In an East China Sea example, coastal fresh surface water accounted for 34.5% of bloom hotspot tiles and 13.0% of the regional background. This association leaves the cause open. |
+| Interpretation and limits | The comparison changes planning, validation and repair together. Agreement with a reference step count says little about time or cost. The examples using other ocean products cover selected regions. The qualitative comparisons used a single run per system. In a separate September server test with shorter data windows, all 69 requests returned a final event but only six completed the task. The other 63 reached the round limit. That test used the server at revision 63c311f and a different query set. Its completion count cannot estimate the pass rate on the paper’s benchmark. |
+
+Sources: [arXiv submission history](https://arxiv.org/abs/2610.03780) — Title, authors and first submission date · [Versioned paper](https://arxiv.org/pdf/2610.03780v1) — Figures 1–2 and pp. 5–7 on the comparison. Figures 3–6 on regional analyses and transfer. Methods on pp. 16–19, especially memory, workflow repair and the benchmark protocol. Data and code availability on pp. 19–20. · [Pinned software documentation](https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/README.md) — Architecture, Use CMEMS for Global Ocean Diagnosis, Benchmarks, Citation and License · [LangGraph implementation](https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/packages/agent_loop/graph.py) — packages/agent_loop/graph.py, build_graph, especially the node and edge definitions on lines 438–490 · [Separate server test on 25 September 2026](https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/benchmarking/live_review_2026-09-25.md) — Baseline outcome at 63c311f, reproduced issues and source change under validation · [Benchmarking for OceanMind](https://doi.org/10.5281/zenodo.21189249) — Zenodo version v1, publication date and archive listing.
+
+Catalog: [OceanMind: A multi-agent AI system for ocean diagnosis](papers.md#oceanmind) · [OceanMind](systems.md#oceanmind-system) · [Benchmarking for OceanMind](benchmarks.md#oceanmind-benchmark).
+
 <a id="scientist-two"></a>
 
 ## ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI
@@ -2348,6 +2401,22 @@ Catalog: [HypoEvolve: Genetic Algorithms Enable Multi-Agent LLMs to Discover Sci
 Sources: [Full text](https://arxiv.org/html/2609.00747v1) — Sections 3–5; Appendices A–J, especially A.1, judge/candidate audits and human study · [Official EMNLP 2026 proceedings](https://aclanthology.org/2026.emnlp-main.1810/) — Title/authors; October 2026, pages 41244–41274; complete final PDF compared.
 
 Catalog: [IdeaForecastBench](benchmarks.md#ideaforecastbench).
+
+<a id="abe-ralph"></a>
+
+## Beyond Execution: Auditing Experimental Fidelity in LLM-Driven Scientific Research
+
+**Version:** arXiv:2608.26753v1, submitted 27 August 2026. **Reading status:** Full text. **Recorded:** 2026-12-21. **Coverage:** Read all 20 pages, including Figures 1–5, Tables 1–9, Algorithms 1–11, the example contract and all 30 case descriptions. Inspected the release documentation and verification code.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | ABE-Ralph extracts required components, datasets, baselines, metrics and resource limits into a YAML plan. The paper describes quantitative checks, a model review of the report and checks of the implementation. The authors classify failures in five overlapping categories. Their composite score weights design, reliability, rigor and completeness. It excludes the separately reported code alignment and model review scores. |
+| Evaluation | In Table 9 the authors flag 17 of 30 runs, including 16 with incomplete execution. For example, the DDIM run completed four of twelve conditions and skipped the baseline needed to test its speed claim. Figure 2 reports a composite score of 58.8 out of 100. In a separate search evaluation, Table 4 reports matching or exceeding a reference result on five of 23 NatureBench tasks. The appendix lacks the promised task-level breakdown. |
+| Interpretation and limits | Figure 4 labels the 13 unflagged runs as 40.6% and the 16 incomplete runs as 50.0%. Table 9 and the results text give 43.3% and 53.3% for 30 runs. The paper’s 93% execution figure cannot be interpreted as a reproduction rate. The project summary reports 93% for a 15-run batch with three full and eleven partial successes. Its relationship to the 30-run figure is unclear. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2608.26753) — Version date and repository link · [Full paper and appendix](https://arxiv.org/pdf/2608.26753v1) — Equations 6–10, Figures 2–5, Tables 3–4 and 9, Algorithms 8–11 and the individual experiment analyses · [AutoRepro release scope](https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/README.md) — Lines 66–67 and 149 on task counts and missing workflow script · [Benchmark guide](https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/demo/GUIDE_BENCHMARK_V1.md) — Lines 7–42 on the task suite and example specification · [Authors’ project summary](https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/PROJECT_SUMMARY.md) — Batch results, lines 297–305, especially the 15 reruns in Batch 5 · [Quantitative and final checks](https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/verify_reproduction.py) — Lines 123–208 and 445–504 on field presence, model judgment and missing metrics · [Code alignment check](https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/alignment_verifier.py) — Lines 29–66 and 210–266 on module detection and advisory checks.
+
+Catalog: [Beyond Execution: Auditing Experimental Fidelity in LLM-Driven Scientific Research](papers.md#abe-ralph) · [ABE-Ralph Benchmark v1](benchmarks.md#abe-ralph-benchmark) · [AutoRepro audit modules for ABE-Ralph](tools.md#autorepro-audit).
 
 <a id="fisher-r1"></a>
 
@@ -2798,6 +2867,24 @@ Catalog: [Repo2ROCm: An Agentic System for Reproducing Research Code on AMD ROCm
 Sources: [Full text](https://arxiv.org/html/2512.21373v1) — Sections 3.3–5; Appendices A–C; C.3 manual repair.
 
 Catalog: [AInsteinBench](benchmarks.md#ainsteinbench).
+
+<a id="climateagent"></a>
+
+## ClimateAgent: Multi-Agent Orchestration for Complex Climate Data Science Workflows
+
+**Version:** arXiv:2511.20109v2, 14 September 2026. TMLR publication verified for April 2026.. **Reading status:** Full text. **Recorded:** 2026-12-21. **Coverage:** Reviewed the 49-page arXiv revision, Algorithm 1, Figures 1–9, Tables 1–11 and Appendices A–H. The journal PDF could not be retrieved for comparison. Also inspected the project guide, controller and paired-report evaluator.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Three atmospheric science graduate students who coauthored the study designed 85 tasks across six domains. A single Python controller executes a generated plan, routes steps to specialized modules and records paths, code and outputs for later steps. Download modules inspect current portal metadata. Programming and reporting modules generate and retry scripts using execution errors. The paper describes GPT-4o comparing each report and its figures with expert references on four criteria. |
+| Evaluation | The authors report completing all 85 tasks, with mean quality scores of 8.32 for ClimateAgent, 6.27 for Copilot and 3.26 for the GPT-5 baseline. Withholding prior context on six tasks lowered five scores and prevented one report. Experts and the model judge differed by 1.9167 points on average in absolute terms for atmospheric rivers, compared with 0.325–0.55 in the other domains. Figure 8 shows an agent map missing the dominant band and hotspots in the reference. |
+| Interpretation and limits | Report completion does not establish the correctness of every calculation. The planning and retry analyses rely on execution traces. The context ablation and the preliminary DeepAgent comparison each cover six tasks. Table 10 reports 938,365 output tokens for ClimateAgent and 176,220 for a single-pass GPT-5 comparator across five example tasks. Section 5.1 separately describes a four-candidate GPT-5 baseline. The scores do not isolate the contribution of orchestration at equal cost. Section 4.5 specifies GPT-4o and scores from 1 to 10. The published paired evaluator uses GPT-4.1 and requests scores from 0 to 10. Its defaults cannot confirm which configuration produced the reported grades. |
+
+**Reviewer mathematical check.** Section 4.5 describes GPT-4o and a 1–10 scale. The paired-report script named in Appendix B.7 requests 0–10 ratings from GPT-4.1 at the inspected revision. The script alone cannot establish the settings used for the published scores.
+
+Sources: [arXiv record](https://arxiv.org/abs/2511.20109) — First submission, revision and software link · [TMLR publication list](https://jmlr.org/tmlr/papers/) — ClimateAgent entry in April 2026 · [Journal citation](https://jmlr.org/tmlr/papers/bib/XLWvXNumGa.bib) — Title, authors, journal, year and OpenReview record XLWvXNumGa · [Complete arXiv v2 manuscript](https://arxiv.org/pdf/2511.20109v2) — Sections 3–5, Algorithm 1, Tables 1–3 and Appendices A–C on implementation and execution. Appendices D–H, especially Tables 6 and 8–11 and Figures 8–9, cover attribution, failures, judging, cost and the preliminary comparison. · [Pinned project README](https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md) — Start here, Climate-Agent-Bench-85, Quick start, Evaluate a run and Repository guide · [Pinned workflow controller](https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/agents/orchestrating.py) — OrchestratingAgent._save_context, _run_python and run, including the resume index, retry loop and failure recording · [Pinned paired-report evaluator](https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/eval_scripts/evaluate_reports.py) — build_llm_prompt, lines 32–42, and main, lines 69–95, on images, rubric and model selection.
+
+Catalog: [ClimateAgent: Multi-Agent Orchestration for Complex Climate Data Science Workflows](papers.md#climateagent) · [ClimateAgent](systems.md#climateagent-system) · [Climate-Agent-Bench-85](benchmarks.md#climate-agent-bench-85).
 
 <a id="kosmos"></a>
 

@@ -2017,5 +2017,131 @@
     "checked": "2026-12-20",
     "added_on": "2026-12-20",
     "status": "Date refers to the first preprint. Repository inspected at 0dc9de6e543f68ed5d5501ad750a660f83016a49. The authors link the fine-tuned adapters separately. The review involved code inspection only."
+  },
+  {
+    "id": "anchorbench",
+    "name": "AnchorBench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-11-20",
+    "url": "https://github.com/ScientistCrew/paperanchor/tree/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/experiments",
+    "paper_url": "https://arxiv.org/abs/2611.39561",
+    "summary": "Tests how reviewers score altered papers and how writing agents revise numerical claims. The authors provide study plans, identifiers for the source papers and repositories, the original checker and session outcomes. Separate tasks cover naturally occurring errors and deliberately altered values. The release omits the human scoring sheets, so readers cannot regenerate those scores from this package alone.",
+    "evidence": "project",
+    "tags": [
+      "research-evaluation",
+      "scientific-writing",
+      "claim-verification"
+    ],
+    "sources": [
+      "https://github.com/ScientistCrew/paperanchor/tree/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/experiments",
+      "https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/experiments/README.md",
+      "https://github.com/ScientistCrew/paperanchor/releases/tag/v0.1.0",
+      "https://arxiv.org/abs/2611.39561",
+      "https://arxiv.org/pdf/2611.39561v2"
+    ],
+    "related": [
+      "paperanchor",
+      "paperanchor-tool"
+    ],
+    "checked": "2026-12-21",
+    "added_on": "2026-12-21",
+    "status": "Released with PaperAnchor v0.1.0. The package lists third-party papers and repositories by identifier and includes review scores without the review text. The experimental checker predates changes to the packaged tool."
+  },
+  {
+    "id": "oceanmind-benchmark",
+    "name": "Benchmarking for OceanMind",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-07-03",
+    "url": "https://doi.org/10.5281/zenodo.21189249",
+    "paper_url": "https://arxiv.org/abs/2610.03780",
+    "summary": "Tests whether analysis agents preserve requested variables, dates, regions, depths and thresholds while computing ocean diagnostics. The paper describes 200 base queries and 40 interpretation queries. Its efficiency score compares the number of core tool calls with a reference count. A longer or shorter sequence loses credit regardless of runtime.",
+    "evidence": "project",
+    "tags": [
+      "oceanography",
+      "research-evaluation",
+      "tool-use"
+    ],
+    "sources": [
+      "https://doi.org/10.5281/zenodo.21189249",
+      "https://arxiv.org/abs/2610.03780",
+      "https://arxiv.org/pdf/2610.03780v1",
+      "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/README.md",
+      "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/benchmarking/live_review_2026-09-25.md"
+    ],
+    "related": [
+      "oceanmind",
+      "oceanmind-system"
+    ],
+    "checked": "2026-12-21",
+    "added_on": "2026-12-21",
+    "status": "Zenodo lists a v1 archive dated 3 July 2026. Query counts and scoring follow the paper. The archive contents were not inspected. The repository documents a different 69-query live test."
+  },
+  {
+    "id": "abe-ralph-benchmark",
+    "name": "ABE-Ralph Benchmark v1",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-08-27",
+    "url": "https://github.com/Flavorfish/AutoRepro/tree/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/data",
+    "paper_url": "https://arxiv.org/abs/2608.26753",
+    "summary": "Specifies 30 reproduction tasks across 12 domains. Each task identifies a reference paper and its claim, data and metrics. Researchers can use the plans to check whether a run omitted a baseline or changed the training protocol. The public directory contains 29 prepared plans. The separate NatureBench plans concern open-ended search.",
+    "evidence": "project",
+    "tags": [
+      "reproducibility",
+      "research-evaluation",
+      "machine-learning"
+    ],
+    "sources": [
+      "https://github.com/Flavorfish/AutoRepro/tree/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/data",
+      "https://github.com/Flavorfish/AutoRepro/tree/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/data/experiment_plans",
+      "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/demo/GUIDE_BENCHMARK_V1.md",
+      "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/README.md",
+      "https://arxiv.org/abs/2608.26753"
+    ],
+    "related": [
+      "abe-ralph",
+      "autorepro-audit"
+    ],
+    "checked": "2026-12-21",
+    "added_on": "2026-12-21",
+    "status": "Date refers to the preprint. The public repository documents 30 task definitions and 29 prepared reproduction plans. The central workflow script is unavailable in the inspected revision."
+  },
+  {
+    "id": "climate-agent-bench-85",
+    "name": "Climate-Agent-Bench-85",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2025,
+    "date": "2025-11-25",
+    "url": "https://github.com/Relaxed-System-Lab/ClimateAgent/tree/main/app/report-generate/new-approach/baselines/prompts",
+    "paper_url": "https://arxiv.org/abs/2511.20109",
+    "summary": "Researchers can compare generated climate reports and figures with reference outputs for 85 tasks across six phenomena, including sea surface temperature and tropical cyclones. The paired evaluator grades readability, scientific rigor, completeness and visual quality. Its current model and scoring scale differ from those described in the paper. Running tasks can also depend on external climate data services.",
+    "evidence": "project",
+    "tags": [
+      "climate-science",
+      "research-evaluation",
+      "scientific-reporting",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/Relaxed-System-Lab/ClimateAgent/tree/main/app/report-generate/new-approach/baselines/prompts",
+      "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md",
+      "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/eval_scripts/evaluate_reports.py",
+      "https://arxiv.org/abs/2511.20109",
+      "https://arxiv.org/abs/2511.20109v1",
+      "https://arxiv.org/pdf/2511.20109v2"
+    ],
+    "related": [
+      "climateagent",
+      "climateagent-system"
+    ],
+    "checked": "2026-12-21",
+    "added_on": "2026-12-21",
+    "status": "Date refers to the first preprint introducing the benchmark. The authors identify Climate-Workflow-85 as an earlier name for the same resource. The repository documents prompts, reference reports, figures and evaluation scripts."
   }
 ]

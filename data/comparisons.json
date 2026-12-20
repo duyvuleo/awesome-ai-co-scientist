@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-20",
+  "reviewed": "2026-12-21",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -2232,6 +2232,159 @@
         }
       ],
       "checked": "2026-12-20"
+    },
+    {
+      "system_id": "oceanmind-system",
+      "short_name": "OceanMind",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers provide an ocean question and dataset context. They can clarify missing parameters, inspect the workflow and refine the request as intermediate maps and calculations appear.",
+          "sources": [
+            "https://arxiv.org/pdf/2610.03780v1"
+          ],
+          "basis": "paper-report"
+        },
+        "hypothesis_generation": {
+          "text": "The paper demonstrates testing a user-supplied hypothesis about bloom locations and water masses. It leaves independent generation of new research questions unassessed.",
+          "sources": [
+            "https://arxiv.org/pdf/2610.03780v1"
+          ],
+          "basis": "paper-report"
+        },
+        "experiment_execution": {
+          "text": "The controller runs computations over ocean state estimates. An agent can supply a restricted Python step for an operation outside the registered tools.",
+          "sources": [
+            "https://arxiv.org/pdf/2610.03780v1"
+          ],
+          "basis": "paper-report"
+        },
+        "memory": {
+          "text": "A memory agent selects context before planning and synthesis. It can retain user preferences, definitions, artifacts and procedures across turns. Explicit instructions take priority.",
+          "sources": [
+            "https://arxiv.org/pdf/2610.03780v1"
+          ],
+          "basis": "paper-report"
+        },
+        "verification": {
+          "text": "The controller validates arguments, dependencies and output types. Bounded replanning can reuse valid intermediate results. The paper compares selected fields with in situ and satellite observations.",
+          "sources": [
+            "https://arxiv.org/pdf/2610.03780v1"
+          ],
+          "basis": "paper-report"
+        },
+        "available_code": {
+          "text": "The public LangGraph implementation registers agent, tool and finalization steps, with optional answer-generation nodes. The code alone does not identify the configuration used for the paper’s benchmark.",
+          "sources": [
+            "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/packages/agent_loop/graph.py"
+          ],
+          "basis": "code-inspection"
+        },
+        "evaluation_setting": {
+          "text": "The authors tested 240 ocean analysis queries at four complexity levels and illustrated other regions with selected Copernicus data products.",
+          "sources": [
+            "https://arxiv.org/pdf/2610.03780v1"
+          ],
+          "basis": "paper-report"
+        }
+      },
+      "limitations": "Reference sequences came from the system’s own skills. The authors’ separate 69-query server test used shorter data windows. The paper’s supplementary comparisons remain unverified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2610.03780v1",
+          "label": "Versioned paper",
+          "locator": "Figures 1–2 and pp. 5–7 on the comparison. Figures 3–6 on regional analyses and transfer. Methods on pp. 16–19, especially memory, workflow repair and the benchmark protocol. Data and code availability on pp. 19–20."
+        },
+        {
+          "url": "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/packages/agent_loop/graph.py",
+          "label": "LangGraph implementation",
+          "locator": "packages/agent_loop/graph.py, build_graph, especially the node and edge definitions on lines 438–490"
+        },
+        {
+          "url": "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/benchmarking/live_review_2026-09-25.md",
+          "label": "Separate server test on 25 September 2026",
+          "locator": "Baseline outcome at 63c311f, reproduced issues and source change under validation"
+        }
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "system_id": "climateagent-system",
+      "short_name": "ClimateAgent",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers provide a question and configure model and data access. Benchmark authors specify data sources, analysis requirements and expected outputs. Users can resume from a selected step.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2511.20109v2"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The planner decomposes a supplied analysis task. The study leaves independent generation and testing of new climate hypotheses unassessed.",
+          "basis": "not-established",
+          "sources": [
+            "https://arxiv.org/pdf/2511.20109v2"
+          ]
+        },
+        "experiment_execution": {
+          "text": "Specialized modules generate and run scripts to retrieve data, compute statistics, draw figures and write reports. The controller retries failed steps within a fixed limit.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2511.20109v2"
+          ]
+        },
+        "memory": {
+          "text": "The controller writes task state to context.json and reloads it for resumed runs. Saved results include selected script paths and captured output or failure messages.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/agents/orchestrating.py"
+          ]
+        },
+        "verification": {
+          "text": "The system uses metadata checks, syntax checks and execution feedback. A separate model judge compares reports and figures with expert references. Experts identified omissions in an atmospheric river map.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2511.20109v2"
+          ]
+        },
+        "available_code": {
+          "text": "The public repository contains the workflow runner, benchmark prompts, reference reports and figures, grading scripts and a GPT-5 baseline. Some tasks require access to external data providers.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The authors compare reports on 85 climate workflows across six domains. They also test removing prior context on six tasks and report a preliminary six-task comparison with DeepAgent.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2511.20109v2"
+          ]
+        }
+      },
+      "limitations": "The main scores assess reports. Judge agreement varies by domain, and the public paired evaluator specifies a different model and scale from Section 4.5. Distinct inference budgets complicate causal comparisons.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2511.20109v2",
+          "label": "Complete arXiv v2 manuscript",
+          "locator": "Sections 3–5, Algorithm 1, Tables 1–3 and Appendices A–C on implementation and execution. Appendices D–H, especially Tables 6 and 8–11 and Figures 8–9, cover attribution, failures, judging, cost and the preliminary comparison."
+        },
+        {
+          "url": "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md",
+          "label": "Pinned project README",
+          "locator": "Start here, Climate-Agent-Bench-85, Quick start, Evaluate a run and Repository guide"
+        },
+        {
+          "url": "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/agents/orchestrating.py",
+          "label": "Pinned workflow controller",
+          "locator": "OrchestratingAgent._save_context, _run_python and run, including the resume index, retry loop and failure recording"
+        },
+        {
+          "url": "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/eval_scripts/evaluate_reports.py",
+          "label": "Pinned paired-report evaluator",
+          "locator": "build_llm_prompt, lines 32–42, and main, lines 69–95, on images, rubric and model selection"
+        }
+      ],
+      "checked": "2026-12-21"
     }
   ]
 }

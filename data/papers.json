@@ -4707,5 +4707,164 @@
     "checked": "2026-12-20",
     "added_on": "2026-12-20",
     "status": "The authors report AAAI 2027 acceptance in the arXiv record. Version 2 adds the supplement. No archival proceedings record was verified."
+  },
+  {
+    "id": "agentic-space-mission-design",
+    "name": "Automated Space Mission Design via Agentic Loops",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-15",
+    "url": "https://arxiv.org/abs/2612.25639",
+    "summary": "A coding agent diagnoses failed trajectory checks, predicts what a revision will change and tests it against fixed mission requirements. In Earth–Moon simulations, all five runs with permission to edit the planner passed. All five restricted to design parameters failed. For a Europa Clipper segment, agents using only the supplied tools also passed every run and finished faster on average. That case omitted navigation and impact risk analysis.",
+    "evidence": "preprint",
+    "tags": [
+      "aerospace",
+      "scientific-modeling",
+      "tool-use",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.25639",
+      "https://arxiv.org/pdf/2612.25639v1",
+      "https://arxiv.org/html/2612.25639v1",
+      "https://slab.stanford.edu/publications",
+      "https://www.space-flight.org/docs/2027_winter/2027_winter.html"
+    ],
+    "checked": "2026-12-21",
+    "added_on": "2026-12-21",
+    "status": "AAS 27-589 preprint. Stanford lists the paper for the January 2027 AAS/AIAA Space Flight Mechanics Meeting. An archival publication and public release of the agent workflow remain unverified."
+  },
+  {
+    "id": "paperanchor",
+    "name": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+    "kind": "paper",
+    "category": "writing",
+    "year": 2026,
+    "date": "2026-11-29",
+    "url": "https://arxiv.org/abs/2611.39561",
+    "code_url": "https://github.com/ScientistCrew/paperanchor",
+    "summary": "Tests when to recompute numbers in agent-written manuscripts. Each tagged value links to a Python function that reads repository data. Across 24 drafts from eight repositories, the authors report that automatic feedback after edits led Sonnet to correct 137 planted errors and delete the remaining number. Offering the checker as an optional command left 2.96 errors per draft. Every planted value already had a working calculation. A calculation for the wrong population can still pass.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-writing",
+      "latex",
+      "claim-verification",
+      "research-integrity"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2611.39561",
+      "https://arxiv.org/pdf/2611.39561v2",
+      "https://scientistcrew.github.io/paperanchor/",
+      "https://github.com/ScientistCrew/paperanchor",
+      "https://github.com/ScientistCrew/paperanchor/releases/tag/v0.1.0"
+    ],
+    "related": [
+      "anchorbench",
+      "paperanchor-tool",
+      "misattributed-numbers",
+      "paperorchestra"
+    ],
+    "checked": "2026-12-21",
+    "added_on": "2026-12-21",
+    "status": "First submitted to arXiv on 29 November 2026 and revised on 2 December. The authors released a technical report with the software on 20 November. No archival publication was verified."
+  },
+  {
+    "id": "oceanmind",
+    "name": "OceanMind: A multi-agent AI system for ocean diagnosis",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-09-30",
+    "url": "https://arxiv.org/abs/2610.03780",
+    "code_url": "https://github.com/YangLabHKUST/OceanMind",
+    "summary": "OceanMind turns questions about gridded ocean data into calculations that researchers can inspect and revise. In a 240-query comparison with the same language model and tool pool, the authors report a 91.2% pass rate for OceanMind and 64.2% for ReAct. The evaluation checks whether the analysis respects the request and produces the required diagnostics. Its reference workflows draw on OceanMind’s own skills.",
+    "evidence": "preprint",
+    "tags": [
+      "oceanography",
+      "scientific-computing",
+      "tool-use",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2610.03780",
+      "https://arxiv.org/pdf/2610.03780v1",
+      "https://github.com/YangLabHKUST/OceanMind",
+      "https://doi.org/10.5281/zenodo.21189249",
+      "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/benchmarking/live_review_2026-09-25.md"
+    ],
+    "related": [
+      "oceanmind-system",
+      "oceanmind-benchmark"
+    ],
+    "checked": "2026-12-21",
+    "added_on": "2026-12-21",
+    "status": "arXiv v1, submitted 30 September 2026. The complete main paper was available. The separate supplement cited in the text remains unverified."
+  },
+  {
+    "id": "abe-ralph",
+    "name": "Beyond Execution: Auditing Experimental Fidelity in LLM-Driven Scientific Research",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-08-27",
+    "url": "https://arxiv.org/abs/2608.26753",
+    "code_url": "https://github.com/Flavorfish/AutoRepro",
+    "summary": "ABE-Ralph records a paper’s required methods, datasets, comparisons and metrics before an agent attempts reproduction. The authors flagged problems in 17 of 30 runs. In one case an agent claimed success on continuous control using a discrete task after every continuous control run failed. The released verifier checks for the presence of metric fields but leaves some numerical checks in the paper unimplemented.",
+    "evidence": "preprint",
+    "tags": [
+      "reproducibility",
+      "research-evaluation",
+      "scientific-software",
+      "research-integrity"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2608.26753",
+      "https://arxiv.org/pdf/2608.26753v1",
+      "https://github.com/Flavorfish/AutoRepro",
+      "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/verify_reproduction.py",
+      "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/alignment_verifier.py"
+    ],
+    "related": [
+      "abe-ralph-benchmark",
+      "autorepro-audit",
+      "scienceagentbench"
+    ],
+    "checked": "2026-12-21",
+    "added_on": "2026-12-21",
+    "status": "arXiv v1, submitted 27 August 2026. No archival publication was verified. Execution and scientific reproduction are separate outcomes."
+  },
+  {
+    "id": "climateagent",
+    "name": "ClimateAgent: Multi-Agent Orchestration for Complex Climate Data Science Workflows",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2025,
+    "date": "2025-11-25",
+    "url": "https://arxiv.org/abs/2511.20109",
+    "code_url": "https://github.com/Relaxed-System-Lab/ClimateAgent",
+    "summary": "ClimateAgent divides a climate question into data retrieval, analysis and reporting steps. It checks which data the portals offer and passes code, filenames and execution feedback between steps. The authors generated reports for all 85 benchmark tasks. Experts and the model judge disagreed most on atmospheric rivers, where one map omitted the main high-frequency band despite a coherent narrative.",
+    "evidence": "peer-reviewed",
+    "tags": [
+      "climate-science",
+      "workflow-orchestration",
+      "research-evaluation",
+      "code-available"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2511.20109",
+      "https://arxiv.org/pdf/2511.20109v2",
+      "https://jmlr.org/tmlr/papers/",
+      "https://jmlr.org/tmlr/papers/bib/XLWvXNumGa.bib",
+      "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md",
+      "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/eval_scripts/evaluate_reports.py"
+    ],
+    "related": [
+      "climateagent-system",
+      "climate-agent-bench-85"
+    ],
+    "checked": "2026-12-21",
+    "added_on": "2026-12-21",
+    "status": "First submitted 25 November 2025. TMLR lists publication in April 2026. The appraisal covers the later arXiv v2 of 14 September 2026. The journal PDF remained inaccessible for comparison."
   }
 ]

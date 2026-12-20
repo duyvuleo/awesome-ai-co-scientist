@@ -2283,5 +2283,134 @@
     "checked": "2026-12-20",
     "added_on": "2026-12-20",
     "status": "MIT-licensed research code inspected at 69b4afc345588419f5c799426a0a3ddecdbfc3a1. No scoring or search was run."
+  },
+  {
+    "id": "paperanchor-tool",
+    "name": "PaperAnchor",
+    "kind": "tool",
+    "category": "writing",
+    "year": 2026,
+    "date": "2026-11-20",
+    "url": "https://github.com/ScientistCrew/paperanchor",
+    "paper_url": "https://arxiv.org/abs/2611.39561",
+    "summary": "Checks tagged LaTeX numbers by running author-supplied Python calculations against repository files and comparing results at the precision shown in the paper. The Claude Code plugin can report mismatches after edits or block changes. A command-line interface and Git hook support checks outside the editor. A human still needs to verify that each calculation answers the question in the text.",
+    "evidence": "project",
+    "tags": [
+      "scientific-writing",
+      "latex",
+      "provenance",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/ScientistCrew/paperanchor",
+      "https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/README.md",
+      "https://github.com/ScientistCrew/paperanchor/releases/tag/v0.1.0",
+      "https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/paperanchor/cli.py",
+      "https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/paperanchor/selfcite.py",
+      "https://arxiv.org/abs/2611.39561"
+    ],
+    "related": [
+      "paperanchor",
+      "anchorbench"
+    ],
+    "checked": "2026-12-21",
+    "added_on": "2026-12-21",
+    "status": "The inspected revision requires a visible citation to PaperAnchor or ScientistCrew for whole-paper checks of tagged manuscripts, including the pre-commit check. The authors added this rule after the study."
+  },
+  {
+    "id": "oceanmind-system",
+    "name": "OceanMind",
+    "kind": "system",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/YangLabHKUST/OceanMind",
+    "paper_url": "https://arxiv.org/abs/2610.03780",
+    "summary": "A researcher can select an ocean dataset, ask for a diagnostic and inspect maps, time series and intermediate calculations. The public software combines a LangGraph workflow with Python analysis tools and a web interface. Users supply compatible data and model access. The project documents a separate server test with frequent failures at the round limit.",
+    "evidence": "project",
+    "tags": [
+      "oceanography",
+      "scientific-computing",
+      "multi-agent",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/YangLabHKUST/OceanMind",
+      "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/README.md",
+      "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/packages/agent_loop/graph.py",
+      "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/benchmarking/live_review_2026-09-25.md",
+      "https://arxiv.org/abs/2610.03780",
+      "https://arxiv.org/pdf/2610.03780v1"
+    ],
+    "related": [
+      "oceanmind",
+      "oceanmind-benchmark"
+    ],
+    "checked": "2026-12-21",
+    "added_on": "2026-12-21",
+    "status": "Source inspected at 21517d0f8ab1e93b621308c17a847dd6885f9f70. The README reports no repository license. A release day and the current behavior of the hosted service remain unverified."
+  },
+  {
+    "id": "autorepro-audit",
+    "name": "AutoRepro audit modules for ABE-Ralph",
+    "kind": "tool",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/Flavorfish/AutoRepro",
+    "paper_url": "https://arxiv.org/abs/2608.26753",
+    "summary": "Inspects the files from an attempted reproduction against a research plan. The public verifier checks whether expected metric fields appear, requests a model review of the report and searches the code for required module names. It does not enforce the numerical tolerances in the paper’s formal specification. The authors provide analysis modules and sample outputs but omit the script that runs the complete workflow.",
+    "evidence": "project",
+    "tags": [
+      "reproducibility",
+      "scientific-software",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/Flavorfish/AutoRepro",
+      "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/README.md",
+      "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/verify_reproduction.py",
+      "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/alignment_verifier.py",
+      "https://arxiv.org/abs/2608.26753"
+    ],
+    "related": [
+      "abe-ralph",
+      "abe-ralph-benchmark"
+    ],
+    "checked": "2026-12-21",
+    "added_on": "2026-12-21",
+    "status": "Static inspection of revision 67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27. The README identifies ralph_github.py as an external requirement for the full workflow. No separate release date was verified."
+  },
+  {
+    "id": "climateagent-system",
+    "name": "ClimateAgent",
+    "kind": "system",
+    "category": "domain-science",
+    "year": 2025,
+    "date": "2025",
+    "url": "https://github.com/Relaxed-System-Lab/ClimateAgent",
+    "paper_url": "https://arxiv.org/abs/2511.20109",
+    "summary": "A Python controller assigns each step of a climate analysis to a data, programming or visualization module. Data modules inspect provider metadata before generating requests. The controller records scripts, outputs and failures in a task directory so a researcher can resume from a chosen step. Running a full workflow requires model access and may require data provider accounts.",
+    "evidence": "project",
+    "tags": [
+      "climate-science",
+      "workflow-orchestration",
+      "code-available",
+      "data-analysis"
+    ],
+    "sources": [
+      "https://github.com/Relaxed-System-Lab/ClimateAgent",
+      "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md",
+      "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/agents/orchestrating.py",
+      "https://arxiv.org/abs/2511.20109",
+      "https://arxiv.org/pdf/2511.20109v2"
+    ],
+    "related": [
+      "climateagent",
+      "climate-agent-bench-85"
+    ],
+    "checked": "2026-12-21",
+    "added_on": "2026-12-21",
+    "status": "Public code inspected at 72e06c12c199f0aed0f4cd56844dc91804bd98db. The year records the first description of the system. The software release day was unverified. Appendix B.8 states that generated scripts run with the local user’s permissions."
   }
 ]

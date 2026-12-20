@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 169,
-    "system": 29,
-    "tool": 47,
-    "benchmark": 70
+    "paper": 174,
+    "system": 31,
+    "tool": 49,
+    "benchmark": 74
   },
   "works": [
     {
@@ -240,6 +240,34 @@
       ],
       "has_code": false,
       "added_on": "2026-12-18"
+    },
+    {
+      "id": "agentic-space-mission-design",
+      "name": "Automated Space Mission Design via Agentic Loops",
+      "date": "2026-12-15",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "A coding agent diagnoses failed trajectory checks, predicts what a revision will change and tests it against fixed mission requirements. In Earth–Moon simulations, all five runs with permission to edit the planner passed. All five restricted to design parameters failed. For a Europa Clipper segment, agents using only the supplied tools also passed every run and finished faster on average. That case omitted navigation and impact risk analysis.",
+      "entry_ids": [
+        "agentic-space-mission-design"
+      ],
+      "themes": [
+        "aerospace",
+        "scientific-modeling",
+        "tool-use",
+        "verification"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-21"
     },
     {
       "id": "bayesian-agentic-equation-discovery",
@@ -1259,6 +1287,41 @@
       ],
       "has_code": true,
       "added_on": "2026-12-02"
+    },
+    {
+      "id": "paperanchor",
+      "name": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+      "date": "2026-11-29",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests when to recompute numbers in agent-written manuscripts. Each tagged value links to a Python function that reads repository data. Across 24 drafts from eight repositories, the authors report that automatic feedback after edits led Sonnet to correct 137 planted errors and delete the remaining number. Offering the checker as an optional command left 2.96 errors per draft. Every planted value already had a working calculation. A calculation for the wrong population can still pass.",
+      "entry_ids": [
+        "paperanchor",
+        "anchorbench",
+        "paperanchor-tool"
+      ],
+      "themes": [
+        "claim-verification",
+        "latex",
+        "provenance",
+        "research-evaluation",
+        "research-integrity",
+        "scientific-writing"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "writing"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-21"
     },
     {
       "id": "scicrest-dataset-analysis",
@@ -3867,6 +3930,40 @@
       "added_on": "2026-12-09"
     },
     {
+      "id": "oceanmind",
+      "name": "OceanMind: A multi-agent AI system for ocean diagnosis",
+      "date": "2026-09-30",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "OceanMind turns questions about gridded ocean data into calculations that researchers can inspect and revise. In a 240-query comparison with the same language model and tool pool, the authors report a 91.2% pass rate for OceanMind and 64.2% for ReAct. The evaluation checks whether the analysis respects the request and produces the required diagnostics. Its reference workflows draw on OceanMind’s own skills.",
+      "entry_ids": [
+        "oceanmind",
+        "oceanmind-benchmark",
+        "oceanmind-system"
+      ],
+      "themes": [
+        "multi-agent",
+        "oceanography",
+        "research-evaluation",
+        "scientific-computing",
+        "tool-use"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "domain-science"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-21"
+    },
+    {
       "id": "scientist-two",
       "name": "ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI",
       "date": "2026-09-17",
@@ -3980,6 +4077,40 @@
       ],
       "has_code": false,
       "added_on": "2026-10-22"
+    },
+    {
+      "id": "abe-ralph",
+      "name": "Beyond Execution: Auditing Experimental Fidelity in LLM-Driven Scientific Research",
+      "date": "2026-08-27",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "ABE-Ralph records a paper’s required methods, datasets, comparisons and metrics before an agent attempts reproduction. The authors flagged problems in 17 of 30 runs. In one case an agent claimed success on continuous control using a discrete task after every continuous control run failed. The released verifier checks for the presence of metric fields but leaves some numerical checks in the paper unimplemented.",
+      "entry_ids": [
+        "abe-ralph",
+        "abe-ralph-benchmark",
+        "autorepro-audit"
+      ],
+      "themes": [
+        "machine-learning",
+        "reproducibility",
+        "research-evaluation",
+        "research-integrity",
+        "scientific-software"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "experimentation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-21"
     },
     {
       "id": "fisher-r1",
@@ -4923,6 +5054,40 @@
       ],
       "has_code": false,
       "added_on": "2026-10-22"
+    },
+    {
+      "id": "climateagent",
+      "name": "ClimateAgent: Multi-Agent Orchestration for Complex Climate Data Science Workflows",
+      "date": "2025-11-25",
+      "year": 2025,
+      "kind": "paper",
+      "summary": "ClimateAgent divides a climate question into data retrieval, analysis and reporting steps. It checks which data the portals offer and passes code, filenames and execution feedback between steps. The authors generated reports for all 85 benchmark tasks. Experts and the model judge disagreed most on atmospheric rivers, where one map omitted the main high-frequency band despite a coherent narrative.",
+      "entry_ids": [
+        "climateagent",
+        "climate-agent-bench-85",
+        "climateagent-system"
+      ],
+      "themes": [
+        "climate-science",
+        "data-analysis",
+        "research-evaluation",
+        "scientific-reporting",
+        "workflow-orchestration"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper",
+        "system"
+      ],
+      "years": [
+        2025
+      ],
+      "categories": [
+        "benchmark",
+        "domain-science"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-21"
     },
     {
       "id": "kosmos",
@@ -6659,6 +6824,36 @@
       "code_links": []
     },
     {
+      "id": "agentic-space-mission-design",
+      "name": "Automated Space Mission Design via Agentic Loops",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.25639",
+      "summary": "A coding agent diagnoses failed trajectory checks, predicts what a revision will change and tests it against fixed mission requirements. In Earth–Moon simulations, all five runs with permission to edit the planner passed. All five restricted to design parameters failed. For a Europa Clipper segment, agents using only the supplied tools also passed every run and finished faster on average. That case omitted navigation and impact risk analysis.",
+      "evidence": "preprint",
+      "tags": [
+        "aerospace",
+        "scientific-modeling",
+        "tool-use",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.25639",
+        "https://arxiv.org/pdf/2612.25639v1",
+        "https://arxiv.org/html/2612.25639v1",
+        "https://slab.stanford.edu/publications",
+        "https://www.space-flight.org/docs/2027_winter/2027_winter.html"
+      ],
+      "checked": "2026-12-21",
+      "added_on": "2026-12-21",
+      "status": "AAS 27-589 preprint. Stanford lists the paper for the January 2027 AAS/AIAA Space Flight Mechanics Meeting. An archival publication and public release of the agent workflow remain unverified.",
+      "work_id": "agentic-space-mission-design",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#agentic-space-mission-design",
+      "code_links": []
+    },
+    {
       "id": "bayesian-agentic-equation-discovery",
       "name": "Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics",
       "kind": "paper",
@@ -8118,6 +8313,46 @@
       ]
     },
     {
+      "id": "paperanchor",
+      "name": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+      "kind": "paper",
+      "category": "writing",
+      "year": 2026,
+      "date": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39561",
+      "code_url": "https://github.com/ScientistCrew/paperanchor",
+      "summary": "Tests when to recompute numbers in agent-written manuscripts. Each tagged value links to a Python function that reads repository data. Across 24 drafts from eight repositories, the authors report that automatic feedback after edits led Sonnet to correct 137 planted errors and delete the remaining number. Offering the checker as an optional command left 2.96 errors per draft. Every planted value already had a working calculation. A calculation for the wrong population can still pass.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-writing",
+        "latex",
+        "claim-verification",
+        "research-integrity"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.39561",
+        "https://arxiv.org/pdf/2611.39561v2",
+        "https://scientistcrew.github.io/paperanchor/",
+        "https://github.com/ScientistCrew/paperanchor",
+        "https://github.com/ScientistCrew/paperanchor/releases/tag/v0.1.0"
+      ],
+      "related": [
+        "anchorbench",
+        "paperanchor-tool",
+        "misattributed-numbers",
+        "paperorchestra"
+      ],
+      "checked": "2026-12-21",
+      "added_on": "2026-12-21",
+      "status": "First submitted to arXiv on 29 November 2026 and revised on 2 December. The authors released a technical report with the software on 20 November. No archival publication was verified.",
+      "work_id": "paperanchor",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#paperanchor",
+      "code_links": [
+        "https://github.com/ScientistCrew/paperanchor",
+        "https://github.com/ScientistCrew/paperanchor/releases/tag/v0.1.0"
+      ]
+    },
+    {
       "id": "scicrest-dataset-analysis",
       "name": "An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis",
       "kind": "paper",
@@ -8699,6 +8934,86 @@
       "code_links": [
         "https://github.com/kthare10/prompt-lab-agent2027",
         "https://github.com/kthare10/prompt-lab-agent2027/blob/c15427637640872a49d96a540a654b1530248196/README.md"
+      ]
+    },
+    {
+      "id": "anchorbench",
+      "name": "AnchorBench",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-11-20",
+      "url": "https://github.com/ScientistCrew/paperanchor/tree/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/experiments",
+      "paper_url": "https://arxiv.org/abs/2611.39561",
+      "summary": "Tests how reviewers score altered papers and how writing agents revise numerical claims. The authors provide study plans, identifiers for the source papers and repositories, the original checker and session outcomes. Separate tasks cover naturally occurring errors and deliberately altered values. The release omits the human scoring sheets, so readers cannot regenerate those scores from this package alone.",
+      "evidence": "project",
+      "tags": [
+        "research-evaluation",
+        "scientific-writing",
+        "claim-verification"
+      ],
+      "sources": [
+        "https://github.com/ScientistCrew/paperanchor/tree/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/experiments",
+        "https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/experiments/README.md",
+        "https://github.com/ScientistCrew/paperanchor/releases/tag/v0.1.0",
+        "https://arxiv.org/abs/2611.39561",
+        "https://arxiv.org/pdf/2611.39561v2"
+      ],
+      "related": [
+        "paperanchor",
+        "paperanchor-tool"
+      ],
+      "checked": "2026-12-21",
+      "added_on": "2026-12-21",
+      "status": "Released with PaperAnchor v0.1.0. The package lists third-party papers and repositories by identifier and includes review scores without the review text. The experimental checker predates changes to the packaged tool.",
+      "work_id": "paperanchor",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#anchorbench",
+      "code_links": [
+        "https://github.com/ScientistCrew/paperanchor/tree/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/experiments",
+        "https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/experiments/README.md",
+        "https://github.com/ScientistCrew/paperanchor/releases/tag/v0.1.0"
+      ]
+    },
+    {
+      "id": "paperanchor-tool",
+      "name": "PaperAnchor",
+      "kind": "tool",
+      "category": "writing",
+      "year": 2026,
+      "date": "2026-11-20",
+      "url": "https://github.com/ScientistCrew/paperanchor",
+      "paper_url": "https://arxiv.org/abs/2611.39561",
+      "summary": "Checks tagged LaTeX numbers by running author-supplied Python calculations against repository files and comparing results at the precision shown in the paper. The Claude Code plugin can report mismatches after edits or block changes. A command-line interface and Git hook support checks outside the editor. A human still needs to verify that each calculation answers the question in the text.",
+      "evidence": "project",
+      "tags": [
+        "scientific-writing",
+        "latex",
+        "provenance",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/ScientistCrew/paperanchor",
+        "https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/README.md",
+        "https://github.com/ScientistCrew/paperanchor/releases/tag/v0.1.0",
+        "https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/paperanchor/cli.py",
+        "https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/paperanchor/selfcite.py",
+        "https://arxiv.org/abs/2611.39561"
+      ],
+      "related": [
+        "paperanchor",
+        "anchorbench"
+      ],
+      "checked": "2026-12-21",
+      "added_on": "2026-12-21",
+      "status": "The inspected revision requires a visible citation to PaperAnchor or ScientistCrew for whole-paper checks of tagged manuscripts, including the pre-commit check. The authors added this rule after the study.",
+      "work_id": "paperanchor",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#paperanchor-tool",
+      "code_links": [
+        "https://github.com/ScientistCrew/paperanchor",
+        "https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/README.md",
+        "https://github.com/ScientistCrew/paperanchor/releases/tag/v0.1.0",
+        "https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/paperanchor/cli.py",
+        "https://github.com/ScientistCrew/paperanchor/blob/8b9ddc3df6ac4a12e91a9b7fb59bf705cc026441/paperanchor/selfcite.py"
       ]
     },
     {
@@ -11901,6 +12216,44 @@
       "code_links": []
     },
     {
+      "id": "oceanmind",
+      "name": "OceanMind: A multi-agent AI system for ocean diagnosis",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-09-30",
+      "url": "https://arxiv.org/abs/2610.03780",
+      "code_url": "https://github.com/YangLabHKUST/OceanMind",
+      "summary": "OceanMind turns questions about gridded ocean data into calculations that researchers can inspect and revise. In a 240-query comparison with the same language model and tool pool, the authors report a 91.2% pass rate for OceanMind and 64.2% for ReAct. The evaluation checks whether the analysis respects the request and produces the required diagnostics. Its reference workflows draw on OceanMind’s own skills.",
+      "evidence": "preprint",
+      "tags": [
+        "oceanography",
+        "scientific-computing",
+        "tool-use",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2610.03780",
+        "https://arxiv.org/pdf/2610.03780v1",
+        "https://github.com/YangLabHKUST/OceanMind",
+        "https://doi.org/10.5281/zenodo.21189249",
+        "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/benchmarking/live_review_2026-09-25.md"
+      ],
+      "related": [
+        "oceanmind-system",
+        "oceanmind-benchmark"
+      ],
+      "checked": "2026-12-21",
+      "added_on": "2026-12-21",
+      "status": "arXiv v1, submitted 30 September 2026. The complete main paper was available. The separate supplement cited in the text remains unverified.",
+      "work_id": "oceanmind",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#oceanmind",
+      "code_links": [
+        "https://github.com/YangLabHKUST/OceanMind",
+        "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/benchmarking/live_review_2026-09-25.md"
+      ]
+    },
+    {
       "id": "scientisttwo-system",
       "name": "ScientistTwo",
       "kind": "system",
@@ -12077,6 +12430,85 @@
       "code_links": []
     },
     {
+      "id": "abe-ralph-benchmark",
+      "name": "ABE-Ralph Benchmark v1",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-08-27",
+      "url": "https://github.com/Flavorfish/AutoRepro/tree/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/data",
+      "paper_url": "https://arxiv.org/abs/2608.26753",
+      "summary": "Specifies 30 reproduction tasks across 12 domains. Each task identifies a reference paper and its claim, data and metrics. Researchers can use the plans to check whether a run omitted a baseline or changed the training protocol. The public directory contains 29 prepared plans. The separate NatureBench plans concern open-ended search.",
+      "evidence": "project",
+      "tags": [
+        "reproducibility",
+        "research-evaluation",
+        "machine-learning"
+      ],
+      "sources": [
+        "https://github.com/Flavorfish/AutoRepro/tree/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/data",
+        "https://github.com/Flavorfish/AutoRepro/tree/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/data/experiment_plans",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/demo/GUIDE_BENCHMARK_V1.md",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/README.md",
+        "https://arxiv.org/abs/2608.26753"
+      ],
+      "related": [
+        "abe-ralph",
+        "autorepro-audit"
+      ],
+      "checked": "2026-12-21",
+      "added_on": "2026-12-21",
+      "status": "Date refers to the preprint. The public repository documents 30 task definitions and 29 prepared reproduction plans. The central workflow script is unavailable in the inspected revision.",
+      "work_id": "abe-ralph",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#abe-ralph-benchmark",
+      "code_links": [
+        "https://github.com/Flavorfish/AutoRepro/tree/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/data",
+        "https://github.com/Flavorfish/AutoRepro/tree/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/data/experiment_plans",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/demo/GUIDE_BENCHMARK_V1.md",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/README.md"
+      ]
+    },
+    {
+      "id": "abe-ralph",
+      "name": "Beyond Execution: Auditing Experimental Fidelity in LLM-Driven Scientific Research",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-08-27",
+      "url": "https://arxiv.org/abs/2608.26753",
+      "code_url": "https://github.com/Flavorfish/AutoRepro",
+      "summary": "ABE-Ralph records a paper’s required methods, datasets, comparisons and metrics before an agent attempts reproduction. The authors flagged problems in 17 of 30 runs. In one case an agent claimed success on continuous control using a discrete task after every continuous control run failed. The released verifier checks for the presence of metric fields but leaves some numerical checks in the paper unimplemented.",
+      "evidence": "preprint",
+      "tags": [
+        "reproducibility",
+        "research-evaluation",
+        "scientific-software",
+        "research-integrity"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2608.26753",
+        "https://arxiv.org/pdf/2608.26753v1",
+        "https://github.com/Flavorfish/AutoRepro",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/verify_reproduction.py",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/alignment_verifier.py"
+      ],
+      "related": [
+        "abe-ralph-benchmark",
+        "autorepro-audit",
+        "scienceagentbench"
+      ],
+      "checked": "2026-12-21",
+      "added_on": "2026-12-21",
+      "status": "arXiv v1, submitted 27 August 2026. No archival publication was verified. Execution and scientific reproduction are separate outcomes.",
+      "work_id": "abe-ralph",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#abe-ralph",
+      "code_links": [
+        "https://github.com/Flavorfish/AutoRepro",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/verify_reproduction.py",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/alignment_verifier.py"
+      ]
+    },
+    {
       "id": "fisher-r1",
       "name": "Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing",
       "kind": "paper",
@@ -12221,6 +12653,43 @@
       "work_id": "hypothesis-evolution-protocol",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#hypothesis-evolution-protocol",
       "code_links": []
+    },
+    {
+      "id": "oceanmind-benchmark",
+      "name": "Benchmarking for OceanMind",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-07-03",
+      "url": "https://doi.org/10.5281/zenodo.21189249",
+      "paper_url": "https://arxiv.org/abs/2610.03780",
+      "summary": "Tests whether analysis agents preserve requested variables, dates, regions, depths and thresholds while computing ocean diagnostics. The paper describes 200 base queries and 40 interpretation queries. Its efficiency score compares the number of core tool calls with a reference count. A longer or shorter sequence loses credit regardless of runtime.",
+      "evidence": "project",
+      "tags": [
+        "oceanography",
+        "research-evaluation",
+        "tool-use"
+      ],
+      "sources": [
+        "https://doi.org/10.5281/zenodo.21189249",
+        "https://arxiv.org/abs/2610.03780",
+        "https://arxiv.org/pdf/2610.03780v1",
+        "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/README.md",
+        "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/benchmarking/live_review_2026-09-25.md"
+      ],
+      "related": [
+        "oceanmind",
+        "oceanmind-system"
+      ],
+      "checked": "2026-12-21",
+      "added_on": "2026-12-21",
+      "status": "Zenodo lists a v1 archive dated 3 July 2026. Query counts and scoring follow the paper. The archive contents were not inspected. The repository documents a different 69-query live test.",
+      "work_id": "oceanmind",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#oceanmind-benchmark",
+      "code_links": [
+        "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/README.md",
+        "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/benchmarking/live_review_2026-09-25.md"
+      ]
     },
     {
       "id": "researchstudio-tool",
@@ -13461,6 +13930,45 @@
       "code_links": []
     },
     {
+      "id": "autorepro-audit",
+      "name": "AutoRepro audit modules for ABE-Ralph",
+      "kind": "tool",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/Flavorfish/AutoRepro",
+      "paper_url": "https://arxiv.org/abs/2608.26753",
+      "summary": "Inspects the files from an attempted reproduction against a research plan. The public verifier checks whether expected metric fields appear, requests a model review of the report and searches the code for required module names. It does not enforce the numerical tolerances in the paper’s formal specification. The authors provide analysis modules and sample outputs but omit the script that runs the complete workflow.",
+      "evidence": "project",
+      "tags": [
+        "reproducibility",
+        "scientific-software",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/Flavorfish/AutoRepro",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/README.md",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/verify_reproduction.py",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/alignment_verifier.py",
+        "https://arxiv.org/abs/2608.26753"
+      ],
+      "related": [
+        "abe-ralph",
+        "abe-ralph-benchmark"
+      ],
+      "checked": "2026-12-21",
+      "added_on": "2026-12-21",
+      "status": "Static inspection of revision 67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27. The README identifies ralph_github.py as an external requirement for the full workflow. No separate release date was verified.",
+      "work_id": "abe-ralph",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#autorepro-audit",
+      "code_links": [
+        "https://github.com/Flavorfish/AutoRepro",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/README.md",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/verify_reproduction.py",
+        "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/alignment_verifier.py"
+      ]
+    },
+    {
       "id": "subgrid-equation-scorer",
       "name": "Bayesian agentic equation discovery for subgrid physics",
       "kind": "tool",
@@ -14396,6 +14904,47 @@
       ]
     },
     {
+      "id": "oceanmind-system",
+      "name": "OceanMind",
+      "kind": "system",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/YangLabHKUST/OceanMind",
+      "paper_url": "https://arxiv.org/abs/2610.03780",
+      "summary": "A researcher can select an ocean dataset, ask for a diagnostic and inspect maps, time series and intermediate calculations. The public software combines a LangGraph workflow with Python analysis tools and a web interface. Users supply compatible data and model access. The project documents a separate server test with frequent failures at the round limit.",
+      "evidence": "project",
+      "tags": [
+        "oceanography",
+        "scientific-computing",
+        "multi-agent",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/YangLabHKUST/OceanMind",
+        "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/README.md",
+        "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/packages/agent_loop/graph.py",
+        "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/benchmarking/live_review_2026-09-25.md",
+        "https://arxiv.org/abs/2610.03780",
+        "https://arxiv.org/pdf/2610.03780v1"
+      ],
+      "related": [
+        "oceanmind",
+        "oceanmind-benchmark"
+      ],
+      "checked": "2026-12-21",
+      "added_on": "2026-12-21",
+      "status": "Source inspected at 21517d0f8ab1e93b621308c17a847dd6885f9f70. The README reports no repository license. A release day and the current behavior of the hosted service remain unverified.",
+      "work_id": "oceanmind",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#oceanmind-system",
+      "code_links": [
+        "https://github.com/YangLabHKUST/OceanMind",
+        "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/README.md",
+        "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/packages/agent_loop/graph.py",
+        "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/benchmarking/live_review_2026-09-25.md"
+      ]
+    },
+    {
       "year": 2026,
       "checked": "2026-12-15",
       "added_on": "2026-12-15",
@@ -15091,6 +15640,86 @@
       "work_id": "frontierscience",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#frontierscience",
       "code_links": []
+    },
+    {
+      "id": "climate-agent-bench-85",
+      "name": "Climate-Agent-Bench-85",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2025,
+      "date": "2025-11-25",
+      "url": "https://github.com/Relaxed-System-Lab/ClimateAgent/tree/main/app/report-generate/new-approach/baselines/prompts",
+      "paper_url": "https://arxiv.org/abs/2511.20109",
+      "summary": "Researchers can compare generated climate reports and figures with reference outputs for 85 tasks across six phenomena, including sea surface temperature and tropical cyclones. The paired evaluator grades readability, scientific rigor, completeness and visual quality. Its current model and scoring scale differ from those described in the paper. Running tasks can also depend on external climate data services.",
+      "evidence": "project",
+      "tags": [
+        "climate-science",
+        "research-evaluation",
+        "scientific-reporting",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/tree/main/app/report-generate/new-approach/baselines/prompts",
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md",
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/eval_scripts/evaluate_reports.py",
+        "https://arxiv.org/abs/2511.20109",
+        "https://arxiv.org/abs/2511.20109v1",
+        "https://arxiv.org/pdf/2511.20109v2"
+      ],
+      "related": [
+        "climateagent",
+        "climateagent-system"
+      ],
+      "checked": "2026-12-21",
+      "added_on": "2026-12-21",
+      "status": "Date refers to the first preprint introducing the benchmark. The authors identify Climate-Workflow-85 as an earlier name for the same resource. The repository documents prompts, reference reports, figures and evaluation scripts.",
+      "work_id": "climateagent",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#climate-agent-bench-85",
+      "code_links": [
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/tree/main/app/report-generate/new-approach/baselines/prompts",
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md",
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/eval_scripts/evaluate_reports.py"
+      ]
+    },
+    {
+      "id": "climateagent",
+      "name": "ClimateAgent: Multi-Agent Orchestration for Complex Climate Data Science Workflows",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2025,
+      "date": "2025-11-25",
+      "url": "https://arxiv.org/abs/2511.20109",
+      "code_url": "https://github.com/Relaxed-System-Lab/ClimateAgent",
+      "summary": "ClimateAgent divides a climate question into data retrieval, analysis and reporting steps. It checks which data the portals offer and passes code, filenames and execution feedback between steps. The authors generated reports for all 85 benchmark tasks. Experts and the model judge disagreed most on atmospheric rivers, where one map omitted the main high-frequency band despite a coherent narrative.",
+      "evidence": "peer-reviewed",
+      "tags": [
+        "climate-science",
+        "workflow-orchestration",
+        "research-evaluation",
+        "code-available"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2511.20109",
+        "https://arxiv.org/pdf/2511.20109v2",
+        "https://jmlr.org/tmlr/papers/",
+        "https://jmlr.org/tmlr/papers/bib/XLWvXNumGa.bib",
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md",
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/eval_scripts/evaluate_reports.py"
+      ],
+      "related": [
+        "climateagent-system",
+        "climate-agent-bench-85"
+      ],
+      "checked": "2026-12-21",
+      "added_on": "2026-12-21",
+      "status": "First submitted 25 November 2025. TMLR lists publication in April 2026. The appraisal covers the later arXiv v2 of 14 September 2026. The journal PDF remained inaccessible for comparison.",
+      "work_id": "climateagent",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#climateagent",
+      "code_links": [
+        "https://github.com/Relaxed-System-Lab/ClimateAgent",
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md",
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/eval_scripts/evaluate_reports.py"
+      ]
     },
     {
       "id": "kosmos-system",
@@ -15914,6 +16543,45 @@
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#biomni-system",
       "code_links": [
         "https://github.com/snap-stanford/Biomni"
+      ]
+    },
+    {
+      "id": "climateagent-system",
+      "name": "ClimateAgent",
+      "kind": "system",
+      "category": "domain-science",
+      "year": 2025,
+      "date": "2025",
+      "url": "https://github.com/Relaxed-System-Lab/ClimateAgent",
+      "paper_url": "https://arxiv.org/abs/2511.20109",
+      "summary": "A Python controller assigns each step of a climate analysis to a data, programming or visualization module. Data modules inspect provider metadata before generating requests. The controller records scripts, outputs and failures in a task directory so a researcher can resume from a chosen step. Running a full workflow requires model access and may require data provider accounts.",
+      "evidence": "project",
+      "tags": [
+        "climate-science",
+        "workflow-orchestration",
+        "code-available",
+        "data-analysis"
+      ],
+      "sources": [
+        "https://github.com/Relaxed-System-Lab/ClimateAgent",
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md",
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/agents/orchestrating.py",
+        "https://arxiv.org/abs/2511.20109",
+        "https://arxiv.org/pdf/2511.20109v2"
+      ],
+      "related": [
+        "climateagent",
+        "climate-agent-bench-85"
+      ],
+      "checked": "2026-12-21",
+      "added_on": "2026-12-21",
+      "status": "Public code inspected at 72e06c12c199f0aed0f4cd56844dc91804bd98db. The year records the first description of the system. The software release day was unverified. Appendix B.8 states that generated scripts run with the local user’s permissions.",
+      "work_id": "climateagent",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#climateagent-system",
+      "code_links": [
+        "https://github.com/Relaxed-System-Lab/ClimateAgent",
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md",
+        "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/agents/orchestrating.py"
       ]
     },
     {
@@ -16956,12 +17624,12 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 47
+      "count": 51
     },
     {
       "id": "verification",
       "label": "Verification",
-      "count": 43
+      "count": 44
     },
     {
       "id": "human-ai-collaboration",
@@ -16971,7 +17639,7 @@
     {
       "id": "machine-learning",
       "label": "Machine learning",
-      "count": 27
+      "count": 28
     },
     {
       "id": "hypothesis-generation",
@@ -16981,12 +17649,12 @@
     {
       "id": "multi-agent",
       "label": "Multi-agent systems",
-      "count": 20
+      "count": 21
     },
     {
       "id": "provenance",
       "label": "Provenance",
-      "count": 20
+      "count": 21
     },
     {
       "id": "physics",
@@ -17024,13 +17692,23 @@
       "count": 12
     },
     {
+      "id": "scientific-software",
+      "label": "Scientific software",
+      "count": 12
+    },
+    {
       "id": "evaluation",
       "label": "Evaluation",
       "count": 11
     },
     {
-      "id": "scientific-software",
-      "label": "Scientific software",
+      "id": "scientific-computing",
+      "label": "Scientific computing",
+      "count": 11
+    },
+    {
+      "id": "tool-use",
+      "label": "Tool use",
       "count": 11
     },
     {
@@ -17039,19 +17717,14 @@
       "count": 10
     },
     {
+      "id": "data-analysis",
+      "label": "Data analysis",
+      "count": 10
+    },
+    {
       "id": "ideation",
       "label": "Ideation",
       "count": 10
-    },
-    {
-      "id": "scientific-computing",
-      "label": "Scientific computing",
-      "count": 10
-    },
-    {
-      "id": "data-analysis",
-      "label": "Data analysis",
-      "count": 9
     },
     {
       "id": "experimentation",
@@ -17059,8 +17732,13 @@
       "count": 9
     },
     {
-      "id": "tool-use",
-      "label": "Tool use",
+      "id": "reproducibility",
+      "label": "Reproducibility",
+      "count": 9
+    },
+    {
+      "id": "research-integrity",
+      "label": "Research integrity",
       "count": 9
     },
     {
@@ -17084,13 +17762,13 @@
       "count": 8
     },
     {
-      "id": "reproducibility",
-      "label": "Reproducibility",
+      "id": "retrieval",
+      "label": "Retrieval",
       "count": 8
     },
     {
-      "id": "retrieval",
-      "label": "Retrieval",
+      "id": "scientific-modeling",
+      "label": "Scientific modeling",
       "count": 8
     },
     {
@@ -17101,16 +17779,6 @@
     {
       "id": "novelty",
       "label": "Novelty",
-      "count": 7
-    },
-    {
-      "id": "research-integrity",
-      "label": "Research integrity",
-      "count": 7
-    },
-    {
-      "id": "scientific-modeling",
-      "label": "Scientific modeling",
       "count": 7
     },
     {
@@ -17184,6 +17852,11 @@
       "count": 4
     },
     {
+      "id": "scientific-writing",
+      "label": "Scientific writing",
+      "count": 4
+    },
+    {
       "id": "agent-skills",
       "label": "Agent skills",
       "count": 3
@@ -17224,6 +17897,11 @@
       "count": 3
     },
     {
+      "id": "latex",
+      "label": "LaTeX",
+      "count": 3
+    },
+    {
       "id": "literature-search",
       "label": "Literature search",
       "count": 3
@@ -17261,11 +17939,6 @@
     {
       "id": "research-workflows",
       "label": "Research workflows",
-      "count": 3
-    },
-    {
-      "id": "scientific-writing",
-      "label": "Scientific writing",
       "count": 3
     },
     {
@@ -17326,6 +17999,11 @@
     {
       "id": "citations",
       "label": "Citations",
+      "count": 2
+    },
+    {
+      "id": "claim-verification",
+      "label": "Claim verification",
       "count": 2
     },
     {
@@ -17406,11 +18084,6 @@
     {
       "id": "iterative-improvement",
       "label": "Iterative improvement",
-      "count": 2
-    },
-    {
-      "id": "latex",
-      "label": "LaTeX",
       "count": 2
     },
     {
@@ -17589,6 +18262,11 @@
       "count": 1
     },
     {
+      "id": "aerospace",
+      "label": "Aerospace",
+      "count": 1
+    },
+    {
       "id": "agentic-rag",
       "label": "Agentic rag",
       "count": 1
@@ -17694,8 +18372,8 @@
       "count": 1
     },
     {
-      "id": "claim-verification",
-      "label": "Claim verification",
+      "id": "climate-science",
+      "label": "Climate science",
       "count": 1
     },
     {
@@ -18164,6 +18842,11 @@
       "count": 1
     },
     {
+      "id": "oceanography",
+      "label": "Oceanography",
+      "count": 1
+    },
+    {
       "id": "optics",
       "label": "Optics",
       "count": 1
@@ -18429,6 +19112,11 @@
       "count": 1
     },
     {
+      "id": "scientific-reporting",
+      "label": "Scientific reporting",
+      "count": 1
+    },
+    {
       "id": "scientific-synthesis",
       "label": "Scientific synthesis",
       "count": 1
@@ -18639,12 +19327,28 @@
       "count": 1
     },
     {
+      "id": "workflow-orchestration",
+      "label": "Workflow orchestration",
+      "count": 1
+    },
+    {
       "id": "world-model",
       "label": "World model",
       "count": 1
     }
   ],
   "relations": [
+    {
+      "source": "abe-ralph",
+      "target": "scienceagentbench",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "abe-ralph",
+          "scienceagentbench"
+        ]
+      ]
+    },
     {
       "source": "ai-scientist",
       "target": "ai-scientist-nature",
@@ -18767,6 +19471,28 @@
         [
           "gwbenchmarks-benchmark",
           "gwskills-library"
+        ]
+      ]
+    },
+    {
+      "source": "misattributed-numbers",
+      "target": "paperanchor",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "misattributed-numbers",
+          "paperanchor"
+        ]
+      ]
+    },
+    {
+      "source": "paperanchor",
+      "target": "paperorchestra",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "paperanchor",
+          "paperorchestra"
         ]
       ]
     },
@@ -21071,6 +21797,159 @@
         }
       ],
       "checked": "2026-12-20"
+    },
+    {
+      "system_id": "oceanmind-system",
+      "short_name": "OceanMind",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers provide an ocean question and dataset context. They can clarify missing parameters, inspect the workflow and refine the request as intermediate maps and calculations appear.",
+          "sources": [
+            "https://arxiv.org/pdf/2610.03780v1"
+          ],
+          "basis": "paper-report"
+        },
+        "hypothesis_generation": {
+          "text": "The paper demonstrates testing a user-supplied hypothesis about bloom locations and water masses. It leaves independent generation of new research questions unassessed.",
+          "sources": [
+            "https://arxiv.org/pdf/2610.03780v1"
+          ],
+          "basis": "paper-report"
+        },
+        "experiment_execution": {
+          "text": "The controller runs computations over ocean state estimates. An agent can supply a restricted Python step for an operation outside the registered tools.",
+          "sources": [
+            "https://arxiv.org/pdf/2610.03780v1"
+          ],
+          "basis": "paper-report"
+        },
+        "memory": {
+          "text": "A memory agent selects context before planning and synthesis. It can retain user preferences, definitions, artifacts and procedures across turns. Explicit instructions take priority.",
+          "sources": [
+            "https://arxiv.org/pdf/2610.03780v1"
+          ],
+          "basis": "paper-report"
+        },
+        "verification": {
+          "text": "The controller validates arguments, dependencies and output types. Bounded replanning can reuse valid intermediate results. The paper compares selected fields with in situ and satellite observations.",
+          "sources": [
+            "https://arxiv.org/pdf/2610.03780v1"
+          ],
+          "basis": "paper-report"
+        },
+        "available_code": {
+          "text": "The public LangGraph implementation registers agent, tool and finalization steps, with optional answer-generation nodes. The code alone does not identify the configuration used for the paper’s benchmark.",
+          "sources": [
+            "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/packages/agent_loop/graph.py"
+          ],
+          "basis": "code-inspection"
+        },
+        "evaluation_setting": {
+          "text": "The authors tested 240 ocean analysis queries at four complexity levels and illustrated other regions with selected Copernicus data products.",
+          "sources": [
+            "https://arxiv.org/pdf/2610.03780v1"
+          ],
+          "basis": "paper-report"
+        }
+      },
+      "limitations": "Reference sequences came from the system’s own skills. The authors’ separate 69-query server test used shorter data windows. The paper’s supplementary comparisons remain unverified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2610.03780v1",
+          "label": "Versioned paper",
+          "locator": "Figures 1–2 and pp. 5–7 on the comparison. Figures 3–6 on regional analyses and transfer. Methods on pp. 16–19, especially memory, workflow repair and the benchmark protocol. Data and code availability on pp. 19–20."
+        },
+        {
+          "url": "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/packages/agent_loop/graph.py",
+          "label": "LangGraph implementation",
+          "locator": "packages/agent_loop/graph.py, build_graph, especially the node and edge definitions on lines 438–490"
+        },
+        {
+          "url": "https://github.com/YangLabHKUST/OceanMind/blob/21517d0f8ab1e93b621308c17a847dd6885f9f70/benchmarking/live_review_2026-09-25.md",
+          "label": "Separate server test on 25 September 2026",
+          "locator": "Baseline outcome at 63c311f, reproduced issues and source change under validation"
+        }
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "system_id": "climateagent-system",
+      "short_name": "ClimateAgent",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers provide a question and configure model and data access. Benchmark authors specify data sources, analysis requirements and expected outputs. Users can resume from a selected step.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2511.20109v2"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The planner decomposes a supplied analysis task. The study leaves independent generation and testing of new climate hypotheses unassessed.",
+          "basis": "not-established",
+          "sources": [
+            "https://arxiv.org/pdf/2511.20109v2"
+          ]
+        },
+        "experiment_execution": {
+          "text": "Specialized modules generate and run scripts to retrieve data, compute statistics, draw figures and write reports. The controller retries failed steps within a fixed limit.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2511.20109v2"
+          ]
+        },
+        "memory": {
+          "text": "The controller writes task state to context.json and reloads it for resumed runs. Saved results include selected script paths and captured output or failure messages.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/agents/orchestrating.py"
+          ]
+        },
+        "verification": {
+          "text": "The system uses metadata checks, syntax checks and execution feedback. A separate model judge compares reports and figures with expert references. Experts identified omissions in an atmospheric river map.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2511.20109v2"
+          ]
+        },
+        "available_code": {
+          "text": "The public repository contains the workflow runner, benchmark prompts, reference reports and figures, grading scripts and a GPT-5 baseline. Some tasks require access to external data providers.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The authors compare reports on 85 climate workflows across six domains. They also test removing prior context on six tasks and report a preliminary six-task comparison with DeepAgent.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2511.20109v2"
+          ]
+        }
+      },
+      "limitations": "The main scores assess reports. Judge agreement varies by domain, and the public paired evaluator specifies a different model and scale from Section 4.5. Distinct inference budgets complicate causal comparisons.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2511.20109v2",
+          "label": "Complete arXiv v2 manuscript",
+          "locator": "Sections 3–5, Algorithm 1, Tables 1–3 and Appendices A–C on implementation and execution. Appendices D–H, especially Tables 6 and 8–11 and Figures 8–9, cover attribution, failures, judging, cost and the preliminary comparison."
+        },
+        {
+          "url": "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/README.md",
+          "label": "Pinned project README",
+          "locator": "Start here, Climate-Agent-Bench-85, Quick start, Evaluate a run and Repository guide"
+        },
+        {
+          "url": "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/agents/orchestrating.py",
+          "label": "Pinned workflow controller",
+          "locator": "OrchestratingAgent._save_context, _run_python and run, including the resume index, retry loop and failure recording"
+        },
+        {
+          "url": "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/eval_scripts/evaluate_reports.py",
+          "label": "Pinned paired-report evaluator",
+          "locator": "build_llm_prompt, lines 32–42, and main, lines 69–95, on images, rubric and model selection"
+        }
+      ],
+      "checked": "2026-12-21"
     }
   ]
 }
