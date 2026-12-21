@@ -1634,6 +1634,51 @@
         "climateagent-system",
         "climate-agent-bench-85"
       ]
+    },
+    {
+      "id": "ai-empirical-research-practices",
+      "primary_source": "https://arxiv.org/abs/2612.31175",
+      "record_ids": [
+        "ai-empirical-research-practices"
+      ]
+    },
+    {
+      "id": "syxplain",
+      "primary_source": "https://arxiv.org/abs/2612.31030",
+      "record_ids": [
+        "syxplain",
+        "syxplain-system"
+      ]
+    },
+    {
+      "id": "effectpreconception",
+      "primary_source": "https://arxiv.org/abs/2612.30312",
+      "record_ids": [
+        "effectpreconception"
+      ]
+    },
+    {
+      "id": "openresearchflow",
+      "primary_source": "https://arxiv.org/abs/2612.30133",
+      "record_ids": [
+        "openresearchflow"
+      ]
+    },
+    {
+      "id": "copanion",
+      "primary_source": "https://arxiv.org/abs/2612.04936",
+      "record_ids": [
+        "copanion",
+        "copanion-system"
+      ]
+    },
+    {
+      "id": "ideation-arena",
+      "primary_source": "https://arxiv.org/abs/2608.29696",
+      "record_ids": [
+        "ideation-arena",
+        "ideation-arena-eval"
+      ]
     }
   ],
   "reviews": [
@@ -4120,16 +4165,36 @@
     },
     {
       "reading_status": "full-text",
-      "version": "arXiv:2611.03373v2",
-      "coverage": "Entire inspected paper, all substantive attached appendices, methods, tables and figures read. Raw study artifacts and research code were not independently audited.",
-      "methods": "Agents reconstruct and extend a CEPC Bell-observable analysis using frozen definitions, simulation blocks, deterministic checks, and diagnostic controls, with humans authorizing changes and interpreting the physics.",
-      "evaluation": "One channel uses 200,000 simulated events arranged in 200 blocks, extending a 20-seed development study. Four nested selections probe detector effects; they are correlated analyses rather than four independent replications.",
-      "limitations": "The no-peeking boundary is instructional rather than an access barrier, and the enlarged sample reuses development seeds. The hardest detector interval includes zero. Active human effort was not prospectively measured, preventing a measured productivity claim.",
+      "version": "arXiv:2611.03373v3, 6 November 2026",
+      "coverage": "Reviewed all 26 pages, Figures 1–8, Tables 1–8 and Appendices A–B. Compared the v2 and v3 PDFs. The extracted text differed only in the arXiv version and date stamp. The figures and reported results were unchanged.",
+      "methods": "Humans specified the collider process, approved the simulation and fixed the analysis definitions before comparison. The agent helped inspect configurations, write analysis code and devise tests. To distinguish selection effects from changes in measured momenta, one audit held the original muon momenta fixed while applying each stage’s selection. The second used the reconstructed momenta at each stage. Both drew on the same simulated events.",
+      "evaluation": "The 200,000 simulated events comprised 200 blocks of 1,000. Across four nested mass thresholds, the authors report that detector-level I₃ central values differed from the published values by 1.4–1.9%. Muon isolation produced the largest single shift. For the inclusive selection, its contribution was 0.043 ± 0.019 with fixed momenta and 0.040 ± 0.019 with reconstructed momenta, using paired bootstrap standard deviations. The workflow rejected reconstructed jet proximity as a proxy for nearby hadronic activity because the initial jet collection could include the signal muon itself and the cleaned jets were defined after isolation.",
+      "limitations": "The instruction to avoid published targets left the results accessible. The enlarged sample retained 20 development seeds, and the four selections overlap. At the 30 GeV threshold, the 95% paired bootstrap interval for the total shift from the original reference to detector level spans −0.006 to 0.340. The study covers one channel in fast simulation. The authors did not prospectively record active researcher time, so the study cannot quantify a productivity gain.",
       "sources": [
         {
           "url": "https://arxiv.org/html/2611.03373v2",
-          "label": "Inspected full text",
+          "label": "Previously appraised version",
           "locator": "Sections 2–6; Tables 1–8; Appendices A–B"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.03373",
+          "label": "arXiv record",
+          "locator": "Submission history for v1, v2 and v3"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.03373v2",
+          "label": "Prior manuscript",
+          "locator": "Version stamp and full v2 text and figures compared with v3"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.03373v3",
+          "label": "Current manuscript",
+          "locator": "Sections 2–6, especially Tables 3–5, Figures 3–8 and Appendix A.3 on rejected proxies. Section 7, Data and software availability and Appendix B describe limitations and provenance."
+        },
+        {
+          "url": "https://github.com/AItutorialjrb/agentic_HZZ_case/blob/9234f297b0df4c4e56a82667e3b66a24f8944a0a/README.md",
+          "label": "Pinned project README",
+          "locator": "Persistent storage and Main workflow"
         }
       ],
       "id": "hep-monte-carlo-agents",
@@ -4138,7 +4203,8 @@
         "hep-monte-carlo-agents"
       ],
       "primary_source": "https://arxiv.org/abs/2611.03373",
-      "reviewed": "2026-11-09"
+      "reviewed": "2026-12-22",
+      "availability": "The paper links analysis code and a separate archive of simulation products. The review compared manuscripts and inspected the pinned project README. It did not run the workflow or independently verify the event records."
     },
     {
       "reading_status": "full-text",
@@ -4311,16 +4377,46 @@
     },
     {
       "reading_status": "full-text",
-      "version": "arXiv:2610.35385v1",
-      "coverage": "Entire inspected paper, all substantive attached appendices, methods, tables and figures read. Raw study artifacts and research code were not independently audited.",
-      "methods": "Robot agents perform simulated laboratory procedures requiring physical manipulation, instrument readings, analysis, evidence-linked answers, and restoration of the bench.",
-      "evaluation": "Thirty experiments span 14 platforms and five disciplines. The best native-interface configuration succeeds on 43.3% of tasks; execution and restoration failures dominate. Skills derived from successful runs on the same experiments improve a diagnostic condition.",
-      "limitations": "Same-task skills do not establish transfer to unseen experiments. Familiar simulator physics, coupled model–harness choices, and limited repeat reporting restrict generalization. Correct answers without required restoration still fail, so answer accuracy and task success differ.",
+      "version": "arXiv:2610.35385v2, revised 18 November 2026",
+      "coverage": "Read the complete 23-page revision, including Figures 1–9, Tables 1–15 and Appendices A–H. Compared the task and scoring changes with v1 and the public release documentation.",
+      "methods": "Agents choose a procedure, operate apparatus through a simulated robot and cite instrument readings from the episode. For 30 determination tasks, success requires an answer within tolerance, valid evidence and the required final bench state. Five optimization tasks score the design actually built against a task-specific reference. The authors report progress toward a valid design, reaching the objective threshold and restoring the bench separately. The combined success rate gives each task equal weight.",
+      "evaluation": "With native control, Claude Opus 5.5 averaged 43.3% success on determination tasks and 30.0% on optimization, yielding 41.4% overall. On five selected determination tasks, GPT-6 Astra, DeepSeek-V4.1-Flash and Kimi K3 scored 20%, 0% and 0% respectively. A procedural handout left these rates unchanged. When tools executed the operations each agent chose, the rates reached 90%, 80% and 70%. The agents still had to obtain and interpret camera readings and restore the bench.",
+      "limitations": "The five-task intervention covers three agents. A separate diagnostic gives four agents skills derived from successful GPT and Claude runs on the benchmark, so it cannot establish transfer to unseen experiments. The simulator uses familiar physical models, the optimization references need not be global optima, and the number of repeats per task is unclear. The reported outcomes do not establish performance on physical apparatus.",
       "sources": [
         {
           "url": "https://arxiv.org/html/2610.35385v1",
-          "label": "Inspected full text",
+          "label": "Previously appraised version",
           "locator": "Sections 3–4; Tables 1–9; Appendices A–F, including T0–T2 definitions"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.35385",
+          "label": "arXiv record",
+          "locator": "Version history and technical report designation"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2610.35385v2",
+          "label": "Complete revised report",
+          "locator": "Sections 3–4, Figures 3–4 and Tables 2–3 on task families and outcomes. Appendices A–H, especially Tables 5–8 and 10–12, on thresholds, process scores and diagnostic conditions."
+        },
+        {
+          "url": "https://arxiv.org/html/2610.35385v2",
+          "label": "Revision in HTML",
+          "locator": "Section 3.4 and Appendices A, C and E on restoration, optimization references and the five-task intervention"
+        },
+        {
+          "url": "https://github.com/HexaFuture/EmbodiedLab/blob/953201ade6f10f439b36daa269de2f82df085906/README.md",
+          "label": "Pinned v0.2.1 README",
+          "locator": "Overview, The 35 experiments, Interface levels, Leaderboard and Scoring"
+        },
+        {
+          "url": "https://github.com/HexaFuture/EmbodiedLab/releases/tag/v0.2.0",
+          "label": "Benchmark v0.2.0",
+          "locator": "Five additional optimization tasks and 19 apparatus platforms"
+        },
+        {
+          "url": "https://github.com/HexaFuture/EmbodiedLab/releases/tag/v0.2.1",
+          "label": "Benchmark v0.2.1",
+          "locator": "Release tag, revision and changes to laboratory appearance"
         }
       ],
       "id": "embodiedlab",
@@ -4329,7 +4425,8 @@
         "embodiedlab"
       ],
       "primary_source": "https://arxiv.org/abs/2610.35385",
-      "reviewed": "2026-11-09"
+      "reviewed": "2026-12-22",
+      "availability": "The authors added five optimization tasks in v0.2.0. Version 0.2.1 documents 35 tasks across 19 apparatus platforms and provides T0 and T1. The paper’s T2 manipulation skills are outside the public release. No code or simulated experiment was run here."
     },
     {
       "reading_status": "full-text",
@@ -8785,6 +8882,286 @@
           "url": "https://github.com/Relaxed-System-Lab/ClimateAgent/blob/72e06c12c199f0aed0f4cd56844dc91804bd98db/app/report-generate/new-approach/eval_scripts/evaluate_reports.py",
           "label": "Pinned paired-report evaluator",
           "locator": "build_llm_prompt, lines 32–42, and main, lines 69–95, on images, rubric and model selection"
+        }
+      ]
+    },
+    {
+      "id": "ai-empirical-research-practices",
+      "primary_source": "https://arxiv.org/abs/2612.31175",
+      "record_ids": [
+        "ai-empirical-research-practices"
+      ],
+      "title": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
+      "version": "arXiv:2612.31175v1, submitted 18 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-22",
+      "coverage": "Read the 12-page paper, Figures 1–3, the references and the complete Supplementary Information, including sections S1–S5, the cross-server table and Figure S1.",
+      "methods": "The authors tracked statistical methods in 1,415,830 preprints from arXiv, bioRxiv and medRxiv and 512,028 public OpenReview reports from January 2022 through November 2026. They compared arXiv papers using a text detector, writing disclosures and coding-agent traces in public repositories. In one experiment, six models received the question, data and design from each of 200 studies without the original analysis or conclusions. In another, the models reviewed 200 different manuscripts. A model classified recommendations in 1,200 generated and 737 original reviews.",
+      "evaluation": "Across the six models, 43.8% of study reports mentioned hypothesis tests versus 3% of the original papers. The corresponding shares of reviews encouraging or praising hypothesis testing were 26.5% and 2.3%. Among arXiv preprints claiming preregistration, the authors located a plan for 73% in 2024 and 21% in October–November 2026. Across all arXiv preprints, the share with both a claim and an accessible plan rose sevenfold. In a separate monthly sample, reported significance checks among papers comparing methods rose from 9.2% to 22.0% over the same periods.",
+      "limitations": "The corpus counts mentions, including references to other studies. The experiments selected papers in five arXiv categories, and generated reviews were longer than the originals. Indicators of AI use establish neither delegation of a specific analysis nor its effect on practice. The authors counted inaccessible and anonymized plans as unavailable. Public timestamps cannot establish when the authors first saw results, and the types of study claiming preregistration changed over time.",
+      "availability": "The supplement describes extraction, prompts, validation samples and checks on public plans. No separate author-linked analysis code or corpus release was verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.31175",
+          "label": "arXiv submission record",
+          "locator": "Version date and scope of the included supplement"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.31175v1",
+          "label": "Complete paper and supplement",
+          "locator": "Results and Discussion, Figures 1D, 2D and 3, and the cross-server comparison in S1"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.31175v1",
+          "label": "Versioned supplementary methods",
+          "locator": "Sections S1–S5 and Figure S1, especially S3–S4 on study selection and review comparisons and S5 on plan availability and timing"
+        }
+      ]
+    },
+    {
+      "id": "syxplain",
+      "primary_source": "https://arxiv.org/abs/2612.31030",
+      "record_ids": [
+        "syxplain",
+        "syxplain-system"
+      ],
+      "title": "Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression",
+      "version": "arXiv:2612.31030v1, submitted 18 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-22",
+      "coverage": "Read all 36 pages, including Figures 1–3, Tables 1–4, supplementary sections S1–S9 and Tables S1–S12. Checked the software tag and archive metadata.",
+      "methods": "A ReAct agent uses fit diagnostics to propose formulas and steer symbolic regression. Its tools withhold the law catalogue and literature during exploration. Numerical checks then remove ordinary equations that violate target bounds or accepted statements. Supplied statements count as valid. Statements of uncertain applicability can break ties among fits within one standard error of the lowest cross-validation error. If no discovery qualifies, a literature equation can become the recommendation.",
+      "evaluation": "In the synthetic growth example, a fabricated claim ruled out temperature. The recommended equation scored 0.467 on holdout R², compared with 0.899 for the agent’s first choice and 0.927 for its second, which matched the generating form. With accurate notes for a different target, sheet resistance, the system recovered the generating form with different constants. In the second soil run, range checks removed two candidates without changing the choice. River temperature reached R² of 0.986 for one-step predictions on 121 days using the previous day’s measurement.",
+      "limitations": "The four main demonstrations each used a single run. The authors wrote the synthetic data generator and its mock literature. No web statement excluded a candidate, and the literature checks did not apply to rate equations. The separate time-series comparisons omitted the full agent and selection process. A warning about a variable’s association with residuals does not establish causation.",
+      "availability": "The authors archived the software and the example results separately. Table S11 lists five hosted runs across three revisions, including an earlier soil run. Those runs precede the v1.0.0 release. No run was repeated here.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.31030",
+          "label": "arXiv record",
+          "locator": "Submission date, version, SoftwareX submission note and repository"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.31030v1",
+          "label": "Versioned paper and supplement",
+          "locator": "Sections 2–4, Figures 1–3 and Tables 3–4 on the pipeline and use cases. Sections S2–S7 and Tables S2–S10 on selection, holdout results and limitations. Sections S8–S9 and Tables S11–S12 on run history and software versions"
+        },
+        {
+          "url": "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/README.md",
+          "label": "Pinned v1.0.0 README",
+          "locator": "Quick start, Programmatic API, Chat assistants, Repository layout and License"
+        },
+        {
+          "url": "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/docs/how-it-works.md",
+          "label": "Pinned workflow documentation",
+          "locator": "Sections 3–7 on exploration, literature, selection, checks and explanation"
+        },
+        {
+          "url": "https://zenodo.org/records/24528561",
+          "label": "Archived software",
+          "locator": "Syxplain v1.0.0, issued 25 November 2026"
+        },
+        {
+          "url": "https://zenodo.org/records/24755394",
+          "label": "Archived use cases",
+          "locator": "Dataset v1.0 record for the inputs and results described in Table S12"
+        }
+      ]
+    },
+    {
+      "id": "effectpreconception",
+      "primary_source": "https://arxiv.org/abs/2612.30312",
+      "record_ids": [
+        "effectpreconception"
+      ],
+      "title": "Guiding ML Research Agents through Effect Prediction and Observation",
+      "version": "arXiv:2612.30312v1, submitted 18 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-22",
+      "coverage": "Read all 45 pages, including Figures 1–16, Tables 1–14, Algorithm 1 and Appendices A–F. The separate conference submission archive was inaccessible.",
+      "methods": "Before training, the agent selects an observable and predicts a change against a reference. It uses predefined measurements or writes a probe for the edit. A rule or a separate model call checks whether the measurements support the prediction without seeing the final score. Missing measurements receive their own label. Where earlier trials or a known relationship support an estimate, the system separately predicts the score change. Summaries include discarded candidates. The underlying search policy still decides which edits to keep.",
+      "evaluation": "In three Sonnet 5 searches per condition with 100 nodes and up to 1,200 training seconds per attempt on one A100, mean best validation bits per byte fell from 0.9501 for Autoresearch to 0.9404. Removing effect predictions while retaining measurements and the relationships used to estimate scores gave 0.9465. On 22 MLE-bench Lite competitions with Opus 5, three runs and 12 hours per competition, MLEvolve’s mean gold rate rose from 56.1% to 65.2%. Its rate for any medal rose from 77.3% to 78.8%.",
+      "limitations": "The full Autoresearch configuration included a scripted design sweep absent from the base comparison. The training limit excluded agent calls and subsequent measurements. Some component tests also changed search controls. A probe may measure the wrong behavior, and a confirmed prediction does not establish why the score changed. PostTrainBench scores informed selection. The authors separately retrained the chosen configurations once for each of two models and reported a weighted mean of 53.10 versus 51.71 on seven new tasks.",
+      "availability": "Appendices A and B describe the implementations and controls. The authors’ arXiv manuscript links the base Autoresearch project. No separate public implementation of EffectPreconception was verified. OpenReview lists a supplementary archive for the matching submission, but its contents were inaccessible.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.30312",
+          "label": "arXiv submission record",
+          "locator": "Title and v1 submission date"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.30312v1",
+          "label": "Complete versioned paper",
+          "locator": "Sections 3–4, Tables 1–4, Figure 4(c), Algorithm 1, Appendices A.4–A.6, B.3, C.3–C.6, D and F"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.30312v1",
+          "label": "Versioned case studies",
+          "locator": "Appendix E, especially the discarded attention gate in Figure 8 and the unchanged optimizer update in Figure 13"
+        },
+        {
+          "url": "https://api2.openreview.net/notes/search?term=EffectPreconception&limit=10",
+          "label": "OpenReview submission metadata",
+          "locator": "Matching title and abstract in forum lUYmgIJixT, listed as an ICLR 2027 Conference Submission with supplementary material"
+        }
+      ]
+    },
+    {
+      "id": "openresearchflow",
+      "primary_source": "https://arxiv.org/abs/2612.30133",
+      "record_ids": [
+        "openresearchflow"
+      ],
+      "title": "OpenResearchFlow: Collecting Authentic Research Trajectories through Interactive Graph Annotation",
+      "version": "arXiv:2612.30133v1, submitted 18 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-22",
+      "coverage": "Reviewed all 18 pages, Figures 1–3, Tables 1–4, the ethics statement and Appendices A–F, including the 95-turn translated MatPlotAgent interview from an intermediate version.",
+      "methods": "The interviewer starts with the researcher’s memory, then uses project materials to draft research states and reasons for moving between them. A timeline records order separately. Evidence labels distinguish recollections, documents and code revisions. The author can correct proposed items or leave them uncertain. In the MatPlotAgent example, the researcher corrected the interviewer’s assumption that the team had tried synthesizing training data. Five senior doctoral students, including two coauthors, annotated ten completed and three ongoing projects.",
+      "evaluation": "The median estimated interview time was 45 minutes per project. Two auditors who had not annotated the projects assessed eight randomly sampled items from each of three completed projects. Cited sources supported 21 of 24 items. The other three were author-confirmed ordering constraints without citations. Of the 21 supported items, 15 were absent from the final papers and four of those 15 also had contemporaneous records. In a separate two-project comparison using the same model and materials, blinded auditors found insufficient support for 1 of 16 OpenResearchFlow items and 4 of 16 chatbot items.",
+      "limitations": "The audit allowed an attributed recollection to support an item. It cannot establish the historical accuracy or completeness of the reconstruction. Both participants used OpenResearchFlow before the chatbot. Timing estimates capped intervals between messages, and the participants worked in related fields. The authors accepted 201 of 235 review cards, while only 195 of 477 states and transitions carried explicit confirmation. The study did not test whether training on these records improves research agents.",
+      "availability": "The paper includes interface examples, consent terms and a translated interview. The project portal returned a landing page on retry. The linked GitHub repository returned HTTP 404. We could not verify a public release of the full collection or the implementation.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.30133",
+          "label": "arXiv record",
+          "locator": "Title, authors and v1 submission history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.30133v1",
+          "label": "Complete v1 paper",
+          "locator": "Sections 3–6, Figures 1–3, Tables 1–4 and Appendices B–F, especially turns 10–13, 79–82 and 90–95 on untried ideas, revisions and ordering"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.30133v1",
+          "label": "Versioned HTML text",
+          "locator": "Project links in the opening footnotes, Section 5 audit and interaction analyses, ethics statement and Appendices C–D on the chatbot comparison and consent"
+        },
+        {
+          "url": "https://openresearchflow.org/",
+          "label": "Author-linked portal",
+          "locator": "Landing page title only. The hosted workflow was not tested."
+        }
+      ]
+    },
+    {
+      "id": "copanion",
+      "primary_source": "https://arxiv.org/abs/2612.04936",
+      "record_ids": [
+        "copanion",
+        "copanion-system"
+      ],
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "version": "arXiv:2612.04936v1, submitted 3 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-22",
+      "coverage": "Reviewed the 40-page manuscript, Tables 1–9, Figures 1–20, Algorithm 1 and Appendices A–E. Figures 12–16 show generated manuscripts as thumbnails with checklist pages omitted. These are examples of system outputs. Their scientific claims were not independently assessed.",
+      "methods": "The system ranks evaluated methods by their trade-offs across objectives, preserves diversity among similarly ranked methods and recommends a branch to extend. The agent can choose a different parent or start afresh. It retrieves lessons from earlier trials, including failed ideas from other branches. Each stage requires a structured record linking results to files. Deterministic checks test the records and links, and a model assesses whether the stage objectives are met. Reports preserve snapshots for follow-up questions.",
+      "evaluation": "On five selected Scientist-Bench Level-2 tasks, ScholarPeer scored Copanion 3.36 out of 6 overall versus 3.14 for AI-Scientist-v2. Across 75 MLE-bench tasks with three runs each, GPT-5.4 and 24 hours per task, the authors report a mean medal rate of 65.78% with a standard error of 2.47 percentage points. A separate Codex audit sampled 15 results per generated paper, 75 per system. For Copanion, 87.43% of required items across seven evidence categories passed inspection. Auditing averaged 2.55 file reads per claim for Copanion outputs and 5.28 for Codex outputs.",
+      "limitations": "The audit counts evidence items. A claim can receive partial credit even when essential files are missing. Codex selected the samples and inspected them with shared context within each paper. The audit did not test successful retraining or inference. The automated paper scores cover five tasks, and MLE-bench comparisons use different models and budgets. The reported 25 versus 20 correct GPQA answers came from 50 development questions whose scores guided optimization. Two steering examples illustrate possible interventions without measuring their average effect.",
+      "availability": "The author-linked repository includes the framework, evidence checks, a recommendation study replay and an example generated manuscript. The recommendation guide distinguishes validation trajectories from test results. No models, experiments or audits were run during review.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.04936",
+          "label": "arXiv record",
+          "locator": "Title and submission history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.04936v1",
+          "label": "Complete arXiv v1 paper",
+          "locator": "Sections 3–4, Tables 1–4 and Figures 3–9 on search, benchmark scores, inspection and steering. Appendices A–E cover the algorithm, tasks, costs, audit design, generated manuscripts and search histories."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.04936v1",
+          "label": "Versioned methods and audit specification",
+          "locator": "Sections 3.1–3.6, Appendix C.1 on iterative feedback and Appendix D.2–D.3 on item-level scoring and audit instructions"
+        },
+        {
+          "url": "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/README.md",
+          "label": "Pinned Copanion README",
+          "locator": "Auto Research and Research in action, especially the validation and GPQA development results"
+        },
+        {
+          "url": "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/docs/usage/auto-research.md",
+          "label": "Auto Research guide",
+          "locator": "Start a study, Evidence and exploration, Follow progress and steer the work and Budget-aware research"
+        },
+        {
+          "url": "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/src/copanion/research/README.md",
+          "label": "Research primitives",
+          "locator": "Main APIs and Invariants for checking evidence bundles and claim records"
+        },
+        {
+          "url": "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/recommendation/README.md",
+          "label": "Recommendation example",
+          "locator": "Sections 1–2 and 6 on upstream data, fixed evaluation and preserved search results"
+        },
+        {
+          "url": "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/auto-research/rotation-vq/README.md",
+          "label": "Rotation-VQ example",
+          "locator": "The generated paper and What Copanion developed"
+        }
+      ]
+    },
+    {
+      "id": "ideation-arena",
+      "primary_source": "https://arxiv.org/abs/2608.29696",
+      "record_ids": [
+        "ideation-arena",
+        "ideation-arena-eval"
+      ],
+      "title": "Ideation Arena: Evaluating LLM Generated Research Ideas with Battle-style Human Expert Assessment",
+      "identity_aliases": [
+        "https://aclanthology.org/2026.emnlp-main.688/",
+        "https://doi.org/10.18653/2026.emnlp-main.688"
+      ],
+      "version": "EMNLP 2026, ACL Anthology 2026.emnlp-main.688v2, revised 3 December 2026. The original preprint is arXiv:2608.29696v1.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-22",
+      "coverage": "Read all 25 pages of the revised proceedings paper, including Figures 1–3, Tables 1–20, the limitations and ethics statements, Appendix A on evaluation, the proposal examples in Appendix B and the prompts in Appendix C. Inspected the data card, repository guide and scoring scripts.",
+      "methods": "The authors selected 2,191 papers with at least ten citations and ten references. Systems received the titles and abstracts of references, with external retrieval disabled. The comparison covers 14 standalone models and five research agents adapted to each of two backbones. Experts compared anonymized pairs on overall quality, novelty, feasibility, significance and specificity. Bradley–Terry ratings treat ties and rejection of both proposals as draws. Overall quality asks which project the evaluator would invest in.",
+      "evaluation": "AI-Researcher with DeepSeek V3.2 earned an overall rating of 1276.5 versus 1099.5 for the base model, using 99,068 versus 14,860 tokens per query. The other four workflows using that model scored below it. Overall quality agreement was 56.8% on comparisons reviewed by multiple experts. Across 200 draws of half the panel, the mean rank correlation with the full leaderboard was 0.980. Among 14 automated judges, Gemini 3 Pro Preview reached the highest overall soft accuracy at 72.56%.",
+      "limitations": "Stable system rankings can coexist with disagreement about individual proposals. Adjusting for response length yielded an overall rank correlation of 0.8357 with the original ranking. This analysis cannot separate length from technical detail. The authors removed retrieval and other components from the original agents. Budgets differed, and the proposals were assessed before implementation. Biology and physics pilots each used four experts.",
+      "availability": "The authors distinguish 6,240 query records from 2,191 contexts after deduplication. The judge input script removes repeated tasks. The scorer compares each prediction with every matching annotation by exact label equality and reports coverage. This differs from the paper’s soft accuracy. The separate leaderboard script assigns half votes for ties and rejection of both proposals.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2608.29696",
+          "label": "Original arXiv entry",
+          "locator": "Submission date and link to the author repository"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.688/",
+          "label": "ACL Anthology proceedings",
+          "locator": "EMNLP 2026 main conference, pp. 15825–15849. DOI 10.18653/2026.emnlp-main.688. Version history links v1 and v2."
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.688v2.pdf",
+          "label": "Revised proceedings paper",
+          "locator": "Sections 3–6, Tables 1–4, Appendix A.2–A.13, especially Tables 9–10 and 17–20, and Appendices B–C. Revision stamp on p. 15825."
+        },
+        {
+          "url": "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/README.md",
+          "label": "Pinned release guide",
+          "locator": "At a Glance, Preference Data, Using the Data, Research Domains and License"
+        },
+        {
+          "url": "https://huggingface.co/datasets/yolo1213811/research-ideation-arena-dataset",
+          "label": "Author dataset card",
+          "locator": "Benchmark identity and file listing only"
+        },
+        {
+          "url": "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/prepare_judge_input.py",
+          "label": "Task preparation",
+          "locator": "Lines 113–131, repeated content and task identifiers"
+        },
+        {
+          "url": "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/score_judge_predictions.py",
+          "label": "Judge scoring",
+          "locator": "Lines 230–268, label equality, matched annotations and coverage"
+        },
+        {
+          "url": "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/reproduce_leaderboard.py",
+          "label": "Leaderboard calculation",
+          "locator": "Tie handling on line 27 and conversion of outcomes to fractional votes"
         }
       ]
     }

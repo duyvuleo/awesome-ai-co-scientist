@@ -2071,7 +2071,7 @@
     "year": 2026,
     "date": "2026-11-02",
     "url": "https://arxiv.org/abs/2611.03373",
-    "summary": "Studies agent-assisted reconstruction and extension of a CEPC Bell-observable analysis through simulation, frozen definitions, deterministic checks, and diagnostic controls. Humans authorize state-changing work and retain scientific interpretation. The benchmark uses instructions rather than an information-access barrier, and the enlarged sample reuses development seeds. Four correlated selections are not independent replications. Active human time was not prospectively recorded, so no measured productivity speed-up is established.",
+    "summary": "Physicists supervised an agent that reconstructed a published collider analysis and investigated why its Bell observable changed after detector simulation. The authors report agreement within 2% of four published central values for one observable. Two diagnostic checks identified muon isolation as the largest single contributor to the shift. The four selections share events, and researchers retained control of production changes and interpretation.",
     "evidence": "preprint",
     "tags": [
       "physics",
@@ -2082,11 +2082,14 @@
     "sources": [
       "https://arxiv.org/abs/2611.03373",
       "https://arxiv.org/html/2611.03373v2",
-      "https://github.com/AItutorialjrb/agentic_HZZ_case/blob/9234f297b0df4c4e56a82667e3b66a24f8944a0a/README.md"
+      "https://github.com/AItutorialjrb/agentic_HZZ_case/blob/9234f297b0df4c4e56a82667e3b66a24f8944a0a/README.md",
+      "https://arxiv.org/pdf/2611.03373v2",
+      "https://arxiv.org/pdf/2611.03373v3"
     ],
-    "checked": "2026-11-09",
+    "checked": "2026-12-22",
     "added_on": "2026-11-09",
-    "code_url": "https://github.com/AItutorialjrb/agentic_HZZ_case"
+    "code_url": "https://github.com/AItutorialjrb/agentic_HZZ_case",
+    "status": "First submitted 2 November 2026. The 6 November v3 manuscript reports the same results as v2. It lists submission to Chinese Physics C. Journal publication remains unverified."
   },
   {
     "id": "evidence-view-gaming",
@@ -4866,5 +4869,184 @@
     "checked": "2026-12-21",
     "added_on": "2026-12-21",
     "status": "First submitted 25 November 2025. TMLR lists publication in April 2026. The appraisal covers the later arXiv v2 of 14 September 2026. The journal PDF remained inaccessible for comparison."
+  },
+  {
+    "id": "ai-empirical-research-practices",
+    "name": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-18",
+    "url": "https://arxiv.org/abs/2612.31175",
+    "summary": "Six AI models analyzed 200 studies and reviewed 200 other manuscripts. They reported hypothesis tests more often than the original authors and encouraged testing more often than the original reviewers. Across arXiv, public preregistration plans became more common, yet a smaller fraction of papers claiming preregistration had a plan the authors could locate. The observational data cannot identify which decisions researchers delegated.",
+    "evidence": "preprint",
+    "tags": [
+      "metascience",
+      "statistical-inference",
+      "peer-review",
+      "preregistration",
+      "research-integrity"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.31175",
+      "https://arxiv.org/pdf/2612.31175v1",
+      "https://arxiv.org/html/2612.31175v1"
+    ],
+    "checked": "2026-12-22",
+    "added_on": "2026-12-22",
+    "status": "arXiv v1, submitted 18 December 2026. The manuscript includes the supplementary methods. No archival publication was verified."
+  },
+  {
+    "id": "syxplain",
+    "name": "Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-18",
+    "url": "https://arxiv.org/abs/2612.31030",
+    "code_url": "https://github.com/HUN-REN-AI1Science/syxplain",
+    "summary": "Syxplain searches for equations before comparing them with supplied or retrieved literature. A synthetic example shows how trusting a false statement can override a better fit. On 40 held-out rows, the recommended growth equation achieved R² of 0.467 against 0.899 for the agent’s preferred candidate. The software flagged the conflict and kept the recommendation. The examples illustrate how selection works under particular assumptions.",
+    "evidence": "preprint",
+    "tags": [
+      "equation-discovery",
+      "scientific-modeling",
+      "symbolic-regression",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.31030",
+      "https://arxiv.org/pdf/2612.31030v1",
+      "https://github.com/HUN-REN-AI1Science/syxplain",
+      "https://zenodo.org/records/24755394"
+    ],
+    "related": [
+      "syxplain-system"
+    ],
+    "checked": "2026-12-22",
+    "added_on": "2026-12-22",
+    "status": "arXiv v1. The authors report submission to SoftwareX. A journal publication remains unverified."
+  },
+  {
+    "id": "effectpreconception",
+    "name": "Guiding ML Research Agents through Effect Prediction and Observation",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-18",
+    "url": "https://arxiv.org/abs/2612.30312",
+    "summary": "EffectPreconception asks an agent to predict how a code edit should change model behavior, then measure that effect separately from the validation score. The agent keeps results even for discarded edits. Across three Autoresearch runs per condition with Sonnet 5, mean best validation loss was 0.9404 bits per byte with predictions and 0.9465 without them. Both conditions retained measurement history. A correct prediction alone cannot explain why a score changed.",
+    "evidence": "preprint",
+    "tags": [
+      "machine-learning",
+      "experiment-design",
+      "research-agents",
+      "agent-memory"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.30312",
+      "https://arxiv.org/pdf/2612.30312v1",
+      "https://arxiv.org/html/2612.30312v1"
+    ],
+    "related": [
+      "mle-bench"
+    ],
+    "checked": "2026-12-22",
+    "added_on": "2026-12-22",
+    "status": "arXiv v1, submitted 18 December 2026. The manuscript names the method EffectPreconception. No archival publication or public implementation was verified."
+  },
+  {
+    "id": "openresearchflow",
+    "name": "OpenResearchFlow: Collecting Authentic Research Trajectories through Interactive Graph Annotation",
+    "kind": "paper",
+    "category": "infrastructure",
+    "year": 2026,
+    "date": "2026-12-18",
+    "url": "https://arxiv.org/abs/2612.30133",
+    "summary": "An AI interviewer asks researchers why they changed direction and which ideas they left untested. Authors review a graph that separates the order of events from the reasons for decisions. Across three completed projects, auditors found 15 supported items missing from the papers. Only four of those 15 also had records from the time. A researcher’s recollection could count as support.",
+    "evidence": "preprint",
+    "tags": [
+      "research-ideation",
+      "research-trajectories",
+      "human-in-the-loop",
+      "provenance"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.30133",
+      "https://arxiv.org/pdf/2612.30133v1",
+      "https://arxiv.org/html/2612.30133v1",
+      "https://openresearchflow.org/"
+    ],
+    "checked": "2026-12-22",
+    "added_on": "2026-12-22",
+    "status": "arXiv v1, submitted 18 December 2026. The paper links a portal and a repository. The source release remains unverified. This annotation project is distinct from alphaXiv’s OpenResearch."
+  },
+  {
+    "id": "copanion",
+    "name": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+    "kind": "paper",
+    "category": "end-to-end",
+    "year": 2026,
+    "date": "2026-12-03",
+    "url": "https://arxiv.org/abs/2612.04936",
+    "code_url": "https://github.com/copanion-lian/copanion",
+    "summary": "Copanion selects methods to refine by comparing several objectives and retrieving lessons from earlier experiments. It links each reported result to supporting files. In an audit of 75 results from five generated papers, the authors report that Codex found 87.43% of the required evidence items. That percentage measures how much supporting material auditors could verify. Successful reruns remain untested by this audit.",
+    "evidence": "preprint",
+    "tags": [
+      "method-search",
+      "experiment-tracking",
+      "research-evaluation",
+      "human-in-the-loop"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.04936",
+      "https://arxiv.org/pdf/2612.04936v1",
+      "https://arxiv.org/html/2612.04936v1",
+      "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/README.md"
+    ],
+    "related": [
+      "copanion-system",
+      "scientist-bench",
+      "mle-bench"
+    ],
+    "checked": "2026-12-22",
+    "added_on": "2026-12-22",
+    "status": "arXiv v1, submitted 3 December 2026. The authors used automated paper reviews and separate artifact audits. The human steering examples were outside the autonomous benchmark comparisons."
+  },
+  {
+    "id": "ideation-arena",
+    "name": "Ideation Arena: Evaluating LLM Generated Research Ideas with Battle-style Human Expert Assessment",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-08-30",
+    "url": "https://arxiv.org/abs/2608.29696",
+    "code_url": "https://github.com/foss12138/Research-Ideation-Arena",
+    "summary": "In blinded comparisons, 105 computer scientists judged proposals based on the same sets of cited titles and abstracts. Of five workflows built on DeepSeek V3.2, only AI-Researcher outranked the model alone. It used about 6.7 times as many tokens per query. The study measures which proposals experts would pursue. It leaves open whether those choices lead to successful research.",
+    "evidence": "peer-reviewed",
+    "tags": [
+      "ideation",
+      "expert-evaluation",
+      "human-preference",
+      "evaluation-bias"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2608.29696",
+      "https://aclanthology.org/2026.emnlp-main.688/",
+      "https://aclanthology.org/2026.emnlp-main.688v2.pdf",
+      "https://doi.org/10.18653/2026.emnlp-main.688",
+      "https://github.com/foss12138/Research-Ideation-Arena",
+      "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/README.md",
+      "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/score_judge_predictions.py"
+    ],
+    "related": [
+      "ideation-arena-eval",
+      "ai-researcher",
+      "researchagent",
+      "scimon",
+      "moose-chem"
+    ],
+    "checked": "2026-12-22",
+    "added_on": "2026-12-22",
+    "status": "EMNLP 2026 main conference. The catalog date follows the first arXiv submission. The appraisal uses ACL Anthology revision 2, dated 3 December 2026."
   }
 ]

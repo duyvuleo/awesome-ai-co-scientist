@@ -801,7 +801,7 @@
     "date": "2026-10-26",
     "url": "https://arxiv.org/abs/2610.35385",
     "code_url": "https://github.com/HexaFuture/EmbodiedLab",
-    "summary": "Evaluates robot agents on 30 simulated experiments requiring manipulation, instrument readings, analysis, and evidence-linked answers. Success also requires restoring the bench. The best native-interface agent succeeds in 43.3% of tasks; interaction and restoration dominate attributed failures. Added skills reuse successful runs on the same experiments and serve a diagnostic comparison. Familiar simulator physics and coupled model–harness configurations limit generalization.",
+    "summary": "Agents operate a simulated robot arm, read instruments and submit evidence for 30 determination tasks and five design optimization tasks. Claude Opus 5.5 led seven agents using native control, averaging 41.4% success over all 35 tasks. On five selected experiments, tools that executed the chosen operations helped three agents much more than written procedures did. Transfer to physical laboratories remains untested.",
     "evidence": "preprint",
     "tags": [
       "robotics",
@@ -814,10 +814,16 @@
     "sources": [
       "https://arxiv.org/abs/2610.35385",
       "https://arxiv.org/html/2610.35385v1",
-      "https://github.com/HexaFuture/EmbodiedLab"
+      "https://github.com/HexaFuture/EmbodiedLab",
+      "https://arxiv.org/html/2610.35385v2",
+      "https://arxiv.org/pdf/2610.35385v2",
+      "https://github.com/HexaFuture/EmbodiedLab/blob/953201ade6f10f439b36daa269de2f82df085906/README.md",
+      "https://github.com/HexaFuture/EmbodiedLab/releases/tag/v0.2.0",
+      "https://github.com/HexaFuture/EmbodiedLab/releases/tag/v0.2.1"
     ],
-    "checked": "2026-11-09",
-    "added_on": "2026-10-29"
+    "checked": "2026-12-22",
+    "added_on": "2026-10-29",
+    "status": "The 18 November 2026 revision adds five optimization tasks. The public v0.2.1 release supports native control and assisted perception and planning. The diagnostic skill library is excluded."
   },
   {
     "id": "labference",
@@ -2143,5 +2149,40 @@
     "checked": "2026-12-21",
     "added_on": "2026-12-21",
     "status": "Date refers to the first preprint introducing the benchmark. The authors identify Climate-Workflow-85 as an earlier name for the same resource. The repository documents prompts, reference reports, figures and evaluation scripts."
+  },
+  {
+    "id": "ideation-arena-eval",
+    "name": "Ideation Arena and Ideation Arena-Eval",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-08-30",
+    "url": "https://github.com/foss12138/Research-Ideation-Arena",
+    "paper_url": "https://arxiv.org/abs/2608.29696",
+    "summary": "Researchers can rank proposal generators from expert votes or test how closely an automated judge agrees with those votes. The authors list 6,441 preference records and 2,191 distinct literature contexts. The released judge scorer counts exact label matches on covered annotations. Table 4 in the paper gives partial credit for human ties, so its scores require a different calculation.",
+    "evidence": "project",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "human-preference",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/foss12138/Research-Ideation-Arena",
+      "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/README.md",
+      "https://huggingface.co/datasets/yolo1213811/research-ideation-arena-dataset",
+      "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/prepare_judge_input.py",
+      "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/score_judge_predictions.py",
+      "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/reproduce_leaderboard.py",
+      "https://arxiv.org/abs/2608.29696",
+      "https://aclanthology.org/2026.emnlp-main.688/",
+      "https://aclanthology.org/2026.emnlp-main.688v2.pdf"
+    ],
+    "related": [
+      "ideation-arena"
+    ],
+    "checked": "2026-12-22",
+    "added_on": "2026-12-22",
+    "status": "Date refers to the first preprint. The authors specify noncommercial terms for code and data. The release documentation and scripts were inspected without retrieving the preference files or running the benchmark."
   }
 ]

@@ -2412,5 +2412,70 @@
     "checked": "2026-12-21",
     "added_on": "2026-12-21",
     "status": "Public code inspected at 72e06c12c199f0aed0f4cd56844dc91804bd98db. The year records the first description of the system. The software release day was unverified. Appendix B.8 states that generated scripts run with the local user’s permissions."
+  },
+  {
+    "id": "syxplain-system",
+    "name": "Syxplain",
+    "kind": "system",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-11-25",
+    "url": "https://github.com/HUN-REN-AI1Science/syxplain",
+    "paper_url": "https://arxiv.org/abs/2612.31030",
+    "summary": "Researchers supply measurements, a target and a problem description. A language model proposes formulas and directs numerical searches with PySR and SINDy. The interface shows why candidates failed checks, how the chosen equation compares with alternatives and which claims merit review. The published code supports local and Slurm execution, a REST API and an MCP endpoint.",
+    "evidence": "project",
+    "tags": [
+      "equation-discovery",
+      "symbolic-regression",
+      "mcp",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/HUN-REN-AI1Science/syxplain",
+      "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/README.md",
+      "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/docs/how-it-works.md",
+      "https://zenodo.org/records/24528561",
+      "https://arxiv.org/abs/2612.31030"
+    ],
+    "related": [
+      "syxplain"
+    ],
+    "checked": "2026-12-22",
+    "added_on": "2026-12-22",
+    "status": "MIT-licensed v1.0.0 at c8cce8624733c2baa263cd00c692ae09a6dc34db. The paper reports hosted runs on earlier revisions. The release was inspected without execution."
+  },
+  {
+    "id": "copanion-system",
+    "name": "Copanion",
+    "kind": "system",
+    "category": "end-to-end",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/copanion-lian/copanion",
+    "paper_url": "https://arxiv.org/abs/2612.04936",
+    "summary": "Researchers can give Copanion a question, baseline, evaluation plan and resource limits. It runs experiments, records the relationships among candidate methods and prepares a manuscript. Interactive reports let a researcher inspect the files behind a claim and redirect subsequent work. The repository includes a saved recommendation study and a generated vector quantization paper.",
+    "evidence": "project",
+    "tags": [
+      "code-available",
+      "experiment-tracking",
+      "scientific-writing",
+      "human-in-the-loop"
+    ],
+    "sources": [
+      "https://github.com/copanion-lian/copanion",
+      "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/README.md",
+      "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/docs/usage/auto-research.md",
+      "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/src/copanion/research/README.md",
+      "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/recommendation/README.md",
+      "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/auto-research/rotation-vq/README.md",
+      "https://arxiv.org/abs/2612.04936",
+      "https://arxiv.org/pdf/2612.04936v1"
+    ],
+    "related": [
+      "copanion"
+    ],
+    "checked": "2026-12-22",
+    "added_on": "2026-12-22",
+    "status": "Public MIT repository inspected at 4b3b080836acc828b2b35e8242963cd1d31b3d57. The initial commit is dated 17 December 2026. The release day was unverified. The recommendation example requires separate upstream data and model files."
   }
 ]

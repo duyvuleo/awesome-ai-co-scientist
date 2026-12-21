@@ -1,14 +1,130 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 174,
-    "system": 31,
+    "paper": 180,
+    "system": 33,
     "tool": 49,
-    "benchmark": 74
+    "benchmark": 75
   },
   "works": [
+    {
+      "id": "ai-empirical-research-practices",
+      "name": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
+      "date": "2026-12-18",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Six AI models analyzed 200 studies and reviewed 200 other manuscripts. They reported hypothesis tests more often than the original authors and encouraged testing more often than the original reviewers. Across arXiv, public preregistration plans became more common, yet a smaller fraction of papers claiming preregistration had a plan the authors could locate. The observational data cannot identify which decisions researchers delegated.",
+      "entry_ids": [
+        "ai-empirical-research-practices"
+      ],
+      "themes": [
+        "metascience",
+        "peer-review",
+        "preregistration",
+        "research-integrity",
+        "statistical-inference"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-22"
+    },
+    {
+      "id": "effectpreconception",
+      "name": "Guiding ML Research Agents through Effect Prediction and Observation",
+      "date": "2026-12-18",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "EffectPreconception asks an agent to predict how a code edit should change model behavior, then measure that effect separately from the validation score. The agent keeps results even for discarded edits. Across three Autoresearch runs per condition with Sonnet 5, mean best validation loss was 0.9404 bits per byte with predictions and 0.9465 without them. Both conditions retained measurement history. A correct prediction alone cannot explain why a score changed.",
+      "entry_ids": [
+        "effectpreconception"
+      ],
+      "themes": [
+        "agent-memory",
+        "experiment-design",
+        "machine-learning",
+        "research-agents"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-22"
+    },
+    {
+      "id": "openresearchflow",
+      "name": "OpenResearchFlow: Collecting Authentic Research Trajectories through Interactive Graph Annotation",
+      "date": "2026-12-18",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "An AI interviewer asks researchers why they changed direction and which ideas they left untested. Authors review a graph that separates the order of events from the reasons for decisions. Across three completed projects, auditors found 15 supported items missing from the papers. Only four of those 15 also had records from the time. A researcher’s recollection could count as support.",
+      "entry_ids": [
+        "openresearchflow"
+      ],
+      "themes": [
+        "human-in-the-loop",
+        "ideation",
+        "provenance",
+        "research-trajectories"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "infrastructure"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-22"
+    },
+    {
+      "id": "syxplain",
+      "name": "Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression",
+      "date": "2026-12-18",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Syxplain searches for equations before comparing them with supplied or retrieved literature. A synthetic example shows how trusting a false statement can override a better fit. On 40 held-out rows, the recommended growth equation achieved R² of 0.467 against 0.899 for the agent’s preferred candidate. The software flagged the conflict and kept the recommendation. The examples illustrate how selection works under particular assumptions.",
+      "entry_ids": [
+        "syxplain",
+        "syxplain-system"
+      ],
+      "themes": [
+        "equation-discovery",
+        "mcp",
+        "scientific-modeling",
+        "symbolic-regression",
+        "verification"
+      ],
+      "kinds": [
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-22"
+    },
     {
       "id": "earthdatabench",
       "name": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
@@ -987,6 +1103,37 @@
       ],
       "has_code": true,
       "added_on": "2026-12-08"
+    },
+    {
+      "id": "copanion",
+      "name": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "date": "2026-12-03",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Copanion selects methods to refine by comparing several objectives and retrieving lessons from earlier experiments. It links each reported result to supporting files. In an audit of 75 results from five generated papers, the authors report that Codex found 87.43% of the required evidence items. That percentage measures how much supporting material auditors could verify. Successful reruns remain untested by this audit.",
+      "entry_ids": [
+        "copanion",
+        "copanion-system"
+      ],
+      "themes": [
+        "experiment-tracking",
+        "human-in-the-loop",
+        "method-search",
+        "research-evaluation",
+        "scientific-writing"
+      ],
+      "kinds": [
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "end-to-end"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-22"
     },
     {
       "id": "scientists-responsible-agent-development",
@@ -2656,7 +2803,7 @@
       "date": "2026-11-02",
       "year": 2026,
       "kind": "paper",
-      "summary": "Studies agent-assisted reconstruction and extension of a CEPC Bell-observable analysis through simulation, frozen definitions, deterministic checks, and diagnostic controls. Humans authorize state-changing work and retain scientific interpretation. The benchmark uses instructions rather than an information-access barrier, and the enlarged sample reuses development seeds. Four correlated selections are not independent replications. Active human time was not prospectively recorded, so no measured productivity speed-up is established.",
+      "summary": "Physicists supervised an agent that reconstructed a published collider analysis and investigated why its Bell observable changed after detector simulation. The authors report agreement within 2% of four published central values for one observable. Two diagnostic checks identified muon isolation as the largest single contributor to the shift. The four selections share events, and researchers retained control of production changes and interpretation.",
       "entry_ids": [
         "hep-monte-carlo-agents"
       ],
@@ -3038,7 +3185,7 @@
       "date": "2026-10-26",
       "year": 2026,
       "kind": "benchmark",
-      "summary": "Evaluates robot agents on 30 simulated experiments requiring manipulation, instrument readings, analysis, and evidence-linked answers. Success also requires restoring the bench. The best native-interface agent succeeds in 43.3% of tasks; interaction and restoration dominate attributed failures. Added skills reuse successful runs on the same experiments and serve a diagnostic comparison. Familiar simulator physics and coupled model–harness configurations limit generalization.",
+      "summary": "Agents operate a simulated robot arm, read instruments and submit evidence for 30 determination tasks and five design optimization tasks. Claude Opus 5.5 led seven agents using native control, averaging 41.4% success over all 35 tasks. On five selected experiments, tools that executed the chosen operations helped three agents much more than written procedures did. Transfer to physical laboratories remains untested.",
       "entry_ids": [
         "embodiedlab"
       ],
@@ -4077,6 +4224,38 @@
       ],
       "has_code": false,
       "added_on": "2026-10-22"
+    },
+    {
+      "id": "ideation-arena",
+      "name": "Ideation Arena: Evaluating LLM Generated Research Ideas with Battle-style Human Expert Assessment",
+      "date": "2026-08-30",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "In blinded comparisons, 105 computer scientists judged proposals based on the same sets of cited titles and abstracts. Of five workflows built on DeepSeek V3.2, only AI-Researcher outranked the model alone. It used about 6.7 times as many tokens per query. The study measures which proposals experts would pursue. It leaves open whether those choices lead to successful research.",
+      "entry_ids": [
+        "ideation-arena",
+        "ideation-arena-eval"
+      ],
+      "themes": [
+        "evaluation-bias",
+        "expert-evaluation",
+        "human-preference",
+        "ideation",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "ideation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-22"
     },
     {
       "id": "abe-ralph",
@@ -6534,6 +6713,130 @@
   ],
   "records": [
     {
+      "id": "ai-empirical-research-practices",
+      "name": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31175",
+      "summary": "Six AI models analyzed 200 studies and reviewed 200 other manuscripts. They reported hypothesis tests more often than the original authors and encouraged testing more often than the original reviewers. Across arXiv, public preregistration plans became more common, yet a smaller fraction of papers claiming preregistration had a plan the authors could locate. The observational data cannot identify which decisions researchers delegated.",
+      "evidence": "preprint",
+      "tags": [
+        "metascience",
+        "statistical-inference",
+        "peer-review",
+        "preregistration",
+        "research-integrity"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.31175",
+        "https://arxiv.org/pdf/2612.31175v1",
+        "https://arxiv.org/html/2612.31175v1"
+      ],
+      "checked": "2026-12-22",
+      "added_on": "2026-12-22",
+      "status": "arXiv v1, submitted 18 December 2026. The manuscript includes the supplementary methods. No archival publication was verified.",
+      "work_id": "ai-empirical-research-practices",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#ai-empirical-research-practices",
+      "code_links": []
+    },
+    {
+      "id": "effectpreconception",
+      "name": "Guiding ML Research Agents through Effect Prediction and Observation",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30312",
+      "summary": "EffectPreconception asks an agent to predict how a code edit should change model behavior, then measure that effect separately from the validation score. The agent keeps results even for discarded edits. Across three Autoresearch runs per condition with Sonnet 5, mean best validation loss was 0.9404 bits per byte with predictions and 0.9465 without them. Both conditions retained measurement history. A correct prediction alone cannot explain why a score changed.",
+      "evidence": "preprint",
+      "tags": [
+        "machine-learning",
+        "experiment-design",
+        "research-agents",
+        "agent-memory"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.30312",
+        "https://arxiv.org/pdf/2612.30312v1",
+        "https://arxiv.org/html/2612.30312v1"
+      ],
+      "related": [
+        "mle-bench"
+      ],
+      "checked": "2026-12-22",
+      "added_on": "2026-12-22",
+      "status": "arXiv v1, submitted 18 December 2026. The manuscript names the method EffectPreconception. No archival publication or public implementation was verified.",
+      "work_id": "effectpreconception",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#effectpreconception",
+      "code_links": []
+    },
+    {
+      "id": "openresearchflow",
+      "name": "OpenResearchFlow: Collecting Authentic Research Trajectories through Interactive Graph Annotation",
+      "kind": "paper",
+      "category": "infrastructure",
+      "year": 2026,
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30133",
+      "summary": "An AI interviewer asks researchers why they changed direction and which ideas they left untested. Authors review a graph that separates the order of events from the reasons for decisions. Across three completed projects, auditors found 15 supported items missing from the papers. Only four of those 15 also had records from the time. A researcher’s recollection could count as support.",
+      "evidence": "preprint",
+      "tags": [
+        "research-ideation",
+        "research-trajectories",
+        "human-in-the-loop",
+        "provenance"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.30133",
+        "https://arxiv.org/pdf/2612.30133v1",
+        "https://arxiv.org/html/2612.30133v1",
+        "https://openresearchflow.org/"
+      ],
+      "checked": "2026-12-22",
+      "added_on": "2026-12-22",
+      "status": "arXiv v1, submitted 18 December 2026. The paper links a portal and a repository. The source release remains unverified. This annotation project is distinct from alphaXiv’s OpenResearch.",
+      "work_id": "openresearchflow",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#openresearchflow",
+      "code_links": []
+    },
+    {
+      "id": "syxplain",
+      "name": "Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31030",
+      "code_url": "https://github.com/HUN-REN-AI1Science/syxplain",
+      "summary": "Syxplain searches for equations before comparing them with supplied or retrieved literature. A synthetic example shows how trusting a false statement can override a better fit. On 40 held-out rows, the recommended growth equation achieved R² of 0.467 against 0.899 for the agent’s preferred candidate. The software flagged the conflict and kept the recommendation. The examples illustrate how selection works under particular assumptions.",
+      "evidence": "preprint",
+      "tags": [
+        "equation-discovery",
+        "scientific-modeling",
+        "symbolic-regression",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.31030",
+        "https://arxiv.org/pdf/2612.31030v1",
+        "https://github.com/HUN-REN-AI1Science/syxplain",
+        "https://zenodo.org/records/24755394"
+      ],
+      "related": [
+        "syxplain-system"
+      ],
+      "checked": "2026-12-22",
+      "added_on": "2026-12-22",
+      "status": "arXiv v1. The authors report submission to SoftwareX. A journal publication remains unverified.",
+      "work_id": "syxplain",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#syxplain",
+      "code_links": [
+        "https://github.com/HUN-REN-AI1Science/syxplain"
+      ]
+    },
+    {
       "id": "earthdatabench",
       "name": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
       "kind": "paper",
@@ -7951,6 +8254,44 @@
       ]
     },
     {
+      "id": "copanion",
+      "name": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "kind": "paper",
+      "category": "end-to-end",
+      "year": 2026,
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.04936",
+      "code_url": "https://github.com/copanion-lian/copanion",
+      "summary": "Copanion selects methods to refine by comparing several objectives and retrieving lessons from earlier experiments. It links each reported result to supporting files. In an audit of 75 results from five generated papers, the authors report that Codex found 87.43% of the required evidence items. That percentage measures how much supporting material auditors could verify. Successful reruns remain untested by this audit.",
+      "evidence": "preprint",
+      "tags": [
+        "method-search",
+        "experiment-tracking",
+        "research-evaluation",
+        "human-in-the-loop"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.04936",
+        "https://arxiv.org/pdf/2612.04936v1",
+        "https://arxiv.org/html/2612.04936v1",
+        "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/README.md"
+      ],
+      "related": [
+        "copanion-system",
+        "scientist-bench",
+        "mle-bench"
+      ],
+      "checked": "2026-12-22",
+      "added_on": "2026-12-22",
+      "status": "arXiv v1, submitted 3 December 2026. The authors used automated paper reviews and separate artifact audits. The human steering examples were outside the autonomous benchmark comparisons.",
+      "work_id": "copanion",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#copanion",
+      "code_links": [
+        "https://github.com/copanion-lian/copanion",
+        "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/README.md"
+      ]
+    },
+    {
       "id": "scientists-responsible-agent-development",
       "name": "\"Alongside us and not against us\": Scientists on How Scientific AI Agents Can be Developed Responsibly",
       "kind": "paper",
@@ -8765,6 +9106,44 @@
       "code_links": [
         "https://github.com/TokenWave-AI/REE",
         "https://github.com/TokenWave-AI/REE/blob/9c798525f333575f6fe073a90595eb546c2a1977/README.md"
+      ]
+    },
+    {
+      "id": "syxplain-system",
+      "name": "Syxplain",
+      "kind": "system",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-11-25",
+      "url": "https://github.com/HUN-REN-AI1Science/syxplain",
+      "paper_url": "https://arxiv.org/abs/2612.31030",
+      "summary": "Researchers supply measurements, a target and a problem description. A language model proposes formulas and directs numerical searches with PySR and SINDy. The interface shows why candidates failed checks, how the chosen equation compares with alternatives and which claims merit review. The published code supports local and Slurm execution, a REST API and an MCP endpoint.",
+      "evidence": "project",
+      "tags": [
+        "equation-discovery",
+        "symbolic-regression",
+        "mcp",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/HUN-REN-AI1Science/syxplain",
+        "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/README.md",
+        "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/docs/how-it-works.md",
+        "https://zenodo.org/records/24528561",
+        "https://arxiv.org/abs/2612.31030"
+      ],
+      "related": [
+        "syxplain"
+      ],
+      "checked": "2026-12-22",
+      "added_on": "2026-12-22",
+      "status": "MIT-licensed v1.0.0 at c8cce8624733c2baa263cd00c692ae09a6dc34db. The paper reports hosted runs on earlier revisions. The release was inspected without execution.",
+      "work_id": "syxplain",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#syxplain-system",
+      "code_links": [
+        "https://github.com/HUN-REN-AI1Science/syxplain",
+        "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/README.md",
+        "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/docs/how-it-works.md"
       ]
     },
     {
@@ -10497,7 +10876,7 @@
       "year": 2026,
       "date": "2026-11-02",
       "url": "https://arxiv.org/abs/2611.03373",
-      "summary": "Studies agent-assisted reconstruction and extension of a CEPC Bell-observable analysis through simulation, frozen definitions, deterministic checks, and diagnostic controls. Humans authorize state-changing work and retain scientific interpretation. The benchmark uses instructions rather than an information-access barrier, and the enlarged sample reuses development seeds. Four correlated selections are not independent replications. Active human time was not prospectively recorded, so no measured productivity speed-up is established.",
+      "summary": "Physicists supervised an agent that reconstructed a published collider analysis and investigated why its Bell observable changed after detector simulation. The authors report agreement within 2% of four published central values for one observable. Two diagnostic checks identified muon isolation as the largest single contributor to the shift. The four selections share events, and researchers retained control of production changes and interpretation.",
       "evidence": "preprint",
       "tags": [
         "physics",
@@ -10508,11 +10887,14 @@
       "sources": [
         "https://arxiv.org/abs/2611.03373",
         "https://arxiv.org/html/2611.03373v2",
-        "https://github.com/AItutorialjrb/agentic_HZZ_case/blob/9234f297b0df4c4e56a82667e3b66a24f8944a0a/README.md"
+        "https://github.com/AItutorialjrb/agentic_HZZ_case/blob/9234f297b0df4c4e56a82667e3b66a24f8944a0a/README.md",
+        "https://arxiv.org/pdf/2611.03373v2",
+        "https://arxiv.org/pdf/2611.03373v3"
       ],
-      "checked": "2026-11-09",
+      "checked": "2026-12-22",
       "added_on": "2026-11-09",
       "code_url": "https://github.com/AItutorialjrb/agentic_HZZ_case",
+      "status": "First submitted 2 November 2026. The 6 November v3 manuscript reports the same results as v2. It lists submission to Chinese Physics C. Journal publication remains unverified.",
       "work_id": "hep-monte-carlo-agents",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#hep-monte-carlo-agents",
       "code_links": [
@@ -11010,7 +11392,7 @@
       "date": "2026-10-26",
       "url": "https://arxiv.org/abs/2610.35385",
       "code_url": "https://github.com/HexaFuture/EmbodiedLab",
-      "summary": "Evaluates robot agents on 30 simulated experiments requiring manipulation, instrument readings, analysis, and evidence-linked answers. Success also requires restoring the bench. The best native-interface agent succeeds in 43.3% of tasks; interaction and restoration dominate attributed failures. Added skills reuse successful runs on the same experiments and serve a diagnostic comparison. Familiar simulator physics and coupled model–harness configurations limit generalization.",
+      "summary": "Agents operate a simulated robot arm, read instruments and submit evidence for 30 determination tasks and five design optimization tasks. Claude Opus 5.5 led seven agents using native control, averaging 41.4% success over all 35 tasks. On five selected experiments, tools that executed the chosen operations helped three agents much more than written procedures did. Transfer to physical laboratories remains untested.",
       "evidence": "preprint",
       "tags": [
         "robotics",
@@ -11023,14 +11405,23 @@
       "sources": [
         "https://arxiv.org/abs/2610.35385",
         "https://arxiv.org/html/2610.35385v1",
-        "https://github.com/HexaFuture/EmbodiedLab"
+        "https://github.com/HexaFuture/EmbodiedLab",
+        "https://arxiv.org/html/2610.35385v2",
+        "https://arxiv.org/pdf/2610.35385v2",
+        "https://github.com/HexaFuture/EmbodiedLab/blob/953201ade6f10f439b36daa269de2f82df085906/README.md",
+        "https://github.com/HexaFuture/EmbodiedLab/releases/tag/v0.2.0",
+        "https://github.com/HexaFuture/EmbodiedLab/releases/tag/v0.2.1"
       ],
-      "checked": "2026-11-09",
+      "checked": "2026-12-22",
       "added_on": "2026-10-29",
+      "status": "The 18 November 2026 revision adds five optimization tasks. The public v0.2.1 release supports native control and assisted perception and planning. The diagnostic skill library is excluded.",
       "work_id": "embodiedlab",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#embodiedlab",
       "code_links": [
-        "https://github.com/HexaFuture/EmbodiedLab"
+        "https://github.com/HexaFuture/EmbodiedLab",
+        "https://github.com/HexaFuture/EmbodiedLab/blob/953201ade6f10f439b36daa269de2f82df085906/README.md",
+        "https://github.com/HexaFuture/EmbodiedLab/releases/tag/v0.2.0",
+        "https://github.com/HexaFuture/EmbodiedLab/releases/tag/v0.2.1"
       ]
     },
     {
@@ -12428,6 +12819,94 @@
       "work_id": "ideaforecastbench",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#ideaforecastbench",
       "code_links": []
+    },
+    {
+      "id": "ideation-arena-eval",
+      "name": "Ideation Arena and Ideation Arena-Eval",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-08-30",
+      "url": "https://github.com/foss12138/Research-Ideation-Arena",
+      "paper_url": "https://arxiv.org/abs/2608.29696",
+      "summary": "Researchers can rank proposal generators from expert votes or test how closely an automated judge agrees with those votes. The authors list 6,441 preference records and 2,191 distinct literature contexts. The released judge scorer counts exact label matches on covered annotations. Table 4 in the paper gives partial credit for human ties, so its scores require a different calculation.",
+      "evidence": "project",
+      "tags": [
+        "ideation",
+        "research-evaluation",
+        "human-preference",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/foss12138/Research-Ideation-Arena",
+        "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/README.md",
+        "https://huggingface.co/datasets/yolo1213811/research-ideation-arena-dataset",
+        "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/prepare_judge_input.py",
+        "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/score_judge_predictions.py",
+        "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/reproduce_leaderboard.py",
+        "https://arxiv.org/abs/2608.29696",
+        "https://aclanthology.org/2026.emnlp-main.688/",
+        "https://aclanthology.org/2026.emnlp-main.688v2.pdf"
+      ],
+      "related": [
+        "ideation-arena"
+      ],
+      "checked": "2026-12-22",
+      "added_on": "2026-12-22",
+      "status": "Date refers to the first preprint. The authors specify noncommercial terms for code and data. The release documentation and scripts were inspected without retrieving the preference files or running the benchmark.",
+      "work_id": "ideation-arena",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#ideation-arena-eval",
+      "code_links": [
+        "https://github.com/foss12138/Research-Ideation-Arena",
+        "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/README.md",
+        "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/prepare_judge_input.py",
+        "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/score_judge_predictions.py",
+        "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/reproduce_leaderboard.py"
+      ]
+    },
+    {
+      "id": "ideation-arena",
+      "name": "Ideation Arena: Evaluating LLM Generated Research Ideas with Battle-style Human Expert Assessment",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-08-30",
+      "url": "https://arxiv.org/abs/2608.29696",
+      "code_url": "https://github.com/foss12138/Research-Ideation-Arena",
+      "summary": "In blinded comparisons, 105 computer scientists judged proposals based on the same sets of cited titles and abstracts. Of five workflows built on DeepSeek V3.2, only AI-Researcher outranked the model alone. It used about 6.7 times as many tokens per query. The study measures which proposals experts would pursue. It leaves open whether those choices lead to successful research.",
+      "evidence": "peer-reviewed",
+      "tags": [
+        "ideation",
+        "expert-evaluation",
+        "human-preference",
+        "evaluation-bias"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2608.29696",
+        "https://aclanthology.org/2026.emnlp-main.688/",
+        "https://aclanthology.org/2026.emnlp-main.688v2.pdf",
+        "https://doi.org/10.18653/2026.emnlp-main.688",
+        "https://github.com/foss12138/Research-Ideation-Arena",
+        "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/README.md",
+        "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/score_judge_predictions.py"
+      ],
+      "related": [
+        "ideation-arena-eval",
+        "ai-researcher",
+        "researchagent",
+        "scimon",
+        "moose-chem"
+      ],
+      "checked": "2026-12-22",
+      "added_on": "2026-12-22",
+      "status": "EMNLP 2026 main conference. The catalog date follows the first arXiv submission. The appraisal uses ACL Anthology revision 2, dated 3 December 2026.",
+      "work_id": "ideation-arena",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#ideation-arena",
+      "code_links": [
+        "https://github.com/foss12138/Research-Ideation-Arena",
+        "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/README.md",
+        "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/score_judge_predictions.py"
+      ]
     },
     {
       "id": "abe-ralph-benchmark",
@@ -14142,6 +14621,50 @@
       "code_links": [
         "https://github.com/emmatliu/claimnov",
         "https://github.com/emmatliu/claimnov/blob/413f16c7f94b936fd98c2e554b20db868a436f6a/src/novelty/pipeline.py"
+      ]
+    },
+    {
+      "id": "copanion-system",
+      "name": "Copanion",
+      "kind": "system",
+      "category": "end-to-end",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/copanion-lian/copanion",
+      "paper_url": "https://arxiv.org/abs/2612.04936",
+      "summary": "Researchers can give Copanion a question, baseline, evaluation plan and resource limits. It runs experiments, records the relationships among candidate methods and prepares a manuscript. Interactive reports let a researcher inspect the files behind a claim and redirect subsequent work. The repository includes a saved recommendation study and a generated vector quantization paper.",
+      "evidence": "project",
+      "tags": [
+        "code-available",
+        "experiment-tracking",
+        "scientific-writing",
+        "human-in-the-loop"
+      ],
+      "sources": [
+        "https://github.com/copanion-lian/copanion",
+        "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/README.md",
+        "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/docs/usage/auto-research.md",
+        "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/src/copanion/research/README.md",
+        "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/recommendation/README.md",
+        "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/auto-research/rotation-vq/README.md",
+        "https://arxiv.org/abs/2612.04936",
+        "https://arxiv.org/pdf/2612.04936v1"
+      ],
+      "related": [
+        "copanion"
+      ],
+      "checked": "2026-12-22",
+      "added_on": "2026-12-22",
+      "status": "Public MIT repository inspected at 4b3b080836acc828b2b35e8242963cd1d31b3d57. The initial commit is dated 17 December 2026. The release day was unverified. The recommendation example requires separate upstream data and model files.",
+      "work_id": "copanion",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#copanion-system",
+      "code_links": [
+        "https://github.com/copanion-lian/copanion",
+        "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/README.md",
+        "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/docs/usage/auto-research.md",
+        "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/src/copanion/research/README.md",
+        "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/recommendation/README.md",
+        "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/auto-research/rotation-vq/README.md"
       ]
     },
     {
@@ -17624,12 +18147,12 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 51
+      "count": 53
     },
     {
       "id": "verification",
       "label": "Verification",
-      "count": 44
+      "count": 45
     },
     {
       "id": "human-ai-collaboration",
@@ -17639,7 +18162,7 @@
     {
       "id": "machine-learning",
       "label": "Machine learning",
-      "count": 28
+      "count": 29
     },
     {
       "id": "hypothesis-generation",
@@ -17647,13 +18170,13 @@
       "count": 22
     },
     {
-      "id": "multi-agent",
-      "label": "Multi-agent systems",
-      "count": 21
-    },
-    {
       "id": "provenance",
       "label": "Provenance",
+      "count": 22
+    },
+    {
+      "id": "multi-agent",
+      "label": "Multi-agent systems",
       "count": 21
     },
     {
@@ -17679,6 +18202,11 @@
     {
       "id": "human-evaluation",
       "label": "Human evaluation",
+      "count": 12
+    },
+    {
+      "id": "ideation",
+      "label": "Ideation",
       "count": 12
     },
     {
@@ -17722,8 +18250,8 @@
       "count": 10
     },
     {
-      "id": "ideation",
-      "label": "Ideation",
+      "id": "research-integrity",
+      "label": "Research integrity",
       "count": 10
     },
     {
@@ -17737,8 +18265,8 @@
       "count": 9
     },
     {
-      "id": "research-integrity",
-      "label": "Research integrity",
+      "id": "scientific-modeling",
+      "label": "Scientific modeling",
       "count": 9
     },
     {
@@ -17767,13 +18295,13 @@
       "count": 8
     },
     {
-      "id": "scientific-modeling",
-      "label": "Scientific modeling",
-      "count": 8
-    },
-    {
       "id": "code-execution",
       "label": "Code execution",
+      "count": 7
+    },
+    {
+      "id": "experiment-tracking",
+      "label": "Experiment tracking",
       "count": 7
     },
     {
@@ -17787,8 +18315,8 @@
       "count": 6
     },
     {
-      "id": "experiment-tracking",
-      "label": "Experiment tracking",
+      "id": "experiment-design",
+      "label": "Experiment design",
       "count": 6
     },
     {
@@ -17797,13 +18325,13 @@
       "count": 6
     },
     {
-      "id": "autoresearch",
-      "label": "Autoresearch",
-      "count": 5
+      "id": "statistical-inference",
+      "label": "Statistical inference",
+      "count": 6
     },
     {
-      "id": "experiment-design",
-      "label": "Experiment design",
+      "id": "autoresearch",
+      "label": "Autoresearch",
       "count": 5
     },
     {
@@ -17822,13 +18350,13 @@
       "count": 5
     },
     {
-      "id": "self-improvement",
-      "label": "Self improvement",
+      "id": "scientific-writing",
+      "label": "Scientific writing",
       "count": 5
     },
     {
-      "id": "statistical-inference",
-      "label": "Statistical inference",
+      "id": "self-improvement",
+      "label": "Self improvement",
       "count": 5
     },
     {
@@ -17842,6 +18370,11 @@
       "count": 4
     },
     {
+      "id": "mcp",
+      "label": "MCP",
+      "count": 4
+    },
+    {
       "id": "reproduction",
       "label": "Reproduction",
       "count": 4
@@ -17849,11 +18382,6 @@
     {
       "id": "scientific-workflows",
       "label": "Scientific workflows",
-      "count": 4
-    },
-    {
-      "id": "scientific-writing",
-      "label": "Scientific writing",
       "count": 4
     },
     {
@@ -17917,8 +18445,8 @@
       "count": 3
     },
     {
-      "id": "mcp",
-      "label": "MCP",
+      "id": "peer-review",
+      "label": "Peer review",
       "count": 3
     },
     {
@@ -18037,6 +18565,11 @@
       "count": 2
     },
     {
+      "id": "equation-discovery",
+      "label": "Equation discovery",
+      "count": 2
+    },
+    {
       "id": "evidence-grounding",
       "label": "Evidence grounding",
       "count": 2
@@ -18069,6 +18602,11 @@
     {
       "id": "human-annotations",
       "label": "Human annotations",
+      "count": 2
+    },
+    {
+      "id": "human-in-the-loop",
+      "label": "Human in the loop",
       "count": 2
     },
     {
@@ -18122,11 +18660,6 @@
       "count": 2
     },
     {
-      "id": "peer-review",
-      "label": "Peer review",
-      "count": 2
-    },
-    {
       "id": "question-answering",
       "label": "Question answering",
       "count": 2
@@ -18139,6 +18672,11 @@
     {
       "id": "report-writing",
       "label": "Report writing",
+      "count": 2
+    },
+    {
+      "id": "research-agents",
+      "label": "Research agents",
       "count": 2
     },
     {
@@ -18199,6 +18737,11 @@
     {
       "id": "skill-transfer",
       "label": "Skill transfer",
+      "count": 2
+    },
+    {
+      "id": "symbolic-regression",
+      "label": "Symbolic regression",
       "count": 2
     },
     {
@@ -18264,6 +18807,11 @@
     {
       "id": "aerospace",
       "label": "Aerospace",
+      "count": 1
+    },
+    {
+      "id": "agent-memory",
+      "label": "Agent memory",
       "count": 1
     },
     {
@@ -18507,8 +19055,8 @@
       "count": 1
     },
     {
-      "id": "equation-discovery",
-      "label": "Equation discovery",
+      "id": "evaluation-bias",
+      "label": "Evaluation bias",
       "count": 1
     },
     {
@@ -18544,6 +19092,11 @@
     {
       "id": "experimental-validation",
       "label": "Experimental validation",
+      "count": 1
+    },
+    {
+      "id": "expert-evaluation",
+      "label": "Expert evaluation",
       "count": 1
     },
     {
@@ -18619,6 +19172,11 @@
     {
       "id": "human-participants",
       "label": "Human participants",
+      "count": 1
+    },
+    {
+      "id": "human-preference",
+      "label": "Human preference",
       "count": 1
     },
     {
@@ -18752,8 +19310,18 @@
       "count": 1
     },
     {
+      "id": "metascience",
+      "label": "Metascience",
+      "count": 1
+    },
+    {
       "id": "method-generation",
       "label": "Method generation",
+      "count": 1
+    },
+    {
+      "id": "method-search",
+      "label": "Method search",
       "count": 1
     },
     {
@@ -18907,6 +19475,11 @@
       "count": 1
     },
     {
+      "id": "preregistration",
+      "label": "Preregistration",
+      "count": 1
+    },
+    {
       "id": "program-search",
       "label": "Program search",
       "count": 1
@@ -18977,11 +19550,6 @@
       "count": 1
     },
     {
-      "id": "research-agents",
-      "label": "Research agents",
-      "count": 1
-    },
-    {
       "id": "research-communication",
       "label": "Research communication",
       "count": 1
@@ -19034,6 +19602,11 @@
     {
       "id": "research-taste",
       "label": "Research taste",
+      "count": 1
+    },
+    {
+      "id": "research-trajectories",
+      "label": "Research trajectories",
       "count": 1
     },
     {
@@ -19222,11 +19795,6 @@
       "count": 1
     },
     {
-      "id": "symbolic-regression",
-      "label": "Symbolic regression",
-      "count": 1
-    },
-    {
       "id": "synthesis",
       "label": "Synthesis",
       "count": 1
@@ -19350,6 +19918,28 @@
       ]
     },
     {
+      "source": "ai-researcher",
+      "target": "copanion",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "copanion",
+          "scientist-bench"
+        ]
+      ]
+    },
+    {
+      "source": "ai-researcher",
+      "target": "ideation-arena",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ai-researcher",
+          "ideation-arena"
+        ]
+      ]
+    },
+    {
       "source": "ai-scientist",
       "target": "ai-scientist-nature",
       "kind": "catalog-related",
@@ -19416,12 +20006,34 @@
       ]
     },
     {
+      "source": "copanion",
+      "target": "mle-bench",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "copanion",
+          "mle-bench"
+        ]
+      ]
+    },
+    {
       "source": "dec-mem",
       "target": "mle-bench",
       "kind": "catalog-related",
       "entry_pairs": [
         [
           "dec-mem",
+          "mle-bench"
+        ]
+      ]
+    },
+    {
+      "source": "effectpreconception",
+      "target": "mle-bench",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "effectpreconception",
           "mle-bench"
         ]
       ]
@@ -19471,6 +20083,39 @@
         [
           "gwbenchmarks-benchmark",
           "gwskills-library"
+        ]
+      ]
+    },
+    {
+      "source": "ideation-arena",
+      "target": "moose-chem",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ideation-arena",
+          "moose-chem"
+        ]
+      ]
+    },
+    {
+      "source": "ideation-arena",
+      "target": "researchagent",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ideation-arena",
+          "researchagent"
+        ]
+      ]
+    },
+    {
+      "source": "ideation-arena",
+      "target": "scimon",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ideation-arena",
+          "scimon"
         ]
       ]
     },
@@ -21950,6 +22595,178 @@
         }
       ],
       "checked": "2026-12-21"
+    },
+    {
+      "system_id": "syxplain-system",
+      "short_name": "Syxplain",
+      "dimensions": {
+        "human_involvement": {
+          "text": "A researcher supplies a table, defines the target and features, and can provide literature or request web retrieval. The report presents conflicts for review.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.31030v1"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The agent proposes formulas and chooses features, operators and transformations for symbolic regression. Its search tools withhold the law catalogue and the literature gathered during the run.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.31030v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "Numerical routines fit candidate formulas, launch PySR searches and use SINDy for rate equations. The system can integrate a candidate rate law to check whether the simulated trajectory diverges.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.31030v1"
+          ]
+        },
+        "memory": {
+          "text": "A discovery session keeps a model registry, search records and a notebook of agent observations for the current analysis.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/src/backend/services/discovery/session.py"
+          ]
+        },
+        "verification": {
+          "text": "The selector checks ordinary equations against context and literature before ranking eligible fits by cross-validation. A separate report compares the recommendation with held-out performance and other evidence. Warnings do not override the choice.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/docs/how-it-works.md"
+          ]
+        },
+        "available_code": {
+          "text": "The MIT repository provides the agent backend, web interface, PySR worker, local Slurm emulator and documentation for REST and MCP clients. Full analyses require access to a language model.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The authors demonstrate two targets on one synthetic coating line, phosphorus estimation on 119 soil samples and one-step temperature prediction at one river gauge. The supplement includes an additional soil run.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.31030v1"
+          ]
+        }
+      },
+      "limitations": "Single runs illustrate how supplied claims can help or distort selection. The authors tested no long-range river forecast and reported no candidate excluded by a web statement.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.31030v1",
+          "label": "Versioned paper and supplement",
+          "locator": "Sections 2–4, Figures 1–3 and Tables 3–4 on the pipeline and use cases. Sections S2–S7 and Tables S2–S10 on selection, holdout results and limitations. Sections S8–S9 and Tables S11–S12 on run history and software versions"
+        },
+        {
+          "url": "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/src/backend/services/discovery/session.py",
+          "label": "Pinned discovery session",
+          "locator": "DiscoverySession model registry, search state and notebook initialization and updates, including lines 222–253 and 1366"
+        },
+        {
+          "url": "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/docs/how-it-works.md",
+          "label": "Pinned workflow documentation",
+          "locator": "Sections 3–7 on exploration, literature, selection, checks and explanation"
+        },
+        {
+          "url": "https://github.com/HUN-REN-AI1Science/syxplain/blob/c8cce8624733c2baa263cd00c692ae09a6dc34db/README.md",
+          "label": "Pinned v1.0.0 README",
+          "locator": "Quick start, Programmatic API, Chat assistants, Repository layout and License"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "system_id": "copanion-system",
+      "short_name": "Copanion",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers set the goal and can steer work through messages, reports or responses to agent requests. The main benchmark runs proceeded without mid-run user intervention.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.04936v1"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The agent proposes candidate methods using trade-offs between earlier results, tree search and lessons retrieved across branches. It can reject the recommended parent or start a new branch.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.04936v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "The agent sets up comparisons, implements methods, runs experiments and revises work after checks. Time remaining enters model requests. The time-budget study allowed overruns.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.04936v1"
+          ]
+        },
+        "memory": {
+          "text": "A tree records method ancestry. Stored hypotheses, experiments and lessons support later search. Report snapshots preserve the supporting files for follow-up questions.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.04936v1"
+          ]
+        },
+        "verification": {
+          "text": "Deterministic checks inspect required fields and file links. A model assesses stage completion. A separate Codex audit measured coverage of seven evidence categories without rerunning the full experiments.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.04936v1"
+          ]
+        },
+        "available_code": {
+          "text": "The public repository includes the research workflow, evidence validation routines, a generated Rotation-VQ paper and a replay of the recommendation study. Upstream data and checkpoints are separate.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/README.md",
+            "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/docs/usage/auto-research.md",
+            "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/src/copanion/research/README.md",
+            "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/recommendation/README.md",
+            "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/auto-research/rotation-vq/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "Five Scientist-Bench tasks and 75 MLE-bench tasks complement a 150-hour recommendation study and a 70-hour post-training study using feedback from 50 GPQA questions.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.04936v1"
+          ]
+        }
+      },
+      "limitations": "The artifact audit scores individual requirements. Paper review is automated, leaderboard budgets vary and repeated feedback on the same GPQA questions limits conclusions about generalization.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.04936v1",
+          "label": "Complete arXiv v1 paper",
+          "locator": "Sections 3–4, Tables 1–4 and Figures 3–9 on search, benchmark scores, inspection and steering. Appendices A–E cover the algorithm, tasks, costs, audit design, generated manuscripts and search histories."
+        },
+        {
+          "url": "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/README.md",
+          "label": "Pinned Copanion README",
+          "locator": "Auto Research and Research in action, especially the validation and GPQA development results"
+        },
+        {
+          "url": "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/docs/usage/auto-research.md",
+          "label": "Auto Research guide",
+          "locator": "Start a study, Evidence and exploration, Follow progress and steer the work and Budget-aware research"
+        },
+        {
+          "url": "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/src/copanion/research/README.md",
+          "label": "Research primitives",
+          "locator": "Main APIs and Invariants for checking evidence bundles and claim records"
+        },
+        {
+          "url": "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/recommendation/README.md",
+          "label": "Recommendation example",
+          "locator": "Sections 1–2 and 6 on upstream data, fixed evaluation and preserved search results"
+        },
+        {
+          "url": "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/auto-research/rotation-vq/README.md",
+          "label": "Rotation-VQ example",
+          "locator": "The generated paper and What Copanion developed"
+        }
+      ],
+      "checked": "2026-12-22"
     }
   ]
 }

@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-22
+
+- Added six papers on expert preferences for research ideas, prediction before code changes, research interviews, statistical practice, equation discovery and evidence audits. Added the Ideation Arena benchmark and system comparisons for Syxplain and Copanion.
+- Updated EmbodiedLab to v2. The original 30 tasks now sit alongside five optimization tasks. Updated the high-energy physics case study to v3 and clarified which detector comparison had an interval spanning zero.
+- Documented how the released Ideation Arena scorer handles expert votes and how its agreement metric differs from the paper’s.
+
 ## 2026-12-21
 
 - Added PaperAnchor and ABE-Ralph with their benchmarks and audit tools. The reviews distinguish corrected numbers from deleted claims and document discrepancies between the reported checks and the public code.
