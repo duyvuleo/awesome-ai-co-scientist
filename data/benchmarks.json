@@ -2184,5 +2184,75 @@
     "checked": "2026-12-22",
     "added_on": "2026-12-22",
     "status": "Date refers to the first preprint. The authors specify noncommercial terms for code and data. The release documentation and scripts were inspected without retrieving the preference files or running the benchmark."
+  },
+  {
+    "id": "labatlas",
+    "name": "LabAtlas",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-21",
+    "url": "https://github.com/CSU-JPG/LabAtlas",
+    "paper_url": "https://arxiv.org/abs/2612.35038",
+    "summary": "Researchers can score complete protocols and inspect which requirements a coding agent met across 45 simulated experiments. A verifier uses simulator records independently of the agent’s account. It distinguishes object handling, instrument control and sample processing from observed responses and quantitative readings. Frozen scenes and reference trajectories are distributed separately. The tasks require GPU simulation.",
+    "evidence": "project",
+    "tags": [
+      "robotics",
+      "experimentation",
+      "research-evaluation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/CSU-JPG/LabAtlas",
+      "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/README.md",
+      "https://github.com/CSU-JPG/LabAtlas/tree/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/tasks",
+      "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/docker/fetch_deps.sh",
+      "https://huggingface.co/datasets/CSU-JPG/LabAtlas",
+      "https://csu-jpg.github.io/LabAtlas.github.io/",
+      "https://arxiv.org/abs/2612.35038",
+      "https://arxiv.org/pdf/2612.35038v1"
+    ],
+    "checked": "2026-12-23",
+    "added_on": "2026-12-23",
+    "related": [
+      "labatlas-paper"
+    ],
+    "status": "The README announces release on 21 December 2026. The dependency script at c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3 fetches Codex 0.171.0. The paper and leaderboard report 0.177.1. No software was run."
+  },
+  {
+    "id": "alphaideabench",
+    "name": "AlphaIdeaBench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-10-24",
+    "url": "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench",
+    "paper_url": "https://arxiv.org/abs/2610.33644",
+    "summary": "Provides 50 workshop calls and 50 survey tasks for evaluating research proposals. Researchers supply a structured idea and a resource plan. Separate model calls score twelve criteria, and a second workflow compares novelty judgments with ratings inferred from reviewer comments. The repository supplies the evaluator and tasks. The eight idea generators used in the study are external.",
+    "evidence": "project",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "feasibility",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench",
+      "https://shunchaozhou.github.io/AlphaIdeaBench/",
+      "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/README.md",
+      "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/tree/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/tasks/workshops",
+      "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/tree/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/tasks/surveys",
+      "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/scripts/novelty_reference.py",
+      "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/scripts/judge_iclr_novelty.py",
+      "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/scripts/align_judge_to_human.py",
+      "https://arxiv.org/abs/2610.33644",
+      "https://arxiv.org/pdf/2610.33644v1"
+    ],
+    "related": [
+      "alphaideabench-paper"
+    ],
+    "checked": "2026-12-23",
+    "added_on": "2026-12-23",
+    "status": "Date refers to the first preprint. The file listings and evaluation code were checked at f07bcc3b06aadf8f7ec33f95d259e936fc1787bc. No proposals were generated or scored."
   }
 ]

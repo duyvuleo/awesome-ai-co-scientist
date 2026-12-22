@@ -2477,5 +2477,42 @@
     "checked": "2026-12-22",
     "added_on": "2026-12-22",
     "status": "Public MIT repository inspected at 4b3b080836acc828b2b35e8242963cd1d31b3d57. The initial commit is dated 17 December 2026. The release day was unverified. The recommendation example requires separate upstream data and model files."
+  },
+  {
+    "id": "dec-mem-tool",
+    "name": "DEC-MEM",
+    "kind": "tool",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
+    "paper_url": "https://arxiv.org/abs/2612.14007",
+    "summary": "Researchers can inspect how a memory policy diagnoses failed ML experiments, records which settings the evidence applies to and selects hypotheses to retry. The controlled comparison replays measured effects for a fixed number of episodes. A separate driver fits models under a time limit that excludes language model calls. The release includes the AIDE case study but omits the four-task experiment with unrestricted hypothesis choices.",
+    "evidence": "project",
+    "tags": [
+      "research-memory",
+      "machine-learning",
+      "experiment-tracking",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
+      "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/README.md",
+      "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/REPRODUCE.md",
+      "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/data/README.md",
+      "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/src/decmem/memory/dec_mem.py",
+      "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/src/decmem/metrics.py",
+      "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/scripts/make_tables.py",
+      "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/configs/experiments/table2_deepseek.yaml",
+      "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/configs/experiments/table2_gptoss.yaml",
+      "https://arxiv.org/abs/2612.14007",
+      "https://arxiv.org/pdf/2612.14007v3"
+    ],
+    "related": [
+      "dec-mem"
+    ],
+    "checked": "2026-12-23",
+    "added_on": "2026-12-23",
+    "status": "Source inspected at dd1b7ede05de86eeefd85a98f59b7317185db04a. No tagged release date was verified. The supplied offline substitute exercises the workflow without reproducing the reported model decisions. Live fitting requires separate datasets."
   }
 ]

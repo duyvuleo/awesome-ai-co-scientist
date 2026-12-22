@@ -1467,7 +1467,8 @@
       "id": "dec-mem",
       "primary_source": "https://arxiv.org/abs/2612.14007",
       "record_ids": [
-        "dec-mem"
+        "dec-mem",
+        "dec-mem-tool"
       ]
     },
     {
@@ -1678,6 +1679,43 @@
       "record_ids": [
         "ideation-arena",
         "ideation-arena-eval"
+      ]
+    },
+    {
+      "id": "thunderstorm-weight-editing",
+      "primary_source": "https://arxiv.org/abs/2612.35333",
+      "record_ids": [
+        "thunderstorm-weight-editing"
+      ]
+    },
+    {
+      "id": "labatlas-paper",
+      "primary_source": "https://arxiv.org/abs/2612.35038",
+      "record_ids": [
+        "labatlas-paper",
+        "labatlas"
+      ]
+    },
+    {
+      "id": "papertrail",
+      "primary_source": "https://arxiv.org/abs/2612.34765",
+      "record_ids": [
+        "papertrail"
+      ]
+    },
+    {
+      "id": "alphaideabench-paper",
+      "primary_source": "https://arxiv.org/abs/2610.33644",
+      "record_ids": [
+        "alphaideabench-paper",
+        "alphaideabench"
+      ]
+    },
+    {
+      "id": "tare-search-budget-audit",
+      "primary_source": "https://arxiv.org/abs/2612.31572",
+      "record_ids": [
+        "tare-search-budget-audit"
       ]
     }
   ],
@@ -7934,17 +7972,18 @@
       "id": "dec-mem",
       "primary_source": "https://arxiv.org/abs/2612.14007",
       "record_ids": [
-        "dec-mem"
+        "dec-mem",
+        "dec-mem-tool"
       ],
       "title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
-      "version": "arXiv:2612.14007v2, revised 16 December 2026. First submitted 8 December.",
+      "version": "arXiv:2612.14007v3, revised 20 December 2026. First submitted 8 December.",
       "reading_status": "full-text",
-      "reviewed": "2026-12-18",
-      "coverage": "Reviewed the 36-page preprint, Figures 1–6, Tables 1–23 and Appendices A–L, including the definition of validity, injected faults, resource accounting, baseline adaptations and selected memory traces. Compared the complete v2 manuscript with v1. The revision changes front matter and typesetting. The reported methods, tables and experimental outcomes agree.",
+      "reviewed": "2026-12-23",
+      "coverage": "Reviewed all 36 pages, Figures 1–6, Tables 1–24 and Appendices A–L, including the benchmark construction, scoring, baseline adaptations and selected memory traces. The v2 and v3 extracted texts differ only in the code address and version stamp. Inspected the newly linked source and configurations without running them.",
       "methods": "After a negative episode, rules inspect its log and select additional checks according to expected diagnostic value and cost. The proposed memory distinguishes evidence against a hypothesis from evidence about the harness, allocation or measurement. Retrieval favors relevant and insufficiently explored hypotheses. For eight classification tasks the authors measured 12 interventions at four allocations using two metrics (384 experimental cells). In the controlled streams, agents chose from the intervention menu and received stored outcomes with perturbations and injected harness faults. Evaluation labels were withheld.",
       "evaluation": "Table 1 uses ten seeds and 30 episodes per stream on each of three named backbones. On DeepSeek, the fraction of at-risk task–hypothesis pairs never retried after a misleading failure was 0.392 with DEC-MEM versus 0.891 with AIDE-style memory in the same loop. Their cumulative positive gains were 0.396 and 0.389. Removing DEC-MEM’s retrieval rule increased the untried fraction to 0.790. In a separate author-run test with unrestricted hypothesis choices, AIDE with GPT-OSS-120B had higher mean medal scores with DEC-MEM on each of four MLE-bench Lite tasks, using five seeds per task and equal time limits.",
-      "limitations": "The controlled definition calls a hypothesis valid if its best primary-metric improvement exceeds 0.002 at one of the tested allocations. Streams with no at-risk pairs are excluded from the lock-in average. The gain score sums positive outcomes and can reward repeated successes. The per-cause analysis had only one episode labeled as a measurement failure, which DEC-MEM misclassified. Supplementary reporting also differs across tables: Table 13 refers to four backbones, while Table 14 describes three. The open-choice comparison tested one backbone and four tasks. Independent replication was unverified.",
-      "availability": "The paper supplies detector likelihoods, the controlled benchmark design, baseline adaptations, prompts, output schemas and illustrative traces. Its named public code repository and API returned 404 at review. The published specification was sufficient to inspect the method, while the implementation and its outputs remain unverified.",
+      "limitations": "The benchmark calls an intervention valid if its best macro-F1 gain exceeds 0.002 at any tested allocation. The seeds change the streams while retaining one measured outcome table. The gain score can reward repeated successes. Only one negative episode carried the measurement-failure label, and the system misclassified it. The separate equal-compute comparison in Table 2 says ten seeds, but its released configurations and table generator specify five. Table 14 says three backbones, while the table generator groups four configurations for Tables 13–15. The exact inputs behind those published aggregates remain unresolved.",
+      "availability": "The repository linked on page 1 of v3 documents the measured effect table, memory policies, replay and live-fitting drivers, and a separate AIDE case study. Its reproduction guide excludes the open-choice MLE-bench Lite comparison in Figure 3. The live fits require external data. The code review did not reproduce any result.",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.14007",
@@ -7965,6 +8004,51 @@
           "url": "https://arxiv.org/pdf/2612.14007v2",
           "label": "Revised full manuscript",
           "locator": "V2 title page, Table 1, open-choice comparisons and Appendices A–L"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14007v3",
+          "label": "Current manuscript",
+          "locator": "Page 1 code link, Sections 3–5, Tables 1–2, Figure 3 and Appendices E–L, including Tables 13–16 and 24"
+        },
+        {
+          "url": "https://api2.openreview.net/notes/search?term=Deconfounded%20Memory%20Mechanism&limit=20",
+          "label": "OpenReview submission metadata",
+          "locator": "Entry rrTJFAXHby, matching title and ICLR 2027 submission status"
+        },
+        {
+          "url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/README.md",
+          "label": "Pinned repository overview",
+          "locator": "Quick start, What reproduces what, LLM backbones and Citation"
+        },
+        {
+          "url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/REPRODUCE.md",
+          "label": "Reproduction guide",
+          "locator": "Two evaluation protocols, mapping of results to configurations, exclusion of Figure 3 and seed counts in Practical notes"
+        },
+        {
+          "url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/src/decmem/memory/dec_mem.py",
+          "label": "Memory policy",
+          "locator": "DecMem.write and DecMem.context on evidence routing and retrieval"
+        },
+        {
+          "url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/src/decmem/metrics.py",
+          "label": "Metric definitions",
+          "locator": "Lines 31–62 and 166–168 on eligible pairs, excluded streams and positive gains"
+        },
+        {
+          "url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/scripts/make_tables.py",
+          "label": "Table generator",
+          "locator": "Lines 37–39, 121–133 and 203–226 on the four appendix configurations, five-seed caption and attribution counts"
+        },
+        {
+          "url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/configs/experiments/table2_deepseek.yaml",
+          "label": "DeepSeek equal-compute settings",
+          "locator": "Seeds 0–4 and accounting for model fitting time"
+        },
+        {
+          "url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/configs/experiments/table2_gptoss.yaml",
+          "label": "GPT-OSS equal-compute settings",
+          "locator": "Seeds 0–4 and accounting for model fitting time"
         }
       ]
     },
@@ -8892,13 +8976,13 @@
         "ai-empirical-research-practices"
       ],
       "title": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
-      "version": "arXiv:2612.31175v1, submitted 18 December 2026",
+      "version": "arXiv:2612.31175v2, revised 21 December 2026. First submitted 18 December.",
       "reading_status": "full-text",
-      "reviewed": "2026-12-22",
-      "coverage": "Read the 12-page paper, Figures 1–3, the references and the complete Supplementary Information, including sections S1–S5, the cross-server table and Figure S1.",
-      "methods": "The authors tracked statistical methods in 1,415,830 preprints from arXiv, bioRxiv and medRxiv and 512,028 public OpenReview reports from January 2022 through November 2026. They compared arXiv papers using a text detector, writing disclosures and coding-agent traces in public repositories. In one experiment, six models received the question, data and design from each of 200 studies without the original analysis or conclusions. In another, the models reviewed 200 different manuscripts. A model classified recommendations in 1,200 generated and 737 original reviews.",
-      "evaluation": "Across the six models, 43.8% of study reports mentioned hypothesis tests versus 3% of the original papers. The corresponding shares of reviews encouraging or praising hypothesis testing were 26.5% and 2.3%. Among arXiv preprints claiming preregistration, the authors located a plan for 73% in 2024 and 21% in October–November 2026. Across all arXiv preprints, the share with both a claim and an accessible plan rose sevenfold. In a separate monthly sample, reported significance checks among papers comparing methods rose from 9.2% to 22.0% over the same periods.",
-      "limitations": "The corpus counts mentions, including references to other studies. The experiments selected papers in five arXiv categories, and generated reviews were longer than the originals. Indicators of AI use establish neither delegation of a specific analysis nor its effect on practice. The authors counted inaccessible and anonymized plans as unavailable. Public timestamps cannot establish when the authors first saw results, and the types of study claiming preregistration changed over time.",
+      "reviewed": "2026-12-23",
+      "coverage": "Compared v1 with all 12 pages of v2, including Figures 1–3, Figure S1, the cross-server table and Supplementary Information S1–S5. The revised review analysis appears in Figure 2 and S4.",
+      "methods": "The authors examined 1,415,830 preprints and 512,028 OpenReview reports. They matched 185,346 reviews to manuscripts to distinguish praise for a reported practice from encouragement to adopt a missing one. For 8,156 submissions with both flagged and unflagged reviews, they compared those groups within submissions and weighted submissions equally. Separately, six models analyzed the same data as 200 studies and reviewed 200 other manuscripts.",
+      "evaluation": "Compared with unflagged reviews of the same submissions, reviews flagged for AI-generated text were 2.55 times as likely to praise a practice the paper reported and 1.95 times as likely to encourage one it omitted. In the analysis experiment, 43.8% of generated reports mentioned hypothesis tests versus 3% of original papers. Among arXiv papers claiming preregistration, the authors located plans for 73% in 2024 and 21% in October–November 2026. Across all screened arXiv papers, the share with both a claim and an accessible plan rose sevenfold.",
+      "limitations": "The detector is an imperfect indicator of writing assistance and cannot establish delegation or causality. The same-submission comparison covers English reviews of at least 500 words. Manuscript matching rose from 43% of reviews in 2025 to 65% in 2026 and sometimes used an earlier preprint as a proxy. The authors counted inaccessible or anonymized plans as unavailable. Public timestamps cannot establish when a researcher first saw results.",
       "availability": "The supplement describes extraction, prompts, validation samples and checks on public plans. No separate author-linked analysis code or corpus release was verified.",
       "sources": [
         {
@@ -8915,6 +8999,11 @@
           "url": "https://arxiv.org/html/2612.31175v1",
           "label": "Versioned supplementary methods",
           "locator": "Sections S1–S5 and Figure S1, especially S3–S4 on study selection and review comparisons and S5 on plan availability and timing"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.31175v2",
+          "label": "Revised manuscript and supplement",
+          "locator": "Figure 2B–D and S4 on matched manuscripts, reviewer stance and within-submission comparisons. Figure 1D and S3 on generated analyses. Figure 3 and S5 on plan availability and timing."
         }
       ]
     },
@@ -9162,6 +9251,218 @@
           "url": "https://github.com/foss12138/Research-Ideation-Arena/blob/e1a354b71d27cea5467407e3282cf86e67587ab4/scripts/reproduce_leaderboard.py",
           "label": "Leaderboard calculation",
           "locator": "Tie handling on line 27 and conversion of outcomes to fractional votes"
+        }
+      ]
+    },
+    {
+      "id": "thunderstorm-weight-editing",
+      "primary_source": "https://arxiv.org/abs/2612.35333",
+      "record_ids": [
+        "thunderstorm-weight-editing"
+      ],
+      "title": "Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment",
+      "version": "arXiv:2612.35333v1, submitted 21 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-23",
+      "coverage": "Read all seven pages, including Figures 1–2, Table 1, the limitations, availability statement and references. The manuscript has no separate appendix.",
+      "methods": "Researchers gave three agents the BNN-180 weights and code, eight labeled examples, a description of the training sample and both baseline scores. Each agent had four hours and up to ten requests for scores. The rules barred fitting parameters or running automated sweeps. The authors fitted the two-parameter baseline on 2020 feedback days. After auditing the runs, they froze the best eligible edit and required it to beat both baselines on separate 2020 days before testing it on 2023.",
+      "evaluation": "Claude Code with Claude Fable 5.2 supplied the selected edit on its sixth query. Each 2020 set contained 4,096 image crops from 69 days. The 2023 test contained 439,475 crops from 184 days. The authors report a Brier skill score gain over recalibration of 0.0057 on the 2020 check set (95% interval 0.0021 to 0.0115) and 0.0004 in 2023 (−0.0016 to 0.0029). Relative to the unchanged network in 2023, the edit gained 0.0090 and recalibration gained 0.0086.",
+      "limitations": "The paired bootstrap resampled three-day blocks within the 2020 sets and calendar weeks within 2023. Those intervals cannot capture variation across years. One run per product, one checkpoint and one independent season limit generalization. The 2023 interval allows both harm and benefit relative to recalibration. A later comparison that fitted the agent’s proposed correction outside the network reused the test season. The authors could audit actions and code but had limited access to the agents’ reasoning.",
+      "availability": "The authors plan to release the protocol, prompts, evaluation code, transcripts, aggregate results, selected edit and weights after publication, subject to institutional clearance. The paper identifies the lightning observations as proprietary. No linked implementation or benchmark release was verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.35333",
+          "label": "arXiv submission record",
+          "locator": "Version date and journal submission comment"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.35333v1",
+          "label": "Complete versioned paper",
+          "locator": "Sections 2–5, Figures 1–2 and Table 1 on eligibility, selection, post-processing, score margins and uncertainty. Sections 6–7 and the availability statement on pp. 5–6."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.35333v1",
+          "label": "Versioned HTML",
+          "locator": "Sections 2b–2d and 4 on withheld days, the 2023 sample and paired block bootstrap. Section 6b discusses earlier Earth system parameterization work."
+        }
+      ]
+    },
+    {
+      "id": "labatlas-paper",
+      "primary_source": "https://arxiv.org/abs/2612.35038",
+      "record_ids": [
+        "labatlas-paper",
+        "labatlas"
+      ],
+      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+      "version": "arXiv:2612.35038v1, submitted 21 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-23",
+      "coverage": "Reviewed all 57 pages, including Figures 1–31, Tables 1–27 and Appendices A–F. Checked the authors’ leaderboard, software documentation, dependency version and asset listing.",
+      "methods": "Each of eight coding agents attempted each of 45 prescribed experiments once, giving 360 trials across eight disciplines and ten simulated robot platforms. Every agent started with the same configuration for a given experiment. A separate verifier scored the final episode against hidden criteria. The paper reports the fraction of protocols satisfying every requirement, the fraction of 353 criteria met and the mean of the per-protocol fractions. The latter gives each experiment equal weight.",
+      "evaluation": "The authors report 69 complete trials. GPT-6.3 Astra with Codex completed 26 of 45 protocols. At least one agent completed 29 of 45. Among 272 trials on 34 protocols requiring both operations and observations, 81 met every handling and control criterion. Of these, 24 lacked a required observation. Restricting the analysis to the 70 that also met all applicable sample-processing criteria left 14 with missing observations. In eight of 47 groups tied on a partial score for the same experiment, agents differed in the observations obtained.",
+      "limitations": "The study tests execution of given procedures. It does not measure experimental design or whether an agent recognized and interpreted an outcome. The authors checked simulator behavior against its specified models. Transfer to physical apparatus remains open. One trial per pairing cannot establish repeatability. Robot configurations varied with task requirements, and comparisons across model families also changed the agent software.",
+      "availability": "The authors publish the benchmark code and 45 task directories, with scenes and reference trajectories hosted separately. Table 1 and the project leaderboard report Codex 0.177.1 for the GPT models. The inspected setup guide and dependency script specify 0.171.0. The software and assets were not tested.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.35038",
+          "label": "arXiv submission record",
+          "locator": "Title, authors and v1 date"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.35038v1",
+          "label": "Versioned manuscript and appendices",
+          "locator": "Sections 2.4–2.6, 3.1–3.5 and 5. Figure 7 and Tables 1, 5, 12, 16 and 19. Appendices B.4, C.3–C.6, D.2, D.5 and E on verification and the denominators for missing observations."
+        },
+        {
+          "url": "https://csu-jpg.github.io/LabAtlas.github.io/",
+          "label": "Author project page",
+          "locator": "Standard evaluation, model and harness versions on the leaderboard, and comparison of observations with completed operations"
+        },
+        {
+          "url": "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/README.md",
+          "label": "Pinned project README",
+          "locator": "News, Overview, Quick start steps 1–2 and Inspect results. Lines 36, 50 and 72 on release, separately hosted assets and the Codex version."
+        },
+        {
+          "url": "https://github.com/CSU-JPG/LabAtlas/tree/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/tasks",
+          "label": "Pinned task directory",
+          "locator": "List of 45 task directories"
+        },
+        {
+          "url": "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/docker/fetch_deps.sh",
+          "label": "Pinned dependency script",
+          "locator": "docker/fetch_deps.sh, line 30, Codex package version"
+        },
+        {
+          "url": "https://huggingface.co/datasets/CSU-JPG/LabAtlas",
+          "label": "Author asset listing",
+          "locator": "Repository metadata only. No scene or trajectory files were downloaded."
+        }
+      ]
+    },
+    {
+      "id": "papertrail",
+      "primary_source": "https://arxiv.org/abs/2612.34765",
+      "record_ids": [
+        "papertrail"
+      ],
+      "title": "PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use",
+      "version": "arXiv:2612.34765v1, submitted 21 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-23",
+      "coverage": "Read all 13 pages, including Figures 1–7, Tables 1–5 and Appendices A–E on training, evaluation, errors, human checks and tool access.",
+      "methods": "EviTrace links passages, figures and tables across 2,836 papers. A probe removes evidence one item at a time to test whether the remaining material still determines the answer. A reviewer agent attempts the question before seeing the reference. For each accepted task, Qwen4-Max makes five attempts. The authors train Qwen3.5-4B and Ministral 3 8B on 15,530 supervised turns and then 5,054 preference pairs. A correct answer with unsupported citations can lose a pairwise comparison.",
+      "evaluation": "On 485 EpiBench turns across 102 English episodes, the Qwen variant improved turn accuracy from 51.13% to 63.09% and complete episode success from 7.84% to 15.69%. Turns requiring two pieces of evidence improved most, from 44.8% to 65.5%. Across 3,098 PaperMind questions its mean score rose from 2.976 to 3.281 out of five. On 22 scientific questions from MM-BrowseComp, each run with five seeds, 13.64% of answers were correct and 4.55% also met the entire checklist.",
+      "limitations": "The authors evaluated EpiBench and PaperMind once each. GPT-6.1 Sol judged reference coverage. Tool-call averages in Figure 4 include only successful tasks. Two human reviewers both found shortcuts in five of 100 questions that passed the automated evidence test. One or the other found four more. On EpiBench the evidence metric measures access to required sources on correct turns. Access alone cannot show how the agent used those sources.",
+      "availability": "Appendix E specifies five tools and their inputs and outputs. No author-linked public release of the trained models, EviTrace training materials or implementation was verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.34765",
+          "label": "arXiv record",
+          "locator": "Title, authors and submission history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.34765v1",
+          "label": "Versioned manuscript",
+          "locator": "Sections 3–5, especially Figures 2 and 4–7 and Tables 2–3. Appendices A–E, especially the evaluation denominators in B and evidence shortcuts in Table 5."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.34765v1",
+          "label": "Versioned HTML",
+          "locator": "Sections 3.2–3.4 on task screening and preference pairs. Appendix B on evidence coverage and Appendix E on tools."
+        }
+      ]
+    },
+    {
+      "id": "alphaideabench-paper",
+      "primary_source": "https://arxiv.org/abs/2610.33644",
+      "record_ids": [
+        "alphaideabench-paper",
+        "alphaideabench"
+      ],
+      "title": "AlphaIdeaBench: Benchmarking Automated Research Idea Generation under Feasibility Constraints with Peer Review Alignment",
+      "version": "arXiv:2610.33644v1, submitted 24 October 2026",
+      "reading_status": "partial",
+      "reviewed": "2026-12-23",
+      "coverage": "Read all 33 pages, including Figures 1–13, Tables 1–15 and Appendices A–I. Appendix E points to an additional PDF with experiment plans, budgets and judge comments. That file and the complete proposal records were unverified.",
+      "methods": "Eight workflows generated proposals using Gemini 3.7 Flash. A separate comparison held CoI-Agent fixed and varied the model. The main prompt allowed 200 GPU hours, $200 in API credit, eight weeks and 40 annotation hours for the proposed study. Gemini scored each proposal once per criterion on a five-point scale. For a separate check on 600 conference papers, Gemini converted reviewer comments into scores for four novelty criteria. In a separate pass it rated titles and abstracts without the reviews. Criteria absent from the reviews had no reference score.",
+      "evaluation": "On the 114 of 200 ICLR papers with a reference for problem novelty, Gemini matched the inferred rating exactly in 52.6% of cases and came within one point in 97.4%. Only 56 had a reference for novelty of the setting. Across the 100 proposal tasks, CoI-Agent averaged 4.31 and SciMON 4.29 over the twelve criteria. SciMON led on novelty of method and insight. A second judge retained CoI-Agent as the top workflow but changed which model ranked first within it.",
+      "limitations": "The reviewers did not assign the four numerical ratings themselves. The study provides no human comparison for validity or feasibility. Proposal budgets differ from resources used to generate the ideas. The budget comparison covered three topics and changed several constraints together. On one topic, repeating the same 200 GPU-hour condition changed the score for novelty of the setting from 4 to 2. Claims about the effect of extra compute therefore need repeated trials.",
+      "availability": "The pinned repository contains two task directories with 50 files each, a judge and scripts for extracting reviewer remarks and comparing scores. The authors document the proposal generators as external. The OpenReview supplement could not be retrieved.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.33644",
+          "label": "arXiv submission record",
+          "locator": "Version history and submission date"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2610.33644v1",
+          "label": "Versioned manuscript",
+          "locator": "Sections 3–5, Tables 1–4 and Figures 2–7. Appendices A–C on sampling and grading, E.3 and F on the repeated survey task, G–I on token use, scoring and judge changes."
+        },
+        {
+          "url": "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/README.md",
+          "label": "Pinned benchmark documentation",
+          "locator": "Twelve dimensions, novelty alignment, task suite and release scope"
+        },
+        {
+          "url": "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/scripts/novelty_reference.py",
+          "label": "Reference construction",
+          "locator": "Opening description and two model stages for extracting and scoring reviewer remarks"
+        },
+        {
+          "url": "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/scripts/judge_iclr_novelty.py",
+          "label": "Blinded evaluation",
+          "locator": "paper_to_idea and correlate, lines 57–154"
+        },
+        {
+          "url": "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/scripts/align_judge_to_human.py",
+          "label": "Agreement calculation",
+          "locator": "align, lines 137–172, matched pairs and exact versus within-one agreement"
+        },
+        {
+          "url": "https://api2.openreview.net/notes/search?term=AlphaIdeaBench&limit=10",
+          "label": "OpenReview submission metadata",
+          "locator": "Record PwQRrZHqbk, title, ICLR 2027 submission status and supplementary file listing"
+        }
+      ]
+    },
+    {
+      "id": "tare-search-budget-audit",
+      "primary_source": "https://arxiv.org/abs/2612.31572",
+      "record_ids": [
+        "tare-search-budget-audit"
+      ],
+      "title": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+      "reading_status": "full-text",
+      "version": "arXiv:2612.31572v1, submitted 18 December 2026",
+      "reviewed": "2026-12-23",
+      "coverage": "Read all seven pages, including Figures 1–4, Table 1, the limitations, references and Appendix A on the reference curve. Checked the workshop listing and proceedings policy.",
+      "methods": "A scripted search changes one hyperparameter at a time and keeps improvements on validation data. The audit counts trials for each method and estimates the baseline’s expected test score after the same number of trials. It uses a pool of random configurations that always includes the default as an option. A second comparison actually runs the same search on the baseline with an independent seed. The four model families are deterministic, so rerunning selected configurations produced no reporting gap.",
+      "evaluation": "At 20 trials against one default trial, all 12 ordered comparisons between different families on MovieLens-1M had positive gains with intervals above zero. After adjustment, four intervals stayed above zero, three included zero and five were below zero. On Gowalla the same seven comparisons stayed positive. In a comparison of RP3β with itself on Gowalla, the audit left 0.46 of the apparent 0.99-point gain because local search found better settings than the random pool predicted.",
+      "limitations": "The experiment isolates unequal search effort with a script. It cannot estimate how often LLM agents allocate budgets this way. Each dataset used one time split. The intervals vary search episodes while holding the test set, defaults and reference pools fixed. Reprocessing Gowalla changed the split counts for reasons the authors could not establish. They also refined the treatment of the default after seeing results on these splits.",
+      "availability": "The manuscript promises code and raw results. The workshop listing confirms oral acceptance. No author-linked release or archival proceedings entry was verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.31572",
+          "label": "Preprint record",
+          "locator": "First submission, workshop comment and release statement"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.31572v1",
+          "label": "Full text",
+          "locator": "Sections 3–5, Figures 1–4, Table 1 and Appendix A. Section 4.1 describes the reprocessed data and the change to the reference calculation. Reference 104 cites the ABE-Ralph audit."
+        },
+        {
+          "url": "https://autor2-workshop.github.io/WSDM2027/papers.html",
+          "label": "Official workshop program",
+          "locator": "Oral Papers, entry for Zhimei Chen and Mu Chen"
+        },
+        {
+          "url": "https://autor2-workshop.github.io/WSDM2027/cfp.html",
+          "label": "Workshop call",
+          "locator": "Proceedings requirements and author opt-out"
         }
       ]
     }

@@ -1,21 +1,107 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 180,
+    "paper": 185,
     "system": 33,
-    "tool": 49,
-    "benchmark": 75
+    "tool": 50,
+    "benchmark": 77
   },
   "works": [
+    {
+      "id": "thunderstorm-weight-editing",
+      "name": "Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment",
+      "date": "2026-12-21",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Three agents edited a trained lightning forecast network without retraining it. Each identified a bias from overrepresenting storms during training. The selected edit improved on the unchanged network and beat a two-parameter recalibration on withheld days in 2020. On the independent 2023 season, the authors found no clear advantage over recalibration. Each agent ran once, and only one edit reached the independent test.",
+      "entry_ids": [
+        "thunderstorm-weight-editing"
+      ],
+      "themes": [
+        "calibration",
+        "research-evaluation",
+        "weather-forecasting",
+        "weight-space-programming"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-23"
+    },
+    {
+      "id": "labatlas-paper",
+      "name": "Measuring progress in embodied AI for autonomous scientific experimentation",
+      "date": "2026-12-21",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "LabAtlas asks whether following a supplied procedure produces the evidence a scientific question requires. Eight coding agents attempted 45 simulated experiments each. In the subset requiring both operations and observations, 70 trials met every applicable handling, control and sample-processing requirement. Fourteen of those still missed a required observation. The verifier checks whether the simulation produced the evidence. Whether the agent interpreted it correctly remains open.",
+      "entry_ids": [
+        "labatlas-paper",
+        "labatlas"
+      ],
+      "themes": [
+        "experimentation",
+        "research-evaluation",
+        "robotics",
+        "verification"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-23"
+    },
+    {
+      "id": "papertrail",
+      "name": "PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use",
+      "date": "2026-12-21",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "PaperTrail trains agents to find and combine evidence from scientific papers. Its training pairs can penalize a correct answer when the cited figure, table or passage fails to support it. On 102 EpiBench investigations, the Qwen3.5-4B variant answered 63.09% of individual turns correctly but solved only 15.69% of entire investigations, up from 7.84% for the base model.",
+      "entry_ids": [
+        "papertrail"
+      ],
+      "themes": [
+        "literature-synthesis",
+        "multimodal-reasoning",
+        "preference-learning",
+        "tool-use"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "literature"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-23"
+    },
     {
       "id": "ai-empirical-research-practices",
       "name": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
       "date": "2026-12-18",
       "year": 2026,
       "kind": "paper",
-      "summary": "Six AI models analyzed 200 studies and reviewed 200 other manuscripts. They reported hypothesis tests more often than the original authors and encouraged testing more often than the original reviewers. Across arXiv, public preregistration plans became more common, yet a smaller fraction of papers claiming preregistration had a plan the authors could locate. The observational data cannot identify which decisions researchers delegated.",
+      "summary": "The authors compared reviews of the same manuscript and asked six AI models to analyze existing studies and review other papers. Reviews flagged by a text detector praised reported practices more often than unflagged reviews. The models reported hypothesis tests more often than the original authors. The detector cannot establish who made a methodological decision or whether AI caused a change in practice.",
       "entry_ids": [
         "ai-empirical-research-practices"
       ],
@@ -93,6 +179,34 @@
       ],
       "has_code": false,
       "added_on": "2026-12-22"
+    },
+    {
+      "id": "tare-search-budget-audit",
+      "name": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+      "date": "2026-12-18",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tare asks how much of a recommender’s apparent gain survives when the baseline gets the same number of validation trials. On MovieLens-1M, a scripted search gave each of four methods an advantage of 2.48–3.20 NDCG@10 points over its own default. After adjustment, all four estimates fell within 0.17 points of zero. On Gowalla, the reference search underestimated how much one baseline could improve.",
+      "entry_ids": [
+        "tare-search-budget-audit"
+      ],
+      "themes": [
+        "autoresearch",
+        "hyperparameter-optimization",
+        "recommender-systems",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-23"
     },
     {
       "id": "syxplain",
@@ -863,7 +977,8 @@
       "kind": "paper",
       "summary": "DEC-MEM checks whether poor ML experiment results stem from a hypothesis, its implementation, the compute allowance or the evaluation metric. It records that diagnosis and retrieves uncertain ideas for another trial. In controlled DeepSeek runs, 39.2% of eligible hypotheses went untried after their first misleading failure, compared with 89.1% for an AIDE-style memory. These rates depend on a fixed candidate set and known outcomes under alternative settings.",
       "entry_ids": [
-        "dec-mem"
+        "dec-mem",
+        "dec-mem-tool"
       ],
       "themes": [
         "experiment-tracking",
@@ -872,7 +987,8 @@
         "research-memory"
       ],
       "kinds": [
-        "paper"
+        "paper",
+        "tool"
       ],
       "years": [
         2026
@@ -880,8 +996,8 @@
       "categories": [
         "experimentation"
       ],
-      "has_code": false,
-      "added_on": "2026-12-16"
+      "has_code": true,
+      "added_on": "2026-12-23"
     },
     {
       "id": "opencontexts",
@@ -3263,6 +3379,37 @@
       ],
       "has_code": true,
       "added_on": "2026-10-28"
+    },
+    {
+      "id": "alphaideabench-paper",
+      "name": "AlphaIdeaBench: Benchmarking Automated Research Idea Generation under Feasibility Constraints with Peer Review Alignment",
+      "date": "2026-10-24",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Compares eight agent workflows on 100 machine learning proposal tasks with explicit limits on compute, time and annotation work. A model judged how novel, sound and feasible each plan looked. Across workflows, the highest mean score for novelty of the proposed setting was 1.87 out of 5. The authors checked only novelty against scores inferred from peer reviews. They did not establish that the experiments could run within budget.",
+      "entry_ids": [
+        "alphaideabench-paper",
+        "alphaideabench"
+      ],
+      "themes": [
+        "feasibility",
+        "ideation",
+        "novelty",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "ideation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-23"
     },
     {
       "id": "personasciencebench",
@@ -6713,6 +6860,146 @@
   ],
   "records": [
     {
+      "id": "thunderstorm-weight-editing",
+      "name": "Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35333",
+      "summary": "Three agents edited a trained lightning forecast network without retraining it. Each identified a bias from overrepresenting storms during training. The selected edit improved on the unchanged network and beat a two-parameter recalibration on withheld days in 2020. On the independent 2023 season, the authors found no clear advantage over recalibration. Each agent ran once, and only one edit reached the independent test.",
+      "evidence": "preprint",
+      "tags": [
+        "weather-forecasting",
+        "research-evaluation",
+        "weight-space-programming",
+        "calibration"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.35333",
+        "https://arxiv.org/pdf/2612.35333v1",
+        "https://arxiv.org/html/2612.35333v1"
+      ],
+      "related": [
+        "earth-system-parameterization-agents"
+      ],
+      "checked": "2026-12-23",
+      "added_on": "2026-12-23",
+      "status": "arXiv v1, submitted 21 December 2026. The authors report submission to Artificial Intelligence for the Earth Systems. Journal publication and a public release of the study materials remain unverified.",
+      "work_id": "thunderstorm-weight-editing",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#thunderstorm-weight-editing",
+      "code_links": []
+    },
+    {
+      "id": "labatlas",
+      "name": "LabAtlas",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-21",
+      "url": "https://github.com/CSU-JPG/LabAtlas",
+      "paper_url": "https://arxiv.org/abs/2612.35038",
+      "summary": "Researchers can score complete protocols and inspect which requirements a coding agent met across 45 simulated experiments. A verifier uses simulator records independently of the agent’s account. It distinguishes object handling, instrument control and sample processing from observed responses and quantitative readings. Frozen scenes and reference trajectories are distributed separately. The tasks require GPU simulation.",
+      "evidence": "project",
+      "tags": [
+        "robotics",
+        "experimentation",
+        "research-evaluation",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/CSU-JPG/LabAtlas",
+        "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/README.md",
+        "https://github.com/CSU-JPG/LabAtlas/tree/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/tasks",
+        "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/docker/fetch_deps.sh",
+        "https://huggingface.co/datasets/CSU-JPG/LabAtlas",
+        "https://csu-jpg.github.io/LabAtlas.github.io/",
+        "https://arxiv.org/abs/2612.35038",
+        "https://arxiv.org/pdf/2612.35038v1"
+      ],
+      "checked": "2026-12-23",
+      "added_on": "2026-12-23",
+      "related": [
+        "labatlas-paper"
+      ],
+      "status": "The README announces release on 21 December 2026. The dependency script at c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3 fetches Codex 0.171.0. The paper and leaderboard report 0.177.1. No software was run.",
+      "work_id": "labatlas-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#labatlas",
+      "code_links": [
+        "https://github.com/CSU-JPG/LabAtlas",
+        "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/README.md",
+        "https://github.com/CSU-JPG/LabAtlas/tree/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/tasks",
+        "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/docker/fetch_deps.sh"
+      ]
+    },
+    {
+      "id": "labatlas-paper",
+      "name": "Measuring progress in embodied AI for autonomous scientific experimentation",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35038",
+      "code_url": "https://github.com/CSU-JPG/LabAtlas",
+      "summary": "LabAtlas asks whether following a supplied procedure produces the evidence a scientific question requires. Eight coding agents attempted 45 simulated experiments each. In the subset requiring both operations and observations, 70 trials met every applicable handling, control and sample-processing requirement. Fourteen of those still missed a required observation. The verifier checks whether the simulation produced the evidence. Whether the agent interpreted it correctly remains open.",
+      "evidence": "preprint",
+      "tags": [
+        "robotics",
+        "experimentation",
+        "research-evaluation",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.35038",
+        "https://arxiv.org/pdf/2612.35038v1",
+        "https://csu-jpg.github.io/LabAtlas.github.io/",
+        "https://github.com/CSU-JPG/LabAtlas",
+        "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/README.md",
+        "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/docker/fetch_deps.sh"
+      ],
+      "checked": "2026-12-23",
+      "added_on": "2026-12-23",
+      "related": [
+        "labatlas"
+      ],
+      "status": "arXiv v1, submitted 21 December 2026. The authors supplied both the question and the protocol. No journal or proceedings record was verified.",
+      "work_id": "labatlas-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#labatlas-paper",
+      "code_links": [
+        "https://github.com/CSU-JPG/LabAtlas",
+        "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/README.md",
+        "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/docker/fetch_deps.sh"
+      ]
+    },
+    {
+      "id": "papertrail",
+      "name": "PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use",
+      "kind": "paper",
+      "category": "literature",
+      "year": 2026,
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34765",
+      "summary": "PaperTrail trains agents to find and combine evidence from scientific papers. Its training pairs can penalize a correct answer when the cited figure, table or passage fails to support it. On 102 EpiBench investigations, the Qwen3.5-4B variant answered 63.09% of individual turns correctly but solved only 15.69% of entire investigations, up from 7.84% for the base model.",
+      "evidence": "preprint",
+      "tags": [
+        "literature-synthesis",
+        "multimodal-reasoning",
+        "tool-use",
+        "preference-learning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.34765",
+        "https://arxiv.org/pdf/2612.34765v1",
+        "https://arxiv.org/html/2612.34765v1"
+      ],
+      "checked": "2026-12-23",
+      "added_on": "2026-12-23",
+      "status": "arXiv v1, submitted 21 December 2026. An archival publication and public releases of the agent weights, training data and code remain unverified.",
+      "work_id": "papertrail",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#papertrail",
+      "code_links": []
+    },
+    {
       "id": "ai-empirical-research-practices",
       "name": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
       "kind": "paper",
@@ -6720,7 +7007,7 @@
       "year": 2026,
       "date": "2026-12-18",
       "url": "https://arxiv.org/abs/2612.31175",
-      "summary": "Six AI models analyzed 200 studies and reviewed 200 other manuscripts. They reported hypothesis tests more often than the original authors and encouraged testing more often than the original reviewers. Across arXiv, public preregistration plans became more common, yet a smaller fraction of papers claiming preregistration had a plan the authors could locate. The observational data cannot identify which decisions researchers delegated.",
+      "summary": "The authors compared reviews of the same manuscript and asked six AI models to analyze existing studies and review other papers. Reviews flagged by a text detector praised reported practices more often than unflagged reviews. The models reported hypothesis tests more often than the original authors. The detector cannot establish who made a methodological decision or whether AI caused a change in practice.",
       "evidence": "preprint",
       "tags": [
         "metascience",
@@ -6732,11 +7019,12 @@
       "sources": [
         "https://arxiv.org/abs/2612.31175",
         "https://arxiv.org/pdf/2612.31175v1",
-        "https://arxiv.org/html/2612.31175v1"
+        "https://arxiv.org/html/2612.31175v1",
+        "https://arxiv.org/pdf/2612.31175v2"
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "added_on": "2026-12-22",
-      "status": "arXiv v1, submitted 18 December 2026. The manuscript includes the supplementary methods. No archival publication was verified.",
+      "status": "Submitted 18 December 2026. Version 2 of 21 December adds comparisons of reviews matched to the same manuscript. No archival publication was verified.",
       "work_id": "ai-empirical-research-practices",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#ai-empirical-research-practices",
       "code_links": []
@@ -6799,6 +7087,38 @@
       "status": "arXiv v1, submitted 18 December 2026. The paper links a portal and a repository. The source release remains unverified. This annotation project is distinct from alphaXiv’s OpenResearch.",
       "work_id": "openresearchflow",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#openresearchflow",
+      "code_links": []
+    },
+    {
+      "id": "tare-search-budget-audit",
+      "name": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31572",
+      "summary": "Tare asks how much of a recommender’s apparent gain survives when the baseline gets the same number of validation trials. On MovieLens-1M, a scripted search gave each of four methods an advantage of 2.48–3.20 NDCG@10 points over its own default. After adjustment, all four estimates fell within 0.17 points of zero. On Gowalla, the reference search underestimated how much one baseline could improve.",
+      "evidence": "preprint",
+      "tags": [
+        "autoresearch",
+        "research-evaluation",
+        "hyperparameter-optimization",
+        "recommender-systems"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.31572",
+        "https://arxiv.org/pdf/2612.31572v1",
+        "https://autor2-workshop.github.io/WSDM2027/papers.html",
+        "https://autor2-workshop.github.io/WSDM2027/cfp.html"
+      ],
+      "related": [
+        "abe-ralph"
+      ],
+      "checked": "2026-12-23",
+      "added_on": "2026-12-23",
+      "status": "arXiv v1. The WSDM 2027 AutoR² workshop lists this work as an oral paper. Proceedings publication and the announced code and results release remain unverified.",
+      "work_id": "tare-search-budget-audit",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#tare-search-budget-audit",
       "code_links": []
     },
     {
@@ -7825,18 +8145,29 @@
         "https://arxiv.org/abs/2612.14007",
         "https://arxiv.org/pdf/2612.14007v1",
         "https://arxiv.org/html/2612.14007v1",
-        "https://arxiv.org/pdf/2612.14007v2"
+        "https://arxiv.org/pdf/2612.14007v2",
+        "https://arxiv.org/pdf/2612.14007v3",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/REPRODUCE.md",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/scripts/make_tables.py",
+        "https://api2.openreview.net/notes/search?term=Deconfounded%20Memory%20Mechanism&limit=20"
       ],
       "related": [
         "aide-tool",
-        "mle-bench"
+        "mle-bench",
+        "dec-mem-tool"
       ],
-      "checked": "2026-12-18",
+      "checked": "2026-12-23",
       "added_on": "2026-12-16",
-      "status": "First submitted 8 December 2026 and revised 16 December. Comparing the two manuscripts confirmed the same experimental results in v2. The named public code repository remained unavailable on 18 December.",
+      "status": "First submitted 8 December 2026. Version 3 of 20 December points to the public implementation and retains the v2 results. The arXiv comments still give the earlier code address. OpenReview lists an ICLR 2027 submission. No archival publication was verified.",
+      "code_url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
       "work_id": "dec-mem",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#dec-mem",
-      "code_links": []
+      "code_links": [
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/REPRODUCE.md",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/scripts/make_tables.py"
+      ]
     },
     {
       "id": "opencontexts",
@@ -11486,6 +11817,96 @@
       ]
     },
     {
+      "id": "alphaideabench",
+      "name": "AlphaIdeaBench",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-10-24",
+      "url": "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench",
+      "paper_url": "https://arxiv.org/abs/2610.33644",
+      "summary": "Provides 50 workshop calls and 50 survey tasks for evaluating research proposals. Researchers supply a structured idea and a resource plan. Separate model calls score twelve criteria, and a second workflow compares novelty judgments with ratings inferred from reviewer comments. The repository supplies the evaluator and tasks. The eight idea generators used in the study are external.",
+      "evidence": "project",
+      "tags": [
+        "ideation",
+        "research-evaluation",
+        "feasibility",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench",
+        "https://shunchaozhou.github.io/AlphaIdeaBench/",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/README.md",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/tree/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/tasks/workshops",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/tree/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/tasks/surveys",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/scripts/novelty_reference.py",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/scripts/judge_iclr_novelty.py",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/scripts/align_judge_to_human.py",
+        "https://arxiv.org/abs/2610.33644",
+        "https://arxiv.org/pdf/2610.33644v1"
+      ],
+      "related": [
+        "alphaideabench-paper"
+      ],
+      "checked": "2026-12-23",
+      "added_on": "2026-12-23",
+      "status": "Date refers to the first preprint. The file listings and evaluation code were checked at f07bcc3b06aadf8f7ec33f95d259e936fc1787bc. No proposals were generated or scored.",
+      "work_id": "alphaideabench-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#alphaideabench",
+      "code_links": [
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/README.md",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/tree/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/tasks/workshops",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/tree/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/tasks/surveys",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/scripts/novelty_reference.py",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/scripts/judge_iclr_novelty.py",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/scripts/align_judge_to_human.py"
+      ]
+    },
+    {
+      "id": "alphaideabench-paper",
+      "name": "AlphaIdeaBench: Benchmarking Automated Research Idea Generation under Feasibility Constraints with Peer Review Alignment",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-10-24",
+      "url": "https://arxiv.org/abs/2610.33644",
+      "code_url": "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench",
+      "summary": "Compares eight agent workflows on 100 machine learning proposal tasks with explicit limits on compute, time and annotation work. A model judged how novel, sound and feasible each plan looked. Across workflows, the highest mean score for novelty of the proposed setting was 1.87 out of 5. The authors checked only novelty against scores inferred from peer reviews. They did not establish that the experiments could run within budget.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "research-evaluation",
+        "feasibility",
+        "novelty"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2610.33644",
+        "https://arxiv.org/pdf/2610.33644v1",
+        "https://shunchaozhou.github.io/AlphaIdeaBench/",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/README.md"
+      ],
+      "related": [
+        "alphaideabench",
+        "scimon",
+        "ai-researcher",
+        "researchagent",
+        "ai-scientist",
+        "ai-scientist-v2",
+        "agent-laboratory"
+      ],
+      "checked": "2026-12-23",
+      "added_on": "2026-12-23",
+      "status": "arXiv v1, submitted 24 October 2026. OpenReview lists an ICLR 2027 submission. An archival publication and the additional supplement cited in Appendix E remain unverified.",
+      "work_id": "alphaideabench-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#alphaideabench-paper",
+      "code_links": [
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench",
+        "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/README.md"
+      ]
+    },
+    {
       "id": "personasciencebench",
       "name": "PersonaScienceBench",
       "kind": "benchmark",
@@ -14665,6 +15086,56 @@
         "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/src/copanion/research/README.md",
         "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/recommendation/README.md",
         "https://github.com/copanion-lian/copanion/blob/4b3b080836acc828b2b35e8242963cd1d31b3d57/examples/auto-research/rotation-vq/README.md"
+      ]
+    },
+    {
+      "id": "dec-mem-tool",
+      "name": "DEC-MEM",
+      "kind": "tool",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
+      "paper_url": "https://arxiv.org/abs/2612.14007",
+      "summary": "Researchers can inspect how a memory policy diagnoses failed ML experiments, records which settings the evidence applies to and selects hypotheses to retry. The controlled comparison replays measured effects for a fixed number of episodes. A separate driver fits models under a time limit that excludes language model calls. The release includes the AIDE case study but omits the four-task experiment with unrestricted hypothesis choices.",
+      "evidence": "project",
+      "tags": [
+        "research-memory",
+        "machine-learning",
+        "experiment-tracking",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/README.md",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/REPRODUCE.md",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/data/README.md",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/src/decmem/memory/dec_mem.py",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/src/decmem/metrics.py",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/scripts/make_tables.py",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/configs/experiments/table2_deepseek.yaml",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/configs/experiments/table2_gptoss.yaml",
+        "https://arxiv.org/abs/2612.14007",
+        "https://arxiv.org/pdf/2612.14007v3"
+      ],
+      "related": [
+        "dec-mem"
+      ],
+      "checked": "2026-12-23",
+      "added_on": "2026-12-23",
+      "status": "Source inspected at dd1b7ede05de86eeefd85a98f59b7317185db04a. No tagged release date was verified. The supplied offline substitute exercises the workflow without reproducing the reported model decisions. Live fitting requires separate datasets.",
+      "work_id": "dec-mem",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#dec-mem-tool",
+      "code_links": [
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/README.md",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/REPRODUCE.md",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/data/README.md",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/src/decmem/memory/dec_mem.py",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/src/decmem/metrics.py",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/scripts/make_tables.py",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/configs/experiments/table2_deepseek.yaml",
+        "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/configs/experiments/table2_gptoss.yaml"
       ]
     },
     {
@@ -18147,12 +18618,12 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 53
+      "count": 57
     },
     {
       "id": "verification",
       "label": "Verification",
-      "count": 45
+      "count": 46
     },
     {
       "id": "human-ai-collaboration",
@@ -18190,6 +18661,11 @@
       "count": 14
     },
     {
+      "id": "ideation",
+      "label": "Ideation",
+      "count": 13
+    },
+    {
       "id": "llm-judge",
       "label": "LLM evaluation",
       "count": 13
@@ -18202,11 +18678,6 @@
     {
       "id": "human-evaluation",
       "label": "Human evaluation",
-      "count": 12
-    },
-    {
-      "id": "ideation",
-      "label": "Ideation",
       "count": 12
     },
     {
@@ -18225,6 +18696,11 @@
       "count": 12
     },
     {
+      "id": "tool-use",
+      "label": "Tool use",
+      "count": 12
+    },
+    {
       "id": "evaluation",
       "label": "Evaluation",
       "count": 11
@@ -18232,11 +18708,6 @@
     {
       "id": "scientific-computing",
       "label": "Scientific computing",
-      "count": 11
-    },
-    {
-      "id": "tool-use",
-      "label": "Tool use",
       "count": 11
     },
     {
@@ -18250,14 +18721,14 @@
       "count": 10
     },
     {
-      "id": "research-integrity",
-      "label": "Research integrity",
+      "id": "experimentation",
+      "label": "Experimentation",
       "count": 10
     },
     {
-      "id": "experimentation",
-      "label": "Experimentation",
-      "count": 9
+      "id": "research-integrity",
+      "label": "Research integrity",
+      "count": 10
     },
     {
       "id": "reproducibility",
@@ -18290,6 +18761,11 @@
       "count": 8
     },
     {
+      "id": "novelty",
+      "label": "Novelty",
+      "count": 8
+    },
+    {
       "id": "retrieval",
       "label": "Retrieval",
       "count": 8
@@ -18305,9 +18781,9 @@
       "count": 7
     },
     {
-      "id": "novelty",
-      "label": "Novelty",
-      "count": 7
+      "id": "autoresearch",
+      "label": "Autoresearch",
+      "count": 6
     },
     {
       "id": "evolutionary-search",
@@ -18328,11 +18804,6 @@
       "id": "statistical-inference",
       "label": "Statistical inference",
       "count": 6
-    },
-    {
-      "id": "autoresearch",
-      "label": "Autoresearch",
-      "count": 5
     },
     {
       "id": "formal-verification",
@@ -18367,6 +18838,11 @@
     {
       "id": "experience-reuse",
       "label": "Experience reuse",
+      "count": 4
+    },
+    {
+      "id": "literature-synthesis",
+      "label": "Literature synthesis",
       "count": 4
     },
     {
@@ -18435,11 +18911,6 @@
       "count": 3
     },
     {
-      "id": "literature-synthesis",
-      "label": "Literature synthesis",
-      "count": 3
-    },
-    {
       "id": "materials",
       "label": "Materials",
       "count": 3
@@ -18467,6 +18938,11 @@
     {
       "id": "research-workflows",
       "label": "Research workflows",
+      "count": 3
+    },
+    {
+      "id": "robotics",
+      "label": "Robotics",
       "count": 3
     },
     {
@@ -18525,6 +19001,11 @@
       "count": 2
     },
     {
+      "id": "calibration",
+      "label": "Calibration",
+      "count": 2
+    },
+    {
       "id": "citations",
       "label": "Citations",
       "count": 2
@@ -18577,6 +19058,11 @@
     {
       "id": "executable-evaluation",
       "label": "Executable evaluation",
+      "count": 2
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
       "count": 2
     },
     {
@@ -18705,11 +19191,6 @@
       "count": 2
     },
     {
-      "id": "robotics",
-      "label": "Robotics",
-      "count": 2
-    },
-    {
       "id": "rubric-evaluation",
       "label": "Rubric evaluation",
       "count": 2
@@ -18772,6 +19253,11 @@
     {
       "id": "unit-tests",
       "label": "Unit tests",
+      "count": 2
+    },
+    {
+      "id": "weather-forecasting",
+      "label": "Weather forecasting",
       "count": 2
     },
     {
@@ -18882,11 +19368,6 @@
     {
       "id": "budget-allocation",
       "label": "Budget allocation",
-      "count": 1
-    },
-    {
-      "id": "calibration",
-      "label": "Calibration",
       "count": 1
     },
     {
@@ -19110,11 +19591,6 @@
       "count": 1
     },
     {
-      "id": "feasibility",
-      "label": "Feasibility",
-      "count": 1
-    },
-    {
       "id": "feedback-loop",
       "label": "Feedback loop",
       "count": 1
@@ -19182,6 +19658,11 @@
     {
       "id": "human-screening",
       "label": "Human screening",
+      "count": 1
+    },
+    {
+      "id": "hyperparameter-optimization",
+      "label": "Hyperparameter optimization",
       "count": 1
     },
     {
@@ -19380,6 +19861,11 @@
       "count": 1
     },
     {
+      "id": "multimodal-reasoning",
+      "label": "Multimodal reasoning",
+      "count": 1
+    },
+    {
       "id": "natural-language-processing",
       "label": "Natural language processing",
       "count": 1
@@ -19470,6 +19956,11 @@
       "count": 1
     },
     {
+      "id": "preference-learning",
+      "label": "Preference learning",
+      "count": 1
+    },
+    {
       "id": "preference-training",
       "label": "Preference training",
       "count": 1
@@ -19532,6 +20023,11 @@
     {
       "id": "recommendation",
       "label": "Recommendation",
+      "count": 1
+    },
+    {
+      "id": "recommender-systems",
+      "label": "Recommender systems",
       "count": 1
     },
     {
@@ -19870,13 +20366,13 @@
       "count": 1
     },
     {
-      "id": "weather-forecasting",
-      "label": "Weather forecasting",
+      "id": "web-research",
+      "label": "Web research",
       "count": 1
     },
     {
-      "id": "web-research",
-      "label": "Web research",
+      "id": "weight-space-programming",
+      "label": "Weight space programming",
       "count": 1
     },
     {
@@ -19918,6 +20414,39 @@
       ]
     },
     {
+      "source": "abe-ralph",
+      "target": "tare-search-budget-audit",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "abe-ralph",
+          "tare-search-budget-audit"
+        ]
+      ]
+    },
+    {
+      "source": "agent-laboratory",
+      "target": "alphaideabench-paper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "agent-laboratory",
+          "alphaideabench-paper"
+        ]
+      ]
+    },
+    {
+      "source": "ai-researcher",
+      "target": "alphaideabench-paper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ai-researcher",
+          "alphaideabench-paper"
+        ]
+      ]
+    },
+    {
       "source": "ai-researcher",
       "target": "copanion",
       "kind": "catalog-related",
@@ -19951,6 +20480,17 @@
       ]
     },
     {
+      "source": "ai-scientist",
+      "target": "alphaideabench-paper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ai-scientist",
+          "alphaideabench-paper"
+        ]
+      ]
+    },
+    {
       "source": "ai-scientist-nature",
       "target": "ai-scientist-v2",
       "kind": "catalog-related",
@@ -19962,6 +20502,17 @@
       ]
     },
     {
+      "source": "ai-scientist-v2",
+      "target": "alphaideabench-paper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ai-scientist-v2",
+          "alphaideabench-paper"
+        ]
+      ]
+    },
+    {
       "source": "aide-tool",
       "target": "dec-mem",
       "kind": "catalog-related",
@@ -19969,6 +20520,28 @@
         [
           "aide-tool",
           "dec-mem"
+        ]
+      ]
+    },
+    {
+      "source": "alphaideabench-paper",
+      "target": "researchagent",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "alphaideabench-paper",
+          "researchagent"
+        ]
+      ]
+    },
+    {
+      "source": "alphaideabench-paper",
+      "target": "scimon",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "alphaideabench-paper",
+          "scimon"
         ]
       ]
     },
@@ -20024,6 +20597,17 @@
         [
           "dec-mem",
           "mle-bench"
+        ]
+      ]
+    },
+    {
+      "source": "earth-system-parameterization-agents",
+      "target": "thunderstorm-weight-editing",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "earth-system-parameterization-agents",
+          "thunderstorm-weight-editing"
         ]
       ]
     },

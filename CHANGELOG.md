@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-23
+
+- Added five studies covering proposal feasibility, evidence gathering in papers and simulated labs, search budgets and forecast model edits. Added the AlphaIdeaBench and LabAtlas benchmark releases.
+- Updated DEC-MEM to v3 and added its public code. The review documents a difference between the paper and the released settings for the equal-compute comparison.
+- Updated the study of empirical research practices to v2. It now compares reviews of the same manuscript and distinguishes praise for reported practices from requests to add missing ones.
+
 ## 2026-12-22
 
 - Added six papers on expert preferences for research ideas, prediction before code changes, research interviews, statistical practice, equation discovery and evidence audits. Added the Ideation Arena benchmark and system comparisons for Syxplain and Copanion.

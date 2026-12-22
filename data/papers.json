@@ -4225,15 +4225,22 @@
       "https://arxiv.org/abs/2612.14007",
       "https://arxiv.org/pdf/2612.14007v1",
       "https://arxiv.org/html/2612.14007v1",
-      "https://arxiv.org/pdf/2612.14007v2"
+      "https://arxiv.org/pdf/2612.14007v2",
+      "https://arxiv.org/pdf/2612.14007v3",
+      "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
+      "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/REPRODUCE.md",
+      "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/scripts/make_tables.py",
+      "https://api2.openreview.net/notes/search?term=Deconfounded%20Memory%20Mechanism&limit=20"
     ],
     "related": [
       "aide-tool",
-      "mle-bench"
+      "mle-bench",
+      "dec-mem-tool"
     ],
-    "checked": "2026-12-18",
+    "checked": "2026-12-23",
     "added_on": "2026-12-16",
-    "status": "First submitted 8 December 2026 and revised 16 December. Comparing the two manuscripts confirmed the same experimental results in v2. The named public code repository remained unavailable on 18 December."
+    "status": "First submitted 8 December 2026. Version 3 of 20 December points to the public implementation and retains the v2 results. The arXiv comments still give the earlier code address. OpenReview lists an ICLR 2027 submission. No archival publication was verified.",
+    "code_url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code"
   },
   {
     "year": 2026,
@@ -4878,7 +4885,7 @@
     "year": 2026,
     "date": "2026-12-18",
     "url": "https://arxiv.org/abs/2612.31175",
-    "summary": "Six AI models analyzed 200 studies and reviewed 200 other manuscripts. They reported hypothesis tests more often than the original authors and encouraged testing more often than the original reviewers. Across arXiv, public preregistration plans became more common, yet a smaller fraction of papers claiming preregistration had a plan the authors could locate. The observational data cannot identify which decisions researchers delegated.",
+    "summary": "The authors compared reviews of the same manuscript and asked six AI models to analyze existing studies and review other papers. Reviews flagged by a text detector praised reported practices more often than unflagged reviews. The models reported hypothesis tests more often than the original authors. The detector cannot establish who made a methodological decision or whether AI caused a change in practice.",
     "evidence": "preprint",
     "tags": [
       "metascience",
@@ -4890,11 +4897,12 @@
     "sources": [
       "https://arxiv.org/abs/2612.31175",
       "https://arxiv.org/pdf/2612.31175v1",
-      "https://arxiv.org/html/2612.31175v1"
+      "https://arxiv.org/html/2612.31175v1",
+      "https://arxiv.org/pdf/2612.31175v2"
     ],
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "added_on": "2026-12-22",
-    "status": "arXiv v1, submitted 18 December 2026. The manuscript includes the supplementary methods. No archival publication was verified."
+    "status": "Submitted 18 December 2026. Version 2 of 21 December adds comparisons of reviews matched to the same manuscript. No archival publication was verified."
   },
   {
     "id": "syxplain",
@@ -5048,5 +5056,156 @@
     "checked": "2026-12-22",
     "added_on": "2026-12-22",
     "status": "EMNLP 2026 main conference. The catalog date follows the first arXiv submission. The appraisal uses ACL Anthology revision 2, dated 3 December 2026."
+  },
+  {
+    "id": "thunderstorm-weight-editing",
+    "name": "Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35333",
+    "summary": "Three agents edited a trained lightning forecast network without retraining it. Each identified a bias from overrepresenting storms during training. The selected edit improved on the unchanged network and beat a two-parameter recalibration on withheld days in 2020. On the independent 2023 season, the authors found no clear advantage over recalibration. Each agent ran once, and only one edit reached the independent test.",
+    "evidence": "preprint",
+    "tags": [
+      "weather-forecasting",
+      "research-evaluation",
+      "weight-space-programming",
+      "calibration"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.35333",
+      "https://arxiv.org/pdf/2612.35333v1",
+      "https://arxiv.org/html/2612.35333v1"
+    ],
+    "related": [
+      "earth-system-parameterization-agents"
+    ],
+    "checked": "2026-12-23",
+    "added_on": "2026-12-23",
+    "status": "arXiv v1, submitted 21 December 2026. The authors report submission to Artificial Intelligence for the Earth Systems. Journal publication and a public release of the study materials remain unverified."
+  },
+  {
+    "id": "labatlas-paper",
+    "name": "Measuring progress in embodied AI for autonomous scientific experimentation",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35038",
+    "code_url": "https://github.com/CSU-JPG/LabAtlas",
+    "summary": "LabAtlas asks whether following a supplied procedure produces the evidence a scientific question requires. Eight coding agents attempted 45 simulated experiments each. In the subset requiring both operations and observations, 70 trials met every applicable handling, control and sample-processing requirement. Fourteen of those still missed a required observation. The verifier checks whether the simulation produced the evidence. Whether the agent interpreted it correctly remains open.",
+    "evidence": "preprint",
+    "tags": [
+      "robotics",
+      "experimentation",
+      "research-evaluation",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.35038",
+      "https://arxiv.org/pdf/2612.35038v1",
+      "https://csu-jpg.github.io/LabAtlas.github.io/",
+      "https://github.com/CSU-JPG/LabAtlas",
+      "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/README.md",
+      "https://github.com/CSU-JPG/LabAtlas/blob/c3ccdb6f6bfda7583f9ec41937221a254bf7b8c3/docker/fetch_deps.sh"
+    ],
+    "checked": "2026-12-23",
+    "added_on": "2026-12-23",
+    "related": [
+      "labatlas"
+    ],
+    "status": "arXiv v1, submitted 21 December 2026. The authors supplied both the question and the protocol. No journal or proceedings record was verified."
+  },
+  {
+    "id": "papertrail",
+    "name": "PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use",
+    "kind": "paper",
+    "category": "literature",
+    "year": 2026,
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.34765",
+    "summary": "PaperTrail trains agents to find and combine evidence from scientific papers. Its training pairs can penalize a correct answer when the cited figure, table or passage fails to support it. On 102 EpiBench investigations, the Qwen3.5-4B variant answered 63.09% of individual turns correctly but solved only 15.69% of entire investigations, up from 7.84% for the base model.",
+    "evidence": "preprint",
+    "tags": [
+      "literature-synthesis",
+      "multimodal-reasoning",
+      "tool-use",
+      "preference-learning"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.34765",
+      "https://arxiv.org/pdf/2612.34765v1",
+      "https://arxiv.org/html/2612.34765v1"
+    ],
+    "checked": "2026-12-23",
+    "added_on": "2026-12-23",
+    "status": "arXiv v1, submitted 21 December 2026. An archival publication and public releases of the agent weights, training data and code remain unverified."
+  },
+  {
+    "id": "alphaideabench-paper",
+    "name": "AlphaIdeaBench: Benchmarking Automated Research Idea Generation under Feasibility Constraints with Peer Review Alignment",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-10-24",
+    "url": "https://arxiv.org/abs/2610.33644",
+    "code_url": "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench",
+    "summary": "Compares eight agent workflows on 100 machine learning proposal tasks with explicit limits on compute, time and annotation work. A model judged how novel, sound and feasible each plan looked. Across workflows, the highest mean score for novelty of the proposed setting was 1.87 out of 5. The authors checked only novelty against scores inferred from peer reviews. They did not establish that the experiments could run within budget.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "feasibility",
+      "novelty"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2610.33644",
+      "https://arxiv.org/pdf/2610.33644v1",
+      "https://shunchaozhou.github.io/AlphaIdeaBench/",
+      "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench",
+      "https://github.com/SHUNCHAOZHOU/AlphaIdeaBench/blob/f07bcc3b06aadf8f7ec33f95d259e936fc1787bc/README.md"
+    ],
+    "related": [
+      "alphaideabench",
+      "scimon",
+      "ai-researcher",
+      "researchagent",
+      "ai-scientist",
+      "ai-scientist-v2",
+      "agent-laboratory"
+    ],
+    "checked": "2026-12-23",
+    "added_on": "2026-12-23",
+    "status": "arXiv v1, submitted 24 October 2026. OpenReview lists an ICLR 2027 submission. An archival publication and the additional supplement cited in Appendix E remain unverified."
+  },
+  {
+    "id": "tare-search-budget-audit",
+    "name": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-18",
+    "url": "https://arxiv.org/abs/2612.31572",
+    "summary": "Tare asks how much of a recommender’s apparent gain survives when the baseline gets the same number of validation trials. On MovieLens-1M, a scripted search gave each of four methods an advantage of 2.48–3.20 NDCG@10 points over its own default. After adjustment, all four estimates fell within 0.17 points of zero. On Gowalla, the reference search underestimated how much one baseline could improve.",
+    "evidence": "preprint",
+    "tags": [
+      "autoresearch",
+      "research-evaluation",
+      "hyperparameter-optimization",
+      "recommender-systems"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.31572",
+      "https://arxiv.org/pdf/2612.31572v1",
+      "https://autor2-workshop.github.io/WSDM2027/papers.html",
+      "https://autor2-workshop.github.io/WSDM2027/cfp.html"
+    ],
+    "related": [
+      "abe-ralph"
+    ],
+    "checked": "2026-12-23",
+    "added_on": "2026-12-23",
+    "status": "arXiv v1. The WSDM 2027 AutoR² workshop lists this work as an oral paper. Proceedings publication and the announced code and results release remain unverified."
   }
 ]
