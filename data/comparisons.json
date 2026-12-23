@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-22",
+  "reviewed": "2026-12-24",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -78,11 +78,13 @@
       "short_name": "OpenResearch",
       "dimensions": {
         "human_involvement": {
-          "text": "Researchers choose coding agents, projects, and compute; the workspace supports interactive or automated investigation. The user can edit a proposed team and its limits before launch, then follow progress in the director chat.",
+          "text": "Researchers select agents and compute, review the proposed team and follow a director chat. Members can continue work while the director handles routine questions or escalates decisions to the researcher.",
           "sources": [
             "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
             "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
-            "https://github.com/alphaXiv/OpenResearch/pull/1286"
+            "https://github.com/alphaXiv/OpenResearch/pull/1286",
+            "https://github.com/alphaXiv/OpenResearch/pull/1292",
+            "https://github.com/alphaXiv/OpenResearch/pull/1295"
           ],
           "basis": "project-documentation"
         },
@@ -94,23 +96,27 @@
           "basis": "project-documentation"
         },
         "experiment_execution": {
-          "text": "Documents local, SSH, Slurm, Kubernetes and managed runs. Pre-launch estimates can be unknown for untimed baselines. Teams can cap agent tokens and metered compute separately. Reaching the compute limit cancels team-launched runs on eligible backends.",
+          "text": "Teams can run locally or on remote backends and cap agent and compute spending separately. Cost estimates can be unavailable. Queued member runs count toward a configured concurrency limit. The director’s own runs are exempt.",
           "sources": [
             "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
             "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
             "https://github.com/alphaXiv/OpenResearch/pull/1217",
             "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
-            "https://github.com/alphaXiv/OpenResearch/pull/1288"
+            "https://github.com/alphaXiv/OpenResearch/pull/1288",
+            "https://github.com/alphaXiv/OpenResearch/blob/6d84dd6da679aa98fec2ef1e15209ec2c77759e5/README.md",
+            "https://github.com/alphaXiv/OpenResearch/pull/1435"
           ],
           "basis": "project-documentation"
         },
         "memory": {
-          "text": "A local SQL database links logs, code and artifacts. Eligible chats retain versioned status reports linked to runs. A research team shares a board with experiment cards and review requests.",
+          "text": "Local SQL storage links experiment logs, code and artifacts. Eligible chats keep versioned reports. The team shares experiment cards and review requests. Pending questions and subscriptions persist across restarts.",
           "sources": [
             "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
             "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
             "https://github.com/alphaXiv/OpenResearch/pull/1202",
-            "https://github.com/alphaXiv/OpenResearch/pull/1286"
+            "https://github.com/alphaXiv/OpenResearch/pull/1286",
+            "https://github.com/alphaXiv/OpenResearch/blob/6d84dd6da679aa98fec2ef1e15209ec2c77759e5/README.md",
+            "https://github.com/alphaXiv/OpenResearch/pull/1295"
           ],
           "basis": "project-documentation"
         },
@@ -122,9 +128,11 @@
           "basis": "not-established"
         },
         "available_code": {
-          "text": "Public workspace and harness source, desktop releases, and standalone CLI.",
+          "text": "The project publishes the workspace source, desktop builds and command-line client. The v0.3.0 release notes warn that older 0.2.x clients cannot read the migrated database.",
           "sources": [
-            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md"
+            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
+            "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0",
+            "https://github.com/alphaXiv/OpenResearch/blob/6d84dd6da679aa98fec2ef1e15209ec2c77759e5/README.md"
           ],
           "basis": "project-documentation"
         },
@@ -136,7 +144,7 @@
           "basis": "not-established"
         }
       },
-      "limitations": "This comparison captures documented product capabilities. No scientific discovery benchmark or general reliability estimate is established by the examined source.",
+      "limitations": "The release and merged changes document coordination and run controls. They do not establish a scientific performance gain, cost saving or independent validation of experimental outcomes.",
       "sources": [
         {
           "url": "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
@@ -172,9 +180,34 @@
           "url": "https://github.com/alphaXiv/OpenResearch/pull/1288",
           "label": "Merged spending-limit change",
           "locator": "Subscription exclusion from agent spending and stopping team-launched metered runs"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0",
+          "label": "OpenResearch v0.3.0 release",
+          "locator": "Database migration notice and change list for the director, member questions and concurrent runs"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/blob/6d84dd6da679aa98fec2ef1e15209ec2c77759e5/README.md",
+          "label": "README at the v0.3.0 release commit",
+          "locator": "Get started and How it works, including agent configuration, supported compute and the local experiment record"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1292",
+          "label": "Research team director",
+          "locator": "Merged change 1292 on planning context, routine intervention and decisions reserved for the operator"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1295",
+          "label": "Member questions and escalation",
+          "locator": "Merged change 1295 on continuing other work, routing questions to the director and retaining pending decisions across restarts"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1435",
+          "label": "Concurrent run limit",
+          "locator": "Merged change 1435 on member launches, queued work and exclusion of runs by the director"
         }
       ],
-      "checked": "2026-12-07"
+      "checked": "2026-12-24"
     },
     {
       "system_id": "sciencebuddy-system",

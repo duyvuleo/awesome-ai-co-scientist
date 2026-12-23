@@ -1,14 +1,132 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 185,
+    "paper": 192,
     "system": 33,
     "tool": 50,
-    "benchmark": 77
+    "benchmark": 79
   },
   "works": [
+    {
+      "id": "alienlab-paper",
+      "name": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "date": "2026-12-22",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "AlienLab changes familiar laws in simulated laboratories. Agents choose experiments, read instruments from images and submit equations with supporting observations. Across 348 instances, the authors report 97.6% mean held-out prediction accuracy for GPT-6.2-Astra. It completed 76.4% of instances. Completion requires support for every changed law and no false claims. A model judge assesses whether the cited observations distinguish competing explanations.",
+      "entry_ids": [
+        "alienlab-paper",
+        "alienlab"
+      ],
+      "themes": [
+        "counterfactual",
+        "experimentation",
+        "multimodal",
+        "research-evaluation",
+        "scientific-discovery",
+        "verification"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-24"
+    },
+    {
+      "id": "limited-numerical-evidence",
+      "name": "Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates",
+      "date": "2026-12-22",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests how scientific agents handle uncertainty in simulations. A finer solver setting reversed the apparent direction of an effect. In a separate flow prediction task, letting agents report an estimate without certifying its precision yielded 85 additional reports. A reference based on 32 seeds supported 25 and left 60 unresolved. A deterministic script matched the agents’ supported estimate counts using fewer seed pairs.",
+      "entry_ids": [
+        "limited-numerical-evidence"
+      ],
+      "themes": [
+        "numerical-validation",
+        "research-evaluation",
+        "scientific-computing",
+        "uncertainty",
+        "verification"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-24"
+    },
+    {
+      "id": "holm-correction-iclr",
+      "name": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "date": "2026-12-22",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Uses language models to identify techniques in ICLR submissions and citation patterns to investigate whether AI assistants might influence method choice. Of 94 techniques whose use rose unusually fast in the 2027 cycle, 28 lacked a recent reference shared by at least a fifth of the papers using them, compared with one of 88 in earlier cycles. This pattern cannot establish whether an AI assistant suggested a technique.",
+      "entry_ids": [
+        "holm-correction-iclr"
+      ],
+      "themes": [
+        "human-ai-collaboration",
+        "metascience",
+        "research-design",
+        "statistical-inference"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-24"
+    },
+    {
+      "id": "measure-first",
+      "name": "Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule",
+      "date": "2026-12-22",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests how often an automated research loop keeps an ineffective change because scores fluctuate between runs. The authors resampled measurements from a language model compression pipeline. With five runs per side, a one-sided Welch test accepted 4.6% of neutral changes in single comparisons. Over 100 decisions with no real improvement, 53% of simulated searches accepted at least one change. The replay used simulated proposals and measured variation in scores.",
+      "entry_ids": [
+        "measure-first"
+      ],
+      "themes": [
+        "autoresearch",
+        "measurement-noise",
+        "reproducibility",
+        "research-evaluation",
+        "statistical-inference"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-24"
+    },
     {
       "id": "thunderstorm-weight-editing",
       "name": "Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment",
@@ -36,6 +154,34 @@
       ],
       "has_code": false,
       "added_on": "2026-12-23"
+    },
+    {
+      "id": "bolebench",
+      "name": "Do LLMs Have Research Taste? An Analysis Using BoLeBench",
+      "date": "2026-12-21",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "BoLeBench asks judges to choose between descriptions of attempts at the same research task, with the results hidden. The authors score each choice against the observed runs. On 1,127 AI4AI pairs with a clear difference in boldness, choosing the bolder attempt beat every judge given the full descriptions. The best judge directly picked the winner from ten candidates 36.0% of the time in a separate test. Single runs leave expected performance uncertain.",
+      "entry_ids": [
+        "bolebench"
+      ],
+      "themes": [
+        "idea-selection",
+        "machine-learning",
+        "research-evaluation",
+        "research-taste"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-24"
     },
     {
       "id": "labatlas-paper",
@@ -468,7 +614,7 @@
       "categories": [
         "experimentation"
       ],
-      "has_code": false,
+      "has_code": true,
       "added_on": "2026-12-18"
     },
     {
@@ -3063,6 +3209,37 @@
       "added_on": "2026-11-02"
     },
     {
+      "id": "rtaste-paper",
+      "name": "rTaste: Do Research Agents Have Taste? Evaluating Early Stage Research Judgment",
+      "date": "2026-10-29",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Six models proposed follow-up experiments for seven NLP papers, predicted outcomes and ranked their choices before execution. Separate agents attempted all 415 proposals. Across sets of five, the top choice matched the model auditors’ preferred experiment 38% of the time, compared with 20% for random selection. The estimated advantage over taking the first proposal written was three percentage points, with a 95% interval from −8 to +15. Rankings never determined which experiments ran.",
+      "entry_ids": [
+        "rtaste-paper",
+        "rtaste"
+      ],
+      "themes": [
+        "experiment-selection",
+        "forecasting",
+        "ideation",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "ideation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-24"
+    },
+    {
       "id": "misattributed-numbers",
       "name": "Beyond fabrication: Misattributed numbers in papers written by AI research agents",
       "date": "2026-10-28",
@@ -4439,6 +4616,34 @@
       "added_on": "2026-12-21"
     },
     {
+      "id": "ai-research-preference-models",
+      "name": "AI Research Preference Models",
+      "date": "2026-08-14",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "A research agent proposes 15 code changes at a time. A preference model compares alternatives using previous experiments and can run short pilots before choosing which change to train fully. On 20 AIRS-Bench tasks, the authors report mean normalized scores of 0.684 with random selection, 0.711 with reasoning alone and 0.729 with pilots. The comparison measures progress on fixed ML tasks under an execution budget. Inference time was accounted for separately.",
+      "entry_ids": [
+        "ai-research-preference-models"
+      ],
+      "themes": [
+        "compute-budget",
+        "experiment-selection",
+        "machine-learning",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-24"
+    },
+    {
       "id": "fisher-r1",
       "name": "Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing",
       "date": "2026-08-07",
@@ -5243,7 +5448,7 @@
       "date": "2026",
       "year": 2026,
       "kind": "system",
-      "summary": "Connects coding agents to literature, experiment runs and a local record of outputs across compute backends. Researchers can launch a team around one question, give each agent a separate workspace and use a shared board to track experiments and request reviews. The workspace estimates run costs and distinguishes agent-token spending from metered compute. These features are documented by the project.",
+      "summary": "OpenResearch connects coding agents to literature, compute and a local record of experiment results. Researchers can give each team member a workspace and track experiments on a shared board. Members can keep working while the director resolves questions or seeks human input. The workspace tracks model and compute spending separately. These features are documented by the project.",
       "entry_ids": [
         "openresearch-system"
       ],
@@ -6860,6 +7065,198 @@
   ],
   "records": [
     {
+      "id": "alienlab",
+      "name": "AlienLab",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-22",
+      "url": "https://github.com/AlienLab-Bench/AlienLab",
+      "paper_url": "https://arxiv.org/abs/2612.37602",
+      "summary": "Researchers can test whether an agent discovers which laws changed in 116 simulated laboratories. Each laboratory has three versions with one, two or three changes. The agent chooses what to vary and photograph. The scorer separates predictive accuracy, coverage of each law, support from the agent’s experiments and false claims. Factual controls restore the familiar laws to test whether an agent invents changes.",
+      "evidence": "project",
+      "tags": [
+        "scientific-discovery",
+        "counterfactual",
+        "multimodal",
+        "research-evaluation",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/AlienLab-Bench/AlienLab",
+        "https://github.com/AlienLab-Bench/AlienLab/blob/eb4685e03ac9582b8138f206e8e7af75096f26ac/README.md",
+        "https://alienlab-bench.github.io/",
+        "https://huggingface.co/datasets/AlienLab-Bench/AlienLab",
+        "https://huggingface.co/datasets/AlienLab-Bench/AlienLab-Trajectories",
+        "https://arxiv.org/abs/2612.37602",
+        "https://arxiv.org/pdf/2612.37602v1"
+      ],
+      "related": [
+        "alienlab-paper"
+      ],
+      "checked": "2026-12-24",
+      "added_on": "2026-12-24",
+      "status": "The authors announced the release on 22 December 2026. The public code carries an MIT license. Access to laboratory files and recorded agent attempts requires separate agreements. The authors specify noncommercial research and evaluation use and prohibit training on those materials.",
+      "work_id": "alienlab-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#alienlab",
+      "code_links": [
+        "https://github.com/AlienLab-Bench/AlienLab",
+        "https://github.com/AlienLab-Bench/AlienLab/blob/eb4685e03ac9582b8138f206e8e7af75096f26ac/README.md"
+      ]
+    },
+    {
+      "id": "alienlab-paper",
+      "name": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37602",
+      "code_url": "https://github.com/AlienLab-Bench/AlienLab",
+      "summary": "AlienLab changes familiar laws in simulated laboratories. Agents choose experiments, read instruments from images and submit equations with supporting observations. Across 348 instances, the authors report 97.6% mean held-out prediction accuracy for GPT-6.2-Astra. It completed 76.4% of instances. Completion requires support for every changed law and no false claims. A model judge assesses whether the cited observations distinguish competing explanations.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-discovery",
+        "counterfactual",
+        "multimodal",
+        "experimentation",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.37602",
+        "https://arxiv.org/pdf/2612.37602v1",
+        "https://alienlab-bench.github.io/",
+        "https://github.com/AlienLab-Bench/AlienLab",
+        "https://github.com/AlienLab-Bench/AlienLab/blob/eb4685e03ac9582b8138f206e8e7af75096f26ac/README.md"
+      ],
+      "related": [
+        "alienlab"
+      ],
+      "checked": "2026-12-24",
+      "added_on": "2026-12-24",
+      "status": "arXiv v1, submitted 22 December 2026. The main comparison used one attempt per model per instance. No archival publication was verified.",
+      "work_id": "alienlab-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#alienlab-paper",
+      "code_links": [
+        "https://github.com/AlienLab-Bench/AlienLab",
+        "https://github.com/AlienLab-Bench/AlienLab/blob/eb4685e03ac9582b8138f206e8e7af75096f26ac/README.md"
+      ]
+    },
+    {
+      "id": "limited-numerical-evidence",
+      "name": "Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36802",
+      "summary": "Tests how scientific agents handle uncertainty in simulations. A finer solver setting reversed the apparent direction of an effect. In a separate flow prediction task, letting agents report an estimate without certifying its precision yielded 85 additional reports. A reference based on 32 seeds supported 25 and left 60 unresolved. A deterministic script matched the agents’ supported estimate counts using fewer seed pairs.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "scientific-computing",
+        "numerical-validation",
+        "uncertainty",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.36802",
+        "https://arxiv.org/pdf/2612.36802v1",
+        "https://arxiv.org/html/2612.36802v1"
+      ],
+      "related": [
+        "scicode",
+        "scienceagentbench",
+        "core-bench"
+      ],
+      "checked": "2026-12-24",
+      "added_on": "2026-12-24",
+      "status": "arXiv v1, submitted 22 December 2026. The authors describe scripts for regenerating figures and tables. A public implementation and archival publication remain unverified.",
+      "work_id": "limited-numerical-evidence",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#limited-numerical-evidence",
+      "code_links": []
+    },
+    {
+      "id": "holm-correction-iclr",
+      "name": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37726",
+      "code_url": "https://github.com/monasch/ai-influence-iclr",
+      "summary": "Uses language models to identify techniques in ICLR submissions and citation patterns to investigate whether AI assistants might influence method choice. Of 94 techniques whose use rose unusually fast in the 2027 cycle, 28 lacked a recent reference shared by at least a fifth of the papers using them, compared with one of 88 in earlier cycles. This pattern cannot establish whether an AI assistant suggested a technique.",
+      "evidence": "preprint",
+      "tags": [
+        "metascience",
+        "research-design",
+        "statistical-inference",
+        "human-ai-collaboration"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.37726",
+        "https://arxiv.org/pdf/2612.37726v1",
+        "https://arxiv.org/html/2612.37726v1",
+        "https://github.com/monasch/ai-influence-iclr",
+        "https://github.com/monasch/ai-influence-iclr/blob/3f7d7b160ac82e8ed8310ff85722af5f85d92e09/README.md",
+        "https://monasch.github.io/blog/ai-influence-on-iclr-submissions/",
+        "https://arxiv.org/html/2612.31175v2"
+      ],
+      "related": [
+        "ai-empirical-research-practices"
+      ],
+      "checked": "2026-12-24",
+      "added_on": "2026-12-24",
+      "status": "arXiv v1, submitted 22 December 2026. The authors’ earlier blog uses a different corpus count. The figures here follow the preprint. The 2027 label denotes the ICLR submission cycle. No archival publication was verified.",
+      "work_id": "holm-correction-iclr",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#holm-correction-iclr",
+      "code_links": [
+        "https://github.com/monasch/ai-influence-iclr",
+        "https://github.com/monasch/ai-influence-iclr/blob/3f7d7b160ac82e8ed8310ff85722af5f85d92e09/README.md"
+      ]
+    },
+    {
+      "id": "measure-first",
+      "name": "Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36359",
+      "summary": "Tests how often an automated research loop keeps an ineffective change because scores fluctuate between runs. The authors resampled measurements from a language model compression pipeline. With five runs per side, a one-sided Welch test accepted 4.6% of neutral changes in single comparisons. Over 100 decisions with no real improvement, 53% of simulated searches accepted at least one change. The replay used simulated proposals and measured variation in scores.",
+      "evidence": "preprint",
+      "tags": [
+        "autoresearch",
+        "research-evaluation",
+        "measurement-noise",
+        "statistical-inference",
+        "reproducibility"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.36359",
+        "https://arxiv.org/pdf/2612.36359v1",
+        "https://arxiv.org/abs/2612.15967",
+        "https://arxiv.org/pdf/2612.15967v1",
+        "https://api2.openreview.net/notes/search?term=The+Noise+Floor+of+an+Autonomous+Research+Loop&limit=20",
+        "https://api2.openreview.net/notes/search?term=Your+Research+Loop+Is+Measuring+Noise&limit=20"
+      ],
+      "related": [
+        "aide-tool",
+        "ai-scientist",
+        "ai-scientist-v2",
+        "agent-laboratory",
+        "mle-bench",
+        "re-bench",
+        "paperbench"
+      ],
+      "checked": "2026-12-24",
+      "added_on": "2026-12-24",
+      "status": "The authors identify this 22 December preprint as an extension of their 10 December workshop paper. OpenReview lists the earlier work as a NeurIPS 2026 AI for Science poster and the extension as an ICLR 2027 submission. Archival publication remains unverified.",
+      "work_id": "measure-first",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#measure-first",
+      "code_links": []
+    },
+    {
       "id": "thunderstorm-weight-editing",
       "name": "Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment",
       "kind": "paper",
@@ -6889,6 +7286,47 @@
       "work_id": "thunderstorm-weight-editing",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#thunderstorm-weight-editing",
       "code_links": []
+    },
+    {
+      "id": "bolebench",
+      "name": "Do LLMs Have Research Taste? An Analysis Using BoLeBench",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35887",
+      "summary": "BoLeBench asks judges to choose between descriptions of attempts at the same research task, with the results hidden. The authors score each choice against the observed runs. On 1,127 AI4AI pairs with a clear difference in boldness, choosing the bolder attempt beat every judge given the full descriptions. The best judge directly picked the winner from ten candidates 36.0% of the time in a separate test. Single runs leave expected performance uncertain.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "research-taste",
+        "idea-selection",
+        "machine-learning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.35887",
+        "https://arxiv.org/pdf/2612.35887v1",
+        "https://arxiv.org/html/2612.35887v1",
+        "https://ymingl.com/bolebench/",
+        "https://github.com/yminglai/bolebench",
+        "https://github.com/yminglai/bolebench/blob/78a7786193c7d4691d261537ab6028c23a393851/index.html",
+        "https://github.com/yminglai/bolebench/blob/78a7786193c7d4691d261537ab6028c23a393851/score_humans.py",
+        "https://api2.openreview.net/notes/search?term=BoLeBench&limit=25"
+      ],
+      "related": [
+        "ideation-execution-gap",
+        "soundnessbench-paper"
+      ],
+      "checked": "2026-12-24",
+      "added_on": "2026-12-24",
+      "status": "arXiv v1, submitted 21 December 2026. OpenReview lists a NeurIPS 2026 Meta-Agents workshop poster and an ICLR 2027 submission. An archival publication and access to the full four-part benchmark remain unverified.",
+      "work_id": "bolebench",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#bolebench",
+      "code_links": [
+        "https://github.com/yminglai/bolebench",
+        "https://github.com/yminglai/bolebench/blob/78a7786193c7d4691d261537ab6028c23a393851/index.html",
+        "https://github.com/yminglai/bolebench/blob/78a7786193c7d4691d261537ab6028c23a393851/score_humans.py"
+      ]
     },
     {
       "id": "labatlas",
@@ -7437,14 +7875,18 @@
       "sources": [
         "https://arxiv.org/abs/2612.25625",
         "https://arxiv.org/pdf/2612.25625v1",
-        "https://arxiv.org/html/2612.25625v1"
+        "https://arxiv.org/html/2612.25625v1",
+        "https://mcox3406.github.io/sci-align/",
+        "https://github.com/mcox3406/sci-align/tree/60d7f791ffcb60eceaeca92d310a9b695877907c"
       ],
-      "checked": "2026-12-18",
+      "checked": "2026-12-24",
       "added_on": "2026-12-18",
-      "status": "arXiv v1 submitted 15 December 2026. The author-linked project page and public GitHub API returned 404 when checked on 18 December. Public code and a separately released benchmark remain unverified.",
+      "status": "The author-linked site is now public. At the inspected revision, the repository contains the web presentation and interactive examples. A separate release of the agent training code or evaluation suite remains unverified.",
       "work_id": "sci-align",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#sci-align",
-      "code_links": []
+      "code_links": [
+        "https://github.com/mcox3406/sci-align/tree/60d7f791ffcb60eceaeca92d310a9b695877907c"
+      ]
     },
     {
       "id": "agentic-space-mission-design",
@@ -10665,10 +11107,13 @@
       ],
       "sources": [
         "https://arxiv.org/abs/2611.07653",
-        "https://arxiv.org/html/2611.07653v1"
+        "https://arxiv.org/html/2611.07653v1",
+        "https://arxiv.org/pdf/2611.07653v1",
+        "https://arxiv.org/pdf/2611.07653v2"
       ],
-      "checked": "2026-11-09",
+      "checked": "2026-12-24",
       "added_on": "2026-11-07",
+      "status": "First submitted 5 November 2026. The 22 December revision adds a contributor on page 18. The reported results are unchanged.",
       "work_id": "pharmagents2",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#pharmagents2",
       "code_links": []
@@ -11456,6 +11901,88 @@
       "code_links": [
         "https://github.com/E-zClap/auctopus",
         "https://github.com/E-zClap/auctopus/blob/bbb98e3711a8f18a6ca70d4d6787ecaadac9490f/README.md"
+      ]
+    },
+    {
+      "id": "rtaste",
+      "name": "rTaste",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-10-29",
+      "url": "https://github.com/ArtKanke/rTaste",
+      "paper_url": "https://arxiv.org/abs/2610.40488",
+      "summary": "Researchers can compare the experiments an agent prioritized with the evidence obtained after attempting every proposal. The release documents 415 registrations, forecasts, rerun outcomes and model judgments. It provides scripts for analyzing the saved results separately from the workflow for new experiments. The latter requires model access and GPU jobs. The study covers seven NLP papers with public code.",
+      "evidence": "project",
+      "tags": [
+        "research-evaluation",
+        "experiment-selection",
+        "ideation",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/ArtKanke/rTaste",
+        "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/README.md",
+        "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/data/README.md",
+        "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/analysis/tables.py",
+        "https://huggingface.co/datasets/ArtKanke/rTaste",
+        "https://arxiv.org/abs/2610.40488",
+        "https://arxiv.org/pdf/2610.40488v1"
+      ],
+      "related": [
+        "rtaste-paper"
+      ],
+      "checked": "2026-12-24",
+      "added_on": "2026-12-24",
+      "status": "Date refers to the preprint. Inspected the public documentation and analysis code at 641f2c6d23ce50da59f57e1bb36220cc98d38146. The authors list the seed papers and their repositories separately. No research data were downloaded and no jobs were run.",
+      "work_id": "rtaste-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#rtaste",
+      "code_links": [
+        "https://github.com/ArtKanke/rTaste",
+        "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/README.md",
+        "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/data/README.md",
+        "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/analysis/tables.py"
+      ]
+    },
+    {
+      "id": "rtaste-paper",
+      "name": "rTaste: Do Research Agents Have Taste? Evaluating Early Stage Research Judgment",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-10-29",
+      "url": "https://arxiv.org/abs/2610.40488",
+      "code_url": "https://github.com/ArtKanke/rTaste",
+      "summary": "Six models proposed follow-up experiments for seven NLP papers, predicted outcomes and ranked their choices before execution. Separate agents attempted all 415 proposals. Across sets of five, the top choice matched the model auditors’ preferred experiment 38% of the time, compared with 20% for random selection. The estimated advantage over taking the first proposal written was three percentage points, with a 95% interval from −8 to +15. Rankings never determined which experiments ran.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "research-evaluation",
+        "experiment-selection",
+        "forecasting"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2610.40488",
+        "https://arxiv.org/pdf/2610.40488v1",
+        "https://arxiv.org/html/2610.40488v1",
+        "https://github.com/ArtKanke/rTaste",
+        "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/analysis/tables.py",
+        "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/data/README.md"
+      ],
+      "related": [
+        "rtaste",
+        "ideation-arena",
+        "ideation-execution-gap"
+      ],
+      "checked": "2026-12-24",
+      "added_on": "2026-12-24",
+      "status": "arXiv v1, submitted 29 October 2026. No archival journal or proceedings record was verified. Models supplied the quality and novelty judgments.",
+      "work_id": "rtaste-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#rtaste-paper",
+      "code_links": [
+        "https://github.com/ArtKanke/rTaste",
+        "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/analysis/tables.py",
+        "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/data/README.md"
       ]
     },
     {
@@ -13407,6 +13934,39 @@
         "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/verify_reproduction.py",
         "https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/alignment_verifier.py"
       ]
+    },
+    {
+      "id": "ai-research-preference-models",
+      "name": "AI Research Preference Models",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-08-14",
+      "url": "https://arxiv.org/abs/2608.13940",
+      "summary": "A research agent proposes 15 code changes at a time. A preference model compares alternatives using previous experiments and can run short pilots before choosing which change to train fully. On 20 AIRS-Bench tasks, the authors report mean normalized scores of 0.684 with random selection, 0.711 with reasoning alone and 0.729 with pilots. The comparison measures progress on fixed ML tasks under an execution budget. Inference time was accounted for separately.",
+      "evidence": "preprint",
+      "tags": [
+        "experiment-selection",
+        "research-evaluation",
+        "machine-learning",
+        "compute-budget"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2608.13940",
+        "https://arxiv.org/pdf/2608.13940v2",
+        "https://arxiv.org/html/2608.13940v2",
+        "https://api2.openreview.net/notes/search?term=AI%20Research%20Preference%20Models&limit=40"
+      ],
+      "related": [
+        "airs-bench-paper",
+        "airs-bench"
+      ],
+      "checked": "2026-12-24",
+      "added_on": "2026-12-24",
+      "status": "First submitted 14 August 2026, revised 25 August. OpenReview lists an ICLR 2027 submission. Archival publication and a public release of the preference models were unverified.",
+      "work_id": "ai-research-preference-models",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#ai-research-preference-models",
+      "code_links": []
     },
     {
       "id": "fisher-r1",
@@ -15983,7 +16543,7 @@
       "year": 2026,
       "date": "2026",
       "url": "https://github.com/alphaXiv/OpenResearch",
-      "summary": "Connects coding agents to literature, experiment runs and a local record of outputs across compute backends. Researchers can launch a team around one question, give each agent a separate workspace and use a shared board to track experiments and request reviews. The workspace estimates run costs and distinguishes agent-token spending from metered compute. These features are documented by the project.",
+      "summary": "OpenResearch connects coding agents to literature, compute and a local record of experiment results. Researchers can give each team member a workspace and track experiments on a shared board. Members can keep working while the director resolves questions or seeks human input. The workspace tracks model and compute spending separately. These features are documented by the project.",
       "evidence": "project",
       "tags": [
         "code-available",
@@ -16010,11 +16570,16 @@
         "https://github.com/alphaXiv/OpenResearch/pull/1202",
         "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
         "https://github.com/alphaXiv/OpenResearch/pull/1286",
-        "https://github.com/alphaXiv/OpenResearch/pull/1288"
+        "https://github.com/alphaXiv/OpenResearch/pull/1288",
+        "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0",
+        "https://github.com/alphaXiv/OpenResearch/blob/6d84dd6da679aa98fec2ef1e15209ec2c77759e5/README.md",
+        "https://github.com/alphaXiv/OpenResearch/pull/1292",
+        "https://github.com/alphaXiv/OpenResearch/pull/1295",
+        "https://github.com/alphaXiv/OpenResearch/pull/1435"
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-24",
       "added_on": "2026-10-22",
-      "status": "Stable v0.2.32, published 3 December 2026 UTC. The project documents a director chat, experiment cards and separate spending limits. For eligible runs, settled Modal billing can replace estimates. The release provides no controlled evidence that delegation improves scientific results or reduces total cost.",
+      "status": "Stable v0.3.0, released 22 December 2026 UTC. The authors warn that first launch migrates the database and 0.2.x clients cannot reopen it. Eligible runs can replace cost estimates with settled Modal charges. The release provides no controlled evaluation of scientific gains or cost savings.",
       "work_id": "openresearch-system",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#openresearch-system",
       "code_links": [
@@ -16035,7 +16600,12 @@
         "https://github.com/alphaXiv/OpenResearch/pull/1202",
         "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
         "https://github.com/alphaXiv/OpenResearch/pull/1286",
-        "https://github.com/alphaXiv/OpenResearch/pull/1288"
+        "https://github.com/alphaXiv/OpenResearch/pull/1288",
+        "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0",
+        "https://github.com/alphaXiv/OpenResearch/blob/6d84dd6da679aa98fec2ef1e15209ec2c77759e5/README.md",
+        "https://github.com/alphaXiv/OpenResearch/pull/1292",
+        "https://github.com/alphaXiv/OpenResearch/pull/1295",
+        "https://github.com/alphaXiv/OpenResearch/pull/1435"
       ]
     },
     {
@@ -18618,22 +19188,22 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 57
+      "count": 63
     },
     {
       "id": "verification",
       "label": "Verification",
-      "count": 46
+      "count": 48
     },
     {
       "id": "human-ai-collaboration",
       "label": "Human–AI collaboration",
-      "count": 30
+      "count": 31
     },
     {
       "id": "machine-learning",
       "label": "Machine learning",
-      "count": 29
+      "count": 31
     },
     {
       "id": "hypothesis-generation",
@@ -18656,14 +19226,14 @@
       "count": 18
     },
     {
-      "id": "research-memory",
-      "label": "Research memory",
+      "id": "ideation",
+      "label": "Ideation",
       "count": 14
     },
     {
-      "id": "ideation",
-      "label": "Ideation",
-      "count": 13
+      "id": "research-memory",
+      "label": "Research memory",
+      "count": 14
     },
     {
       "id": "llm-judge",
@@ -18683,6 +19253,11 @@
     {
       "id": "scientific-coding",
       "label": "Scientific coding",
+      "count": 12
+    },
+    {
+      "id": "scientific-computing",
+      "label": "Scientific computing",
       "count": 12
     },
     {
@@ -18706,8 +19281,8 @@
       "count": 11
     },
     {
-      "id": "scientific-computing",
-      "label": "Scientific computing",
+      "id": "experimentation",
+      "label": "Experimentation",
       "count": 11
     },
     {
@@ -18721,19 +19296,14 @@
       "count": 10
     },
     {
-      "id": "experimentation",
-      "label": "Experimentation",
+      "id": "reproducibility",
+      "label": "Reproducibility",
       "count": 10
     },
     {
       "id": "research-integrity",
       "label": "Research integrity",
       "count": 10
-    },
-    {
-      "id": "reproducibility",
-      "label": "Reproducibility",
-      "count": 9
     },
     {
       "id": "scientific-modeling",
@@ -18771,6 +19341,16 @@
       "count": 8
     },
     {
+      "id": "statistical-inference",
+      "label": "Statistical inference",
+      "count": 8
+    },
+    {
+      "id": "autoresearch",
+      "label": "Autoresearch",
+      "count": 7
+    },
+    {
       "id": "code-execution",
       "label": "Code execution",
       "count": 7
@@ -18779,11 +19359,6 @@
       "id": "experiment-tracking",
       "label": "Experiment tracking",
       "count": 7
-    },
-    {
-      "id": "autoresearch",
-      "label": "Autoresearch",
-      "count": 6
     },
     {
       "id": "evolutionary-search",
@@ -18798,11 +19373,6 @@
     {
       "id": "mathematics",
       "label": "Mathematics",
-      "count": 6
-    },
-    {
-      "id": "statistical-inference",
-      "label": "Statistical inference",
       "count": 6
     },
     {
@@ -18876,6 +19446,11 @@
       "count": 3
     },
     {
+      "id": "compute-budget",
+      "label": "Compute budget",
+      "count": 3
+    },
+    {
       "id": "cross-domain",
       "label": "Cross domain",
       "count": 3
@@ -18916,6 +19491,11 @@
       "count": 3
     },
     {
+      "id": "multimodal",
+      "label": "Multimodal",
+      "count": 3
+    },
+    {
       "id": "peer-review",
       "label": "Peer review",
       "count": 3
@@ -18953,6 +19533,11 @@
     {
       "id": "tree-search",
       "label": "Tree search",
+      "count": 3
+    },
+    {
+      "id": "uncertainty",
+      "label": "Uncertainty",
       "count": 3
     },
     {
@@ -19026,11 +19611,6 @@
       "count": 2
     },
     {
-      "id": "compute-budget",
-      "label": "Compute budget",
-      "count": 2
-    },
-    {
       "id": "computer-use",
       "label": "Computer use",
       "count": 2
@@ -19061,8 +19641,18 @@
       "count": 2
     },
     {
+      "id": "experiment-selection",
+      "label": "Experiment selection",
+      "count": 2
+    },
+    {
       "id": "feasibility",
       "label": "Feasibility",
+      "count": 2
+    },
+    {
+      "id": "forecasting",
+      "label": "Forecasting",
       "count": 2
     },
     {
@@ -19121,13 +19711,13 @@
       "count": 2
     },
     {
-      "id": "model-discovery",
-      "label": "Model discovery",
+      "id": "metascience",
+      "label": "Metascience",
       "count": 2
     },
     {
-      "id": "multimodal",
-      "label": "Multimodal",
+      "id": "model-discovery",
+      "label": "Model discovery",
       "count": 2
     },
     {
@@ -19138,6 +19728,11 @@
     {
       "id": "neuroimaging",
       "label": "Neuroimaging",
+      "count": 2
+    },
+    {
+      "id": "numerical-validation",
+      "label": "Numerical validation",
       "count": 2
     },
     {
@@ -19186,6 +19781,11 @@
       "count": 2
     },
     {
+      "id": "research-taste",
+      "label": "Research taste",
+      "count": 2
+    },
+    {
       "id": "research-workflow",
       "label": "Research workflow",
       "count": 2
@@ -19203,6 +19803,11 @@
     {
       "id": "scientific-communication",
       "label": "Scientific communication",
+      "count": 2
+    },
+    {
+      "id": "scientific-discovery",
+      "label": "Scientific discovery",
       "count": 2
     },
     {
@@ -19243,11 +19848,6 @@
     {
       "id": "transfer",
       "label": "Transfer",
-      "count": 2
-    },
-    {
-      "id": "uncertainty",
-      "label": "Uncertainty",
       "count": 2
     },
     {
@@ -19461,6 +20061,11 @@
       "count": 1
     },
     {
+      "id": "counterfactual",
+      "label": "Counterfactual",
+      "count": 1
+    },
+    {
       "id": "creativity",
       "label": "Creativity",
       "count": 1
@@ -19596,11 +20201,6 @@
       "count": 1
     },
     {
-      "id": "forecasting",
-      "label": "Forecasting",
-      "count": 1
-    },
-    {
       "id": "gateway",
       "label": "Gateway",
       "count": 1
@@ -19678,6 +20278,11 @@
     {
       "id": "idea-factors",
       "label": "Idea factors",
+      "count": 1
+    },
+    {
+      "id": "idea-selection",
+      "label": "Idea selection",
       "count": 1
     },
     {
@@ -19791,8 +20396,8 @@
       "count": 1
     },
     {
-      "id": "metascience",
-      "label": "Metascience",
+      "id": "measurement-noise",
+      "label": "Measurement noise",
       "count": 1
     },
     {
@@ -19883,11 +20488,6 @@
     {
       "id": "numerical-methods",
       "label": "Numerical methods",
-      "count": 1
-    },
-    {
-      "id": "numerical-validation",
-      "label": "Numerical validation",
       "count": 1
     },
     {
@@ -20071,6 +20671,11 @@
       "count": 1
     },
     {
+      "id": "research-design",
+      "label": "Research design",
+      "count": 1
+    },
+    {
       "id": "research-ingestion",
       "label": "Research ingestion",
       "count": 1
@@ -20093,11 +20698,6 @@
     {
       "id": "research-skills",
       "label": "Research skills",
-      "count": 1
-    },
-    {
-      "id": "research-taste",
-      "label": "Research taste",
       "count": 1
     },
     {
@@ -20138,11 +20738,6 @@
     {
       "id": "scientific-data-analysis",
       "label": "Scientific data analysis",
-      "count": 1
-    },
-    {
-      "id": "scientific-discovery",
-      "label": "Scientific discovery",
       "count": 1
     },
     {
@@ -20436,6 +21031,43 @@
       ]
     },
     {
+      "source": "agent-laboratory",
+      "target": "measure-first",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "agent-laboratory",
+          "measure-first"
+        ]
+      ]
+    },
+    {
+      "source": "ai-empirical-research-practices",
+      "target": "holm-correction-iclr",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ai-empirical-research-practices",
+          "holm-correction-iclr"
+        ]
+      ]
+    },
+    {
+      "source": "ai-research-preference-models",
+      "target": "airs-bench-paper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ai-research-preference-models",
+          "airs-bench"
+        ],
+        [
+          "ai-research-preference-models",
+          "airs-bench-paper"
+        ]
+      ]
+    },
+    {
       "source": "ai-researcher",
       "target": "alphaideabench-paper",
       "kind": "catalog-related",
@@ -20491,6 +21123,17 @@
       ]
     },
     {
+      "source": "ai-scientist",
+      "target": "measure-first",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ai-scientist",
+          "measure-first"
+        ]
+      ]
+    },
+    {
       "source": "ai-scientist-nature",
       "target": "ai-scientist-v2",
       "kind": "catalog-related",
@@ -20513,6 +21156,17 @@
       ]
     },
     {
+      "source": "ai-scientist-v2",
+      "target": "measure-first",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ai-scientist-v2",
+          "measure-first"
+        ]
+      ]
+    },
+    {
       "source": "aide-tool",
       "target": "dec-mem",
       "kind": "catalog-related",
@@ -20520,6 +21174,17 @@
         [
           "aide-tool",
           "dec-mem"
+        ]
+      ]
+    },
+    {
+      "source": "aide-tool",
+      "target": "measure-first",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "aide-tool",
+          "measure-first"
         ]
       ]
     },
@@ -20579,6 +21244,28 @@
       ]
     },
     {
+      "source": "bolebench",
+      "target": "ideation-execution-gap",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "bolebench",
+          "ideation-execution-gap"
+        ]
+      ]
+    },
+    {
+      "source": "bolebench",
+      "target": "soundnessbench-paper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "bolebench",
+          "soundnessbench-paper"
+        ]
+      ]
+    },
+    {
       "source": "copanion",
       "target": "mle-bench",
       "kind": "catalog-related",
@@ -20586,6 +21273,17 @@
         [
           "copanion",
           "mle-bench"
+        ]
+      ]
+    },
+    {
+      "source": "core-bench",
+      "target": "limited-numerical-evidence",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "core-bench",
+          "limited-numerical-evidence"
         ]
       ]
     },
@@ -20694,12 +21392,89 @@
     },
     {
       "source": "ideation-arena",
+      "target": "rtaste-paper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ideation-arena",
+          "rtaste-paper"
+        ]
+      ]
+    },
+    {
+      "source": "ideation-arena",
       "target": "scimon",
       "kind": "catalog-related",
       "entry_pairs": [
         [
           "ideation-arena",
           "scimon"
+        ]
+      ]
+    },
+    {
+      "source": "ideation-execution-gap",
+      "target": "rtaste-paper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ideation-execution-gap",
+          "rtaste-paper"
+        ]
+      ]
+    },
+    {
+      "source": "limited-numerical-evidence",
+      "target": "scicode",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "limited-numerical-evidence",
+          "scicode"
+        ]
+      ]
+    },
+    {
+      "source": "limited-numerical-evidence",
+      "target": "scienceagentbench",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "limited-numerical-evidence",
+          "scienceagentbench"
+        ]
+      ]
+    },
+    {
+      "source": "measure-first",
+      "target": "mle-bench",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "measure-first",
+          "mle-bench"
+        ]
+      ]
+    },
+    {
+      "source": "measure-first",
+      "target": "paperbench",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "measure-first",
+          "paperbench"
+        ]
+      ]
+    },
+    {
+      "source": "measure-first",
+      "target": "re-bench",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "measure-first",
+          "re-bench"
         ]
       ]
     },
@@ -20872,11 +21647,13 @@
       "short_name": "OpenResearch",
       "dimensions": {
         "human_involvement": {
-          "text": "Researchers choose coding agents, projects, and compute; the workspace supports interactive or automated investigation. The user can edit a proposed team and its limits before launch, then follow progress in the director chat.",
+          "text": "Researchers select agents and compute, review the proposed team and follow a director chat. Members can continue work while the director handles routine questions or escalates decisions to the researcher.",
           "sources": [
             "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
             "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
-            "https://github.com/alphaXiv/OpenResearch/pull/1286"
+            "https://github.com/alphaXiv/OpenResearch/pull/1286",
+            "https://github.com/alphaXiv/OpenResearch/pull/1292",
+            "https://github.com/alphaXiv/OpenResearch/pull/1295"
           ],
           "basis": "project-documentation"
         },
@@ -20888,23 +21665,27 @@
           "basis": "project-documentation"
         },
         "experiment_execution": {
-          "text": "Documents local, SSH, Slurm, Kubernetes and managed runs. Pre-launch estimates can be unknown for untimed baselines. Teams can cap agent tokens and metered compute separately. Reaching the compute limit cancels team-launched runs on eligible backends.",
+          "text": "Teams can run locally or on remote backends and cap agent and compute spending separately. Cost estimates can be unavailable. Queued member runs count toward a configured concurrency limit. The director’s own runs are exempt.",
           "sources": [
             "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
             "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
             "https://github.com/alphaXiv/OpenResearch/pull/1217",
             "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
-            "https://github.com/alphaXiv/OpenResearch/pull/1288"
+            "https://github.com/alphaXiv/OpenResearch/pull/1288",
+            "https://github.com/alphaXiv/OpenResearch/blob/6d84dd6da679aa98fec2ef1e15209ec2c77759e5/README.md",
+            "https://github.com/alphaXiv/OpenResearch/pull/1435"
           ],
           "basis": "project-documentation"
         },
         "memory": {
-          "text": "A local SQL database links logs, code and artifacts. Eligible chats retain versioned status reports linked to runs. A research team shares a board with experiment cards and review requests.",
+          "text": "Local SQL storage links experiment logs, code and artifacts. Eligible chats keep versioned reports. The team shares experiment cards and review requests. Pending questions and subscriptions persist across restarts.",
           "sources": [
             "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
             "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.31",
             "https://github.com/alphaXiv/OpenResearch/pull/1202",
-            "https://github.com/alphaXiv/OpenResearch/pull/1286"
+            "https://github.com/alphaXiv/OpenResearch/pull/1286",
+            "https://github.com/alphaXiv/OpenResearch/blob/6d84dd6da679aa98fec2ef1e15209ec2c77759e5/README.md",
+            "https://github.com/alphaXiv/OpenResearch/pull/1295"
           ],
           "basis": "project-documentation"
         },
@@ -20916,9 +21697,11 @@
           "basis": "not-established"
         },
         "available_code": {
-          "text": "Public workspace and harness source, desktop releases, and standalone CLI.",
+          "text": "The project publishes the workspace source, desktop builds and command-line client. The v0.3.0 release notes warn that older 0.2.x clients cannot read the migrated database.",
           "sources": [
-            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md"
+            "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
+            "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0",
+            "https://github.com/alphaXiv/OpenResearch/blob/6d84dd6da679aa98fec2ef1e15209ec2c77759e5/README.md"
           ],
           "basis": "project-documentation"
         },
@@ -20930,7 +21713,7 @@
           "basis": "not-established"
         }
       },
-      "limitations": "This comparison captures documented product capabilities. No scientific discovery benchmark or general reliability estimate is established by the examined source.",
+      "limitations": "The release and merged changes document coordination and run controls. They do not establish a scientific performance gain, cost saving or independent validation of experimental outcomes.",
       "sources": [
         {
           "url": "https://github.com/alphaXiv/OpenResearch/blob/a3a640ca068b8f371f2f9bce26da5530f2f2aebf/README.md",
@@ -20966,9 +21749,34 @@
           "url": "https://github.com/alphaXiv/OpenResearch/pull/1288",
           "label": "Merged spending-limit change",
           "locator": "Subscription exclusion from agent spending and stopping team-launched metered runs"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0",
+          "label": "OpenResearch v0.3.0 release",
+          "locator": "Database migration notice and change list for the director, member questions and concurrent runs"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/blob/6d84dd6da679aa98fec2ef1e15209ec2c77759e5/README.md",
+          "label": "README at the v0.3.0 release commit",
+          "locator": "Get started and How it works, including agent configuration, supported compute and the local experiment record"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1292",
+          "label": "Research team director",
+          "locator": "Merged change 1292 on planning context, routine intervention and decisions reserved for the operator"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1295",
+          "label": "Member questions and escalation",
+          "locator": "Merged change 1295 on continuing other work, routing questions to the director and retaining pending decisions across restarts"
+        },
+        {
+          "url": "https://github.com/alphaXiv/OpenResearch/pull/1435",
+          "label": "Concurrent run limit",
+          "locator": "Merged change 1435 on member launches, queued work and exclusion of runs by the director"
         }
       ],
-      "checked": "2026-12-07"
+      "checked": "2026-12-24"
     },
     {
       "system_id": "sciencebuddy-system",

@@ -9,7 +9,7 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 216 |
+| Full text appraised | 223 |
 | Partial appraisal; access gaps | 12 |
 | Appraisal incomplete | 1 |
 
@@ -23,7 +23,12 @@ Order follows associated catalog dates; these are not inferred publication dates
 
 | Catalog date | Work | Reading coverage |
 | --- | --- | --- |
+| 2026-12-22 | [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](#alienlab-paper) | Full text |
+| 2026-12-22 | [Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates](#limited-numerical-evidence) | Full text |
+| 2026-12-22 | [Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](#holm-correction-iclr) | Full text |
+| 2026-12-22 | [Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule](#measure-first) | Full text |
 | 2026-12-21 | [Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment](#thunderstorm-weight-editing) | Full text |
+| 2026-12-21 | [Do LLMs Have Research Taste? An Analysis Using BoLeBench](#bolebench) | Full text |
 | 2026-12-21 | [Measuring progress in embodied AI for autonomous scientific experimentation](#labatlas-paper) | Full text |
 | 2026-12-21 | [PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use](#papertrail) | Full text |
 | 2026-12-18 | [Converging Evidence for AI's Role in Reshaping Empirical Research Practices](#ai-empirical-research-practices) | Full text |
@@ -125,6 +130,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-10-31 | [The Verifier Is Part of the Simulator: Evidence-View Gaming in Agentic Equation Discovery](#evidence-view-gaming) | Full text |
 | 2026-10-30 | [The Agentic AI Kerr Lab: LLM Agents for Kerr Microscopy Experiments with Magnetic Skyrmions](#agentic-ai-kerr-lab) | Full text |
 | 2026-10-29 | [Collaborative AI agents for autonomous experimental research with solid-state quantum spins](#collaborative-quantum-spin-lab) | Full text |
+| 2026-10-29 | [rTaste: Do Research Agents Have Taste? Evaluating Early Stage Research Judgment](#rtaste-paper) | Full text |
 | 2026-10-28 | [Beyond fabrication: Misattributed numbers in papers written by AI research agents](#misattributed-numbers) | Full text |
 | 2026-10-28 | [MUSE: Multi-Level Memory with Selective Runtime Injection for Scientific Coding Agents](#muse) | Full text |
 | 2026-10-27 | [Can LLMs Uncover Hidden Physical Laws through Free Exploration?](#longchang) | Full text |
@@ -170,6 +176,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-09-01 | [IdeaForecastBench](#ideaforecastbench) | Full text |
 | 2026-08-30 | [Ideation Arena: Evaluating LLM Generated Research Ideas with Battle-style Human Expert Assessment](#ideation-arena) | Full text |
 | 2026-08-27 | [Beyond Execution: Auditing Experimental Fidelity in LLM-Driven Scientific Research](#abe-ralph) | Full text |
+| 2026-08-14 | [AI Research Preference Models](#ai-research-preference-models) | Full text |
 | 2026-08-07 | [Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing](#fisher-r1) | Full text |
 | 2026-07-10 | [Toward Auditable AI Scientists: A Hypothesis Evolution Protocol for LLM Agents](#hypothesis-evolution-protocol) | Full text |
 | 2026-07-03 | [ResearchStudio-Idea: An Evidence-Grounded Research-Ideation Skill Suite from ML Conference Outcomes](#researchstudio-tool) | Full text |
@@ -253,6 +260,70 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2021 | [ASReview LAB](#asreview-tool) | Full text |
 | 2009-04-03 | [The Automation of Science (Robot Scientist Adam)](#robot-scientist-adam) | Partial |
 
+<a id="alienlab-paper"></a>
+
+## AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation
+
+**Version:** arXiv:2612.37602v1, submitted 22 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-24. **Coverage:** Reviewed the full 33-page paper, Figures 1–20, Tables 1–7 and Appendices A–E, including the worked example, judge audit, error analysis and example trajectories. Checked the project page, pinned release documentation and public access notices.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Seventeen graduate students directed a coding agent to build the simulations. A second person checked each instance. The brief names the controls and observables but leaves the agent to discover which laws changed and how many. Each model had one attempt per instance in a shared interface, with up to 50 rounds and separate experiment and image budgets. Code checks predictions against hidden cases, including conditions outside the range available for experimentation. A Qwen4-35B-A3B judge checks whether the stated mechanism matches the changed law and the cited observations distinguish it from the closest alternative identified by the designers. |
+| Evaluation | The authors tested 20 models on 348 instances. GPT-6.2-Astra averaged 97.6% prediction accuracy. Averaged over instances, its predictions passed all tests for 95.5% of changed laws and also had supporting evidence for 88.1%. Complete success required every changed law to have support and the submission to contain no false claim. GPT-6.2-Astra met that standard on 76.4% of instances. GPT-6.3-Astra led at 80.2%, dropping from 93.1% with one law changed to 69.8% with three. Figure 13 shows an agent that predicted every test correctly on a single-law task but omitted the observation that ruled out the alternative. |
+| Interpretation and limits | Predictions receive partial credit, while completion is all or nothing per instance. The three versions of a laboratory share equipment and nested changes. The authors report 94.7% agreement between the judge and human reviewers on 94 completion decisions in Table 5. The audit sampled valid submissions and excluded GPT-6.3-Astra attempts. The human performance comparison covered only 80 instances. The study does not establish repeatability or performance on physical apparatus. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.37602) — Version, submission date and title · [Versioned paper](https://arxiv.org/pdf/2612.37602v1) — Sections 3–5, Figures 4–7 and Table 2. Appendices A–B cover the task design, Appendix C and Table 5 the judge audit, and Appendices D–E the error analysis and trajectories, including Figure 13. · [Author project page](https://alienlab-bench.github.io/) — Overview, examples and leaderboard · [Pinned release documentation](https://github.com/AlienLab-Bench/AlienLab/blob/eb4685e03ac9582b8138f206e8e7af75096f26ac/README.md) — News, Quick start, Reproduce the reported metrics and License at revision eb4685e03ac9582b8138f206e8e7af75096f26ac · [Laboratory assets](https://huggingface.co/datasets/AlienLab-Bench/AlienLab) — Public dataset access notice only · [Agent trajectories](https://huggingface.co/datasets/AlienLab-Bench/AlienLab-Trajectories) — Public dataset access notice only.
+
+Catalog: [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](papers.md#alienlab-paper) · [AlienLab](benchmarks.md#alienlab).
+
+<a id="limited-numerical-evidence"></a>
+
+## Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates
+
+**Version:** arXiv:2612.36802v1, submitted 22 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-24. **Coverage:** Read all 33 pages, including Figures 1–11, Tables 1–36, Algorithms 1–3, Appendices A–J, the reporting instructions and five example trajectories.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Agents inspected cached results from a neutrino solver and neural models of Darcy flow and shallow water. The verifier checked permitted edits and built intervals from changes in solver resolution or variation across training seeds. One policy withheld estimates until a precision threshold was met. Another allowed agents to report an estimate and interval while stating separately whether they could certify the precision or determine the sign. The authors tested whether each interval settled direction or equivalence within a tolerance. For the two flow problems, they graded decisions against intervals from 32 separate seeds. |
+| Evaluation | At 15 MeV, the apparent sign reversed when the solver resolution increased. Adding sensitivity and edit checks reduced false directional claims from 40 of 72 assignments to zero. At 7 MeV the stricter policy also reduced valid answers from 17 of 24 to zero among the open-weight models. With paired Darcy intervals, each model produced 40 reference-supported estimates in 64 assignments under separate reporting, up from 31 or 32. Of the 85 additional reports across the three models, 25 were supported, 60 unresolved and none contradicted. The script also achieved 40 of 64 with a mean of 15.50 seed pairs versus 19.50–19.63 in the corresponding agent condition. |
+| Interpretation and limits | The solver intervals measure sensitivity to selected settings. They do not bound the exact physical solution. The flow references cover seed variation on fixed data splits. Repeated episodes used identical caches, and the four Darcy draws shared 16 of 20 seeds. With equal tolerances and 20 seed pairs, every additional equivalence decision from the task-specific rule rejected equivalence. More decisions alone cannot establish better precision. The downstream readers were language models. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.36802) — Title, date and manuscript scope · [Full paper and supplementary evidence](https://arxiv.org/pdf/2612.36802v1) — Sections 2–4, Tables 1–3 and Figures 2–7. Tables 5–6 cover the solver sensitivity checks. Tables 16, 18–19 and Figure 8 give the Darcy reference counts, paired comparison and script baseline. Section 6 and Appendices A–J document limitations and implementation details. · [Versioned primary text](https://arxiv.org/html/2612.36802v1) — Proposition 1 on decision boundaries, Sections 4.2–4.4, Appendices F–G and Appendix J, Cases 1–4 on sign reversal, excess sampling and interval-based decisions..
+
+Catalog: [Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates](papers.md#limited-numerical-evidence).
+
+<a id="holm-correction-iclr"></a>
+
+## Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions
+
+**Version:** arXiv:2612.37726v1, submitted 22 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-24. **Coverage:** Read the complete 35-page preprint, including Figures 1–19, Tables 1–3 and Appendices A–E on corpus selection, prompts, clustering, threshold choices and the vocabulary check. Compared the methods with the authors’ earlier blog and inspected the public repository guide.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Claude Haiku 5.5 classified 98,657 submissions across the 2017–2027 ICLR cycles. For 92,224 method and observation papers, it extracted problems, methods and evaluation details from the main text. The authors clustered technique names and definitions, flagged usage above a two-year extrapolation and examined the most common reference among papers using each technique. Claude Opus 5.5 agents classified each flagged technique’s role in selected papers. |
+| Evaluation | In the 2027 ICLR submission cycle, 28 of 94 unusually fast-growing techniques failed the shared-reference test, versus one of 88 from 2019 through 2026. Sixteen of the 28 involved statistical inference. Counting techniques listed either in methods or as evaluation metrics, the authors found that the share of papers naming inferential procedures rose from 7.5% in the 2026 cycle to 25.3% in 2027. The share naming Holm correction rose 19.2-fold. Table 2 counts 228 papers with Holm correction in the extracted tool list. Figure 7 includes evaluation metrics as well and counts 1,489. |
+| Interpretation and limits | The reference test requires the most common citation to be at most eight years old and shared by at least 20% of the papers using the technique. It can miss ideas that spread through multiple sources or informal recommendations. Extraction and clustering affect the counts. The authors do not observe the researchers’ interactions with AI, verify that reported tests were executed or determine whether the statistical choices were appropriate. |
+
+Sources: [arXiv submission record](https://arxiv.org/abs/2612.37726) — Version history and reference to the 2 December blog · [Versioned preprint](https://arxiv.org/pdf/2612.37726v1) — Sections 2–3, Figures 5–7 and 16, Tables 1–3 and Appendices A–E. Section 3.4 counts both methods and metrics. Appendix C gives the number of papers used for technique extraction. · [Full primary text](https://arxiv.org/html/2612.37726v1) — Section 3.2 and Appendix D.4 on the citation criterion, Section 5 on competing interpretations and Appendix E on term frequencies · [Earlier author blog](https://monasch.github.io/blog/ai-influence-on-iclr-submissions/) — The data and A corpus of research ideas, including the PDF count and Haiku settings · [Pinned public repository guide](https://github.com/monasch/ai-influence-iclr/blob/3f7d7b160ac82e8ed8310ff85722af5f85d92e09/README.md) — Reproduce the figures, notebook scope and summary files · [Separate empirical research practices study](https://arxiv.org/html/2612.31175v2) — Discussion and bibliography entry for Schirmer et al., which cites the blog. Supplementary sections S3–S4 describe that study’s two model experiments..
+
+Catalog: [Is Holm Correction the New &quot;Delve&quot;? Tracing AI Influence on Research Design in ICLR Submissions](papers.md#holm-correction-iclr).
+
+<a id="measure-first"></a>
+
+## Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule
+
+**Version:** arXiv:2612.36359v1, submitted 22 December 2026. Compared with the earlier workshop paper, arXiv:2612.15967v1.. **Reading status:** Full text. **Recorded:** 2026-12-24. **Coverage:** Reviewed the complete 25-page extension, including Figure 1, Tables 1–16, Appendices A–G and the reproducibility statement. Compared the shared 480-run experiment and the earlier decision rules with the workshop paper. The separate OpenReview submission archive was inaccessible.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors repeated a distillation and quantization pipeline 30 times for each of 16 combinations of eight tasks and two optimizers, keeping the synthetic data fixed. They resampled scores from each condition to compare eleven decision rules with known changes in performance. A second replay simulated 1,000 searches of 100 decisions per condition. A separate survey examined how 18 research loops, three benchmarks and five proposed rules used repeated measurements. The extension also evaluated fixed model weights 3,627 times across seven GPU models. |
+| Evaluation | The authors classified 16 of 18 loops as deciding after one candidate run. In the replay with no real change, one candidate score exceeded the five-run incumbent mean in 45.8% of comparisons. A one-sided Welch test with five runs per side at the 5% level accepted 4.6% and detected 18.0% of improvements of half a standard deviation. Reusing accepted runs as the new reference gave a 53% chance of at least one false acceptance across 100 neutral decisions. Dividing the nominal level by 100 reduced that rate to 2% and also reduced gains in a mixed stream. |
+| Interpretation and limits | The replay fixes the score distributions and prescribes how often proposals help or hurt. It cannot estimate the false acceptance rate of a particular live agent. With unequal variances, the five-run Welch test averaged 4.7% false acceptance across 16 same-task comparisons and reached 7.3% in the worst pair. The survey classified code and written rules, leaving agent compliance with prompts unmeasured. Only one model ran on all seven GPU types. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2612.36359) — Submission date and explicit link to the earlier workshop study · [Full extended preprint](https://arxiv.org/pdf/2612.36359v1) — Sections 2–6, Tables 1–5 and Figure 1. Appendix B reports a separate Gemma experiment. Appendix E, Tables 9–12, identifies the systems surveyed. Appendix F, Table 14, covers repeated decisions. Appendix G and the reproducibility statement on page 11 describe the hardware archive. · [Earlier workshop record](https://arxiv.org/abs/2612.15967) — Original title, first submission date and workshop comment · [Earlier workshop manuscript](https://arxiv.org/pdf/2612.15967v1) — Sections 3–5 and Table 2 specify the original 480 runs, the incumbent mean and the five decision rules. Section 6 and Table 3 separately examine reporting of maxima. · [OpenReview submission metadata](https://api2.openreview.net/notes/search?term=The+Noise+Floor+of+an+Autonomous+Research+Loop&limit=20) — VuzgEFCuwx, matching title, ICLR 2027 submission status and attachment listing · [Workshop poster metadata](https://api2.openreview.net/notes/search?term=Your+Research+Loop+Is+Measuring+Noise&limit=20) — ST7MiylIdO, earlier title and NeurIPS 2026 AI for Science poster designation.
+
+Catalog: [Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule](papers.md#measure-first).
+
 <a id="thunderstorm-weight-editing"></a>
 
 ## Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment
@@ -268,6 +339,22 @@ Order follows associated catalog dates; these are not inferred publication dates
 Sources: [arXiv submission record](https://arxiv.org/abs/2612.35333) — Version date and journal submission comment · [Complete versioned paper](https://arxiv.org/pdf/2612.35333v1) — Sections 2–5, Figures 1–2 and Table 1 on eligibility, selection, post-processing, score margins and uncertainty. Sections 6–7 and the availability statement on pp. 5–6. · [Versioned HTML](https://arxiv.org/html/2612.35333v1) — Sections 2b–2d and 4 on withheld days, the 2023 sample and paired block bootstrap. Section 6b discusses earlier Earth system parameterization work..
 
 Catalog: [Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment](papers.md#thunderstorm-weight-editing).
+
+<a id="bolebench"></a>
+
+## Do LLMs Have Research Taste? An Analysis Using BoLeBench
+
+**Version:** arXiv:2612.35887v1, submitted 21 December 2026. **Reading status:** Full text. **Recorded:** 2026-12-24. **Coverage:** Read all 33 arXiv pages, Figures 1–9, Tables 1–12 and Appendices A–J. Checked OpenReview metadata and the public human assessment page and scorer. The separate OpenReview PDFs were inaccessible.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors compare attempts that share a task, starting point and budget. Judges read descriptions with outcomes removed, and hidden evaluation scores determine which attempt won. The main analysis includes 1,842 AI4AI pairs, 1,897 pairs from tasks derived from arXiv papers and 221 RSI-Exam pairs. The authors excluded 99 paper-ablation pairs after finding predictive text cues. They evaluated direct choices among ten attempts separately from simulations that select candidates by replaying previous pairwise judgments. |
+| Evaluation | Claude Fable 5.1 attained 70.3% pairwise accuracy across the three agent corpora, versus 66.4% for a nine-judge majority. Two models both rated boldness for 242 of 271 AI4AI attempts. On the 1,127 pairs where the attempts’ mean ratings differed by at least half a point, the bolder attempt won 77.9% of the time. On 333 equally rated pairs, the strongest judge reached 63.5%. In the direct test using 603 pools across 36 tasks, Fable 5.1 identified the best of ten with 36.0% task-weighted accuracy (95% interval 25.5–47.0%, chance 10%). One pool lacked a valid answer from this judge. |
+| Interpretation and limits | Descriptions were prepared from completed attempts. Blinding cannot establish that every detail was available before execution. The recorded winner can depend on implementation and run noise. Task-level resampling does not estimate variation across fresh executions. No adjacent pair of judges on the pooled leaderboard separated statistically. In the ten comparisons shared across human assessments, model and human majorities chose identically and made the same three mistakes. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2612.35887) — Title, authors, submission date and version · [Full paper and appendices](https://arxiv.org/pdf/2612.35887v1) — Sections 3–5, Tables 3–6, 11–12 and Figures 3–7. Appendices B–C on implementation details and selection, F on observed outcomes, H on the human comparison, and I–J on leakage, boldness and shared errors. References 9 and 23 discuss earlier evaluations. · [Versioned primary text](https://arxiv.org/html/2612.35887v1) — Limitations and reproducibility statement, Appendices I.1, I.5–I.7 and J · [OpenReview metadata](https://api2.openreview.net/notes/search?term=BoLeBench&limit=25) — Workshop poster A6wSfv3yoE and conference submission vSABCIC1OM. Quantitative results use the arXiv version. · [Human assessment site](https://ymingl.com/bolebench/) — The Exam and early findings for eight judges · [Pinned exam page](https://github.com/yminglai/bolebench/blob/78a7786193c7d4691d261537ab6028c23a393851/index.html) — Findings and human baseline, lines 231–247 · [Human assessment scoring script](https://github.com/yminglai/bolebench/blob/78a7786193c7d4691d261537ab6028c23a393851/score_humans.py) — Input requirements, exclusions and answer-file handling, lines 1–31.
+
+Catalog: [Do LLMs Have Research Taste? An Analysis Using BoLeBench](papers.md#bolebench).
 
 <a id="labatlas-paper"></a>
 
@@ -505,7 +592,7 @@ Catalog: [A cloud-based scientific agentic system for geophysics analysis](paper
 | Evaluation | The mined checks labeled 280 of 300 evaluation contexts and matched expert checks on all 5,600 graded actions in those contexts. On the nine main decisions, each Qwen3-4B policy made 3,840 attempts across unseen history lengths of 0, 16k and 64k tokens. Branch resampling averaged 97.6% correct across three seeds, versus 45.1% for repeated rejection sampling and 33.9% for the base model. On twelve held-out decisions, the primary adapter achieved 55.3% balanced accuracy across main and reversed conditions versus 54.7% for the base model. |
 | Interpretation and limits | Episodes ended at the first action. Completed reference calculations illustrate the consequences of choosing a method, while the agent tests measure selection under specified conditions. Results on nineteen additional trained decisions used task-specified labels. The principal repeated-training comparison used 720 optimizer steps for branch resampling and 756 for rejection sampling. Where literature rules identified a default only by excluding alternatives, automated rationales often fell short of expert-written ones. |
 
-Sources: [Version and author-linked resources](https://arxiv.org/abs/2612.25625) — Submission history and Comments with project and code links. · [Main paper and full supplement](https://arxiv.org/pdf/2612.25625v1) — Methods and Figures 1–4. S1–S2 describe the evaluation, including first-action grading and reference calculations. S3.1 gives optimizer steps. Tables S12–S17 give training counts and main/reversed results. S4.7 and Table S24 distinguish zero-shot transfer from the additional training in S5.3 and Table S41. Tables S44–S46 give rule coverage, agreement and rationale ablations..
+Sources: [Version and author-linked resources](https://arxiv.org/abs/2612.25625) — Submission history and Comments with project and code links. · [Main paper and full supplement](https://arxiv.org/pdf/2612.25625v1) — Methods and Figures 1–4. S1–S2 describe the evaluation, including first-action grading and reference calculations. S3.1 gives optimizer steps. Tables S12–S17 give training counts and main/reversed results. S4.7 and Table S24 distinguish zero-shot transfer from the additional training in S5.3 and Table S41. Tables S44–S46 give rule coverage, agreement and rationale ablations. · [Project page](https://mcox3406.github.io/sci-align/) — Resources, methodological decisions and illustrated examples, checked 24 December 2026 · [Repository contents at 60d7f791ffcb](https://github.com/mcox3406/sci-align/tree/60d7f791ffcb60eceaeca92d310a9b695877907c) — Root and site directory, including the example visualizations, checked 24 December 2026.
 
 Catalog: [Aligning scientific language-model agents at methodological decision points](papers.md#sci-align).
 
@@ -1585,7 +1672,7 @@ Catalog: [Adaptive Experimentation Can Hide Model Error: Detection Limits and Fa
 
 ## PharmAgents2: Towards Autonomous End-to-End Drug Discovery
 
-**Version:** arXiv:2611.07653v1. **Reading status:** Full text. **Recorded:** 2026-11-09. **Coverage:** Entire inspected paper, all substantive attached appendices, methods, tables and figures read. Raw study artifacts and research code were not independently audited.
+**Version:** arXiv:2611.07653v2, revised 22 December 2026. Original full-text review of v1 on 9 November 2026.. **Reading status:** Full text. **Recorded:** 2026-12-24. **Coverage:** Compared the text and rendered pages of both 19-page versions. The changes were the version stamp and an addition to the contributor list on page 18. The original review covered the methods, results, figures and tables. No experiments were repeated.
 
 | Aspect | Appraisal |
 | --- | --- |
@@ -1593,7 +1680,7 @@ Catalog: [Adaptive Experimentation Can Hide Model Error: Detection Limits and Fa
 | Evaluation | Evaluation includes 121 decision questions, three LLM-graded process tasks, and three selected drug studies. Plan preferences and rubric scores are separate from biochemical activity and binding measurements. |
 | Interpretation and limits | Observed activity does not by itself confirm the proposed LpxH binding site, covalent JAK1 inhibition, selectivity, or clinical efficacy. One target is anonymized. Differing access to tools and skills limits component attribution; learning from experimental outcomes is future work. |
 
-Sources: [Inspected full text](https://arxiv.org/html/2611.07653v1) — Sections 3–4; Tables 1–2; drug-study figures and Discussion.
+Sources: [Inspected full text](https://arxiv.org/html/2611.07653v1) — Sections 3–4; Tables 1–2; drug-study figures and Discussion · [Original manuscript](https://arxiv.org/pdf/2611.07653v1) — Page 18, contributor list in the version first appraised · [Revised manuscript](https://arxiv.org/pdf/2611.07653v2) — Page 18, expanded contributor list. Text and page comparison across the full paper..
 
 Catalog: [PharmAgents2: Towards Autonomous End-to-End Drug Discovery](papers.md#pharmagents2).
 
@@ -1884,6 +1971,22 @@ Catalog: [The Agentic AI Kerr Lab: LLM Agents for Kerr Microscopy Experiments wi
 Sources: [Inspected full text](https://arxiv.org/html/2610.40589v1) — Sections 1–7.9; Figures 1–5; Data and code availability · [Auctopus 1.0.0 README](https://github.com/E-zClap/auctopus/blob/bbb98e3711a8f18a6ca70d4d6787ecaadac9490f/README.md) — Introduction, release boundary, and offline mock demo.
 
 Catalog: [Collaborative AI agents for autonomous experimental research with solid-state quantum spins](papers.md#collaborative-quantum-spin-lab).
+
+<a id="rtaste-paper"></a>
+
+## rTaste: Do Research Agents Have Taste? Evaluating Early Stage Research Judgment
+
+**Version:** arXiv:2610.40488v1, submitted 29 October 2026. **Reading status:** Full text. **Recorded:** 2026-12-24. **Coverage:** Read all 27 pages, including Figure 1, Tables 1–9 and Appendices A–D on the seed papers, registrations, limits, model judgments and prompts. Inspected the release guide, data dictionary and analysis code.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Six models worked alone and in teams of instances of the same model. Each condition proposed five small experiments inspired by one of seven NLP papers. The agents fixed a numerical event for each experiment, then forecast the event and ranked the five. One provider refusal left 83 sets. A separate executor attempted every registration, including the lowest ranked. A rerun of the executor’s code on a fresh machine determined the event. Three model auditors assessed fidelity, validity and value after execution. Two models searched prior work to assess novelty. The same three models that audited the experiments later reviewed their relation to the seed paper. |
+| Evaluation | Of 415 proposals, 412 produced a numerical result on rerun. Auditors judged 369 sound, and 135 of those met their registered thresholds. Of 194 judged sound, valuable and new, reviewers considered 73 both beyond the original paper and non-obvious. Averaged across seed papers with fractional credit for ties, the top choice matched the auditors’ favorite 38% of the time against 20% for a random pick. Its advantage over the first proposal written was 3 percentage points (95% interval −8 to +15). The team advantage in sound, valuable and new proposals was 0.71 per five (95% interval −0.10 to +1.52). |
+| Interpretation and limits | The models selected their own thresholds. Reviewers found informative evidence in half the sound experiments that missed their thresholds. The rankings carried no consequences for resource allocation. Each condition ran once, and the intervals reflect differences across seven papers. All evaluators were models, two auditors also served as executors, and pairwise agreement on fidelity was low (Cohen’s κ of 0.09–0.32). A fresh-machine rerun uses the same implementation. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2610.40488) — Version, date and author-linked project · [Full versioned paper](https://arxiv.org/pdf/2610.40488v1) — Sections 3–4, especially 4.2–4.6, Figure 1 and Tables 1–4. Section 6 and Appendices A–D, including Tables 7–9 on registered events, auditor agreement and the post-study review. · [Versioned online text](https://arxiv.org/html/2610.40488v1) — Section 2 on expert preference and execution studies. Sections 3.3–3.4 on judgment roles and reruns. · [Pinned project overview](https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/README.md) — How it works, Results and Quick start. Analysis of existing records and requirements for running a new study. · [Data dictionary](https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/data/README.md) — Files, Labels and conditions.csv. The authors describe fractional credit when more than one proposal shares the top mean rank. · [Ranking analysis](https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/analysis/tables.py) — Functions over_seeds, of_conditions and section_4_5. The comparison averages conditions within a paper before averaging across papers. · [Author dataset listing](https://huggingface.co/datasets/ArtKanke/rTaste) — Public project identity and availability only.
+
+Catalog: [rTaste: Do Research Agents Have Taste? Evaluating Early Stage Research Judgment](papers.md#rtaste-paper) · [rTaste](benchmarks.md#rtaste).
 
 <a id="misattributed-numbers"></a>
 
@@ -2604,6 +2707,22 @@ Catalog: [Ideation Arena: Evaluating LLM Generated Research Ideas with Battle-st
 Sources: [arXiv submission record](https://arxiv.org/abs/2608.26753) — Version date and repository link · [Full paper and appendix](https://arxiv.org/pdf/2608.26753v1) — Equations 6–10, Figures 2–5, Tables 3–4 and 9, Algorithms 8–11 and the individual experiment analyses · [AutoRepro release scope](https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/README.md) — Lines 66–67 and 149 on task counts and missing workflow script · [Benchmark guide](https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/demo/GUIDE_BENCHMARK_V1.md) — Lines 7–42 on the task suite and example specification · [Authors’ project summary](https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/PROJECT_SUMMARY.md) — Batch results, lines 297–305, especially the 15 reruns in Batch 5 · [Quantitative and final checks](https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/verify_reproduction.py) — Lines 123–208 and 445–504 on field presence, model judgment and missing metrics · [Code alignment check](https://github.com/Flavorfish/AutoRepro/blob/67ada1c0cfc3aa3b0304b1bf1a83786daf18ee27/core/alignment_verifier.py) — Lines 29–66 and 210–266 on module detection and advisory checks.
 
 Catalog: [Beyond Execution: Auditing Experimental Fidelity in LLM-Driven Scientific Research](papers.md#abe-ralph) · [ABE-Ralph Benchmark v1](benchmarks.md#abe-ralph-benchmark) · [AutoRepro audit modules for ABE-Ralph](tools.md#autorepro-audit).
+
+<a id="ai-research-preference-models"></a>
+
+## AI Research Preference Models
+
+**Version:** arXiv:2608.13940v2, revised 25 August 2026. **Reading status:** Full text. **Recorded:** 2026-12-24. **Coverage:** Read all 32 pages of v2, Figures 1–18, Table 1, Algorithm 1 and Appendices A–D. The arXiv comments list 34 pages, 17 figures and six tables. The counts here follow the versioned PDF and its online text.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | AIRA-dojo proposes 15 alternatives from a parent solution. Qwen3.6-27B generates candidates and judges pairs in a knockout tournament. One selector uses the plans, code and previous scores. The other can conduct short pilots on draft and improvement steps and chooses randomly for debugging. Pilot time draws on the execution budget. The five-minute allowance can overrun because the controller checks elapsed time after tool calls. The pilot prompt advertises nine times the actual budget to discourage early stopping. |
+| Evaluation | Each of 20 text and tabular AIRS-Bench tasks had ten seeds and 24 hours of execution on one H200 per run. Mean normalized scores reached 0.684 with random selection, 0.711 with inference alone and 0.729 with pilots. The selectors reached the baseline’s final score after 14.88 and 15.50 execution hours, respectively. In separate comparisons with random selection, the estimated probabilities of improvement were 0.5923 and 0.5913. In Appendix D, reranking completed candidates by code inspection failed to establish an improvement over choosing the best validation score. |
+| Interpretation and limits | The two tests against random selection do not establish a significant difference between the selectors. The 24-hour execution comparison excludes model latency. The authors estimate that charging inference time for the reasoning-only variant lowers its score to 0.708. The offline comparison uses 1,000 pairs from searches on 40 different tasks, excludes close scores and rewards branches by their best descendant. Earlier search choices gave some branches more chances to improve. Generalization beyond this workflow, backbone and benchmark remains open. |
+
+Sources: [arXiv submission history](https://arxiv.org/abs/2608.13940) — First submission, revision and manuscript comments · [Complete revised manuscript](https://arxiv.org/pdf/2608.13940v2) — Sections 3–5, Figure 2 and Section 7 on the online comparisons and cost accounting. Appendices A–D, especially Algorithm 1 and Figures 11–18, on pilot budgets, prompts, selection and final reranking. · [Versioned online text](https://arxiv.org/html/2608.13940v2) — Sections 4.1–4.2 and 5.1, Appendix B.1 and Appendix D.3 · [OpenReview submission metadata](https://api2.openreview.net/notes/search?term=AI%20Research%20Preference%20Models&limit=40) — Record dZQ6ga61X3, matching title and abstract. Listed as an ICLR 2027 Conference Submission..
+
+Catalog: [AI Research Preference Models](papers.md#ai-research-preference-models).
 
 <a id="fisher-r1"></a>
 

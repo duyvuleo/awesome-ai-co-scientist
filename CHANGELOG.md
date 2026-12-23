@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-24
+
+- Added seven papers and the rTaste and AlienLab benchmarks. The new reviews cover experiment selection, evidence under numerical uncertainty, simulated law discovery and possible AI influence on research design.
+- Updated OpenResearch to v0.3.0, including how its director handles questions, how the workspace counts concurrent runs and why the database migration matters.
+- Verified that Sci-Align’s project site is public. Its repository contains the website and examples. The PharmAgents2 revision adds a contributor and leaves the reported results unchanged.
+
 ## 2026-12-23
 
 - Added five studies covering proposal feasibility, evidence gathering in papers and simulated labs, search budgets and forecast model edits. Added the AlphaIdeaBench and LabAtlas benchmark releases.

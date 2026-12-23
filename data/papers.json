@@ -1920,10 +1920,13 @@
     ],
     "sources": [
       "https://arxiv.org/abs/2611.07653",
-      "https://arxiv.org/html/2611.07653v1"
+      "https://arxiv.org/html/2611.07653v1",
+      "https://arxiv.org/pdf/2611.07653v1",
+      "https://arxiv.org/pdf/2611.07653v2"
     ],
-    "checked": "2026-11-09",
-    "added_on": "2026-11-07"
+    "checked": "2026-12-24",
+    "added_on": "2026-11-07",
+    "status": "First submitted 5 November 2026. The 22 December revision adds a contributor on page 18. The reported results are unchanged."
   },
   {
     "id": "swarmevolve",
@@ -4400,11 +4403,13 @@
     "sources": [
       "https://arxiv.org/abs/2612.25625",
       "https://arxiv.org/pdf/2612.25625v1",
-      "https://arxiv.org/html/2612.25625v1"
+      "https://arxiv.org/html/2612.25625v1",
+      "https://mcox3406.github.io/sci-align/",
+      "https://github.com/mcox3406/sci-align/tree/60d7f791ffcb60eceaeca92d310a9b695877907c"
     ],
-    "checked": "2026-12-18",
+    "checked": "2026-12-24",
     "added_on": "2026-12-18",
-    "status": "arXiv v1 submitted 15 December 2026. The author-linked project page and public GitHub API returned 404 when checked on 18 December. Public code and a separately released benchmark remain unverified."
+    "status": "The author-linked site is now public. At the inspected revision, the repository contains the web presentation and interactive examples. A separate release of the agent training code or evaluation suite remains unverified."
   },
   {
     "id": "evidence-driven-discovery-loops",
@@ -5207,5 +5212,237 @@
     "checked": "2026-12-23",
     "added_on": "2026-12-23",
     "status": "arXiv v1. The WSDM 2027 AutoR² workshop lists this work as an oral paper. Proceedings publication and the announced code and results release remain unverified."
+  },
+  {
+    "id": "holm-correction-iclr",
+    "name": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.37726",
+    "code_url": "https://github.com/monasch/ai-influence-iclr",
+    "summary": "Uses language models to identify techniques in ICLR submissions and citation patterns to investigate whether AI assistants might influence method choice. Of 94 techniques whose use rose unusually fast in the 2027 cycle, 28 lacked a recent reference shared by at least a fifth of the papers using them, compared with one of 88 in earlier cycles. This pattern cannot establish whether an AI assistant suggested a technique.",
+    "evidence": "preprint",
+    "tags": [
+      "metascience",
+      "research-design",
+      "statistical-inference",
+      "human-ai-collaboration"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.37726",
+      "https://arxiv.org/pdf/2612.37726v1",
+      "https://arxiv.org/html/2612.37726v1",
+      "https://github.com/monasch/ai-influence-iclr",
+      "https://github.com/monasch/ai-influence-iclr/blob/3f7d7b160ac82e8ed8310ff85722af5f85d92e09/README.md",
+      "https://monasch.github.io/blog/ai-influence-on-iclr-submissions/",
+      "https://arxiv.org/html/2612.31175v2"
+    ],
+    "related": [
+      "ai-empirical-research-practices"
+    ],
+    "checked": "2026-12-24",
+    "added_on": "2026-12-24",
+    "status": "arXiv v1, submitted 22 December 2026. The authors’ earlier blog uses a different corpus count. The figures here follow the preprint. The 2027 label denotes the ICLR submission cycle. No archival publication was verified."
+  },
+  {
+    "id": "alienlab-paper",
+    "name": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.37602",
+    "code_url": "https://github.com/AlienLab-Bench/AlienLab",
+    "summary": "AlienLab changes familiar laws in simulated laboratories. Agents choose experiments, read instruments from images and submit equations with supporting observations. Across 348 instances, the authors report 97.6% mean held-out prediction accuracy for GPT-6.2-Astra. It completed 76.4% of instances. Completion requires support for every changed law and no false claims. A model judge assesses whether the cited observations distinguish competing explanations.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-discovery",
+      "counterfactual",
+      "multimodal",
+      "experimentation",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.37602",
+      "https://arxiv.org/pdf/2612.37602v1",
+      "https://alienlab-bench.github.io/",
+      "https://github.com/AlienLab-Bench/AlienLab",
+      "https://github.com/AlienLab-Bench/AlienLab/blob/eb4685e03ac9582b8138f206e8e7af75096f26ac/README.md"
+    ],
+    "related": [
+      "alienlab"
+    ],
+    "checked": "2026-12-24",
+    "added_on": "2026-12-24",
+    "status": "arXiv v1, submitted 22 December 2026. The main comparison used one attempt per model per instance. No archival publication was verified."
+  },
+  {
+    "id": "limited-numerical-evidence",
+    "name": "Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.36802",
+    "summary": "Tests how scientific agents handle uncertainty in simulations. A finer solver setting reversed the apparent direction of an effect. In a separate flow prediction task, letting agents report an estimate without certifying its precision yielded 85 additional reports. A reference based on 32 seeds supported 25 and left 60 unresolved. A deterministic script matched the agents’ supported estimate counts using fewer seed pairs.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "scientific-computing",
+      "numerical-validation",
+      "uncertainty",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.36802",
+      "https://arxiv.org/pdf/2612.36802v1",
+      "https://arxiv.org/html/2612.36802v1"
+    ],
+    "related": [
+      "scicode",
+      "scienceagentbench",
+      "core-bench"
+    ],
+    "checked": "2026-12-24",
+    "added_on": "2026-12-24",
+    "status": "arXiv v1, submitted 22 December 2026. The authors describe scripts for regenerating figures and tables. A public implementation and archival publication remain unverified."
+  },
+  {
+    "id": "measure-first",
+    "name": "Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.36359",
+    "summary": "Tests how often an automated research loop keeps an ineffective change because scores fluctuate between runs. The authors resampled measurements from a language model compression pipeline. With five runs per side, a one-sided Welch test accepted 4.6% of neutral changes in single comparisons. Over 100 decisions with no real improvement, 53% of simulated searches accepted at least one change. The replay used simulated proposals and measured variation in scores.",
+    "evidence": "preprint",
+    "tags": [
+      "autoresearch",
+      "research-evaluation",
+      "measurement-noise",
+      "statistical-inference",
+      "reproducibility"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.36359",
+      "https://arxiv.org/pdf/2612.36359v1",
+      "https://arxiv.org/abs/2612.15967",
+      "https://arxiv.org/pdf/2612.15967v1",
+      "https://api2.openreview.net/notes/search?term=The+Noise+Floor+of+an+Autonomous+Research+Loop&limit=20",
+      "https://api2.openreview.net/notes/search?term=Your+Research+Loop+Is+Measuring+Noise&limit=20"
+    ],
+    "related": [
+      "aide-tool",
+      "ai-scientist",
+      "ai-scientist-v2",
+      "agent-laboratory",
+      "mle-bench",
+      "re-bench",
+      "paperbench"
+    ],
+    "checked": "2026-12-24",
+    "added_on": "2026-12-24",
+    "status": "The authors identify this 22 December preprint as an extension of their 10 December workshop paper. OpenReview lists the earlier work as a NeurIPS 2026 AI for Science poster and the extension as an ICLR 2027 submission. Archival publication remains unverified."
+  },
+  {
+    "id": "bolebench",
+    "name": "Do LLMs Have Research Taste? An Analysis Using BoLeBench",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35887",
+    "summary": "BoLeBench asks judges to choose between descriptions of attempts at the same research task, with the results hidden. The authors score each choice against the observed runs. On 1,127 AI4AI pairs with a clear difference in boldness, choosing the bolder attempt beat every judge given the full descriptions. The best judge directly picked the winner from ten candidates 36.0% of the time in a separate test. Single runs leave expected performance uncertain.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "research-taste",
+      "idea-selection",
+      "machine-learning"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.35887",
+      "https://arxiv.org/pdf/2612.35887v1",
+      "https://arxiv.org/html/2612.35887v1",
+      "https://ymingl.com/bolebench/",
+      "https://github.com/yminglai/bolebench",
+      "https://github.com/yminglai/bolebench/blob/78a7786193c7d4691d261537ab6028c23a393851/index.html",
+      "https://github.com/yminglai/bolebench/blob/78a7786193c7d4691d261537ab6028c23a393851/score_humans.py",
+      "https://api2.openreview.net/notes/search?term=BoLeBench&limit=25"
+    ],
+    "related": [
+      "ideation-execution-gap",
+      "soundnessbench-paper"
+    ],
+    "checked": "2026-12-24",
+    "added_on": "2026-12-24",
+    "status": "arXiv v1, submitted 21 December 2026. OpenReview lists a NeurIPS 2026 Meta-Agents workshop poster and an ICLR 2027 submission. An archival publication and access to the full four-part benchmark remain unverified."
+  },
+  {
+    "id": "rtaste-paper",
+    "name": "rTaste: Do Research Agents Have Taste? Evaluating Early Stage Research Judgment",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-10-29",
+    "url": "https://arxiv.org/abs/2610.40488",
+    "code_url": "https://github.com/ArtKanke/rTaste",
+    "summary": "Six models proposed follow-up experiments for seven NLP papers, predicted outcomes and ranked their choices before execution. Separate agents attempted all 415 proposals. Across sets of five, the top choice matched the model auditors’ preferred experiment 38% of the time, compared with 20% for random selection. The estimated advantage over taking the first proposal written was three percentage points, with a 95% interval from −8 to +15. Rankings never determined which experiments ran.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "experiment-selection",
+      "forecasting"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2610.40488",
+      "https://arxiv.org/pdf/2610.40488v1",
+      "https://arxiv.org/html/2610.40488v1",
+      "https://github.com/ArtKanke/rTaste",
+      "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/analysis/tables.py",
+      "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/data/README.md"
+    ],
+    "related": [
+      "rtaste",
+      "ideation-arena",
+      "ideation-execution-gap"
+    ],
+    "checked": "2026-12-24",
+    "added_on": "2026-12-24",
+    "status": "arXiv v1, submitted 29 October 2026. No archival journal or proceedings record was verified. Models supplied the quality and novelty judgments."
+  },
+  {
+    "id": "ai-research-preference-models",
+    "name": "AI Research Preference Models",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-08-14",
+    "url": "https://arxiv.org/abs/2608.13940",
+    "summary": "A research agent proposes 15 code changes at a time. A preference model compares alternatives using previous experiments and can run short pilots before choosing which change to train fully. On 20 AIRS-Bench tasks, the authors report mean normalized scores of 0.684 with random selection, 0.711 with reasoning alone and 0.729 with pilots. The comparison measures progress on fixed ML tasks under an execution budget. Inference time was accounted for separately.",
+    "evidence": "preprint",
+    "tags": [
+      "experiment-selection",
+      "research-evaluation",
+      "machine-learning",
+      "compute-budget"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2608.13940",
+      "https://arxiv.org/pdf/2608.13940v2",
+      "https://arxiv.org/html/2608.13940v2",
+      "https://api2.openreview.net/notes/search?term=AI%20Research%20Preference%20Models&limit=40"
+    ],
+    "related": [
+      "airs-bench-paper",
+      "airs-bench"
+    ],
+    "checked": "2026-12-24",
+    "added_on": "2026-12-24",
+    "status": "First submitted 14 August 2026, revised 25 August. OpenReview lists an ICLR 2027 submission. Archival publication and a public release of the preference models were unverified."
   }
 ]

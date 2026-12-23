@@ -34,7 +34,7 @@
     "year": 2026,
     "date": "2026",
     "url": "https://github.com/alphaXiv/OpenResearch",
-    "summary": "Connects coding agents to literature, experiment runs and a local record of outputs across compute backends. Researchers can launch a team around one question, give each agent a separate workspace and use a shared board to track experiments and request reviews. The workspace estimates run costs and distinguishes agent-token spending from metered compute. These features are documented by the project.",
+    "summary": "OpenResearch connects coding agents to literature, compute and a local record of experiment results. Researchers can give each team member a workspace and track experiments on a shared board. Members can keep working while the director resolves questions or seeks human input. The workspace tracks model and compute spending separately. These features are documented by the project.",
     "evidence": "project",
     "tags": [
       "code-available",
@@ -61,11 +61,16 @@
       "https://github.com/alphaXiv/OpenResearch/pull/1202",
       "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.2.32",
       "https://github.com/alphaXiv/OpenResearch/pull/1286",
-      "https://github.com/alphaXiv/OpenResearch/pull/1288"
+      "https://github.com/alphaXiv/OpenResearch/pull/1288",
+      "https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0",
+      "https://github.com/alphaXiv/OpenResearch/blob/6d84dd6da679aa98fec2ef1e15209ec2c77759e5/README.md",
+      "https://github.com/alphaXiv/OpenResearch/pull/1292",
+      "https://github.com/alphaXiv/OpenResearch/pull/1295",
+      "https://github.com/alphaXiv/OpenResearch/pull/1435"
     ],
-    "checked": "2026-12-07",
+    "checked": "2026-12-24",
     "added_on": "2026-10-22",
-    "status": "Stable v0.2.32, published 3 December 2026 UTC. The project documents a director chat, experiment cards and separate spending limits. For eligible runs, settled Modal billing can replace estimates. The release provides no controlled evidence that delegation improves scientific results or reduces total cost."
+    "status": "Stable v0.3.0, released 22 December 2026 UTC. The authors warn that first launch migrates the database and 0.2.x clients cannot reopen it. Eligible runs can replace cost estimates with settled Modal charges. The release provides no controlled evaluation of scientific gains or cost savings."
   },
   {
     "id": "sciencebuddy-system",

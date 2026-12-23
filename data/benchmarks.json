@@ -2254,5 +2254,72 @@
     "checked": "2026-12-23",
     "added_on": "2026-12-23",
     "status": "Date refers to the first preprint. The file listings and evaluation code were checked at f07bcc3b06aadf8f7ec33f95d259e936fc1787bc. No proposals were generated or scored."
+  },
+  {
+    "id": "alienlab",
+    "name": "AlienLab",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-22",
+    "url": "https://github.com/AlienLab-Bench/AlienLab",
+    "paper_url": "https://arxiv.org/abs/2612.37602",
+    "summary": "Researchers can test whether an agent discovers which laws changed in 116 simulated laboratories. Each laboratory has three versions with one, two or three changes. The agent chooses what to vary and photograph. The scorer separates predictive accuracy, coverage of each law, support from the agent’s experiments and false claims. Factual controls restore the familiar laws to test whether an agent invents changes.",
+    "evidence": "project",
+    "tags": [
+      "scientific-discovery",
+      "counterfactual",
+      "multimodal",
+      "research-evaluation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/AlienLab-Bench/AlienLab",
+      "https://github.com/AlienLab-Bench/AlienLab/blob/eb4685e03ac9582b8138f206e8e7af75096f26ac/README.md",
+      "https://alienlab-bench.github.io/",
+      "https://huggingface.co/datasets/AlienLab-Bench/AlienLab",
+      "https://huggingface.co/datasets/AlienLab-Bench/AlienLab-Trajectories",
+      "https://arxiv.org/abs/2612.37602",
+      "https://arxiv.org/pdf/2612.37602v1"
+    ],
+    "related": [
+      "alienlab-paper"
+    ],
+    "checked": "2026-12-24",
+    "added_on": "2026-12-24",
+    "status": "The authors announced the release on 22 December 2026. The public code carries an MIT license. Access to laboratory files and recorded agent attempts requires separate agreements. The authors specify noncommercial research and evaluation use and prohibit training on those materials."
+  },
+  {
+    "id": "rtaste",
+    "name": "rTaste",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-10-29",
+    "url": "https://github.com/ArtKanke/rTaste",
+    "paper_url": "https://arxiv.org/abs/2610.40488",
+    "summary": "Researchers can compare the experiments an agent prioritized with the evidence obtained after attempting every proposal. The release documents 415 registrations, forecasts, rerun outcomes and model judgments. It provides scripts for analyzing the saved results separately from the workflow for new experiments. The latter requires model access and GPU jobs. The study covers seven NLP papers with public code.",
+    "evidence": "project",
+    "tags": [
+      "research-evaluation",
+      "experiment-selection",
+      "ideation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/ArtKanke/rTaste",
+      "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/README.md",
+      "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/data/README.md",
+      "https://github.com/ArtKanke/rTaste/blob/641f2c6d23ce50da59f57e1bb36220cc98d38146/analysis/tables.py",
+      "https://huggingface.co/datasets/ArtKanke/rTaste",
+      "https://arxiv.org/abs/2610.40488",
+      "https://arxiv.org/pdf/2610.40488v1"
+    ],
+    "related": [
+      "rtaste-paper"
+    ],
+    "checked": "2026-12-24",
+    "added_on": "2026-12-24",
+    "status": "Date refers to the preprint. Inspected the public documentation and analysis code at 641f2c6d23ce50da59f57e1bb36220cc98d38146. The authors list the seed papers and their repositories separately. No research data were downloaded and no jobs were run."
   }
 ]
