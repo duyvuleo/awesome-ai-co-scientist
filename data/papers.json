@@ -1100,7 +1100,7 @@
     "year": 2026,
     "date": "2026-10-22",
     "url": "https://arxiv.org/abs/2610.30851",
-    "summary": "Combines retrieval of historical scientific designs, evolving start-selection strategies, and optimizer-program evolution under physical constraints. The authors evaluate gravitational-wave detector designs on eight held-out topologies using a differentiable simulator and matched scientific evaluation budgets. Results support optimization within this setting; transfer beyond simulation and dependence on historical-library coverage remain open.",
+    "summary": "Agents use simulator feedback to develop rules for choosing initial designs and updating them under a time limit. The frozen rules retrieve historical designs and allocate time to promising candidates. Across ten matched seeds on eight simulated gravitational-wave detector layouts, the authors report mean loss of 0.208 versus 0.518 for NAAdam. A second study adapts the approach to airfoil design. The matched evaluation budget excludes offline development.",
     "evidence": "preprint",
     "tags": [
       "scientific-optimization",
@@ -1110,10 +1110,15 @@
     ],
     "sources": [
       "https://arxiv.org/abs/2610.30851",
-      "https://arxiv.org/html/2610.30851v1"
+      "https://arxiv.org/html/2610.30851v1",
+      "https://arxiv.org/pdf/2610.30851v1",
+      "https://arxiv.org/pdf/2610.30851v2",
+      "https://arxiv.org/html/2610.30851v2",
+      "https://api2.openreview.net/notes/search?term=ADAPT%20for%20Science&limit=12"
     ],
-    "checked": "2026-11-09",
-    "added_on": "2026-10-24"
+    "checked": "2026-12-25",
+    "added_on": "2026-10-24",
+    "status": "First submitted 22 October 2026. The 23 December revision adds repeated detector trials and an airfoil study. OpenReview lists an ICLR 2027 submission. Public code and an archival publication remain unverified."
   },
   {
     "id": "geoagent-seismic",
@@ -2301,7 +2306,7 @@
     "date": "2026-11-01",
     "url": "https://arxiv.org/abs/2611.01449",
     "code_url": "https://github.com/yuxiangwei0808/CONFIRM",
-    "summary": "Freezes neuroimaging analysis plans and delegates reporting to five deterministic gates, with diagnosis-guided follow-up. In the matched scalar comparison, the default Full standard accepts no designed controls but recovers 15 of 31 literature-supported claims and accepts two of 15 literature-unsupported claims. Gate-aligned controls, limited reference coverage, selected holdout coverage and threshold assumptions limit interpretation. Passing establishes support under declared checks rather than biological truth.",
+    "summary": "CONFIRM fixes a neuroimaging analysis plan before inspecting results. Five checks govern whether an agent can report a finding as confirmed. Under default thresholds, the authors recovered 15 of 31 literature-supported scalar claims and accepted two of 15 unsupported claims and none of 150 designed controls. In a separate audit of 65 initially confirmed plans on held-out data, 41 passed replication and 16 passed all five checks again.",
     "evidence": "preprint",
     "tags": [
       "neuroimaging",
@@ -2316,14 +2321,18 @@
       "https://arxiv.org/pdf/2611.01449v2",
       "https://github.com/yuxiangwei0808/CONFIRM",
       "https://github.com/yuxiangwei0808/CONFIRM/blob/03b306b5871c4724a6c8bbf8afdd2d8b93e5c89f/README.md",
-      "https://github.com/yuxiangwei0808/CONFIRM/releases/tag/v0.1.1"
+      "https://github.com/yuxiangwei0808/CONFIRM/releases/tag/v0.1.1",
+      "https://arxiv.org/html/2611.01449v3",
+      "https://arxiv.org/pdf/2611.01449v3",
+      "https://yuxiangwei0808.github.io/CONFIRM/"
     ],
-    "checked": "2026-11-17",
+    "checked": "2026-12-25",
     "added_on": "2026-11-17",
     "related": [
       "confirm-tool",
       "neuroclaimbench"
-    ]
+    ],
+    "status": "The 23 December 2026 revision adds related work and retains the v2 results. The holdout audit covers a subset of the original plans. Archival publication remains unverified."
   },
   {
     "id": "interpretable-weight-space-programming",
@@ -4233,16 +4242,17 @@
       "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
       "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/REPRODUCE.md",
       "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/scripts/make_tables.py",
-      "https://api2.openreview.net/notes/search?term=Deconfounded%20Memory%20Mechanism&limit=20"
+      "https://api2.openreview.net/notes/search?term=Deconfounded%20Memory%20Mechanism&limit=20",
+      "https://arxiv.org/html/2612.14007v3"
     ],
     "related": [
       "aide-tool",
       "mle-bench",
       "dec-mem-tool"
     ],
-    "checked": "2026-12-23",
+    "checked": "2026-12-25",
     "added_on": "2026-12-16",
-    "status": "First submitted 8 December 2026. Version 3 of 20 December points to the public implementation and retains the v2 results. The arXiv comments still give the earlier code address. OpenReview lists an ICLR 2027 submission. No archival publication was verified.",
+    "status": "Version 3 of 20 December links to the implementation inspected on 23 December. On 25 December that repository, the earlier address and the pinned revision returned HTTP 404. The cause is unknown. OpenReview lists an ICLR 2027 submission. No archival publication was verified.",
     "code_url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code"
   },
   {
@@ -5444,5 +5454,159 @@
     "checked": "2026-12-24",
     "added_on": "2026-12-24",
     "status": "First submitted 14 August 2026, revised 25 August. OpenReview lists an ICLR 2027 submission. Archival publication and a public release of the preference models were unverified."
+  },
+  {
+    "id": "agentagora",
+    "name": "AgentAgora: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.39896",
+    "summary": "AgentAgora turns clusters of papers into perspectives that can change during a discussion. Researchers inspect which sources informed a change and decide whether to revise their hypothesis. A model judge rated gains in plausibility higher with AgentAgora in two small studies. The novelty advantage appeared only against group chat. The studies assessed written hypotheses before experimental testing.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "human-ai-collaboration",
+      "literature-grounding",
+      "multi-agent"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.39896",
+      "https://arxiv.org/pdf/2612.39896v1",
+      "https://arxiv.org/html/2612.39896v1"
+    ],
+    "related": [
+      "novel-research-ideas-human-study"
+    ],
+    "checked": "2026-12-25",
+    "added_on": "2026-12-25",
+    "status": "arXiv v1. The authors report CHI 2027 acceptance. The DOI printed in the manuscript did not resolve during review. A proceedings entry and public implementation remain unverified."
+  },
+  {
+    "id": "approval-is-not-discovery",
+    "name": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.39205",
+    "summary": "Tests whether matching a scientist’s approvals justifies delegating experiment selection. In simulations using historical outcomes, a model trained to imitate a simplified reviewer passed an agreement test in 79 of 80 runs on selected candidates. In every run it fell short of the reviewer’s balanced accuracy against recorded outcomes. The result depends on the assumed review behavior and the candidate pool.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "human-ai-collaboration",
+      "expert-judgment",
+      "selection-bias"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.39205",
+      "https://arxiv.org/pdf/2612.39205v1",
+      "https://arxiv.org/html/2612.39205v1",
+      "https://api2.openreview.net/notes/search?term=Approval+Is+Not+Discovery&limit=20"
+    ],
+    "related": [
+      "biodiscoveryagent",
+      "ideation-execution-gap"
+    ],
+    "checked": "2026-12-25",
+    "added_on": "2026-12-25",
+    "status": "The 23 December 2026 preprint extends a NeurIPS 2026 AgenticLS workshop spotlight. The extension adds experiments and theory. No archival publication of the extension or separate public implementation was verified."
+  },
+  {
+    "id": "selectively-blinded-reanalyses",
+    "name": "Replications and specification range analyses with selectively blinded AI agents",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.38654",
+    "summary": "Agents reanalyzed 166 studies with different access to the original work. At the 5% level, 68% of neutral analyses supported the hypothesis when agents saw the data and a blinded description. The share was 69% with the published method and 79% with the article and replication package. The comparison leaves open whether seeing the article anchored decisions or supplied useful context. Each condition had five sessions per study.",
+    "evidence": "preprint",
+    "tags": [
+      "metascience",
+      "reproduction",
+      "statistical-inference",
+      "econometrics",
+      "blinding"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.38654",
+      "https://arxiv.org/pdf/2612.38654v1"
+    ],
+    "checked": "2026-12-25",
+    "added_on": "2026-12-25",
+    "status": "arXiv v1, submitted 23 December 2026. No archival publication or separate public release of the study workflow was verified."
+  },
+  {
+    "id": "digital-tycho-paper",
+    "name": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-22",
+    "url": "https://arxiv.org/abs/2612.40894",
+    "code_url": "https://github.com/JianfengFD/Tycho",
+    "summary": "Agents choose when and where to point a virtual telescope, then infer the planets’ properties and the law of attraction from their images. Only three of 19 configurations earned any credit for identifying the force law’s mathematical form. The others could still earn substantial numerical credit because the simulated worlds depart only slightly from Newtonian gravity. Each configuration received different assignments.",
+    "evidence": "preprint",
+    "tags": [
+      "astronomy",
+      "scientific-discovery",
+      "active-learning",
+      "counterfactual",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.40894",
+      "https://arxiv.org/pdf/2612.40894v1",
+      "https://arxiv.org/html/2612.40894v1",
+      "https://github.com/JianfengFD/Tycho",
+      "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/README.md",
+      "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md"
+    ],
+    "related": [
+      "digital-tycho"
+    ],
+    "checked": "2026-12-25",
+    "added_on": "2026-12-25",
+    "status": "arXiv v1, submitted 22 December 2026. The separate supplement cited in the paper and an archival publication were unverified. The authors restrict access to the evaluation archive."
+  },
+  {
+    "id": "ideascientist",
+    "name": "IdeaScientist: Orchestrating Agents for Grounded Scientific Ideation",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-10-02",
+    "url": "https://arxiv.org/abs/2610.04074",
+    "code_url": "https://github.com/jiarui-liu/IdeaScientist",
+    "summary": "IdeaScientist identifies a weakness shared by related methods, looks for a transferable mechanism in other fields and writes a proposal with falsifiable predictions. On 277 held-out problems, the authors report overall scores of 74.6 for the trained workflow, 73.5 for its untrained version and 60.6 for DeepScientist, all using Qwen3.6-27B. The score rewards cross-domain transfer. The study did not test whether implementing the proposals yielded useful results.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "literature-retrieval",
+      "cross-domain-transfer",
+      "reinforcement-learning"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2610.04074",
+      "https://arxiv.org/pdf/2610.04074v2",
+      "https://arxiv.org/html/2610.04074v2",
+      "https://github.com/jiarui-liu/IdeaScientist",
+      "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/README.md",
+      "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/evaluation/aggregate.py",
+      "https://huggingface.co/datasets/Jerry999/SvalbardIdeaVault/blob/64ab36be959afab06066f8c1e7ea292dba9362e5/README.md"
+    ],
+    "related": [
+      "ideascientist-tool",
+      "svalbard-idea-vault",
+      "ideation-arena",
+      "ai-research-preference-models",
+      "researchagent",
+      "ai-researcher"
+    ],
+    "checked": "2026-12-25",
+    "added_on": "2026-12-25",
+    "status": "First submitted 2 October 2026 and revised 9 October. OpenReview lists an ICLR 2027 submission. Archival publication remains unverified. The public dataset card and scoring code differ from the manuscript on test size and the formula for the overall score."
   }
 ]

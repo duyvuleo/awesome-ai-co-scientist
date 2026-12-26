@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-25
+
+- Added five papers on research ideation, experiment selection, blinded reanalysis and active astronomy. Added the IdeaScientist framework, Svalbard Idea Vault and Digital Tycho benchmark.
+- Updated ADAPT for Science with its repeated detector trials and new airfoil evaluation. Updated CONFIRM to v3 and clarified which plans passed replication and which met the full reporting standard.
+- Updated the DEC-MEM paper and tool entries after the repository and its pinned files returned HTTP 404. The paper remains accessible. The review preserves the earlier code inspection and the differences between the paper and its released settings.
+
 ## 2026-12-24
 
 - Added seven papers and the rTaste and AlienLab benchmarks. The new reviews cover experiment selection, evidence under numerical uncertainty, simulated law discovery and possible AI influence on research design.

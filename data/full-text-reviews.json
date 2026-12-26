@@ -1768,6 +1768,44 @@
       "record_ids": [
         "ai-research-preference-models"
       ]
+    },
+    {
+      "id": "agentagora",
+      "primary_source": "https://arxiv.org/abs/2612.39896",
+      "record_ids": [
+        "agentagora"
+      ]
+    },
+    {
+      "id": "approval-is-not-discovery",
+      "primary_source": "https://arxiv.org/abs/2612.39205",
+      "record_ids": [
+        "approval-is-not-discovery"
+      ]
+    },
+    {
+      "id": "selectively-blinded-reanalyses",
+      "primary_source": "https://arxiv.org/abs/2612.38654",
+      "record_ids": [
+        "selectively-blinded-reanalyses"
+      ]
+    },
+    {
+      "id": "digital-tycho-paper",
+      "primary_source": "https://arxiv.org/abs/2612.40894",
+      "record_ids": [
+        "digital-tycho-paper",
+        "digital-tycho"
+      ]
+    },
+    {
+      "id": "ideascientist",
+      "primary_source": "https://arxiv.org/abs/2610.04074",
+      "record_ids": [
+        "ideascientist",
+        "ideascientist-tool",
+        "svalbard-idea-vault"
+      ]
     }
   ],
   "reviews": [
@@ -3676,16 +3714,36 @@
     },
     {
       "reading_status": "full-text",
-      "version": "arXiv:2610.30851v1, 22 October 2026",
-      "coverage": "Main Sections 1–6, all Appendices A–I, algorithms, formulations, complete prompts, comparative atlas and principal objects were read.",
-      "methods": "Offline agentic evolution develops a frozen historical-start selector and Adam-family optimizer for simulated optical detector design. Transferred starts undergo quality/diversity screening and survivor selection; ADAPT-Adam applies remaining-time update scaling and invalid-state guards without live held-out LLM calls.",
-      "evaluation": "Eight development topologies support program search; eight held-out three-by-three detector topologies receive four-hour H100 scientific-compute budgets. Mean reported loss is 0.204 versus 0.452 for NAAdam and 0.540 for GEPA. Dispersion is cross-topology standard deviation, not repeated-seed uncertainty; individual cases favor simpler alternatives.",
-      "limitations": "The matched evaluation budget excludes offline development and language-model search costs. Same-suite design choices and a prompt that refers ambiguously to held-out tasks leave provenance unresolved. A protected random branch cannot win selection. Idealized formulations and the atlas do not establish a universal optimizer; code and historical banks were withheld during review, preventing independent reproduction.",
+      "version": "arXiv:2610.30851v2, revised 23 December 2026. First submitted 22 October 2026.",
+      "coverage": "Read all 51 pages of v2, including Figures 1–10, Tables 1–12, Algorithms 1–5 and Appendices A–I. Compared the results, evaluation protocol and scope with v1.",
+      "methods": "The authors develop two policies on eight detector layouts. The first retrieves 64 compatible starts from 18,024 designs, screens eight for quality and diversity and extends the two most promising runs. A separate random branch consumes time but cannot supply the winning start. The second policy revises Adam to shorten gradient memory, reduce step sizes as time runs out and reject invalid updates. Selection and optimization share four hours on one H100 per held-out target and seed. The frozen numerical optimizer needs no live language model. The airfoil study adapts retrieval and evolves a constrained optimizer using a separate library of 1,000 designs.",
+      "evaluation": "Version 1 reported detector loss of 0.204 versus 0.452 for NAAdam and 0.540 for GEPA. Version 2 averages ten matched seeds per target. Across eight held-out detector layouts, ADAPT averaged 0.208 versus 0.518 for NAAdam and 0.565 for OpenEvolve. Fixed Adam given the selected start averaged 0.259 and did better on two layouts. On eight held-out airfoil targets, ADAPT averaged 0.171 on a separate penalized drag objective versus 0.506 for randomly initialized trust-constr and 0.175 for the f32+trust-constr ablation.",
+      "limitations": "The detector spread of 0.098 is the standard deviation of eight target means. Per-target spreads describe seed variability. The authors budget 320 H100 GPU-hours for detector validation and estimate another 2,304–7,680 RTX 4090 GPU-hours for offline development. This accounting separates evaluation from model-driven search. Figure 9 describes a held-out panel in the development prompt, while Appendix F states that optimization used a separate development panel. The prompt alone cannot verify which tasks supplied feedback. Both studies use simulators and depend on historical design coverage.",
       "sources": [
         {
           "url": "https://arxiv.org/html/2610.30851v1",
-          "label": "Full text",
+          "label": "Previously reviewed manuscript",
           "locator": "Sections 3–5; Appendices F.6, I.2; algorithms and development budget"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2610.30851v1",
+          "label": "Initial preprint",
+          "locator": "Tables 1–3 and Appendix G on earlier per-target results, Section 5 on the original scope"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2610.30851v2",
+          "label": "Revised manuscript",
+          "locator": "Sections 3–5 and Tables 1–5, Appendix C.5–C.10 and Algorithm 3 on screening and handoff, Figure 9 on the optimizer prompt, Appendices F–I and Tables 8–12 on compute, airfoils, variability and release status"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.30851v2",
+          "label": "Revised HTML",
+          "locator": "Sections 4.3–4.6, Appendices F.2–F.7 and I.4"
+        },
+        {
+          "url": "https://api2.openreview.net/notes/search?term=ADAPT%20for%20Science&limit=12",
+          "label": "OpenReview submission metadata",
+          "locator": "Matching title and ICLR 2027 Conference Submission status, record jZES6PB14x"
         }
       ],
       "id": "adapt-for-science",
@@ -3694,7 +3752,8 @@
         "adapt-for-science"
       ],
       "primary_source": "https://arxiv.org/abs/2610.30851",
-      "reviewed": "2026-11-09"
+      "reviewed": "2026-12-25",
+      "availability": "Appendices E.3 and I say the authors plan to release the implementation after acceptance. The prompts and pseudocode are public. An executable release and the historical design libraries were unverified. No optimization was run."
     },
     {
       "reading_status": "full-text",
@@ -5177,12 +5236,12 @@
       ],
       "primary_source": "https://arxiv.org/abs/2611.01449",
       "reading_status": "full-text",
-      "version": "arXiv:2611.01449v2; CONFIRM v0.1.1 at 03b306b5871c4724a6c8bbf8afdd2d8b93e5c89f; NeuroClaimBench documentation at 3b0da685abd2932ce301a8d2abc3886ee1c62b2a",
-      "coverage": "Sections 1–7, Appendices A–D, equations, all twelve tables and eight figures in the matched 22-page PDF. Pinned software README, package metadata and complete source-file inventory, plus benchmark README, usage, field dictionary and data-access documentation were inspected. Benchmark JSONL files, participant tables, prepared cohort inputs and result archives were not downloaded; no upstream commands were executed.",
-      "reviewed": "2026-11-17",
-      "methods": "Locks the claim, cohorts, covariates, search family and thresholds before outcome inspection. Deterministic gates check search provenance/multiplicity, four measured confound types, prospective power, multiverse stability and replication. Screen, Replicate and Full require different gate subsets. Failed plans retain their verdict while validated follow-ups search with cumulative multiplicity correction; selected candidates are later assessed on held-out cohorts.",
-      "evaluation": "The benchmark has 489 executable claims from 544 candidates, with 221 executable items unresolved. Matched comparisons use 31 supported and 15 unsupported scalar references plus 150 designed controls. Default Full supports 15/31, 2/15 and 0/150, respectively; Screen recovers 19/31 but supports 6/15 unsupported references and 5/150 controls. The holdout audit covers 65 of 74 initially confirmed plans and 144 of 215 withheld plans; Full passes for 16/65 and 5/144. Follow-up Table 3 is one representative run of three and reports candidate-level, not parent-level, holdout support.",
-      "limitations": "Controls deliberately target the implemented gates, with site confounding dominating baseline errors; labels combine model-assisted evidence assessment and expert review. Literature agreement and gate satisfaction differ. Withheld or unresolved claims are not biologically false. Confound checks cover measured variables, and default power uses d=0.3. Table 2 includes 0–1% control support under alternative reference-effect settings, so its blanket zero-control caption should not be generalized. Allowed follow-ups can change outcomes or subgroups and are distinct from the parent claim. Self-Refine adds critique calls by design; fewer calls do not establish lower total cost. Input-unavailable errors count as withheld. Public commands can replay frozen outcomes, while exact scientific reruns need original prepared cohort bytes not included in the metadata package.",
+      "version": "arXiv:2611.01449v3, revised 23 December 2026. CONFIRM v0.1.1 at 03b306b5871c4724a6c8bbf8afdd2d8b93e5c89f. NeuroClaimBench v2.1 documentation at 3b0da685abd2932ce301a8d2abc3886ee1c62b2a.",
+      "coverage": "Read the revised 23-page article, all eight figures, twelve tables and Appendices A–D. Comparing the manuscripts showed added background references and unchanged quantitative results. Rechecked the project page, software version, benchmark revision and usage and data-access documentation. No participant tables, benchmark records or result archives were accessed. No software or experiments were run.",
+      "reviewed": "2026-12-25",
+      "methods": "The agent specifies the claim, cohorts, adjustment variables, test family and thresholds before inspecting outcomes. Screen checks search history, multiplicity and measured confounds. Replicate adds independent replication. Full also requires at least 80% power at the default reference effect of d = 0.3 and consistency across at least 60% of the specified analysis variants. Follow-ups receive separate verdicts after correction for cumulative testing. The original verdict remains unchanged.",
+      "evaluation": "Of 544 inventory cases, 489 were executable and 221 of those lacked a scoring reference. On the common scalar comparison, default Full supported 15 of 31 literature-supported claims, two of 15 unsupported claims and none of 150 designed controls. Screen supported 19, six and five, respectively. In a separate analysis, the authors audited 65 of 74 initially confirmed plans and 144 of 215 withheld plans on held-out data. Of those 65 initially confirmed plans, 41 passed the replication check and 16 passed all five checks. Among the 144 withheld plans the corresponding counts were 22 and five. The power check alone accounted for 22 of the failures among initially confirmed plans.",
+      "limitations": "The designed controls target specific checks, and site confounding accounts for most baseline errors. Literature labels combine model assessments with expert review. A withheld verdict does not refute a claim. The default power calculation assumes an effect size. Despite the caption, Table 2 reports 0–1% control support for a group of alternative reference effects. Follow-ups may change the outcome or subgroup. Table 3 describes candidates from one representative run of three. Self-Refine adds calls by design, so call counts alone cannot establish total cost.",
       "sources": [
         {
           "url": "https://arxiv.org/html/2611.01449v2",
@@ -5208,8 +5267,29 @@
           "url": "https://huggingface.co/datasets/stanjsx/NeuroClaimBench/blob/3b0da685abd2932ce301a8d2abc3886ee1c62b2a/DATA_ACCESS.md",
           "label": "Pinned data-access boundary",
           "locator": "Exact benchmark inputs; source-cohort preparation; original prepared artifact and hash requirements"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.01449",
+          "label": "arXiv version history",
+          "locator": "First submission and v2 and v3 revision dates"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.01449v3",
+          "label": "Current manuscript and appendices",
+          "locator": "Sections 3–5 and Appendix A, Tables 1–5 on thresholds and reporting. Appendices B–D and Tables 6–12 on composition, matched comparisons, holdout audit and follow-ups. Figures 1–8 on pages 4, 8, 10, 19 and 20."
+        },
+        {
+          "url": "https://arxiv.org/html/2611.01449v3",
+          "label": "Revised primary text",
+          "locator": "Sections 4.2–4.3, Appendix C.3 and Table 10 for the denominators of the standalone holdout audit. Appendix C.4 and Table 11 for the separate retrofit experiment."
+        },
+        {
+          "url": "https://yuxiangwei0808.github.io/CONFIRM/",
+          "label": "Author project page",
+          "locator": "Overview, reporting standards and follow-up results"
         }
-      ]
+      ],
+      "availability": "The public release documents exporting and scoring saved decisions. Repeating the cohort analyses requires the original prepared inputs, which the public benchmark metadata omits. The scoring policy counts errors and missing verdicts as withheld."
     },
     {
       "id": "interpretable-weight-space-programming",
@@ -8044,7 +8124,7 @@
       "methods": "After a negative episode, rules inspect its log and select additional checks according to expected diagnostic value and cost. The proposed memory distinguishes evidence against a hypothesis from evidence about the harness, allocation or measurement. Retrieval favors relevant and insufficiently explored hypotheses. For eight classification tasks the authors measured 12 interventions at four allocations using two metrics (384 experimental cells). In the controlled streams, agents chose from the intervention menu and received stored outcomes with perturbations and injected harness faults. Evaluation labels were withheld.",
       "evaluation": "Table 1 uses ten seeds and 30 episodes per stream on each of three named backbones. On DeepSeek, the fraction of at-risk task–hypothesis pairs never retried after a misleading failure was 0.392 with DEC-MEM versus 0.891 with AIDE-style memory in the same loop. Their cumulative positive gains were 0.396 and 0.389. Removing DEC-MEM’s retrieval rule increased the untried fraction to 0.790. In a separate author-run test with unrestricted hypothesis choices, AIDE with GPT-OSS-120B had higher mean medal scores with DEC-MEM on each of four MLE-bench Lite tasks, using five seeds per task and equal time limits.",
       "limitations": "The benchmark calls an intervention valid if its best macro-F1 gain exceeds 0.002 at any tested allocation. The seeds change the streams while retaining one measured outcome table. The gain score can reward repeated successes. Only one negative episode carried the measurement-failure label, and the system misclassified it. The separate equal-compute comparison in Table 2 says ten seeds, but its released configurations and table generator specify five. Table 14 says three backbones, while the table generator groups four configurations for Tables 13–15. The exact inputs behind those published aggregates remain unresolved.",
-      "availability": "The repository linked on page 1 of v3 documents the measured effect table, memory policies, replay and live-fitting drivers, and a separate AIDE case study. Its reproduction guide excludes the open-choice MLE-bench Lite comparison in Figure 3. The live fits require external data. The code review did not reproduce any result.",
+      "availability": "The implementation inspected on 23 December 2026 included a measured effect table, memory policies, replay and live-fitting drivers, and an AIDE case study. Its reproduction guide excluded the open-choice MLE-bench Lite comparison in Figure 3. The repository and pinned files returned HTTP 404 on 25 December. The file references document the earlier inspection. No rerun was performed.",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.14007",
@@ -8110,6 +8190,11 @@
           "url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/configs/experiments/table2_gptoss.yaml",
           "label": "GPT-OSS equal-compute settings",
           "locator": "Seeds 0–4 and accounting for model fitting time"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.14007v3",
+          "label": "Version 3 code link",
+          "locator": "The link on the first page identifies the repository inspected on 23 December. The access check on 25 December failed for both the root and the reviewed revision."
         }
       ]
     },
@@ -9857,6 +9942,214 @@
           "url": "https://api2.openreview.net/notes/search?term=AI%20Research%20Preference%20Models&limit=40",
           "label": "OpenReview submission metadata",
           "locator": "Record dZQ6ga61X3, matching title and abstract. Listed as an ICLR 2027 Conference Submission."
+        }
+      ]
+    },
+    {
+      "id": "agentagora",
+      "primary_source": "https://arxiv.org/abs/2612.39896",
+      "record_ids": [
+        "agentagora"
+      ],
+      "title": "AgentAgora: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
+      "version": "arXiv:2612.39896v1, submitted 23 December 2026",
+      "reviewed": "2026-12-25",
+      "reading_status": "full-text",
+      "coverage": "Read all 26 pages, including Figures 1–11, Tables 1–6, the six-person formative study and Appendix A on coding, interview questions, grading and implementation.",
+      "methods": "The system clusters related papers and gives each agent a framing, position, scope, explanation, approach and rationale for significance. A thread summary can update those perspectives automatically. The researcher approves changes to the working document. In two counterbalanced studies each participant drafted hypotheses for two different research problems, one per condition, and used each interface for 30 minutes. Four experts rated 15 examples to help select a model judge. The authors averaged ten judgments by Claude Opus 5 for each pair of initial and final drafts.",
+      "evaluation": "With ten participants, the average improvement over group chat on a seven-point scale was 1.67 points for novelty and 0.70 for plausibility. With eight other participants, the gain over fixed personas was 0.57 points for plausibility. The second comparison found no reliable between-condition difference in novelty, significance, testability or evidence support. Participants reported lower workload in both studies. In the second study, the average of participants’ median synthesis times rose from 61.3 to 89.0 seconds.",
+      "limitations": "The first comparison changed several interface features together. The second changed how the agents represented perspectives as well as how they revised them. Participants worked on different topics across conditions. Short sessions and model ratings cannot establish the originality or success of the research after execution. The authors report that participants rejected only two of 91 proposed edits in the first study and one of 53 in the second. These counts alone cannot distinguish useful revisions from overreliance.",
+      "availability": "The manuscript describes the interface, retrieval pipeline and workflow. No public code or hosted research service was verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39896",
+          "label": "Submission history",
+          "locator": "v1 date and author comment on CHI 2027 acceptance"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.39896v1",
+          "label": "Versioned manuscript",
+          "locator": "Sections 4–7, especially Sections 5.4.1, 6.1 and 7.3, Figures 6–9 and Tables 2, 5 and 6. Sections 8.2 and 8.4 cover reliance and limitations. Appendix A.4 describes the workflow."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.39896v1",
+          "label": "Article text",
+          "locator": "Section 4.3 on researcher control, Appendix A.3 on assessment criteria and reference 56 on human evaluation of research ideas."
+        }
+      ]
+    },
+    {
+      "id": "approval-is-not-discovery",
+      "primary_source": "https://arxiv.org/abs/2612.39205",
+      "record_ids": [
+        "approval-is-not-discovery"
+      ],
+      "title": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
+      "version": "arXiv:2612.39205v1, submitted 23 December 2026. Extended version of a NeurIPS 2026 AgenticLS workshop spotlight.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-25",
+      "coverage": "Read all 25 pages, both figures, Tables 1–22 and Appendices A–E, including the proofs, sampling assumptions, repeated-review tests and sensitivity analyses.",
+      "methods": "The author compares a decision rule’s agreement with a reviewer against the reviewer’s own consistency. A separate test compares balanced accuracy against recorded outcomes. The simulated reviewer sometimes identifies the outcome correctly and otherwise follows a fixed first impression. The author replays selection on four historical screens with linear proposal models and simulated approvals. Separate checks examine one language model as reviewer and repeated human judgments of translations.",
+      "evaluation": "With careful review in 30% of judgments, the learned imitation model passed the agreement test in 79 of 80 runs on enriched lists and 26 of 80 on the full held-out pools. In neither setting did it match a single review’s balanced accuracy in any run. A rule with perfect outcome information failed the agreement test every time. Training on approvals increased overall success while reducing the share of all proposals that succeeded outside the predefined plausibility set by 79–83%.",
+      "limitations": "The enriched lists use prior knowledge of outcomes. The plausibility labels come from annotations and cannot establish scientific novelty. Inferring the population success rate from four reviews requires conditionally independent judgments, a constant rate of careful review below one half and error-free decisions within each mode. The language model violated the assumptions. The translation judgments lacked outcome labels, and the study did not test repeated decisions by scientists on discovery proposals.",
+      "availability": "The paper describes the retrospective data sources and model assumptions. The workshop metadata lists no code or supplementary archive. No separate public implementation was verified and no study data were retrieved.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39205",
+          "label": "arXiv record",
+          "locator": "Submission date and statement of the workshop relationship"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.39205v1",
+          "label": "Extended manuscript",
+          "locator": "First-page footnote, Sections 3–8, Figures 1–2 and Tables 1–3. Appendices A–E and Tables 4–22 cover assumptions, simulation comparisons, reviewer dependence and robustness."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.39205v1",
+          "label": "Versioned primary text",
+          "locator": "Section 6, especially the distinction between enriched and full candidate pools, the language-model reviewer and the separate translation study. Section 8 on scope."
+        },
+        {
+          "url": "https://api2.openreview.net/notes/search?term=Approval+Is+Not+Discovery&limit=20",
+          "label": "OpenReview workshop metadata",
+          "locator": "Record h34BJbxwoY, matching title, author and NeurIPS 2026 AgenticLS Spotlight designation"
+        }
+      ]
+    },
+    {
+      "id": "selectively-blinded-reanalyses",
+      "primary_source": "https://arxiv.org/abs/2612.38654",
+      "record_ids": [
+        "selectively-blinded-reanalyses"
+      ],
+      "title": "Replications and specification range analyses with selectively blinded AI agents",
+      "version": "arXiv:2612.38654v1, submitted 23 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-25",
+      "coverage": "Read all 45 pages, including Figures 1–4, Extended Data Figures 1–6 and Tables 1–3, supplementary methods and results S1–S2, and Supplementary Tables S1–S8.",
+      "methods": "Of 209 studies, 193 had accessible data within the size limit. The authors reproduced 171 main estimates in R and excluded five tests without a direction. For the remaining 166 studies, Claude Opus 4.8 ran five sessions per study in each of three conditions. All received the hypothesis and data. The blind group received a description that omitted analytical choices. A second group also received the identification strategy and estimator. The third received the article and replication package. Each session fixed a neutral analysis before searching for specifications favoring and opposing the hypothesis.",
+      "evaluation": "Of 166 published results, 153 (92%) supported the hypothesis at the 5% level. Across 830 neutral analyses per condition the shares were 68% blind, 69% with method details and 79% with the article and code. The published-minus-blind gap was 24 percentage points (95% study bootstrap interval 18–31). At the 0.1% level the shares were 39% published and 37% blind. Using one median per study, the blind and article-informed rates at 5% were 69% and 80%. In the 51 studies matched to 208 human reanalyses, the study-level support rate was 80% for humans and 80% for agents given the article. The rates alone do not establish agreement on individual studies.",
+      "limitations": "Access to the article changes several inputs at once. The design cannot separate anchoring on known results from useful additional information. The sample selects reproducible regression studies. Agents could explore specifications before committing to a neutral analysis, and sessions within a study were dependent. The authors used model judges. Among the 153 significant published results, the median search against the hypothesis removed significant support in 93%, but only 19% showed significant support in the opposite direction. The range depends on the search and the model.",
+      "availability": "The authors describe an accompanying bundle for regenerating figures and tables and plan to release the agent instructions, workflow and outputs after publication. A separate public package could not be verified. No study data were retrieved and no analysis was rerun.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.38654",
+          "label": "arXiv record",
+          "locator": "Submission date, title and version"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.38654v1",
+          "label": "Complete paper and supplement",
+          "locator": "Figures 1–4 and Methods on sample selection, analysis sessions, blinding, comparisons and uncertainty. Pages 17 and 27–33 cover availability, supplementary methods and denominators. Supplementary Tables S1 and S4 distinguish loss of significance from a significant reversal."
+        }
+      ]
+    },
+    {
+      "id": "digital-tycho-paper",
+      "primary_source": "https://arxiv.org/abs/2612.40894",
+      "record_ids": [
+        "digital-tycho-paper",
+        "digital-tycho"
+      ],
+      "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+      "version": "arXiv:2612.40894v1, submitted 22 December 2026",
+      "reading_status": "partial",
+      "reviewed": "2026-12-25",
+      "coverage": "Reviewed all eight pages of the main paper, including Figures 1–5 and Table 1, and the project and validation guides. The paper cites supplementary sections S1–S4 that were absent from the manuscript. The evaluation archive is restricted.",
+      "methods": "From a rotating planet, agents choose observation times, sites, directions and magnification. In one example, a change in sampling time separates four orbital periods that daily observations could confuse. A human-guided Codex agent revised five submissions on ten fixed systems using aggregate score feedback. In a separate evaluation each team received three draws from a pool of 150 systems. Each draw combined six blind systems with four that supplied either the masses or the law along with the inventory. Blind and partially specified groups each contributed half the score.",
+      "evaluation": "The fixed study rose from 79 to 97 points, with seven of eight hidden force families recovered. In the randomized evaluation, three-draw means ranged from 17.84 to 87.45 out of 100 across 19 configurations. The authors reconstructed 32 passes on 456 assignments requiring a force law. In a separate pool-wide check, the Newtonian rule without images earned 24.15 of 27.92 possible numerical force points. Fifteen of 16 configurations with no family credit earned between 22.02 and 25.49 points for numerical agreement.",
+      "limitations": "The Newtonian reference averages over the full pool. It cannot provide a paired comparison with individual agents. Configurations differ in their draws, software, instructions and computational resources. Small score gaps cannot establish a model ranking. The family test has finite precision, and changes in force and mass can compensate for one another. The one-year calibration does not establish accuracy over the full 1,000-year simulations.",
+      "availability": "The repository lists a participant archive with client software, offline practice systems and scoring documentation. Its validation directory documents the separate Earth and Moon calibration. The public demonstration differs from both offline practice and scored draws. The authors retain the scored systems and evaluation archive. No code was executed and no data were downloaded.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.40894",
+          "label": "arXiv record",
+          "locator": "Submission history, title and manuscript length"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.40894v1",
+          "label": "Versioned paper",
+          "locator": "Sections 2–3 and Figures 1–4 on observation and the fixed systems. Sections 4–6, Figure 5 and Table 1 on randomized evaluation and the Newtonian control. Data and code on page 8."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.40894v1",
+          "label": "Versioned primary text",
+          "locator": "Sections 3.2–3.3 and 5.1–5.2 on discrimination, forecast error and assignment differences"
+        },
+        {
+          "url": "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/README.md",
+          "label": "Pinned participant guide",
+          "locator": "Try the telescope, Benchmark resources, Practise before you draw, What is scored and Leaderboard"
+        },
+        {
+          "url": "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md",
+          "label": "Orbital calibration documentation",
+          "locator": "One-year forward comparison with JPL DE440s, interpretation of position residuals and scope"
+        }
+      ]
+    },
+    {
+      "id": "ideascientist",
+      "primary_source": "https://arxiv.org/abs/2610.04074",
+      "record_ids": [
+        "ideascientist",
+        "ideascientist-tool",
+        "svalbard-idea-vault"
+      ],
+      "title": "IdeaScientist: Orchestrating Agents for Grounded Scientific Ideation",
+      "version": "arXiv:2610.04074v2, revised 9 October 2026. The manuscript title page bears 14 October.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-25",
+      "coverage": "Read all 36 pages, Figures 1–6, Tables 1–16 and Appendices A–I, including the evaluation prompts and four case studies. Checked the software documentation, split generator, scoring code and dataset card.",
+      "methods": "An orchestrator assigns gap finding, cross-domain search and proposal writing to separately trained agents. An additional reader supplies digests and a reviewer critiques candidates. Rewards combine rubric scores, comparisons with model-generated references from human papers and citation overlap. Retrieval excludes papers from 1 January 2026 onward. The authors divided 14,977 later methodology papers into 14,500 for training, 200 for validation and 277 for testing. Agents received each target problem and challenge without its solution.",
+      "evaluation": "Table 1 averages novelty and quality. On Qwen3.6-27B, training raised mean novelty from 66.9 to 68.8 and quality from 80.0 to 80.4. When the innovator searched across fields, the share of proposals judged to transfer a mechanism rose from 36.3% to 67.0%. A separate score for how hard the mechanism was to derive from prior work rose from 33.5 to 35.7 on a 100-point scale. In a blind comparison on 50 test papers, two annotators preferred the trained workflow in 57% of comparisons with its untrained version and 43% against DeepScientist. Neither difference was statistically significant.",
+      "limitations": "The transfer criterion rewards the behavior the innovator explicitly targets. Qwen3.6-27B generated most training references and served as the main judge. The retrieval cutoff leaves possible exposure during model training. The authors checked for answer clues in 50 problem descriptions and probed recall with ten paper titles. External agents retained their native loops without IdeaScientist’s turn caps. The evaluation stops before implementation.",
+      "availability": "The public card lists 14,149 training, 195 validation and 272 test records. The released aggregation function computes its overall score from citation F1, six quality dimensions and ten reference matches. Table 1 instead averages the quality and novelty means. The repository computes transfer separately. Applying the released overall field directly would not reconstruct Table 1. No training or benchmark runs were performed.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.04074",
+          "label": "arXiv record",
+          "locator": "Version history and dates"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2610.04074v2",
+          "label": "Complete revised manuscript",
+          "locator": "Sections 3–5, Table 1 and Figures 2–4. Appendices A–C on roles, rewards and novelty. Appendices D–H on splits, leakage checks, training and budgets. Appendix I on four example proposals."
+        },
+        {
+          "url": "https://api2.openreview.net/notes/search?term=IdeaScientist&limit=35",
+          "label": "OpenReview metadata",
+          "locator": "Record hrv2ROa6Mr, matching title and ICLR 2027 submission status"
+        },
+        {
+          "url": "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/README.md",
+          "label": "Pinned project documentation",
+          "locator": "Repository scope, harness, vault construction, training and evaluation"
+        },
+        {
+          "url": "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/harness/corpus.py",
+          "label": "Retrieval cutoff",
+          "locator": "ideascientist/harness/corpus.py, lines 39, 116 and 246"
+        },
+        {
+          "url": "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/vault/splits.py",
+          "label": "Split generator",
+          "locator": "ideascientist/vault/splits.py, lines 35–42 and 173–174"
+        },
+        {
+          "url": "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/evaluation/aggregate.py",
+          "label": "Released scoring logic",
+          "locator": "ideascientist/evaluation/aggregate.py, aggregate_system, especially lines 101–111"
+        },
+        {
+          "url": "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/evaluation/novelty_aspects.py",
+          "label": "Transfer metric",
+          "locator": "ideascientist/evaluation/novelty_aspects.py, aggregate_in_domain, lines 178–183"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Jerry999/SvalbardIdeaVault/blob/64ab36be959afab06066f8c1e7ea292dba9362e5/README.md",
+          "label": "Pinned Svalbard dataset card",
+          "locator": "Splits, Fields, Statistics and Limitations"
         }
       ]
     }

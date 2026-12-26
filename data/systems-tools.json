@@ -2492,13 +2492,12 @@
     "date": "2026",
     "url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
     "paper_url": "https://arxiv.org/abs/2612.14007",
-    "summary": "Researchers can inspect how a memory policy diagnoses failed ML experiments, records which settings the evidence applies to and selects hypotheses to retry. The controlled comparison replays measured effects for a fixed number of episodes. A separate driver fits models under a time limit that excludes language model calls. The release includes the AIDE case study but omits the four-task experiment with unrestricted hypothesis choices.",
+    "summary": "The previously public DEC-MEM release recorded how a memory policy diagnosed failed ML experiments and selected hypotheses to retry. It included replay of measured effects, a separate driver for time-limited fits and an AIDE case study. It excluded the four-task MLE-bench Lite comparison with unrestricted hypothesis choices. The linked repository was inaccessible at the latest check.",
     "evidence": "project",
     "tags": [
       "research-memory",
       "machine-learning",
-      "experiment-tracking",
-      "code-available"
+      "experiment-tracking"
     ],
     "sources": [
       "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
@@ -2511,13 +2510,48 @@
       "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/configs/experiments/table2_deepseek.yaml",
       "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/configs/experiments/table2_gptoss.yaml",
       "https://arxiv.org/abs/2612.14007",
-      "https://arxiv.org/pdf/2612.14007v3"
+      "https://arxiv.org/pdf/2612.14007v3",
+      "https://arxiv.org/html/2612.14007v3"
     ],
     "related": [
       "dec-mem"
     ],
-    "checked": "2026-12-23",
+    "checked": "2026-12-25",
     "added_on": "2026-12-23",
-    "status": "Source inspected at dd1b7ede05de86eeefd85a98f59b7317185db04a. No tagged release date was verified. The supplied offline substitute exercises the workflow without reproducing the reported model decisions. Live fitting requires separate datasets."
+    "status": "Historical source inspected 23 December 2026 at dd1b7ede05de86eeefd85a98f59b7317185db04a. The repository and pinned files returned HTTP 404 on 25 December. The links identify the reviewed source. Current availability remains unverified."
+  },
+  {
+    "id": "ideascientist-tool",
+    "name": "IdeaScientist",
+    "kind": "tool",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://github.com/jiarui-liu/IdeaScientist",
+    "paper_url": "https://arxiv.org/abs/2610.04074",
+    "summary": "A coordinating agent maintains a plan and delegates literature searches, critiques and proposal drafting. Only the paper reader accesses full text. Other roles exchange digests and files that record the proposed gap, candidate mechanism, objections and final plan. The repository provides retrieval, training and scoring code. Training the role adapters requires additional resources.",
+    "evidence": "project",
+    "tags": [
+      "ideation",
+      "literature-retrieval",
+      "multi-agent",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/jiarui-liu/IdeaScientist",
+      "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/README.md",
+      "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/harness/corpus.py",
+      "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/evaluation/aggregate.py",
+      "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/evaluation/novelty_aspects.py",
+      "https://arxiv.org/abs/2610.04074",
+      "https://arxiv.org/pdf/2610.04074v2"
+    ],
+    "related": [
+      "ideascientist",
+      "svalbard-idea-vault"
+    ],
+    "checked": "2026-12-25",
+    "added_on": "2026-12-25",
+    "status": "Inspected revision 82a98a08772eab08d11fd097445afa4a8eaaa5b3. No tagged release date was verified. The repository omits trained adapters, ablation variants and the human study. Its overall score uses a different formula from the paper’s main comparison."
   }
 ]

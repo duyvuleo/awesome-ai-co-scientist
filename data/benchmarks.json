@@ -2321,5 +2321,70 @@
     "checked": "2026-12-24",
     "added_on": "2026-12-24",
     "status": "Date refers to the preprint. Inspected the public documentation and analysis code at 641f2c6d23ce50da59f57e1bb36220cc98d38146. The authors list the seed papers and their repositories separately. No research data were downloaded and no jobs were run."
+  },
+  {
+    "id": "digital-tycho",
+    "name": "Digital Tycho",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-22",
+    "url": "https://github.com/JianfengFD/Tycho",
+    "paper_url": "https://arxiv.org/abs/2612.40894",
+    "summary": "The participant kit lets researchers practice on two disclosed planetary systems and check the format of candidate laws. Teams need access to the hosted service for three scored draws of ten systems each. Scores arrive after all three submissions. The rubric separates numerical agreement from recovery of the force law’s functional form. A separate public example checks the orbital integrator over one year.",
+    "evidence": "project",
+    "tags": [
+      "astronomy",
+      "scientific-discovery",
+      "simulation",
+      "research-evaluation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/JianfengFD/Tycho",
+      "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/README.md",
+      "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md",
+      "https://arxiv.org/abs/2612.40894",
+      "https://arxiv.org/pdf/2612.40894v1"
+    ],
+    "related": [
+      "digital-tycho-paper"
+    ],
+    "checked": "2026-12-25",
+    "added_on": "2026-12-25",
+    "status": "Date refers to the preprint. The public repository lists the entrant kit and documents the hosted evaluation. The assignments, answers and submitted work remain private. No service access was requested or tested."
+  },
+  {
+    "id": "svalbard-idea-vault",
+    "name": "Svalbard Idea Vault",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://huggingface.co/datasets/Jerry999/SvalbardIdeaVault",
+    "paper_url": "https://arxiv.org/abs/2610.04074",
+    "summary": "Provides model-generated problem descriptions, intuitions and proposals with measured outcomes removed from the proposal text. Researchers can use the retrieval corpus and separate training, validation and test sets to study idea generation. The public card lists 272 test papers. The manuscript reports 277, matching the target in the split generator. The annotations can contain errors.",
+    "evidence": "project",
+    "tags": [
+      "ideation",
+      "literature-retrieval",
+      "research-evaluation",
+      "temporal-split"
+    ],
+    "sources": [
+      "https://huggingface.co/datasets/Jerry999/SvalbardIdeaVault",
+      "https://huggingface.co/datasets/Jerry999/SvalbardIdeaVault/blob/64ab36be959afab06066f8c1e7ea292dba9362e5/README.md",
+      "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/vault/splits.py",
+      "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/README.md",
+      "https://arxiv.org/abs/2610.04074",
+      "https://arxiv.org/pdf/2610.04074v2"
+    ],
+    "related": [
+      "ideascientist",
+      "ideascientist-tool"
+    ],
+    "checked": "2026-12-25",
+    "added_on": "2026-12-25",
+    "status": "Checked the public file listing and dataset card at revision 64ab36be959afab06066f8c1e7ea292dba9362e5. The release day was unverified. The review did not inspect individual annotations."
   }
 ]

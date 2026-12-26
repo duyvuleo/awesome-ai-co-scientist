@@ -1,14 +1,99 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 192,
+    "paper": 197,
     "system": 33,
-    "tool": 50,
-    "benchmark": 79
+    "tool": 51,
+    "benchmark": 81
   },
   "works": [
+    {
+      "id": "agentagora",
+      "name": "AgentAgora: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
+      "date": "2026-12-23",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "AgentAgora turns clusters of papers into perspectives that can change during a discussion. Researchers inspect which sources informed a change and decide whether to revise their hypothesis. A model judge rated gains in plausibility higher with AgentAgora in two small studies. The novelty advantage appeared only against group chat. The studies assessed written hypotheses before experimental testing.",
+      "entry_ids": [
+        "agentagora"
+      ],
+      "themes": [
+        "human-ai-collaboration",
+        "ideation",
+        "literature-grounding",
+        "multi-agent"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "ideation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "approval-is-not-discovery",
+      "name": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
+      "date": "2026-12-23",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether matching a scientist’s approvals justifies delegating experiment selection. In simulations using historical outcomes, a model trained to imitate a simplified reviewer passed an agreement test in 79 of 80 runs on selected candidates. In every run it fell short of the reviewer’s balanced accuracy against recorded outcomes. The result depends on the assumed review behavior and the candidate pool.",
+      "entry_ids": [
+        "approval-is-not-discovery"
+      ],
+      "themes": [
+        "expert-judgment",
+        "human-ai-collaboration",
+        "research-evaluation",
+        "selection-bias"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-25"
+    },
+    {
+      "id": "selectively-blinded-reanalyses",
+      "name": "Replications and specification range analyses with selectively blinded AI agents",
+      "date": "2026-12-23",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Agents reanalyzed 166 studies with different access to the original work. At the 5% level, 68% of neutral analyses supported the hypothesis when agents saw the data and a blinded description. The share was 69% with the published method and 79% with the article and replication package. The comparison leaves open whether seeing the article anchored decisions or supplied useful context. Each condition had five sessions per study.",
+      "entry_ids": [
+        "selectively-blinded-reanalyses"
+      ],
+      "themes": [
+        "blinding",
+        "econometrics",
+        "metascience",
+        "reproduction",
+        "statistical-inference"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-25"
+    },
     {
       "id": "alienlab-paper",
       "name": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
@@ -40,6 +125,38 @@
       ],
       "has_code": true,
       "added_on": "2026-12-24"
+    },
+    {
+      "id": "digital-tycho-paper",
+      "name": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+      "date": "2026-12-22",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Agents choose when and where to point a virtual telescope, then infer the planets’ properties and the law of attraction from their images. Only three of 19 configurations earned any credit for identifying the force law’s mathematical form. The others could still earn substantial numerical credit because the simulated worlds depart only slightly from Newtonian gravity. Each configuration received different assignments.",
+      "entry_ids": [
+        "digital-tycho-paper",
+        "digital-tycho"
+      ],
+      "themes": [
+        "active-learning",
+        "astronomy",
+        "counterfactual",
+        "research-evaluation",
+        "scientific-discovery",
+        "simulation"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-25"
     },
     {
       "id": "limited-numerical-evidence",
@@ -3093,7 +3210,7 @@
       "date": "2026-11-01",
       "year": 2026,
       "kind": "paper",
-      "summary": "Freezes neuroimaging analysis plans and delegates reporting to five deterministic gates, with diagnosis-guided follow-up. In the matched scalar comparison, the default Full standard accepts no designed controls but recovers 15 of 31 literature-supported claims and accepts two of 15 literature-unsupported claims. Gate-aligned controls, limited reference coverage, selected holdout coverage and threshold assumptions limit interpretation. Passing establishes support under declared checks rather than biological truth.",
+      "summary": "CONFIRM fixes a neuroimaging analysis plan before inspecting results. Five checks govern whether an agent can report a finding as confirmed. Under default thresholds, the authors recovered 15 of 31 literature-supported scalar claims and accepted two of 15 unsupported claims and none of 150 designed controls. In a separate audit of 65 initially confirmed plans on held-out data, 41 passed replication and 16 passed all five checks again.",
       "entry_ids": [
         "confirm",
         "confirm-tool",
@@ -3680,7 +3797,7 @@
       "date": "2026-10-22",
       "year": 2026,
       "kind": "paper",
-      "summary": "Combines retrieval of historical scientific designs, evolving start-selection strategies, and optimizer-program evolution under physical constraints. The authors evaluate gravitational-wave detector designs on eight held-out topologies using a differentiable simulator and matched scientific evaluation budgets. Results support optimization within this setting; transfer beyond simulation and dependence on historical-library coverage remain open.",
+      "summary": "Agents use simulator feedback to develop rules for choosing initial designs and updating them under a time limit. The frozen rules retrieve historical designs and allocate time to promising candidates. Across ten matched seeds on eight simulated gravitational-wave detector layouts, the authors report mean loss of 0.208 versus 0.518 for NAAdam. A second study adapts the approach to airfoil design. The matched evaluation budget excludes offline development.",
       "entry_ids": [
         "adapt-for-science"
       ],
@@ -4288,6 +4405,42 @@
       ],
       "has_code": false,
       "added_on": "2026-10-31"
+    },
+    {
+      "id": "ideascientist",
+      "name": "IdeaScientist: Orchestrating Agents for Grounded Scientific Ideation",
+      "date": "2026-10-02",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "IdeaScientist identifies a weakness shared by related methods, looks for a transferable mechanism in other fields and writes a proposal with falsifiable predictions. On 277 held-out problems, the authors report overall scores of 74.6 for the trained workflow, 73.5 for its untrained version and 60.6 for DeepScientist, all using Qwen3.6-27B. The score rewards cross-domain transfer. The study did not test whether implementing the proposals yielded useful results.",
+      "entry_ids": [
+        "ideascientist",
+        "ideascientist-tool",
+        "svalbard-idea-vault"
+      ],
+      "themes": [
+        "cross-domain-transfer",
+        "ideation",
+        "literature-retrieval",
+        "multi-agent",
+        "reinforcement-learning",
+        "research-evaluation",
+        "temporal-split"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "ideation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-25"
     },
     {
       "id": "runtime-agent-coordination",
@@ -7065,6 +7218,98 @@
   ],
   "records": [
     {
+      "id": "agentagora",
+      "name": "AgentAgora: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39896",
+      "summary": "AgentAgora turns clusters of papers into perspectives that can change during a discussion. Researchers inspect which sources informed a change and decide whether to revise their hypothesis. A model judge rated gains in plausibility higher with AgentAgora in two small studies. The novelty advantage appeared only against group chat. The studies assessed written hypotheses before experimental testing.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "human-ai-collaboration",
+        "literature-grounding",
+        "multi-agent"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.39896",
+        "https://arxiv.org/pdf/2612.39896v1",
+        "https://arxiv.org/html/2612.39896v1"
+      ],
+      "related": [
+        "novel-research-ideas-human-study"
+      ],
+      "checked": "2026-12-25",
+      "added_on": "2026-12-25",
+      "status": "arXiv v1. The authors report CHI 2027 acceptance. The DOI printed in the manuscript did not resolve during review. A proceedings entry and public implementation remain unverified.",
+      "work_id": "agentagora",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#agentagora",
+      "code_links": []
+    },
+    {
+      "id": "approval-is-not-discovery",
+      "name": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39205",
+      "summary": "Tests whether matching a scientist’s approvals justifies delegating experiment selection. In simulations using historical outcomes, a model trained to imitate a simplified reviewer passed an agreement test in 79 of 80 runs on selected candidates. In every run it fell short of the reviewer’s balanced accuracy against recorded outcomes. The result depends on the assumed review behavior and the candidate pool.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "human-ai-collaboration",
+        "expert-judgment",
+        "selection-bias"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.39205",
+        "https://arxiv.org/pdf/2612.39205v1",
+        "https://arxiv.org/html/2612.39205v1",
+        "https://api2.openreview.net/notes/search?term=Approval+Is+Not+Discovery&limit=20"
+      ],
+      "related": [
+        "biodiscoveryagent",
+        "ideation-execution-gap"
+      ],
+      "checked": "2026-12-25",
+      "added_on": "2026-12-25",
+      "status": "The 23 December 2026 preprint extends a NeurIPS 2026 AgenticLS workshop spotlight. The extension adds experiments and theory. No archival publication of the extension or separate public implementation was verified.",
+      "work_id": "approval-is-not-discovery",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#approval-is-not-discovery",
+      "code_links": []
+    },
+    {
+      "id": "selectively-blinded-reanalyses",
+      "name": "Replications and specification range analyses with selectively blinded AI agents",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.38654",
+      "summary": "Agents reanalyzed 166 studies with different access to the original work. At the 5% level, 68% of neutral analyses supported the hypothesis when agents saw the data and a blinded description. The share was 69% with the published method and 79% with the article and replication package. The comparison leaves open whether seeing the article anchored decisions or supplied useful context. Each condition had five sessions per study.",
+      "evidence": "preprint",
+      "tags": [
+        "metascience",
+        "reproduction",
+        "statistical-inference",
+        "econometrics",
+        "blinding"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.38654",
+        "https://arxiv.org/pdf/2612.38654v1"
+      ],
+      "checked": "2026-12-25",
+      "added_on": "2026-12-25",
+      "status": "arXiv v1, submitted 23 December 2026. No archival publication or separate public release of the study workflow was verified.",
+      "work_id": "selectively-blinded-reanalyses",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#selectively-blinded-reanalyses",
+      "code_links": []
+    },
+    {
       "id": "alienlab",
       "name": "AlienLab",
       "kind": "benchmark",
@@ -7140,6 +7385,85 @@
       "code_links": [
         "https://github.com/AlienLab-Bench/AlienLab",
         "https://github.com/AlienLab-Bench/AlienLab/blob/eb4685e03ac9582b8138f206e8e7af75096f26ac/README.md"
+      ]
+    },
+    {
+      "id": "digital-tycho",
+      "name": "Digital Tycho",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-22",
+      "url": "https://github.com/JianfengFD/Tycho",
+      "paper_url": "https://arxiv.org/abs/2612.40894",
+      "summary": "The participant kit lets researchers practice on two disclosed planetary systems and check the format of candidate laws. Teams need access to the hosted service for three scored draws of ten systems each. Scores arrive after all three submissions. The rubric separates numerical agreement from recovery of the force law’s functional form. A separate public example checks the orbital integrator over one year.",
+      "evidence": "project",
+      "tags": [
+        "astronomy",
+        "scientific-discovery",
+        "simulation",
+        "research-evaluation",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/JianfengFD/Tycho",
+        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/README.md",
+        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md",
+        "https://arxiv.org/abs/2612.40894",
+        "https://arxiv.org/pdf/2612.40894v1"
+      ],
+      "related": [
+        "digital-tycho-paper"
+      ],
+      "checked": "2026-12-25",
+      "added_on": "2026-12-25",
+      "status": "Date refers to the preprint. The public repository lists the entrant kit and documents the hosted evaluation. The assignments, answers and submitted work remain private. No service access was requested or tested.",
+      "work_id": "digital-tycho-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#digital-tycho",
+      "code_links": [
+        "https://github.com/JianfengFD/Tycho",
+        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/README.md",
+        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md"
+      ]
+    },
+    {
+      "id": "digital-tycho-paper",
+      "name": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.40894",
+      "code_url": "https://github.com/JianfengFD/Tycho",
+      "summary": "Agents choose when and where to point a virtual telescope, then infer the planets’ properties and the law of attraction from their images. Only three of 19 configurations earned any credit for identifying the force law’s mathematical form. The others could still earn substantial numerical credit because the simulated worlds depart only slightly from Newtonian gravity. Each configuration received different assignments.",
+      "evidence": "preprint",
+      "tags": [
+        "astronomy",
+        "scientific-discovery",
+        "active-learning",
+        "counterfactual",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.40894",
+        "https://arxiv.org/pdf/2612.40894v1",
+        "https://arxiv.org/html/2612.40894v1",
+        "https://github.com/JianfengFD/Tycho",
+        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/README.md",
+        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md"
+      ],
+      "related": [
+        "digital-tycho"
+      ],
+      "checked": "2026-12-25",
+      "added_on": "2026-12-25",
+      "status": "arXiv v1, submitted 22 December 2026. The separate supplement cited in the paper and an archival publication were unverified. The authors restrict access to the evaluation archive.",
+      "work_id": "digital-tycho-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#digital-tycho-paper",
+      "code_links": [
+        "https://github.com/JianfengFD/Tycho",
+        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/README.md",
+        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md"
       ]
     },
     {
@@ -8592,16 +8916,17 @@
         "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
         "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/REPRODUCE.md",
         "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/scripts/make_tables.py",
-        "https://api2.openreview.net/notes/search?term=Deconfounded%20Memory%20Mechanism&limit=20"
+        "https://api2.openreview.net/notes/search?term=Deconfounded%20Memory%20Mechanism&limit=20",
+        "https://arxiv.org/html/2612.14007v3"
       ],
       "related": [
         "aide-tool",
         "mle-bench",
         "dec-mem-tool"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "added_on": "2026-12-16",
-      "status": "First submitted 8 December 2026. Version 3 of 20 December points to the public implementation and retains the v2 results. The arXiv comments still give the earlier code address. OpenReview lists an ICLR 2027 submission. No archival publication was verified.",
+      "status": "Version 3 of 20 December links to the implementation inspected on 23 December. On 25 December that repository, the earlier address and the pinned revision returned HTTP 404. The cause is unknown. OpenReview lists an ICLR 2027 submission. No archival publication was verified.",
       "code_url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
       "work_id": "dec-mem",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#dec-mem",
@@ -11728,7 +12053,7 @@
       "date": "2026-11-01",
       "url": "https://arxiv.org/abs/2611.01449",
       "code_url": "https://github.com/yuxiangwei0808/CONFIRM",
-      "summary": "Freezes neuroimaging analysis plans and delegates reporting to five deterministic gates, with diagnosis-guided follow-up. In the matched scalar comparison, the default Full standard accepts no designed controls but recovers 15 of 31 literature-supported claims and accepts two of 15 literature-unsupported claims. Gate-aligned controls, limited reference coverage, selected holdout coverage and threshold assumptions limit interpretation. Passing establishes support under declared checks rather than biological truth.",
+      "summary": "CONFIRM fixes a neuroimaging analysis plan before inspecting results. Five checks govern whether an agent can report a finding as confirmed. Under default thresholds, the authors recovered 15 of 31 literature-supported scalar claims and accepted two of 15 unsupported claims and none of 150 designed controls. In a separate audit of 65 initially confirmed plans on held-out data, 41 passed replication and 16 passed all five checks again.",
       "evidence": "preprint",
       "tags": [
         "neuroimaging",
@@ -11743,14 +12068,18 @@
         "https://arxiv.org/pdf/2611.01449v2",
         "https://github.com/yuxiangwei0808/CONFIRM",
         "https://github.com/yuxiangwei0808/CONFIRM/blob/03b306b5871c4724a6c8bbf8afdd2d8b93e5c89f/README.md",
-        "https://github.com/yuxiangwei0808/CONFIRM/releases/tag/v0.1.1"
+        "https://github.com/yuxiangwei0808/CONFIRM/releases/tag/v0.1.1",
+        "https://arxiv.org/html/2611.01449v3",
+        "https://arxiv.org/pdf/2611.01449v3",
+        "https://yuxiangwei0808.github.io/CONFIRM/"
       ],
-      "checked": "2026-11-17",
+      "checked": "2026-12-25",
       "added_on": "2026-11-17",
       "related": [
         "confirm-tool",
         "neuroclaimbench"
       ],
+      "status": "The 23 December 2026 revision adds related work and retains the v2 results. The holdout audit covers a subset of the original plans. Archival publication remains unverified.",
       "work_id": "confirm",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#confirm",
       "code_links": [
@@ -12560,7 +12889,7 @@
       "year": 2026,
       "date": "2026-10-22",
       "url": "https://arxiv.org/abs/2610.30851",
-      "summary": "Combines retrieval of historical scientific designs, evolving start-selection strategies, and optimizer-program evolution under physical constraints. The authors evaluate gravitational-wave detector designs on eight held-out topologies using a differentiable simulator and matched scientific evaluation budgets. Results support optimization within this setting; transfer beyond simulation and dependence on historical-library coverage remain open.",
+      "summary": "Agents use simulator feedback to develop rules for choosing initial designs and updating them under a time limit. The frozen rules retrieve historical designs and allocate time to promising candidates. Across ten matched seeds on eight simulated gravitational-wave detector layouts, the authors report mean loss of 0.208 versus 0.518 for NAAdam. A second study adapts the approach to airfoil design. The matched evaluation budget excludes offline development.",
       "evidence": "preprint",
       "tags": [
         "scientific-optimization",
@@ -12570,10 +12899,15 @@
       ],
       "sources": [
         "https://arxiv.org/abs/2610.30851",
-        "https://arxiv.org/html/2610.30851v1"
+        "https://arxiv.org/html/2610.30851v1",
+        "https://arxiv.org/pdf/2610.30851v1",
+        "https://arxiv.org/pdf/2610.30851v2",
+        "https://arxiv.org/html/2610.30851v2",
+        "https://api2.openreview.net/notes/search?term=ADAPT%20for%20Science&limit=12"
       ],
-      "checked": "2026-11-09",
+      "checked": "2026-12-25",
       "added_on": "2026-10-24",
+      "status": "First submitted 22 October 2026. The 23 December revision adds repeated detector trials and an airfoil study. OpenReview lists an ICLR 2027 submission. Public code and an archival publication remain unverified.",
       "work_id": "adapt-for-science",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#adapt-for-science",
       "code_links": []
@@ -13435,6 +13769,51 @@
       "work_id": "autoscibench",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#autoscibench",
       "code_links": []
+    },
+    {
+      "id": "ideascientist",
+      "name": "IdeaScientist: Orchestrating Agents for Grounded Scientific Ideation",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-10-02",
+      "url": "https://arxiv.org/abs/2610.04074",
+      "code_url": "https://github.com/jiarui-liu/IdeaScientist",
+      "summary": "IdeaScientist identifies a weakness shared by related methods, looks for a transferable mechanism in other fields and writes a proposal with falsifiable predictions. On 277 held-out problems, the authors report overall scores of 74.6 for the trained workflow, 73.5 for its untrained version and 60.6 for DeepScientist, all using Qwen3.6-27B. The score rewards cross-domain transfer. The study did not test whether implementing the proposals yielded useful results.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "literature-retrieval",
+        "cross-domain-transfer",
+        "reinforcement-learning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2610.04074",
+        "https://arxiv.org/pdf/2610.04074v2",
+        "https://arxiv.org/html/2610.04074v2",
+        "https://github.com/jiarui-liu/IdeaScientist",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/README.md",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/evaluation/aggregate.py",
+        "https://huggingface.co/datasets/Jerry999/SvalbardIdeaVault/blob/64ab36be959afab06066f8c1e7ea292dba9362e5/README.md"
+      ],
+      "related": [
+        "ideascientist-tool",
+        "svalbard-idea-vault",
+        "ideation-arena",
+        "ai-research-preference-models",
+        "researchagent",
+        "ai-researcher"
+      ],
+      "checked": "2026-12-25",
+      "added_on": "2026-12-25",
+      "status": "First submitted 2 October 2026 and revised 9 October. OpenReview lists an ICLR 2027 submission. Archival publication remains unverified. The public dataset card and scoring code differ from the manuscript on test size and the formula for the overall score.",
+      "work_id": "ideascientist",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#ideascientist",
+      "code_links": [
+        "https://github.com/jiarui-liu/IdeaScientist",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/README.md",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/evaluation/aggregate.py"
+      ]
     },
     {
       "id": "runtime-agent-coordination",
@@ -15657,13 +16036,12 @@
       "date": "2026",
       "url": "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
       "paper_url": "https://arxiv.org/abs/2612.14007",
-      "summary": "Researchers can inspect how a memory policy diagnoses failed ML experiments, records which settings the evidence applies to and selects hypotheses to retry. The controlled comparison replays measured effects for a fixed number of episodes. A separate driver fits models under a time limit that excludes language model calls. The release includes the AIDE case study but omits the four-task experiment with unrestricted hypothesis choices.",
+      "summary": "The previously public DEC-MEM release recorded how a memory policy diagnosed failed ML experiments and selected hypotheses to retry. It included replay of measured effects, a separate driver for time-limited fits and an AIDE case study. It excluded the four-task MLE-bench Lite comparison with unrestricted hypothesis choices. The linked repository was inaccessible at the latest check.",
       "evidence": "project",
       "tags": [
         "research-memory",
         "machine-learning",
-        "experiment-tracking",
-        "code-available"
+        "experiment-tracking"
       ],
       "sources": [
         "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code",
@@ -15676,14 +16054,15 @@
         "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/configs/experiments/table2_deepseek.yaml",
         "https://github.com/YinhanHe123/ICLR2027-DEC-MEM-Official-Code/blob/dd1b7ede05de86eeefd85a98f59b7317185db04a/configs/experiments/table2_gptoss.yaml",
         "https://arxiv.org/abs/2612.14007",
-        "https://arxiv.org/pdf/2612.14007v3"
+        "https://arxiv.org/pdf/2612.14007v3",
+        "https://arxiv.org/html/2612.14007v3"
       ],
       "related": [
         "dec-mem"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "added_on": "2026-12-23",
-      "status": "Source inspected at dd1b7ede05de86eeefd85a98f59b7317185db04a. No tagged release date was verified. The supplied offline substitute exercises the workflow without reproducing the reported model decisions. Live fitting requires separate datasets.",
+      "status": "Historical source inspected 23 December 2026 at dd1b7ede05de86eeefd85a98f59b7317185db04a. The repository and pinned files returned HTTP 404 on 25 December. The links identify the reviewed source. Current availability remains unverified.",
       "work_id": "dec-mem",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#dec-mem-tool",
       "code_links": [
@@ -16231,6 +16610,49 @@
       "code_links": [
         "https://github.com/tousifislam/gwSkills",
         "https://github.com/tousifislam/gwSkills/blob/1a1f04c518dbaae7de63829398cc4faeee337f07/README.md"
+      ]
+    },
+    {
+      "id": "ideascientist-tool",
+      "name": "IdeaScientist",
+      "kind": "tool",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://github.com/jiarui-liu/IdeaScientist",
+      "paper_url": "https://arxiv.org/abs/2610.04074",
+      "summary": "A coordinating agent maintains a plan and delegates literature searches, critiques and proposal drafting. Only the paper reader accesses full text. Other roles exchange digests and files that record the proposed gap, candidate mechanism, objections and final plan. The repository provides retrieval, training and scoring code. Training the role adapters requires additional resources.",
+      "evidence": "project",
+      "tags": [
+        "ideation",
+        "literature-retrieval",
+        "multi-agent",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/jiarui-liu/IdeaScientist",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/README.md",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/harness/corpus.py",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/evaluation/aggregate.py",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/evaluation/novelty_aspects.py",
+        "https://arxiv.org/abs/2610.04074",
+        "https://arxiv.org/pdf/2610.04074v2"
+      ],
+      "related": [
+        "ideascientist",
+        "svalbard-idea-vault"
+      ],
+      "checked": "2026-12-25",
+      "added_on": "2026-12-25",
+      "status": "Inspected revision 82a98a08772eab08d11fd097445afa4a8eaaa5b3. No tagged release date was verified. The repository omits trained adapters, ablation variants and the human study. Its overall score uses a different formula from the paper’s main comparison.",
+      "work_id": "ideascientist",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#ideascientist-tool",
+      "code_links": [
+        "https://github.com/jiarui-liu/IdeaScientist",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/README.md",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/harness/corpus.py",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/evaluation/aggregate.py",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/evaluation/novelty_aspects.py"
       ]
     },
     {
@@ -17028,6 +17450,45 @@
       "code_links": [
         "https://github.com/TZHU64/SpectralColorLab",
         "https://github.com/TZHU64/SpectralColorLab/blob/255a2f896040e7325513290dac507a5a85b13ab7/README.md"
+      ]
+    },
+    {
+      "id": "svalbard-idea-vault",
+      "name": "Svalbard Idea Vault",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://huggingface.co/datasets/Jerry999/SvalbardIdeaVault",
+      "paper_url": "https://arxiv.org/abs/2610.04074",
+      "summary": "Provides model-generated problem descriptions, intuitions and proposals with measured outcomes removed from the proposal text. Researchers can use the retrieval corpus and separate training, validation and test sets to study idea generation. The public card lists 272 test papers. The manuscript reports 277, matching the target in the split generator. The annotations can contain errors.",
+      "evidence": "project",
+      "tags": [
+        "ideation",
+        "literature-retrieval",
+        "research-evaluation",
+        "temporal-split"
+      ],
+      "sources": [
+        "https://huggingface.co/datasets/Jerry999/SvalbardIdeaVault",
+        "https://huggingface.co/datasets/Jerry999/SvalbardIdeaVault/blob/64ab36be959afab06066f8c1e7ea292dba9362e5/README.md",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/vault/splits.py",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/README.md",
+        "https://arxiv.org/abs/2610.04074",
+        "https://arxiv.org/pdf/2610.04074v2"
+      ],
+      "related": [
+        "ideascientist",
+        "ideascientist-tool"
+      ],
+      "checked": "2026-12-25",
+      "added_on": "2026-12-25",
+      "status": "Checked the public file listing and dataset card at revision 64ab36be959afab06066f8c1e7ea292dba9362e5. The release day was unverified. The review did not inspect individual annotations.",
+      "work_id": "ideascientist",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#svalbard-idea-vault",
+      "code_links": [
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/ideascientist/vault/splits.py",
+        "https://github.com/jiarui-liu/IdeaScientist/blob/82a98a08772eab08d11fd097445afa4a8eaaa5b3/README.md"
       ]
     },
     {
@@ -19188,7 +19649,7 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 63
+      "count": 66
     },
     {
       "id": "verification",
@@ -19198,12 +19659,17 @@
     {
       "id": "human-ai-collaboration",
       "label": "Human–AI collaboration",
-      "count": 31
+      "count": 33
     },
     {
       "id": "machine-learning",
       "label": "Machine learning",
       "count": 31
+    },
+    {
+      "id": "multi-agent",
+      "label": "Multi-agent systems",
+      "count": 23
     },
     {
       "id": "hypothesis-generation",
@@ -19216,11 +19682,6 @@
       "count": 22
     },
     {
-      "id": "multi-agent",
-      "label": "Multi-agent systems",
-      "count": 21
-    },
-    {
       "id": "physics",
       "label": "Physics",
       "count": 18
@@ -19228,7 +19689,7 @@
     {
       "id": "ideation",
       "label": "Ideation",
-      "count": 14
+      "count": 16
     },
     {
       "id": "research-memory",
@@ -19311,6 +19772,11 @@
       "count": 9
     },
     {
+      "id": "statistical-inference",
+      "label": "Statistical inference",
+      "count": 9
+    },
+    {
       "id": "chemistry",
       "label": "Chemistry",
       "count": 8
@@ -19338,11 +19804,6 @@
     {
       "id": "retrieval",
       "label": "Retrieval",
-      "count": 8
-    },
-    {
-      "id": "statistical-inference",
-      "label": "Statistical inference",
       "count": 8
     },
     {
@@ -19391,6 +19852,11 @@
       "count": 5
     },
     {
+      "id": "reproduction",
+      "label": "Reproduction",
+      "count": 5
+    },
+    {
       "id": "scientific-writing",
       "label": "Scientific writing",
       "count": 5
@@ -19421,8 +19887,8 @@
       "count": 4
     },
     {
-      "id": "reproduction",
-      "label": "Reproduction",
+      "id": "reinforcement-learning",
+      "label": "Reinforcement learning",
       "count": 4
     },
     {
@@ -19431,8 +19897,18 @@
       "count": 4
     },
     {
+      "id": "simulation",
+      "label": "Simulation",
+      "count": 4
+    },
+    {
       "id": "agent-skills",
       "label": "Agent skills",
+      "count": 3
+    },
+    {
+      "id": "astronomy",
+      "label": "Astronomy",
       "count": 3
     },
     {
@@ -19491,6 +19967,11 @@
       "count": 3
     },
     {
+      "id": "metascience",
+      "label": "Metascience",
+      "count": 3
+    },
+    {
       "id": "multimodal",
       "label": "Multimodal",
       "count": 3
@@ -19511,11 +19992,6 @@
       "count": 3
     },
     {
-      "id": "reinforcement-learning",
-      "label": "Reinforcement learning",
-      "count": 3
-    },
-    {
       "id": "research-workflows",
       "label": "Research workflows",
       "count": 3
@@ -19526,8 +20002,8 @@
       "count": 3
     },
     {
-      "id": "simulation",
-      "label": "Simulation",
+      "id": "scientific-discovery",
+      "label": "Scientific discovery",
       "count": 3
     },
     {
@@ -19546,6 +20022,11 @@
       "count": 2
     },
     {
+      "id": "active-learning",
+      "label": "Active learning",
+      "count": 2
+    },
+    {
       "id": "algorithm-discovery",
       "label": "Algorithm discovery",
       "count": 2
@@ -19553,11 +20034,6 @@
     {
       "id": "artifact-validation",
       "label": "Artifact validation",
-      "count": 2
-    },
-    {
-      "id": "astronomy",
-      "label": "Astronomy",
       "count": 2
     },
     {
@@ -19613,6 +20089,11 @@
     {
       "id": "computer-use",
       "label": "Computer use",
+      "count": 2
+    },
+    {
+      "id": "counterfactual",
+      "label": "Counterfactual",
       "count": 2
     },
     {
@@ -19706,13 +20187,13 @@
       "count": 2
     },
     {
-      "id": "manuscript-evaluation",
-      "label": "Manuscript evaluation",
+      "id": "literature-retrieval",
+      "label": "Literature retrieval",
       "count": 2
     },
     {
-      "id": "metascience",
-      "label": "Metascience",
+      "id": "manuscript-evaluation",
+      "label": "Manuscript evaluation",
       "count": 2
     },
     {
@@ -19806,11 +20287,6 @@
       "count": 2
     },
     {
-      "id": "scientific-discovery",
-      "label": "Scientific discovery",
-      "count": 2
-    },
-    {
       "id": "scientific-judgment",
       "label": "Scientific judgment",
       "count": 2
@@ -19833,6 +20309,11 @@
     {
       "id": "taxonomy",
       "label": "Taxonomy",
+      "count": 2
+    },
+    {
+      "id": "temporal-split",
+      "label": "Temporal split",
       "count": 2
     },
     {
@@ -19883,11 +20364,6 @@
     {
       "id": "active-experimentation",
       "label": "Active experimentation",
-      "count": 1
-    },
-    {
-      "id": "active-learning",
-      "label": "Active learning",
       "count": 1
     },
     {
@@ -19963,6 +20439,11 @@
     {
       "id": "bioinformatics",
       "label": "Bioinformatics",
+      "count": 1
+    },
+    {
+      "id": "blinding",
+      "label": "Blinding",
       "count": 1
     },
     {
@@ -20061,11 +20542,6 @@
       "count": 1
     },
     {
-      "id": "counterfactual",
-      "label": "Counterfactual",
-      "count": 1
-    },
-    {
       "id": "creativity",
       "label": "Creativity",
       "count": 1
@@ -20073,6 +20549,11 @@
     {
       "id": "credit-assignment",
       "label": "Credit assignment",
+      "count": 1
+    },
+    {
+      "id": "cross-domain-transfer",
+      "label": "Cross domain transfer",
       "count": 1
     },
     {
@@ -20118,6 +20599,11 @@
     {
       "id": "earth-science",
       "label": "Earth science",
+      "count": 1
+    },
+    {
+      "id": "econometrics",
+      "label": "Econometrics",
       "count": 1
     },
     {
@@ -20183,6 +20669,11 @@
     {
       "id": "expert-evaluation",
       "label": "Expert evaluation",
+      "count": 1
+    },
+    {
+      "id": "expert-judgment",
+      "label": "Expert judgment",
       "count": 1
     },
     {
@@ -20346,13 +20837,13 @@
       "count": 1
     },
     {
-      "id": "literature-reasoning",
-      "label": "Literature reasoning",
+      "id": "literature-grounding",
+      "label": "Literature grounding",
       "count": 1
     },
     {
-      "id": "literature-retrieval",
-      "label": "Literature retrieval",
+      "id": "literature-reasoning",
+      "label": "Literature reasoning",
       "count": 1
     },
     {
@@ -20811,6 +21302,11 @@
       "count": 1
     },
     {
+      "id": "selection-bias",
+      "label": "Selection bias",
+      "count": 1
+    },
+    {
       "id": "self-driving-laboratories",
       "label": "Self driving laboratories",
       "count": 1
@@ -20898,11 +21394,6 @@
     {
       "id": "systematic-review",
       "label": "Systematic review",
-      "count": 1
-    },
-    {
-      "id": "temporal-split",
-      "label": "Temporal split",
       "count": 1
     },
     {
@@ -21042,6 +21533,17 @@
       ]
     },
     {
+      "source": "agentagora",
+      "target": "novel-research-ideas-human-study",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "agentagora",
+          "novel-research-ideas-human-study"
+        ]
+      ]
+    },
+    {
       "source": "ai-empirical-research-practices",
       "target": "holm-correction-iclr",
       "kind": "catalog-related",
@@ -21068,6 +21570,17 @@
       ]
     },
     {
+      "source": "ai-research-preference-models",
+      "target": "ideascientist",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ai-research-preference-models",
+          "ideascientist"
+        ]
+      ]
+    },
+    {
       "source": "ai-researcher",
       "target": "alphaideabench-paper",
       "kind": "catalog-related",
@@ -21086,6 +21599,17 @@
         [
           "copanion",
           "scientist-bench"
+        ]
+      ]
+    },
+    {
+      "source": "ai-researcher",
+      "target": "ideascientist",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ai-researcher",
+          "ideascientist"
         ]
       ]
     },
@@ -21207,6 +21731,28 @@
         [
           "alphaideabench-paper",
           "scimon"
+        ]
+      ]
+    },
+    {
+      "source": "approval-is-not-discovery",
+      "target": "biodiscoveryagent",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "approval-is-not-discovery",
+          "biodiscoveryagent"
+        ]
+      ]
+    },
+    {
+      "source": "approval-is-not-discovery",
+      "target": "ideation-execution-gap",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "approval-is-not-discovery",
+          "ideation-execution-gap"
         ]
       ]
     },
@@ -21365,6 +21911,28 @@
         [
           "gwbenchmarks-benchmark",
           "gwskills-library"
+        ]
+      ]
+    },
+    {
+      "source": "ideascientist",
+      "target": "ideation-arena",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ideascientist",
+          "ideation-arena"
+        ]
+      ]
+    },
+    {
+      "source": "ideascientist",
+      "target": "researchagent",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ideascientist",
+          "researchagent"
         ]
       ]
     },
