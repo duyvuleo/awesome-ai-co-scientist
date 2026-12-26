@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -2665,6 +2665,104 @@
         }
       ],
       "checked": "2026-12-26"
+    },
+    {
+      "system_id": "ramulus-system",
+      "short_name": "Ramulus",
+      "dimensions": {
+        "human_involvement": {
+          "text": "People supplied the topic, selected a question to pursue, chose accepted sources and wrote or approved each problem statement. The direct geometry problem included suggested proof directions.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.41435v1"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "Agents survey prior work, propose a first step and conjecture, then attempt it. Four judges assess the question with this evidence. Users choose which question to pursue.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.41435v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "One agent runs the initial experiment for an empirical question and a second repeats it. The selected retrieval study expanded from 512 queries to 1,670 and examined three encoders.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.41435v1"
+          ]
+        },
+        "memory": {
+          "text": "A file-based tree preserves claims, evidence, checks and cross-branch dependencies. Corrections become new nodes. A later campaign can reuse selected claims from an earlier tree.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.41435v1"
+          ]
+        },
+        "verification": {
+          "text": "The engine records a checker’s verdict and can assign repairs. Closure requires a completed, accepted proof with the designated claim identifier. The question scorer can still recommend an open or disputed question.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py",
+            "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py",
+            "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py"
+          ]
+        },
+        "available_code": {
+          "text": "The repository supplies a question loop, campaign engine, prompts and separate programs for checking numerical steps in two proofs. Live agents require Codex CLI and model access.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
+            "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
+            "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "Ten questions from one topic included eight theoretical comparisons between one agent and short campaigns. People selected one question for a retrieval study. Separate campaigns addressed one geometry problem.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.41435v1"
+          ]
+        }
+      },
+      "limitations": "The short campaigns used more agent tasks. Model judgments and selected examples leave the value of the ranking procedure uncertain. The study did not follow a system-generated question through to closure.",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.41435v1",
+          "label": "Ramulus v1",
+          "locator": "Sections 2.1–2.5 and Figures 2–3 describe agents and the question loop. Sections 3.1–3.5, Remark 1, Tables 1–2 and Appendices A, C and E cover the proof campaigns and checks. Section 4, Tables 3–4, Figure 9 and Appendix D give the scoring and first attempts. Sections 5–7 and Figure 10 distinguish the retrieval study, human choices and limitations."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
+          "label": "Ramulus v1.0",
+          "locator": "Release date, proof documents, source package and verification programs"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
+          "label": "Project README",
+          "locator": "How it works, setup requirements, approval and spending limits"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md",
+          "label": "Delaunay proof guide",
+          "locator": "Theorem statements and the scope of the 14 numerical verification programs"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py",
+          "label": "First-attempt code",
+          "locator": "status, checks_passed and Explorer.audit distinguish a checked answer, a disputed result and a conjecture alone."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py",
+          "label": "Question assessment code",
+          "locator": "aggregate, finished and deliverable_text distinguish scores, vetoes and recommendation status from resolution."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py",
+          "label": "Campaign engine",
+          "locator": "Engine._transition and _finalize validate and journal tree changes. _record_check assigns revisions and close_campaign checks claim identifiers and recorded verdicts."
+        }
+      ]
     }
   ]
 }

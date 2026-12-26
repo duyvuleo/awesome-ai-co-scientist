@@ -9,7 +9,7 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 232 |
+| Full text appraised | 238 |
 | Partial appraisal; access gaps | 13 |
 | Appraisal incomplete | 1 |
 
@@ -23,6 +23,9 @@ Order follows associated catalog dates; these are not inferred publication dates
 
 | Catalog date | Work | Reading coverage |
 | --- | --- | --- |
+| 2026-12-24 | [EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?](#evolvingresearch-paper) | Full text |
+| 2026-12-24 | [Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](#ramulus) | Full text |
+| 2026-12-23 | [A harness for evaluating coding agents that build surrogate models](#surrogate-agent-harness-paper) | Full text |
 | 2026-12-23 | [AgentAgora: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation](#agentagora) | Full text |
 | 2026-12-23 | [Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?](#approval-is-not-discovery) | Full text |
 | 2026-12-23 | [CAMSPER: a governed agentic AI platform for data-intensive science](#camsper) | Full text |
@@ -189,14 +192,17 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-08-07 | [Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing](#fisher-r1) | Full text |
 | 2026-07-29 | [The Implementation Lottery: Auditing Idea Reliability in Automated Research](#implementation-lottery) | Full text |
 | 2026-07-10 | [Toward Auditable AI Scientists: A Hypothesis Evolution Protocol for LLM Agents](#hypothesis-evolution-protocol) | Full text |
+| 2026-07-09 | [Comment on arXiv:2607.01233: Survivorship Bias in Published-Paper Baselines for Research-Idea Distributions](#tastegap-survivorship) | Full text |
 | 2026-07-03 | [ResearchStudio-Idea: An Evidence-Grounded Research-Ideation Skill Suite from ML Conference Outcomes](#researchstudio-tool) | Full text |
 | 2026-07-03 | [ResearchStudio-Reel: Automate the Last Mile of Research from Paper to Poster, Video, and Blog](#researchstudio-reel) | Full text |
+| 2026-07-01 | [Measuring the Gap Between Human and LLM Research Ideas](#tastegap) | Full text |
 | 2026-06-24 | [Automating the science of mind using agent-driven theory discovery and experimentation](#auto-psych-theory-discovery) | Full text |
 | 2026-05-28 | [SoundnessBench: Can Your AI Scientist Really Tell Good Research Ideas from Bad Ones?](#soundnessbench-paper) | Full text |
 | 2026-05-25 | [ScientistOne: Towards Human-Level Autonomous Research via Chain-of-Evidence](#scientist-one) | Full text |
 | 2026-05-19 | [Accelerating scientific discovery with Co-Scientist](#google-co-scientist) | Full text |
 | 2026-05-19 | [Empirical Research Assistance: An AI system to help scientists write expert-level empirical software](#empirical-research-assistance) | Full text |
 | 2026-05-19 | [Robin: A multi-agent system for automating scientific discovery](#robin) | Full text |
+| 2026-05-14 | [Graphs of Research: Citation Evolution Graphs as Supervision for Research Idea Generation](#graphs-of-research) | Full text |
 | 2026-05-13 | [PolitNuggets: Benchmarking Agentic Discovery of Long-Tail Political Facts](#politnuggets) | Full text |
 | 2026-05-11 | [Discovery of Interpretable Surrogates via Agentic AI: Application to Gravitational Waves](#gwagent) | Full text |
 | 2026-05-11 | [gwBenchmarks: Stress-Testing LLM Agents on High-Precision Gravitational Wave Astronomy](#gwbenchmarks) | Full text |
@@ -269,6 +275,54 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2023-05-23 | [SciMON: Scientific Inspiration Machines Optimized for Novelty](#scimon) | Full text |
 | 2021 | [ASReview LAB](#asreview-tool) | Full text |
 | 2009-04-03 | [The Automation of Science (Robot Scientist Adam)](#robot-scientist-adam) | Partial |
+
+<a id="evolvingresearch-paper"></a>
+
+## EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?
+
+**Version:** arXiv:2612.41016v1, submitted 24 December 2026.. **Reading status:** Full text. **Recorded:** 2026-12-27. **Coverage:** Reviewed all 13 pages, Figures 1–3, Tables 1–11 and Appendices A–C, plus the project README, evaluation guide and scoring source.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors mapped DRACO questions and rubrics to requirements that can be added, withdrawn, paused or restored. Annotators reviewed 407 candidate tasks. The authors selected 150 with 543 turns. Five models used the same ReAct framework with web search, page retrieval and Python. Each saw the same scripted updates and retained its own history. A judge voted five times per item on report content and scope. The scorer separates continuing from new or restored requirements and gives each of four scenarios equal weight overall. |
+| Evaluation | After requests for deeper analysis, mean scores on criteria shared by consecutive reports fell by 10.40–18.75 points out of 100 across the five models. When users returned to a topic, models missed an average of 12.73–20.57% of the weight of previously satisfied criteria that became active again. In a separate test of three models, final content scores trailed a fresh session with the complete final brief by 5.14–10.27 points. Supplying the complete current brief with each update reduced that gap to 0.50–2.25 points. |
+| Interpretation and limits | The follow-ups were fixed in advance, so users could not challenge omissions as they arose. The benchmark supplied the restated briefs in the three-model comparison. It leaves open whether agents could reconstruct them unaided. The primary judge agreed with human annotators in 86.66% of comparisons across 566 items from 35 reports. Human agreement was 92.76%. Technical surveys and business analyses contribute to the same averages, which cannot establish reliability on scientific reviews alone. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2612.41016) — Submission history and author-linked project · [Full preprint](https://arxiv.org/pdf/2612.41016v1) — Sections 3–5 and Appendices A–B define updates and scoring. Section 6, Tables 2–5 and Figure 3 report performance. Table 8 illustrates a technical survey. Tables 9–11 cover alternative judges, repeated runs and human agreement. · [Project release](https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/README.md) — News, Leaderboard, Dataset example single_021 and Quick start · [Evaluation guide](https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/docs/EVALUATION_DETAILS.md) — Interaction protocol, voting, aggregation, response format and reported settings · [Scoring source](https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/eval/scoring.py) — score_turn and score_episode separate continuing criteria, newly active criteria and scope violations, then average applicable scores..
+
+Catalog: [EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?](papers.md#evolvingresearch-paper) · [EvolvingResearch](benchmarks.md#evolvingresearch).
+
+<a id="ramulus"></a>
+
+## Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure
+
+**Version:** arXiv:2612.41435v1, submitted 24 December 2026.. **Reading status:** Full text. **Recorded:** 2026-12-27. **Coverage:** Reviewed all 28 pages, including Figures 1–10, Tables 1–4 and Appendices A–E. Inspected the release notes, proof guide, scoring rubric and relevant source code. The appraisal covers the article and its appendices. It does not verify the two separate proof manuscripts or their numerical checks.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Agents turn a topic into candidate questions, each with a goal, a first step and a conjecture. Four model judges read the attempt and its checks. Ranking uses importance, impact and fit. Recommendation also requires novelty, feasibility and precision thresholds and no referee veto. In longer campaigns, a program maintains a tree of claims, records checks and sends rejected proofs for repair. People specified or approved the problems and chose the accepted sources. |
+| Evaluation | The authors report four first steps answered among ten questions and three recommendations. Only two overlapped. The highest-ranked question stayed open. On eight theoretical questions, three answers from short campaigns passed both agent checks. No single-agent answer passed both. Neither approach claimed an answer on the other five. The authors chose the second-ranked question for CapCert, which tests whether any query vector could retrieve the answers from a fixed index. Such a vector existed for all 1,670 multi-answer QUEST queries on each full index. The three original encoders retrieved complete sets for only 11, three and four queries. |
+| Interpretation and limits | Each short campaign used 17 or 18 agent tasks. The comparison leaves the effect of extra computation unresolved. No blinded expert study tested whether seeing the attempt improved question selection. The two Delaunay proofs concern a different problem, and the direct proof campaign received the candidate value and suggested directions. The authors checked the proofs and report interval arithmetic for numerical steps. A separate proof cited in Remark 1 concerns the value itself and does not validate Ramulus. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2612.41435) — First submission and link to the authors’ repository · [Ramulus v1](https://arxiv.org/pdf/2612.41435v1) — Sections 2.1–2.5 and Figures 2–3 describe agents and the question loop. Sections 3.1–3.5, Remark 1, Tables 1–2 and Appendices A, C and E cover the proof campaigns and checks. Section 4, Tables 3–4, Figure 9 and Appendix D give the scoring and first attempts. Sections 5–7 and Figure 10 distinguish the retrieval study, human choices and limitations. · [Ramulus v1.0](https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0) — Release date, proof documents, source package and verification programs · [Project README](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md) — How it works, setup requirements, approval and spending limits · [Delaunay proof guide](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md) — Theorem statements and the scope of the 14 numerical verification programs · [Paper and code map](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/code-map.md) — Agent roles, approval, recommendation labels, campaign rules and source directories · [First-attempt code](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py) — status, checks_passed and Explorer.audit distinguish a checked answer, a disputed result and a conjecture alone. · [Question assessment code](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py) — aggregate, finished and deliverable_text distinguish scores, vetoes and recommendation status from resolution. · [Scoring rubric](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/prompts/rubric.md) — The score formula and minimum scores for each of the six criteria · [Campaign engine](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py) — Engine._transition and _finalize validate and journal tree changes. _record_check assigns revisions and close_campaign checks claim identifiers and recorded verdicts. · [Question loop guide](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/question-loop.md) — Initial attempts by question type, optional revisions and spending limits.
+
+Catalog: [Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](papers.md#ramulus) · [Ramulus](systems.md#ramulus-system).
+
+<a id="surrogate-agent-harness-paper"></a>
+
+## A harness for evaluating coding agents that build surrogate models
+
+**Version:** arXiv:2612.39727v1, submitted 23 December 2026.. **Reading status:** Full text. **Recorded:** 2026-12-27. **Coverage:** Reviewed all 33 pages, including Figures 1–16, Tables 1–8 and Appendices A–C. Checked the authors’ case and harness documentation and grading code at commit 216f5cc364a711adb22b04393573c6f1571fe35d.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors ran Claude Code 2.1.312 with Opus 5.5 ten times per case and configuration. All configurations offered cluster access. The guided agent received modeling skills and written instructions. The planning agent received a different guide with optional planning tools. Each case allowed 60–180 minutes. An external grader checked the delivered model against a hidden test set and tested differentiability at one input. With a uniform prior and independent trials, only ten passes in ten attempts gave at least 95% posterior probability of a pass rate of 75% or higher. |
+| Evaluation | The authors report 94, 92 and 97 passes per 100 sessions with the baseline, guided and planning configurations, respectively. The reliability criterion held for six, six and seven of ten tasks. On Autoinjector the same configurations passed seven, five and ten times. Elsewhere counts differed by at most one. All 100 planning sessions checked the deadline, while only 18 used the planning tools. Six passing programs integrated equations themselves, which the rules allowed. |
+| Interpretation and limits | The study tested one model and client on familiar problems. The network remained accessible, and the transcript audit omitted tool outputs. The planning instructions and tools changed together, so the comparison cannot establish which change mattered. The authors report that no graded model required a rebuild. Passing establishes neither reproducibility from scratch nor the accuracy of downstream scientific decisions. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2612.39727) — First submission and manuscript version · [Full preprint](https://arxiv.org/pdf/2612.39727v1) — Sections 2.2–2.4 describe grading and skills. Section 3.2 gives the reliability rule. Tables 1–3 and Figures 7–8 show the tasks, pass counts and deadlines. Sections 4–5 and Appendix C report the audit, use of planning tools and limitations. · [Authors’ benchmark documentation](https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/README.md) — Repository layout, mapping from the paper to the files and limits on regenerating results · [Case documentation](https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/cases/README.md) — Golden test sets, the Autoinjector file and the platform dependence of Kuramoto–Sivashinsky trajectories · [Harness documentation](https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/harness/README.md) — Changes for the public repository, study-specific platform and cluster requirements, and documented test failures · [Host grading code](https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/harness/golden_grade.py) — verify_golden, stage and grade_capsule check the test arrays, prepare separate copies and record the external grade. · [Model evaluator](https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/evaluation/evaluate.py) — _compute_array_metrics, _autodiff_sanity and evaluate_model implement thresholds, the gradient check and the conditional rebuild..
+
+Catalog: [A harness for evaluating coding agents that build surrogate models](papers.md#surrogate-agent-harness-paper) · [Surrogate Agent Harness](benchmarks.md#surrogate-agent-harness).
 
 <a id="agentagora"></a>
 
@@ -2926,6 +2980,22 @@ Sources: [arXiv version record](https://arxiv.org/abs/2607.09195) — Authors, v
 
 Catalog: [Toward Auditable AI Scientists: A Hypothesis Evolution Protocol for LLM Agents](papers.md#hypothesis-evolution-protocol).
 
+<a id="tastegap-survivorship"></a>
+
+## Comment on arXiv:2607.01233: Survivorship Bias in Published-Paper Baselines for Research-Idea Distributions
+
+**Version:** arXiv:2609.15996v1, submitted 9 July 2026. **Reading status:** Full text. **Recorded:** 2026-12-27. **Coverage:** Read both pages, Sections 1–3, Figure 1 and the reference to the study under discussion.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The author distinguishes all ideas a researcher considers from those that survive early tests, project decisions and publication. If proposals connecting existing approaches survive less often than others, published papers will underrepresent them even if their category never changes during development. |
+| Evaluation | Figure 1 illustrates a hypothetical initial mix and a published subset after selection. The author proposes collecting first proposals from people and models given the same prior work. Rejected submissions, unused drafts and unfunded proposals could help characterize the missing stages. |
+| Interpretation and limits | The comment accepts the descriptive gap. The example establishes a possible explanation without measuring category-specific publication rates or observing researchers’ first proposals. It cannot determine the size or direction of the actual selection effect. |
+
+Sources: [arXiv submission history](https://arxiv.org/abs/2609.15996) — First submission and version · [Versioned manuscript](https://arxiv.org/pdf/2609.15996v1) — Sections 1–2 distinguish selection from revision and give a counterexample in Figure 1. Section 3 proposes collecting ideas at the same stage. · [Primary HTML text](https://arxiv.org/html/2609.15996v1) — Section 2 and Figure 1 on selection, and Section 3 on comparable inputs.
+
+Catalog: [Comment on arXiv:2607.01233: Survivorship Bias in Published-Paper Baselines for Research-Idea Distributions](papers.md#tastegap-survivorship).
+
 <a id="researchstudio-tool"></a>
 
 ## ResearchStudio-Idea: An Evidence-Grounded Research-Ideation Skill Suite from ML Conference Outcomes
@@ -2957,6 +3027,22 @@ Catalog: [ResearchStudio](tools.md#researchstudio-tool).
 Sources: [Distinct ResearchStudio-Reel preprint](https://arxiv.org/pdf/2607.04438v2) — Sections 2–3 and 6; Tables 1–5; Figures 1–11; Appendices A–G · [Primary identity and revision](https://arxiv.org/abs/2607.04438v2) — Title and submission history.
 
 Catalog: [ResearchStudio](tools.md#researchstudio-tool).
+
+<a id="tastegap"></a>
+
+## Measuring the Gap Between Human and LLM Research Ideas
+
+**Version:** arXiv:2607.01233v1, submitted 1 July 2026. **Reading status:** Full text. **Recorded:** 2026-12-27. **Coverage:** Read all 20 pages, Figures 1–8, Tables 1–11 and Appendices A–E, including the generation and annotation prompts and both context and wording comparisons. Inspected the public dataset card and the generation and labeling scripts.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors used language models to extract a motivation and a method from each published paper and infer which earlier works might have inspired it. They retained 5,994 machine learning conference papers and 5,689 Nature Communications papers with complete outputs and annotations. Nine models each generated one proposal per reconstructed reading list. GPT-5.4-mini assigned one primary label from seven categories for the opportunity and one from seven for the method. The authors compared frequencies, distributional distances and entropy across these labels. |
+| Evaluation | The annotator labeled 12.1% of the published motivations and 47.1–64.2% of the models’ motivations as attempts to connect disconnected literatures or methods. Synthesis or unification was the main contribution in 5.1% of the references and 22.5–38.7% of model proposals. On 1,000 inputs, replacing abstracts with model summaries of the full papers increased the first category from 456 to 551 proposals for Qwen3-8B and from 489 to 521 for DeepSeek-V4-Flash. On all 11,683 inputs, changing the prompt wording reduced the share of proposals linking disconnected work for Qwen3-8B and raised it for DeepSeek-V4-Flash. |
+| Interpretation and limits | The reference distribution reflects work that survived development and publication. Researchers’ initial ideas, discarded alternatives and actual reading histories were unobserved. The design cannot separate generation from this selection process. Two authors checked labels on the same 150 examples used to refine the taxonomy and saw the model’s labels. A difference in category frequencies does not establish inferior quality or predict what interactive agents would generate. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2607.01233) — Title, author list and version date · [Versioned paper](https://arxiv.org/pdf/2607.01233v1) — Sections 3–5 and Figures 1–4 on reconstruction, labeling and results. Limitations and Appendices A–E, especially Table 5 on sample selection, Figures 6–8 on prompts and Tables 9–11 on domain, context and wording comparisons. · [Workshop metadata](https://api2.openreview.net/notes/search?term=Measuring%20the%20Gap%20Between%20Human%20and%20LLM%20Research%20Ideas&limit=15) — OpenReview record 6US7FqgqV9, matching title and authors, COLM 2026 Workshop LM4Sci · [Official workshop call](https://lm4sci.github.io/docs/2026/call-for-papers) — Review procedure and non-archival status · [Pinned IdeaSeed card](https://huggingface.co/datasets/idealand/IdeaSeed/blob/2d44e6eded453f50cc98a2790e0e891fd9a0f7cf/README.md) — Evaluation split, proposal and related works fields, and links to the paper and code · [Pinned TasteGap guide](https://github.com/ziyuuc/TasteGap/blob/c5da2aac43006b723b2fb0d0c8e92e2d42a4501e/README.md) — Data, Generate Ideas and Label Proposals · [Generation script](https://github.com/ziyuuc/TasteGap/blob/c5da2aac43006b723b2fb0d0c8e92e2d42a4501e/generate_ideas.py) — Lines 29–87 and 190–224 on prompt profiles and reading lists. The default profile is specified on line 582. · [Annotation script](https://github.com/ziyuuc/TasteGap/blob/c5da2aac43006b723b2fb0d0c8e92e2d42a4501e/label_research_taste.py) — Lines 45–100 and 250–273 on the two taxonomies and how the prompt presents each proposal..
+
+Catalog: [Measuring the Gap Between Human and LLM Research Ideas](papers.md#tastegap) · [IdeaSeed and TasteGap](benchmarks.md#ideaseed).
 
 <a id="auto-psych-theory-discovery"></a>
 
@@ -3053,6 +3139,22 @@ Catalog: [Empirical Research Assistance: An AI system to help scientists write e
 Sources: [Primary full text](https://arxiv.org/html/2505.13400v1) — Main results and Methods; supplementary laboratory analyses; Extended Data 5; supplementary figure 17.
 
 Catalog: [Robin: A multi-agent system for automating scientific discovery](papers.md#robin).
+
+<a id="graphs-of-research"></a>
+
+## Graphs of Research: Citation Evolution Graphs as Supervision for Research Idea Generation
+
+**Version:** arXiv:2605.14790v1, submitted 14 May 2026. **Reading status:** Full text. **Recorded:** 2026-12-27. **Coverage:** Read all 19 pages, Figures 1–5, Tables 1–8 and Appendices A–G, including the prompt, matched training settings, human scoring protocol and two worked examples.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors follow references back two steps and rank older papers using signals such as citation frequency and section placement in the target paper. A Qwen2.5-7B model learns to predict a problem, prior methods, motivation, proposed method and experiment plan. Training used 498 papers from five venues in 2020–2024. A second model saw the same selected papers without the edge features and predecessor links. The authors reserved 50 papers for validation and 50 from 2025 for testing. |
+| Evaluation | In the three-way tournament, DeepSeek-V3.2-Exp gave the graph model a mean score of 23.42 out of 40, versus 22.46 for the model trained on plain references and 14.12 for the untuned model. The two trained models differed most on significance and clarity. Separately, the graph model ranked first overall against the Si baseline on 31 of 50 papers but won only 4% of novelty comparisons against that baseline. |
+| Interpretation and limits | The time split limits overlap across training and test papers. Both trained models still benefit from hindsight in selecting references. Similarity scores use the best of ten candidates against the known target. Section 4.2 and the recruitment paragraph in Appendix F describe three raters, while Table 6 and the aggregation paragraph specify five. Table 1 also shows more novelty losses than wins against CoI-Agent despite the claim in Section 4.3. The human comparison covered five topics and omitted the matched plain-reference model. |
+
+Sources: [arXiv submission history](https://arxiv.org/abs/2605.14790) — First submission and version · [Versioned manuscript](https://arxiv.org/pdf/2605.14790v1) — Sections 3–4, Figures 2–5 and Tables 1–3 on data construction, baselines and tournaments. Appendices B–F and Tables 4–6 on graph features, the human sample and conflicting rater counts. Section 5 and Appendix F on release claims. · [Primary HTML text](https://arxiv.org/html/2605.14790v1) — Section 4.3 and Table 1 on novelty comparisons. Appendix F on recruitment and aggregation..
+
+Catalog: [Graphs of Research: Citation Evolution Graphs as Supervision for Research Idea Generation](papers.md#graphs-of-research).
 
 <a id="politnuggets"></a>
 

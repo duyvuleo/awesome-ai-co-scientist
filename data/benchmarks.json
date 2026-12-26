@@ -2417,5 +2417,107 @@
     "checked": "2026-12-26",
     "added_on": "2026-12-26",
     "status": "The seed benchmark appears in the CASPER Astro Tools v0.1.0 tag. The scoring code reports answer accuracy and tool recall separately. Four offline answers come from the tools themselves. CAMSPER’s 148-question platform evaluation is separate."
+  },
+  {
+    "id": "evolvingresearch",
+    "name": "EvolvingResearch",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-24",
+    "url": "https://github.com/zjukg/EvolvingResearch",
+    "paper_url": "https://arxiv.org/abs/2612.41016",
+    "summary": "Provides 150 tasks with 543 scripted turns. One asks for a survey of deepfake detection methods, then adds benchmark results and a comparison with field performance. The scorer separates content that should carry over from newly requested or restored material and checks whether the agent drops canceled work. Results combine four kinds of scope change across domains.",
+    "evidence": "project",
+    "tags": [
+      "research-evaluation",
+      "interaction-evaluation",
+      "research-agents",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/zjukg/EvolvingResearch",
+      "https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/README.md",
+      "https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/docs/EVALUATION_DETAILS.md",
+      "https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/eval/scoring.py",
+      "https://arxiv.org/abs/2612.41016",
+      "https://arxiv.org/pdf/2612.41016v1"
+    ],
+    "related": [
+      "evolvingresearch-paper"
+    ],
+    "checked": "2026-12-27",
+    "added_on": "2026-12-27",
+    "status": "Date follows the first preprint. The authors release the task file, judge prompts and scoring code. Users supply complete reports from their own agent at every turn and configure a model endpoint for judging."
+  },
+  {
+    "id": "surrogate-agent-harness",
+    "name": "Surrogate Agent Harness",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-24",
+    "url": "https://github.com/PredictiveScienceLab/surrogate-agent-harness",
+    "paper_url": "https://arxiv.org/abs/2612.39727",
+    "summary": "Provides ten scientific modeling tasks with fixed deadlines, two with tabular data and eight with simulators. A grader outside each agent session loads the submitted model, evaluates predictions on held-out inputs and checks a gradient at one point. Recreating the study requires platform-specific test data. The authors warn that regenerating the chaotic trajectories on another device can materially change the scores.",
+    "evidence": "project",
+    "tags": [
+      "scientific-machine-learning",
+      "research-evaluation",
+      "simulation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/PredictiveScienceLab/surrogate-agent-harness",
+      "https://github.com/PredictiveScienceLab/surrogate-agent-harness/commit/216f5cc364a711adb22b04393573c6f1571fe35d",
+      "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/README.md",
+      "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/cases/README.md",
+      "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/harness/README.md",
+      "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/harness/golden_grade.py",
+      "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/evaluation/evaluate.py",
+      "https://arxiv.org/abs/2612.39727",
+      "https://arxiv.org/pdf/2612.39727v1"
+    ],
+    "related": [
+      "surrogate-agent-harness-paper"
+    ],
+    "checked": "2026-12-27",
+    "added_on": "2026-12-27",
+    "status": "Date refers to the inspected repository snapshot. The authors document four failing tests in the public checkout, three of which need local test arrays. The study used Apple silicon and a Purdue computing cluster. The review did not rerun the benchmark or its tests."
+  },
+  {
+    "id": "ideaseed",
+    "name": "IdeaSeed and TasteGap",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-07-01",
+    "url": "https://huggingface.co/datasets/idealand/IdeaSeed",
+    "paper_url": "https://arxiv.org/abs/2607.01233",
+    "code_url": "https://github.com/ziyuuc/TasteGap",
+    "summary": "IdeaSeed pairs a proposal reconstructed from each published paper with the titles and abstracts of earlier works selected in hindsight. The TasteGap scripts generate proposals and label the kind of research problem and method in each. Researchers can compare distributions of these labels across generators. Agreement with the published distribution alone cannot establish the value of a particular proposal.",
+    "evidence": "project",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "diversity",
+      "code-available"
+    ],
+    "sources": [
+      "https://huggingface.co/datasets/idealand/IdeaSeed",
+      "https://huggingface.co/datasets/idealand/IdeaSeed/blob/2d44e6eded453f50cc98a2790e0e891fd9a0f7cf/README.md",
+      "https://github.com/ziyuuc/TasteGap",
+      "https://github.com/ziyuuc/TasteGap/blob/c5da2aac43006b723b2fb0d0c8e92e2d42a4501e/README.md",
+      "https://github.com/ziyuuc/TasteGap/blob/c5da2aac43006b723b2fb0d0c8e92e2d42a4501e/generate_ideas.py",
+      "https://github.com/ziyuuc/TasteGap/blob/c5da2aac43006b723b2fb0d0c8e92e2d42a4501e/label_research_taste.py",
+      "https://arxiv.org/abs/2607.01233",
+      "https://arxiv.org/pdf/2607.01233v1"
+    ],
+    "related": [
+      "tastegap"
+    ],
+    "checked": "2026-12-27",
+    "added_on": "2026-12-27",
+    "status": "Date refers to the first preprint. Checked the dataset card separately from the public scripts at revision c5da2aac43006b723b2fb0d0c8e92e2d42a4501e. The default detailed prompt specifies lengths absent from the paper’s Figure 6. No proposals were generated or scored."
   }
 ]

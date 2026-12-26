@@ -2,6 +2,11 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-27
+
+- Added six papers with full-text reviews. The reviews cover Ramulus, two studies of idea generation, a comment on publication bias, research report revision and surrogate modeling.
+- Added Ramulus to the systems catalog and capability matrix, plus three benchmarks and the teta-autoresearch tool. The synthesis examines how publication filters affect idea comparisons and how a first attempt informs project selection.
+
 ## 2026-12-26
 
 - Added five full-text reviews covering CAMSPER, CSForge, TIGER, ActLim-Bench and The Implementation Lottery. The synthesis now separates research preferences from novelty and rerunning code from rebuilding an idea.

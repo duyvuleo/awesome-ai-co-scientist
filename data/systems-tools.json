@@ -2620,5 +2620,76 @@
     "checked": "2026-12-26",
     "added_on": "2026-12-26",
     "status": "Zenodo and PyPI date version 0.5.0 to 28 November 2026. PyPI documents the rename from CASPER. The linked Cambridge GitLab revision 41c0f9eb6e3add597706e6813315fc872dd07eb3 still identifies itself as casper-astro-tools 0.4.1."
+  },
+  {
+    "id": "ramulus-system",
+    "name": "Ramulus",
+    "kind": "system",
+    "category": "end-to-end",
+    "year": 2026,
+    "date": "2026-12-26",
+    "url": "https://github.com/MoGuanlin/Ramulus",
+    "paper_url": "https://arxiv.org/abs/2612.41435",
+    "summary": "Separate agents propose claims, build proofs and try to refute them. A program records their evidence in a persistent tree so later agents can revisit earlier branches. The question selection code can recommend an open or disputed question. Users can inspect the underlying checks before choosing which question to pursue.",
+    "evidence": "project",
+    "tags": [
+      "multi-agent",
+      "ideation",
+      "memory",
+      "verification",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/MoGuanlin/Ramulus",
+      "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
+      "https://arxiv.org/abs/2612.41435",
+      "https://arxiv.org/pdf/2612.41435v1",
+      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
+      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md",
+      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/code-map.md",
+      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py",
+      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py",
+      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/prompts/rubric.md",
+      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py",
+      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/question-loop.md"
+    ],
+    "related": [
+      "ramulus"
+    ],
+    "checked": "2026-12-27",
+    "added_on": "2026-12-27",
+    "status": "Date refers to the v1.0 release. Source inspection used commit 8f14e077dc45392cd1d20ea3f7674a469717de46. Agent campaigns require model access and have no default spending cap. The separate proof scripts check numerical steps."
+  },
+  {
+    "id": "teta-autoresearch",
+    "name": "teta-autoresearch",
+    "kind": "tool",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-11",
+    "url": "https://github.com/NatLabRockies/teta-autoresearch",
+    "summary": "A coding agent changes a training script under a time limit. A separate local process scores exported models on held-out data. In an earlier vehicle energy study, the lowest-error model required inputs unavailable during route planning. The authors’ audit shows how deployment constraints can change which model a researcher would choose.",
+    "evidence": "project",
+    "tags": [
+      "autoresearch",
+      "experiment-tracking",
+      "machine-learning",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/NatLabRockies/teta-autoresearch",
+      "https://github.com/NatLabRockies/teta-autoresearch/releases/tag/v0.4.0",
+      "https://github.com/NatLabRockies/teta-autoresearch/blob/3b2459b5c1c972c858b688982f3425a046c5912c/README.md",
+      "https://github.com/NatLabRockies/teta-autoresearch/blob/3b2459b5c1c972c858b688982f3425a046c5912c/harness.py",
+      "https://github.com/NatLabRockies/teta-autoresearch-powertrain",
+      "https://github.com/NatLabRockies/teta-autoresearch-powertrain/blob/e7d29d2210fb5c5be41954c8b21009db385bc254/studies/usrse26-domain-context/README.md",
+      "https://github.com/NatLabRockies/teta-autoresearch-powertrain/blob/e7d29d2210fb5c5be41954c8b21009db385bc254/studies/usrse26-domain-context/audit/results/report.md",
+      "https://www.osti.gov/biblio/17431664",
+      "https://www.osti.gov/servlets/purl/17431664"
+    ],
+    "related": [],
+    "checked": "2026-12-27",
+    "added_on": "2026-12-27",
+    "status": "Version 0.4.0 ships a synthetic example. The linked study used the earlier template tagged v0.1.0 and compared one session per condition. The authors audited their own runs. The conference slides and experiment archive document that case study."
   }
 ]

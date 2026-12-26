@@ -1,14 +1,105 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 202,
-    "system": 34,
-    "tool": 52,
-    "benchmark": 82
+    "paper": 208,
+    "system": 35,
+    "tool": 53,
+    "benchmark": 85
   },
   "works": [
+    {
+      "id": "evolvingresearch-paper",
+      "name": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
+      "date": "2026-12-24",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether research agents retain earlier requirements when a user asks for deeper analysis. A model judge scored consecutive reports against the same continuing criteria. All five models lost ground, with mean declines of 10.40–18.75 points on a 100-point scale. In a separate three-model comparison, restating the full brief at each update narrowed the gap with a fresh session. The scripted tasks span technical surveys and business reports.",
+      "entry_ids": [
+        "evolvingresearch-paper",
+        "evolvingresearch"
+      ],
+      "themes": [
+        "interaction-evaluation",
+        "literature-synthesis",
+        "research-agents",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-27"
+    },
+    {
+      "id": "ramulus",
+      "name": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "date": "2026-12-24",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Agents try the first step of a proposed research question before four model judges assess it. On one topic, the authors report four first steps answered and three questions recommended out of ten. Only two questions belonged to both groups. People selected one for a retrieval study. The reported proofs of a longstanding geometry problem came from separate, human-specified campaigns.",
+      "entry_ids": [
+        "ramulus",
+        "ramulus-system"
+      ],
+      "themes": [
+        "ideation",
+        "mathematics",
+        "memory",
+        "multi-agent",
+        "verification"
+      ],
+      "kinds": [
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "end-to-end"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-27"
+    },
+    {
+      "id": "surrogate-agent-harness-paper",
+      "name": "A harness for evaluating coding agents that build surrogate models",
+      "date": "2026-12-23",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether a coding agent can deliver an accurate, differentiable substitute for a simulator under a deadline. The authors report 283 passes in 300 Claude Code sessions across ten cases and three tool configurations. Only 19 of the 30 combinations of task and tool configuration met their reliability criterion. The largest difference appeared on one case, and the study could not isolate the effect of planning tools from reminders to check the deadline.",
+      "entry_ids": [
+        "surrogate-agent-harness-paper",
+        "surrogate-agent-harness"
+      ],
+      "themes": [
+        "agent-skills",
+        "research-evaluation",
+        "scientific-machine-learning",
+        "simulation"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-27"
+    },
     {
       "id": "agentagora",
       "name": "AgentAgora: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
@@ -1147,6 +1238,33 @@
       ],
       "has_code": true,
       "added_on": "2026-12-15"
+    },
+    {
+      "id": "teta-autoresearch",
+      "name": "teta-autoresearch",
+      "date": "2026-12-11",
+      "year": 2026,
+      "kind": "tool",
+      "summary": "A coding agent changes a training script under a time limit. A separate local process scores exported models on held-out data. In an earlier vehicle energy study, the lowest-error model required inputs unavailable during route planning. The authors’ audit shows how deployment constraints can change which model a researcher would choose.",
+      "entry_ids": [
+        "teta-autoresearch"
+      ],
+      "themes": [
+        "autoresearch",
+        "experiment-tracking",
+        "machine-learning"
+      ],
+      "kinds": [
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-27"
     },
     {
       "id": "figarchitect",
@@ -5033,6 +5151,34 @@
       "added_on": "2026-11-27"
     },
     {
+      "id": "tastegap-survivorship",
+      "name": "Comment on arXiv:2607.01233: Survivorship Bias in Published-Paper Baselines for Research-Idea Distributions",
+      "date": "2026-07-09",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Dahl asks whether publication filters could explain why proposals linking separate strands of work appear more often in model outputs than in published papers. A schematic example shows how the difference could arise even if researchers initially generate the same mix of ideas. The comment proposes giving people and models the same reading lists. It supplies no estimate of how much selection changes the comparison.",
+      "entry_ids": [
+        "tastegap-survivorship"
+      ],
+      "themes": [
+        "human-ai-comparison",
+        "ideation",
+        "research-evaluation",
+        "selection-bias"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "ideation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-27"
+    },
+    {
       "id": "researchstudio-tool",
       "name": "ResearchStudio",
       "date": "2026-07-03",
@@ -5058,6 +5204,37 @@
       ],
       "has_code": true,
       "added_on": "2026-10-22"
+    },
+    {
+      "id": "tastegap",
+      "name": "Measuring the Gap Between Human and LLM Research Ideas",
+      "date": "2026-07-01",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "The authors reconstructed contributions and related reading lists from 11,683 published papers. Nine language models each proposed one idea per list. A model annotator classified 47.1–64.2% of generated motivations as attempts to connect disconnected work, compared with 12.1% of the motivations reconstructed from published papers. The comparison leaves open how frequently researchers consider and discard such ideas before publication.",
+      "entry_ids": [
+        "tastegap",
+        "ideaseed"
+      ],
+      "themes": [
+        "diversity",
+        "human-ai-comparison",
+        "ideation",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark",
+        "ideation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-27"
     },
     {
       "id": "auto-psych-theory-discovery",
@@ -5293,6 +5470,34 @@
       ],
       "has_code": true,
       "added_on": "2026-10-22"
+    },
+    {
+      "id": "graphs-of-research",
+      "name": "Graphs of Research: Citation Evolution Graphs as Supervision for Research Idea Generation",
+      "date": "2026-05-14",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Graphs of Research trains a model to predict a paper’s research idea from older papers, their citation links and where the target paper cites them. A model judge ranked three generators on 50 papers. The graph model placed first 25 times, versus 22 for a model trained on the same references without graph annotations. The task uses information from the finished paper that a researcher proposing new work would lack.",
+      "entry_ids": [
+        "graphs-of-research"
+      ],
+      "themes": [
+        "citation-graphs",
+        "ideation",
+        "research-evaluation",
+        "supervised-fine-tuning"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "ideation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-27"
     },
     {
       "id": "politnuggets",
@@ -7391,6 +7596,265 @@
   ],
   "records": [
     {
+      "id": "ramulus-system",
+      "name": "Ramulus",
+      "kind": "system",
+      "category": "end-to-end",
+      "year": 2026,
+      "date": "2026-12-26",
+      "url": "https://github.com/MoGuanlin/Ramulus",
+      "paper_url": "https://arxiv.org/abs/2612.41435",
+      "summary": "Separate agents propose claims, build proofs and try to refute them. A program records their evidence in a persistent tree so later agents can revisit earlier branches. The question selection code can recommend an open or disputed question. Users can inspect the underlying checks before choosing which question to pursue.",
+      "evidence": "project",
+      "tags": [
+        "multi-agent",
+        "ideation",
+        "memory",
+        "verification",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/MoGuanlin/Ramulus",
+        "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
+        "https://arxiv.org/abs/2612.41435",
+        "https://arxiv.org/pdf/2612.41435v1",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/code-map.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/prompts/rubric.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/question-loop.md"
+      ],
+      "related": [
+        "ramulus"
+      ],
+      "checked": "2026-12-27",
+      "added_on": "2026-12-27",
+      "status": "Date refers to the v1.0 release. Source inspection used commit 8f14e077dc45392cd1d20ea3f7674a469717de46. Agent campaigns require model access and have no default spending cap. The separate proof scripts check numerical steps.",
+      "work_id": "ramulus",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#ramulus-system",
+      "code_links": [
+        "https://github.com/MoGuanlin/Ramulus",
+        "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/code-map.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/prompts/rubric.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/question-loop.md"
+      ]
+    },
+    {
+      "id": "evolvingresearch",
+      "name": "EvolvingResearch",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-24",
+      "url": "https://github.com/zjukg/EvolvingResearch",
+      "paper_url": "https://arxiv.org/abs/2612.41016",
+      "summary": "Provides 150 tasks with 543 scripted turns. One asks for a survey of deepfake detection methods, then adds benchmark results and a comparison with field performance. The scorer separates content that should carry over from newly requested or restored material and checks whether the agent drops canceled work. Results combine four kinds of scope change across domains.",
+      "evidence": "project",
+      "tags": [
+        "research-evaluation",
+        "interaction-evaluation",
+        "research-agents",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/zjukg/EvolvingResearch",
+        "https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/README.md",
+        "https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/docs/EVALUATION_DETAILS.md",
+        "https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/eval/scoring.py",
+        "https://arxiv.org/abs/2612.41016",
+        "https://arxiv.org/pdf/2612.41016v1"
+      ],
+      "related": [
+        "evolvingresearch-paper"
+      ],
+      "checked": "2026-12-27",
+      "added_on": "2026-12-27",
+      "status": "Date follows the first preprint. The authors release the task file, judge prompts and scoring code. Users supply complete reports from their own agent at every turn and configure a model endpoint for judging.",
+      "work_id": "evolvingresearch-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#evolvingresearch",
+      "code_links": [
+        "https://github.com/zjukg/EvolvingResearch",
+        "https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/README.md",
+        "https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/docs/EVALUATION_DETAILS.md",
+        "https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/eval/scoring.py"
+      ]
+    },
+    {
+      "id": "evolvingresearch-paper",
+      "name": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41016",
+      "code_url": "https://github.com/zjukg/EvolvingResearch",
+      "summary": "Tests whether research agents retain earlier requirements when a user asks for deeper analysis. A model judge scored consecutive reports against the same continuing criteria. All five models lost ground, with mean declines of 10.40–18.75 points on a 100-point scale. In a separate three-model comparison, restating the full brief at each update narrowed the gap with a fresh session. The scripted tasks span technical surveys and business reports.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "interaction-evaluation",
+        "research-agents",
+        "literature-synthesis"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.41016",
+        "https://arxiv.org/pdf/2612.41016v1",
+        "https://arxiv.org/html/2612.41016v1",
+        "https://github.com/zjukg/EvolvingResearch",
+        "https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/README.md"
+      ],
+      "related": [
+        "evolvingresearch"
+      ],
+      "checked": "2026-12-27",
+      "added_on": "2026-12-27",
+      "status": "The preprint evaluates five models. The authors added six more to the project leaderboard on 26 December 2026. No journal or proceedings record was verified.",
+      "work_id": "evolvingresearch-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#evolvingresearch-paper",
+      "code_links": [
+        "https://github.com/zjukg/EvolvingResearch",
+        "https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/README.md"
+      ]
+    },
+    {
+      "id": "ramulus",
+      "name": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "kind": "paper",
+      "category": "end-to-end",
+      "year": 2026,
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41435",
+      "code_url": "https://github.com/MoGuanlin/Ramulus",
+      "summary": "Agents try the first step of a proposed research question before four model judges assess it. On one topic, the authors report four first steps answered and three questions recommended out of ten. Only two questions belonged to both groups. People selected one for a retrieval study. The reported proofs of a longstanding geometry problem came from separate, human-specified campaigns.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "multi-agent",
+        "memory",
+        "verification",
+        "mathematics"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.41435",
+        "https://arxiv.org/pdf/2612.41435v1",
+        "https://github.com/MoGuanlin/Ramulus",
+        "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md"
+      ],
+      "related": [
+        "ramulus-system",
+        "ideation-arena",
+        "ideation-execution-gap",
+        "kosmos",
+        "laif-autoresearch"
+      ],
+      "checked": "2026-12-27",
+      "added_on": "2026-12-27",
+      "work_id": "ramulus",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#ramulus",
+      "code_links": [
+        "https://github.com/MoGuanlin/Ramulus",
+        "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md"
+      ]
+    },
+    {
+      "id": "surrogate-agent-harness",
+      "name": "Surrogate Agent Harness",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-24",
+      "url": "https://github.com/PredictiveScienceLab/surrogate-agent-harness",
+      "paper_url": "https://arxiv.org/abs/2612.39727",
+      "summary": "Provides ten scientific modeling tasks with fixed deadlines, two with tabular data and eight with simulators. A grader outside each agent session loads the submitted model, evaluates predictions on held-out inputs and checks a gradient at one point. Recreating the study requires platform-specific test data. The authors warn that regenerating the chaotic trajectories on another device can materially change the scores.",
+      "evidence": "project",
+      "tags": [
+        "scientific-machine-learning",
+        "research-evaluation",
+        "simulation",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/commit/216f5cc364a711adb22b04393573c6f1571fe35d",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/README.md",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/cases/README.md",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/harness/README.md",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/harness/golden_grade.py",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/evaluation/evaluate.py",
+        "https://arxiv.org/abs/2612.39727",
+        "https://arxiv.org/pdf/2612.39727v1"
+      ],
+      "related": [
+        "surrogate-agent-harness-paper"
+      ],
+      "checked": "2026-12-27",
+      "added_on": "2026-12-27",
+      "status": "Date refers to the inspected repository snapshot. The authors document four failing tests in the public checkout, three of which need local test arrays. The study used Apple silicon and a Purdue computing cluster. The review did not rerun the benchmark or its tests.",
+      "work_id": "surrogate-agent-harness-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#surrogate-agent-harness",
+      "code_links": [
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/commit/216f5cc364a711adb22b04393573c6f1571fe35d",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/README.md",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/cases/README.md",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/harness/README.md",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/harness/golden_grade.py",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/evaluation/evaluate.py"
+      ]
+    },
+    {
+      "id": "surrogate-agent-harness-paper",
+      "name": "A harness for evaluating coding agents that build surrogate models",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39727",
+      "code_url": "https://github.com/PredictiveScienceLab/surrogate-agent-harness",
+      "summary": "Tests whether a coding agent can deliver an accurate, differentiable substitute for a simulator under a deadline. The authors report 283 passes in 300 Claude Code sessions across ten cases and three tool configurations. Only 19 of the 30 combinations of task and tool configuration met their reliability criterion. The largest difference appeared on one case, and the study could not isolate the effect of planning tools from reminders to check the deadline.",
+      "evidence": "preprint",
+      "tags": [
+        "scientific-machine-learning",
+        "research-evaluation",
+        "simulation",
+        "agent-skills"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.39727",
+        "https://arxiv.org/pdf/2612.39727v1",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/README.md",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/CITATION.cff"
+      ],
+      "related": [
+        "surrogate-agent-harness",
+        "mle-bench",
+        "paperbench"
+      ],
+      "checked": "2026-12-27",
+      "added_on": "2026-12-27",
+      "work_id": "surrogate-agent-harness-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#surrogate-agent-harness-paper",
+      "code_links": [
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/README.md",
+        "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/CITATION.cff"
+      ]
+    },
+    {
       "id": "agentagora",
       "name": "AgentAgora: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
       "kind": "paper",
@@ -8923,6 +9387,49 @@
         "https://github.com/hypervolve-ai/rsi-compass",
         "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/README.md",
         "https://github.com/hypervolve-ai/rsi-compass/blob/f454e18410cea74191a9cf66df85175c35ef3b6c/leaderboard/README.md"
+      ]
+    },
+    {
+      "id": "teta-autoresearch",
+      "name": "teta-autoresearch",
+      "kind": "tool",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-11",
+      "url": "https://github.com/NatLabRockies/teta-autoresearch",
+      "summary": "A coding agent changes a training script under a time limit. A separate local process scores exported models on held-out data. In an earlier vehicle energy study, the lowest-error model required inputs unavailable during route planning. The authors’ audit shows how deployment constraints can change which model a researcher would choose.",
+      "evidence": "project",
+      "tags": [
+        "autoresearch",
+        "experiment-tracking",
+        "machine-learning",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/NatLabRockies/teta-autoresearch",
+        "https://github.com/NatLabRockies/teta-autoresearch/releases/tag/v0.4.0",
+        "https://github.com/NatLabRockies/teta-autoresearch/blob/3b2459b5c1c972c858b688982f3425a046c5912c/README.md",
+        "https://github.com/NatLabRockies/teta-autoresearch/blob/3b2459b5c1c972c858b688982f3425a046c5912c/harness.py",
+        "https://github.com/NatLabRockies/teta-autoresearch-powertrain",
+        "https://github.com/NatLabRockies/teta-autoresearch-powertrain/blob/e7d29d2210fb5c5be41954c8b21009db385bc254/studies/usrse26-domain-context/README.md",
+        "https://github.com/NatLabRockies/teta-autoresearch-powertrain/blob/e7d29d2210fb5c5be41954c8b21009db385bc254/studies/usrse26-domain-context/audit/results/report.md",
+        "https://www.osti.gov/biblio/17431664",
+        "https://www.osti.gov/servlets/purl/17431664"
+      ],
+      "related": [],
+      "checked": "2026-12-27",
+      "added_on": "2026-12-27",
+      "status": "Version 0.4.0 ships a synthetic example. The linked study used the earlier template tagged v0.1.0 and compared one session per condition. The authors audited their own runs. The conference slides and experiment archive document that case study.",
+      "work_id": "teta-autoresearch",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#teta-autoresearch",
+      "code_links": [
+        "https://github.com/NatLabRockies/teta-autoresearch",
+        "https://github.com/NatLabRockies/teta-autoresearch/releases/tag/v0.4.0",
+        "https://github.com/NatLabRockies/teta-autoresearch/blob/3b2459b5c1c972c858b688982f3425a046c5912c/README.md",
+        "https://github.com/NatLabRockies/teta-autoresearch/blob/3b2459b5c1c972c858b688982f3425a046c5912c/harness.py",
+        "https://github.com/NatLabRockies/teta-autoresearch-powertrain",
+        "https://github.com/NatLabRockies/teta-autoresearch-powertrain/blob/e7d29d2210fb5c5be41954c8b21009db385bc254/studies/usrse26-domain-context/README.md",
+        "https://github.com/NatLabRockies/teta-autoresearch-powertrain/blob/e7d29d2210fb5c5be41954c8b21009db385bc254/studies/usrse26-domain-context/audit/results/report.md"
       ]
     },
     {
@@ -14911,6 +15418,37 @@
       "code_links": []
     },
     {
+      "id": "tastegap-survivorship",
+      "name": "Comment on arXiv:2607.01233: Survivorship Bias in Published-Paper Baselines for Research-Idea Distributions",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-07-09",
+      "url": "https://arxiv.org/abs/2609.15996",
+      "summary": "Dahl asks whether publication filters could explain why proposals linking separate strands of work appear more often in model outputs than in published papers. A schematic example shows how the difference could arise even if researchers initially generate the same mix of ideas. The comment proposes giving people and models the same reading lists. It supplies no estimate of how much selection changes the comparison.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "research-evaluation",
+        "selection-bias",
+        "human-ai-comparison"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2609.15996",
+        "https://arxiv.org/pdf/2609.15996v1",
+        "https://arxiv.org/html/2609.15996v1"
+      ],
+      "related": [
+        "tastegap"
+      ],
+      "checked": "2026-12-27",
+      "added_on": "2026-12-27",
+      "status": "Methodological comment on Measuring the Gap Between Human and LLM Research Ideas. The arXiv record dates the first submission to 9 July 2026.",
+      "work_id": "tastegap-survivorship",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#tastegap-survivorship",
+      "code_links": []
+    },
+    {
       "id": "oceanmind-benchmark",
       "name": "Benchmarking for OceanMind",
       "kind": "benchmark",
@@ -14980,6 +15518,90 @@
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#researchstudio-tool",
       "code_links": [
         "https://github.com/microsoft/ResearchStudio"
+      ]
+    },
+    {
+      "id": "ideaseed",
+      "name": "IdeaSeed and TasteGap",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-07-01",
+      "url": "https://huggingface.co/datasets/idealand/IdeaSeed",
+      "paper_url": "https://arxiv.org/abs/2607.01233",
+      "code_url": "https://github.com/ziyuuc/TasteGap",
+      "summary": "IdeaSeed pairs a proposal reconstructed from each published paper with the titles and abstracts of earlier works selected in hindsight. The TasteGap scripts generate proposals and label the kind of research problem and method in each. Researchers can compare distributions of these labels across generators. Agreement with the published distribution alone cannot establish the value of a particular proposal.",
+      "evidence": "project",
+      "tags": [
+        "ideation",
+        "research-evaluation",
+        "diversity",
+        "code-available"
+      ],
+      "sources": [
+        "https://huggingface.co/datasets/idealand/IdeaSeed",
+        "https://huggingface.co/datasets/idealand/IdeaSeed/blob/2d44e6eded453f50cc98a2790e0e891fd9a0f7cf/README.md",
+        "https://github.com/ziyuuc/TasteGap",
+        "https://github.com/ziyuuc/TasteGap/blob/c5da2aac43006b723b2fb0d0c8e92e2d42a4501e/README.md",
+        "https://github.com/ziyuuc/TasteGap/blob/c5da2aac43006b723b2fb0d0c8e92e2d42a4501e/generate_ideas.py",
+        "https://github.com/ziyuuc/TasteGap/blob/c5da2aac43006b723b2fb0d0c8e92e2d42a4501e/label_research_taste.py",
+        "https://arxiv.org/abs/2607.01233",
+        "https://arxiv.org/pdf/2607.01233v1"
+      ],
+      "related": [
+        "tastegap"
+      ],
+      "checked": "2026-12-27",
+      "added_on": "2026-12-27",
+      "status": "Date refers to the first preprint. Checked the dataset card separately from the public scripts at revision c5da2aac43006b723b2fb0d0c8e92e2d42a4501e. The default detailed prompt specifies lengths absent from the paper’s Figure 6. No proposals were generated or scored.",
+      "work_id": "tastegap",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#ideaseed",
+      "code_links": [
+        "https://github.com/ziyuuc/TasteGap",
+        "https://github.com/ziyuuc/TasteGap/blob/c5da2aac43006b723b2fb0d0c8e92e2d42a4501e/README.md",
+        "https://github.com/ziyuuc/TasteGap/blob/c5da2aac43006b723b2fb0d0c8e92e2d42a4501e/generate_ideas.py",
+        "https://github.com/ziyuuc/TasteGap/blob/c5da2aac43006b723b2fb0d0c8e92e2d42a4501e/label_research_taste.py"
+      ]
+    },
+    {
+      "id": "tastegap",
+      "name": "Measuring the Gap Between Human and LLM Research Ideas",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-07-01",
+      "url": "https://arxiv.org/abs/2607.01233",
+      "code_url": "https://github.com/ziyuuc/TasteGap",
+      "summary": "The authors reconstructed contributions and related reading lists from 11,683 published papers. Nine language models each proposed one idea per list. A model annotator classified 47.1–64.2% of generated motivations as attempts to connect disconnected work, compared with 12.1% of the motivations reconstructed from published papers. The comparison leaves open how frequently researchers consider and discard such ideas before publication.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "research-evaluation",
+        "diversity",
+        "human-ai-comparison"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2607.01233",
+        "https://arxiv.org/pdf/2607.01233v1",
+        "https://arxiv.org/html/2607.01233v1",
+        "https://github.com/ziyuuc/TasteGap",
+        "https://huggingface.co/datasets/idealand/IdeaSeed",
+        "https://api2.openreview.net/notes/search?term=Measuring%20the%20Gap%20Between%20Human%20and%20LLM%20Research%20Ideas&limit=15",
+        "https://lm4sci.github.io/docs/2026/call-for-papers"
+      ],
+      "related": [
+        "ideaseed",
+        "novel-research-ideas-human-study",
+        "ideation-execution-gap",
+        "tastegap-survivorship"
+      ],
+      "checked": "2026-12-27",
+      "added_on": "2026-12-27",
+      "status": "arXiv v1, submitted 1 July 2026. OpenReview lists this work at the non-archival LM4Sci workshop at COLM 2026. No journal or proceedings publication was verified.",
+      "work_id": "tastegap",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#tastegap",
+      "code_links": [
+        "https://github.com/ziyuuc/TasteGap"
       ]
     },
     {
@@ -15300,6 +15922,38 @@
       "code_links": [
         "https://github.com/Future-House/robin"
       ]
+    },
+    {
+      "id": "graphs-of-research",
+      "name": "Graphs of Research: Citation Evolution Graphs as Supervision for Research Idea Generation",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-05-14",
+      "url": "https://arxiv.org/abs/2605.14790",
+      "summary": "Graphs of Research trains a model to predict a paper’s research idea from older papers, their citation links and where the target paper cites them. A model judge ranked three generators on 50 papers. The graph model placed first 25 times, versus 22 for a model trained on the same references without graph annotations. The task uses information from the finished paper that a researcher proposing new work would lack.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "citation-graphs",
+        "supervised-fine-tuning",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2605.14790",
+        "https://arxiv.org/pdf/2605.14790v1",
+        "https://arxiv.org/html/2605.14790v1"
+      ],
+      "related": [
+        "researchagent",
+        "novel-research-ideas-human-study"
+      ],
+      "checked": "2026-12-27",
+      "added_on": "2026-12-27",
+      "status": "The preprint reports conflicting human rater counts. The authors describe plans to release the pipeline. A public implementation and archival publication remain unverified.",
+      "work_id": "graphs-of-research",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#graphs-of-research",
+      "code_links": []
     },
     {
       "id": "politnuggets-benchmark",
@@ -20100,12 +20754,12 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 70
+      "count": 75
     },
     {
       "id": "verification",
       "label": "Verification",
-      "count": 48
+      "count": 49
     },
     {
       "id": "human-ai-collaboration",
@@ -20115,12 +20769,12 @@
     {
       "id": "machine-learning",
       "label": "Machine learning",
-      "count": 32
+      "count": 33
     },
     {
       "id": "multi-agent",
       "label": "Multi-agent systems",
-      "count": 23
+      "count": 24
     },
     {
       "id": "hypothesis-generation",
@@ -20128,14 +20782,14 @@
       "count": 22
     },
     {
-      "id": "provenance",
-      "label": "Provenance",
+      "id": "ideation",
+      "label": "Ideation",
       "count": 22
     },
     {
-      "id": "ideation",
-      "label": "Ideation",
-      "count": 18
+      "id": "provenance",
+      "label": "Provenance",
+      "count": 22
     },
     {
       "id": "physics",
@@ -20218,6 +20872,11 @@
       "count": 10
     },
     {
+      "id": "autoresearch",
+      "label": "Autoresearch",
+      "count": 9
+    },
+    {
       "id": "retrieval",
       "label": "Retrieval",
       "count": 9
@@ -20233,13 +20892,13 @@
       "count": 9
     },
     {
-      "id": "autoresearch",
-      "label": "Autoresearch",
+      "id": "chemistry",
+      "label": "Chemistry",
       "count": 8
     },
     {
-      "id": "chemistry",
-      "label": "Chemistry",
+      "id": "experiment-tracking",
+      "label": "Experiment tracking",
       "count": 8
     },
     {
@@ -20268,8 +20927,8 @@
       "count": 7
     },
     {
-      "id": "experiment-tracking",
-      "label": "Experiment tracking",
+      "id": "mathematics",
+      "label": "Mathematics",
       "count": 7
     },
     {
@@ -20280,11 +20939,6 @@
     {
       "id": "experiment-design",
       "label": "Experiment design",
-      "count": 6
-    },
-    {
-      "id": "mathematics",
-      "label": "Mathematics",
       "count": 6
     },
     {
@@ -20308,6 +20962,11 @@
       "count": 5
     },
     {
+      "id": "literature-synthesis",
+      "label": "Literature synthesis",
+      "count": 5
+    },
+    {
       "id": "paper-generation",
       "label": "Paper writing",
       "count": 5
@@ -20328,6 +20987,16 @@
       "count": 5
     },
     {
+      "id": "simulation",
+      "label": "Simulation",
+      "count": 5
+    },
+    {
+      "id": "agent-skills",
+      "label": "Agent skills",
+      "count": 4
+    },
+    {
       "id": "biology",
       "label": "Biology",
       "count": 4
@@ -20335,11 +21004,6 @@
     {
       "id": "experience-reuse",
       "label": "Experience reuse",
-      "count": 4
-    },
-    {
-      "id": "literature-synthesis",
-      "label": "Literature synthesis",
       "count": 4
     },
     {
@@ -20353,18 +21017,13 @@
       "count": 4
     },
     {
-      "id": "simulation",
-      "label": "Simulation",
-      "count": 4
-    },
-    {
-      "id": "agent-skills",
-      "label": "Agent skills",
+      "id": "astrophysics",
+      "label": "Astrophysics",
       "count": 3
     },
     {
-      "id": "astrophysics",
-      "label": "Astrophysics",
+      "id": "citation-graphs",
+      "label": "Citation graphs",
       "count": 3
     },
     {
@@ -20453,6 +21112,11 @@
       "count": 3
     },
     {
+      "id": "research-agents",
+      "label": "Research agents",
+      "count": 3
+    },
+    {
       "id": "research-workflows",
       "label": "Research workflows",
       "count": 3
@@ -20530,11 +21194,6 @@
     {
       "id": "calibration",
       "label": "Calibration",
-      "count": 2
-    },
-    {
-      "id": "citation-graphs",
-      "label": "Citation graphs",
       "count": 2
     },
     {
@@ -20633,6 +21292,11 @@
       "count": 2
     },
     {
+      "id": "human-ai-comparison",
+      "label": "Human ai comparison",
+      "count": 2
+    },
+    {
       "id": "human-annotations",
       "label": "Human annotations",
       "count": 2
@@ -20648,6 +21312,11 @@
       "count": 2
     },
     {
+      "id": "interaction-evaluation",
+      "label": "Interaction evaluation",
+      "count": 2
+    },
+    {
       "id": "iterative-improvement",
       "label": "Iterative improvement",
       "count": 2
@@ -20660,6 +21329,11 @@
     {
       "id": "manuscript-evaluation",
       "label": "Manuscript evaluation",
+      "count": 2
+    },
+    {
+      "id": "memory",
+      "label": "Memory",
       "count": 2
     },
     {
@@ -20705,11 +21379,6 @@
     {
       "id": "report-writing",
       "label": "Report writing",
-      "count": 2
-    },
-    {
-      "id": "research-agents",
-      "label": "Research agents",
       "count": 2
     },
     {
@@ -20760,6 +21429,11 @@
     {
       "id": "scientific-judgment",
       "label": "Scientific judgment",
+      "count": 2
+    },
+    {
+      "id": "selection-bias",
+      "label": "Selection bias",
       "count": 2
     },
     {
@@ -21048,6 +21722,11 @@
       "count": 1
     },
     {
+      "id": "diversity",
+      "label": "Diversity",
+      "count": 1
+    },
+    {
       "id": "document-parsing",
       "label": "Document parsing",
       "count": 1
@@ -21253,11 +21932,6 @@
       "count": 1
     },
     {
-      "id": "interaction-evaluation",
-      "label": "Interaction evaluation",
-      "count": 1
-    },
-    {
       "id": "interpretability",
       "label": "Interpretability",
       "count": 1
@@ -21350,11 +22024,6 @@
     {
       "id": "measurement-noise",
       "label": "Measurement noise",
-      "count": 1
-    },
-    {
-      "id": "memory",
-      "label": "Memory",
       "count": 1
     },
     {
@@ -21708,6 +22377,11 @@
       "count": 1
     },
     {
+      "id": "scientific-machine-learning",
+      "label": "Scientific machine learning",
+      "count": 1
+    },
+    {
       "id": "scientific-optimization",
       "label": "Scientific optimization",
       "count": 1
@@ -21760,11 +22434,6 @@
     {
       "id": "search",
       "label": "Search",
-      "count": 1
-    },
-    {
-      "id": "selection-bias",
-      "label": "Selection bias",
       "count": 1
     },
     {
@@ -21835,6 +22504,11 @@
     {
       "id": "submission-metadata",
       "label": "Submission metadata",
+      "count": 1
+    },
+    {
+      "id": "supervised-fine-tuning",
+      "label": "Supervised fine tuning",
       "count": 1
     },
     {
@@ -22460,6 +23134,28 @@
       ]
     },
     {
+      "source": "graphs-of-research",
+      "target": "novel-research-ideas-human-study",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "graphs-of-research",
+          "novel-research-ideas-human-study"
+        ]
+      ]
+    },
+    {
+      "source": "graphs-of-research",
+      "target": "researchagent",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "graphs-of-research",
+          "researchagent"
+        ]
+      ]
+    },
+    {
       "source": "gwagent",
       "target": "gwskills",
       "kind": "catalog-related",
@@ -22520,6 +23216,17 @@
     },
     {
       "source": "ideation-arena",
+      "target": "ramulus",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ideation-arena",
+          "ramulus"
+        ]
+      ]
+    },
+    {
+      "source": "ideation-arena",
       "target": "researchagent",
       "kind": "catalog-related",
       "entry_pairs": [
@@ -22575,12 +23282,56 @@
     },
     {
       "source": "ideation-execution-gap",
+      "target": "ramulus",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ideation-execution-gap",
+          "ramulus"
+        ]
+      ]
+    },
+    {
+      "source": "ideation-execution-gap",
       "target": "rtaste-paper",
       "kind": "catalog-related",
       "entry_pairs": [
         [
           "ideation-execution-gap",
           "rtaste-paper"
+        ]
+      ]
+    },
+    {
+      "source": "ideation-execution-gap",
+      "target": "tastegap",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ideation-execution-gap",
+          "tastegap"
+        ]
+      ]
+    },
+    {
+      "source": "kosmos",
+      "target": "ramulus",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "kosmos",
+          "ramulus"
+        ]
+      ]
+    },
+    {
+      "source": "laif-autoresearch",
+      "target": "ramulus",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "laif-autoresearch",
+          "ramulus"
         ]
       ]
     },
@@ -22651,6 +23402,28 @@
       ]
     },
     {
+      "source": "mle-bench",
+      "target": "surrogate-agent-harness-paper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "mle-bench",
+          "surrogate-agent-harness-paper"
+        ]
+      ]
+    },
+    {
+      "source": "novel-research-ideas-human-study",
+      "target": "tastegap",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "novel-research-ideas-human-study",
+          "tastegap"
+        ]
+      ]
+    },
+    {
       "source": "paperanchor",
       "target": "paperorchestra",
       "kind": "catalog-related",
@@ -22658,6 +23431,17 @@
         [
           "paperanchor",
           "paperorchestra"
+        ]
+      ]
+    },
+    {
+      "source": "paperbench",
+      "target": "surrogate-agent-harness-paper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "paperbench",
+          "surrogate-agent-harness-paper"
         ]
       ]
     },
@@ -22750,6 +23534,17 @@
         [
           "stormdesk",
           "virtual-lab"
+        ]
+      ]
+    },
+    {
+      "source": "tastegap",
+      "target": "tastegap-survivorship",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "tastegap",
+          "tastegap-survivorship"
         ]
       ]
     }
@@ -25417,6 +26212,104 @@
         }
       ],
       "checked": "2026-12-26"
+    },
+    {
+      "system_id": "ramulus-system",
+      "short_name": "Ramulus",
+      "dimensions": {
+        "human_involvement": {
+          "text": "People supplied the topic, selected a question to pursue, chose accepted sources and wrote or approved each problem statement. The direct geometry problem included suggested proof directions.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.41435v1"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "Agents survey prior work, propose a first step and conjecture, then attempt it. Four judges assess the question with this evidence. Users choose which question to pursue.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.41435v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "One agent runs the initial experiment for an empirical question and a second repeats it. The selected retrieval study expanded from 512 queries to 1,670 and examined three encoders.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.41435v1"
+          ]
+        },
+        "memory": {
+          "text": "A file-based tree preserves claims, evidence, checks and cross-branch dependencies. Corrections become new nodes. A later campaign can reuse selected claims from an earlier tree.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.41435v1"
+          ]
+        },
+        "verification": {
+          "text": "The engine records a checker’s verdict and can assign repairs. Closure requires a completed, accepted proof with the designated claim identifier. The question scorer can still recommend an open or disputed question.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py",
+            "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py",
+            "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py"
+          ]
+        },
+        "available_code": {
+          "text": "The repository supplies a question loop, campaign engine, prompts and separate programs for checking numerical steps in two proofs. Live agents require Codex CLI and model access.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
+            "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
+            "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "Ten questions from one topic included eight theoretical comparisons between one agent and short campaigns. People selected one question for a retrieval study. Separate campaigns addressed one geometry problem.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.41435v1"
+          ]
+        }
+      },
+      "limitations": "The short campaigns used more agent tasks. Model judgments and selected examples leave the value of the ranking procedure uncertain. The study did not follow a system-generated question through to closure.",
+      "checked": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.41435v1",
+          "label": "Ramulus v1",
+          "locator": "Sections 2.1–2.5 and Figures 2–3 describe agents and the question loop. Sections 3.1–3.5, Remark 1, Tables 1–2 and Appendices A, C and E cover the proof campaigns and checks. Section 4, Tables 3–4, Figure 9 and Appendix D give the scoring and first attempts. Sections 5–7 and Figure 10 distinguish the retrieval study, human choices and limitations."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
+          "label": "Ramulus v1.0",
+          "locator": "Release date, proof documents, source package and verification programs"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
+          "label": "Project README",
+          "locator": "How it works, setup requirements, approval and spending limits"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md",
+          "label": "Delaunay proof guide",
+          "locator": "Theorem statements and the scope of the 14 numerical verification programs"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py",
+          "label": "First-attempt code",
+          "locator": "status, checks_passed and Explorer.audit distinguish a checked answer, a disputed result and a conjecture alone."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py",
+          "label": "Question assessment code",
+          "locator": "aggregate, finished and deliverable_text distinguish scores, vetoes and recommendation status from resolution."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py",
+          "label": "Campaign engine",
+          "locator": "Engine._transition and _finalize validate and journal tree changes. _record_check assigns revisions and close_campaign checks claim identifiers and recorded verdicts."
+        }
+      ]
     }
   ]
 }

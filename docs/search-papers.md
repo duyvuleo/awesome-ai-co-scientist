@@ -932,3 +932,13 @@ The search window ran from 17 December through 26 December at 11:27 UTC. Scienti
 The two search families recovered [CAMSPER](https://arxiv.org/abs/2612.39236) and [CSForge](https://arxiv.org/abs/2612.35575), respectively. Cambridge’s [public astronomy package](https://doi.org/10.5281/zenodo.24623880) includes [AstroToolBench](https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/blob/main/bench/README.md). Its offline tasks differ from the platform paper’s questions, which the authors supply on request. A public release of CSForge’s task environments remains unverified.
 
 The backlog review covered [TIGER](https://arxiv.org/abs/2611.02234), [ActLim-Bench](https://arxiv.org/abs/2610.23038) and [The Implementation Lottery](https://arxiv.org/abs/2607.26587). The first two studies evaluate proposals before execution. The third holds the proposed approaches fixed and varies their implementation.
+
+## 2026-12-27 — Which ideas reach the next stage?
+
+The search covered 17 December through 26 December at 22:04 UTC. Scientific discovery returned 116 first submissions and 196 records in the update window. Auto-research returned 21 and 37. Both submission counts reconciled and both update searches crossed the start date. The union contained 223 papers. Direct and original-day searches recovered eleven controls, two with supplemental terms.
+
+The latest submission and update from those two families remained at 17:42 and 18:07 UTC on 24 December. A citation search from [Ideation Arena](https://arxiv.org/abs/2608.29696) found [Ramulus](https://arxiv.org/abs/2612.41435), submitted at 18:57 UTC that day. Both original-day queries missed it. A supplementary search including “sustained research” recovered it. This find leaves coverage after 18:07 UTC unconfirmed.
+
+The review of [TasteGap](https://arxiv.org/abs/2607.01233) led to [Dahl’s comment](https://arxiv.org/abs/2609.15996) on the comparison with published work. [Graphs of Research](https://arxiv.org/abs/2605.14790) uses the target paper’s own citation patterns. Its human rater counts conflict. The backlog also yielded [EvolvingResearch](https://arxiv.org/abs/2612.41016) and [the surrogate modeling study](https://arxiv.org/abs/2612.39727).
+
+A separate search for applications of auto-research found a [vehicle energy presentation](https://www.osti.gov/servlets/purl/17431664). Slide 14 links the [experiment template](https://github.com/NatLabRockies/teta-autoresearch) and the [study archive](https://github.com/NatLabRockies/teta-autoresearch-powertrain). The archive pins an earlier version than the current general-purpose template. The presentation is supporting evidence for the tool.

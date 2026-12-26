@@ -2,7 +2,7 @@
 
 [← Overview](../README.md) · [Research synthesis](research-synthesis.md) · [Local reproducibility reports](reproducibility.md)
 
-**34 systems · Sources reviewed 2026-12-26.** Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.
+**35 systems · Sources reviewed 2026-12-27.** Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.
 
 Each cell cites a paper, project document, or inspected code section. Numbered sources and evidence notes appear below each system. The matrix does not assign an overall ranking.
 
@@ -14,6 +14,7 @@ Rows follow release dates, newest first; year-only records follow dated records 
 
 | System | Human involvement | Hypothesis generation | Experiment execution | Memory |
 | --- | --- | --- | --- | --- |
+| [Ramulus](#ramulus-system)<br>2026-12-26 | People supplied the topic, selected a question to pursue, chose accepted sources and wrote or approved each problem statement. The direct geometry problem included suggested proof directions. [1](#ramulus-system-sources) | Agents survey prior work, propose a first step and conjecture, then attempt it. Four judges assess the question with this evidence. Users choose which question to pursue. [1](#ramulus-system-sources) | One agent runs the initial experiment for an empirical question and a second repeats it. The selected retrieval study expanded from 512 queries to 1,670 and examined three encoders. [1](#ramulus-system-sources) | A file-based tree preserves claims, evidence, checks and cross-branch dependencies. Corrections become new nodes. A later campaign can reuse selected claims from an earlier tree. [1](#ramulus-system-sources) |
 | [DeePTB-Pilot](#deeptb-pilot-system)<br>2026-12-15 | The researcher sets the objective and can review the workflow and parameters. The authors retain expert responsibility for the choice of functional, pseudopotentials, basis and other foundational approximations. [1](#deeptb-pilot-system-sources) | The paper shows diagnosis of suspect results and assessment of scaling relationships in a specified materials problem. It does not evaluate open-ended generation of research hypotheses. [1](#deeptb-pilot-system-sources) | A dependency graph coordinates local or remote simulation steps. Diagnostic checks can trigger parameter refinement and re-execution of an affected calculation. [1](#deeptb-pilot-system-sources) | The runtime persists workflow state, job logs and result records. The documented workspace supports resuming work and inspecting earlier outputs. [2](#deeptb-pilot-system-sources) |
 | [Syxplain](#syxplain-system)<br>2026-11-25 | A researcher supplies a table, defines the target and features, and can provide literature or request web retrieval. The report presents conflicts for review. [1](#syxplain-system-sources) | The agent proposes formulas and chooses features, operators and transformations for symbolic regression. Its search tools withhold the law catalogue and the literature gathered during the run. [1](#syxplain-system-sources) | Numerical routines fit candidate formulas, launch PySR searches and use SINDy for rate equations. The system can integrate a candidate rate law to check whether the simulated trajectory diverges. [1](#syxplain-system-sources) | A discovery session keeps a model registry, search records and a notebook of agent observations for the current analysis. [2](#syxplain-system-sources) |
 | [DiscoveryRSI](#discoveryrsi-system)<br>2026-10-16 | Researchers supply domain evidence; human reviewers assess proposals. Independent scientific validation remains necessary. [1](#discoveryrsi-system-sources) | Evolutionary search develops proposals through revision, repair, crossover, and restart. [1](#discoveryrsi-system-sources) | Compiles selected plans into Harbor tasks; readiness and execution checks are separate from scientific validation. [1](#discoveryrsi-system-sources) | Versioned hypothesis graphs link evidence, revisions, contributor histories, and execution records. [1](#discoveryrsi-system-sources) |
@@ -53,6 +54,7 @@ Rows follow release dates, newest first; year-only records follow dated records 
 
 | System | Verification | Available code | Evaluation setting |
 | --- | --- | --- | --- |
+| [Ramulus](#ramulus-system)<br>2026-12-26 | The engine records a checker’s verdict and can assign repairs. Closure requires a completed, accepted proof with the designated claim identifier. The question scorer can still recommend an open or disputed question. [7,6,5](#ramulus-system-sources) | The repository supplies a question loop, campaign engine, prompts and separate programs for checking numerical steps in two proofs. Live agents require Codex CLI and model access. [2,3,4](#ramulus-system-sources) | Ten questions from one topic included eight theoretical comparisons between one agent and short campaigns. People selected one question for a retrieval study. Separate campaigns addressed one geometry problem. [1](#ramulus-system-sources) |
 | [DeePTB-Pilot](#deeptb-pilot-system)<br>2026-12-15 | Checks compare physical observables with expected behavior. Figure 2 shows an apparent gap shrinking after a band crossing was sampled more densely. [1](#deeptb-pilot-system-sources) | The official repository supplies a backend, scientific tool interfaces, plugins and documentation for running the workflow locally or remotely. [2](#deeptb-pilot-system-sources) | The authors studied nanotube band gaps and transport in simulation. Results cover 569 nanotubes in the atlas and 102 structures in the low-temperature device analysis. [1](#deeptb-pilot-system-sources) |
 | [Syxplain](#syxplain-system)<br>2026-11-25 | The selector checks ordinary equations against context and literature before ranking eligible fits by cross-validation. A separate report compares the recommendation with held-out performance and other evidence. Warnings do not override the choice. [3](#syxplain-system-sources) | The MIT repository provides the agent backend, web interface, PySR worker, local Slurm emulator and documentation for REST and MCP clients. Full analyses require access to a language model. [4](#syxplain-system-sources) | The authors demonstrate two targets on one synthetic coating line, phosphorus estimation on 119 soil samples and one-step temperature prediction at one river gauge. The supplement includes an additional soil run. [1](#syxplain-system-sources) |
 | [DiscoveryRSI](#discoveryrsi-system)<br>2026-10-16 | Blinded critique and development-set checks; independent calibration of automated scientific scores remains pending. [1](#discoveryrsi-system-sources) | Public harness, adapters, role prompts, replay store, benchmark runner, and model checkpoint; private campaign traces excluded. [2,3,4](#discoveryrsi-system-sources) | Life-science evaluations and a battery extension; automated scoring, human proposal review, and retrospective literature matching. [1](#discoveryrsi-system-sources) |
@@ -89,6 +91,34 @@ Rows follow release dates, newest first; year-only records follow dated records 
 | [Coscientist](#coscientist-system)<br>2023 | Reports measured reaction products, lookup-table yield optimization, and cloud-lab quality-control failures. [1](#coscientist-system-sources) | Supporting data and simplified implementation are public; Apache 2.0 with Commons Clause restricts commercial use. [2](#coscientist-system-sources) | Six chemistry and automation tasks, including physical synthesis and optimization over previously measured reaction datasets. [1](#coscientist-system-sources) |
 
 ## Evidence notes
+
+<a id="ramulus-system"></a>
+
+### Ramulus
+
+[Catalog entry](systems.md#ramulus-system) · Source check: 2026-12-27.
+
+The short campaigns used more agent tasks. Model judgments and selected examples leave the value of the ranking procedure uncertain. The study did not follow a system-generated question through to closure.
+
+| Dimension | Evidence basis | Sources |
+| --- | --- | --- |
+| Human involvement | Paper report | [1](https://arxiv.org/pdf/2612.41435v1) |
+| Hypothesis generation | Paper report | [1](https://arxiv.org/pdf/2612.41435v1) |
+| Experiment execution | Paper report | [1](https://arxiv.org/pdf/2612.41435v1) |
+| Memory | Paper report | [1](https://arxiv.org/pdf/2612.41435v1) |
+| Verification | Code inspection | [7](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py) · [6](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py) · [5](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py) |
+| Available code | Project documentation | [2](https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0) · [3](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md) · [4](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md) |
+| Evaluation setting | Paper report | [1](https://arxiv.org/pdf/2612.41435v1) |
+
+<a id="ramulus-system-sources"></a>
+
+1. [Ramulus v1](https://arxiv.org/pdf/2612.41435v1) — Sections 2.1–2.5 and Figures 2–3 describe agents and the question loop. Sections 3.1–3.5, Remark 1, Tables 1–2 and Appendices A, C and E cover the proof campaigns and checks. Section 4, Tables 3–4, Figure 9 and Appendix D give the scoring and first attempts. Sections 5–7 and Figure 10 distinguish the retrieval study, human choices and limitations..
+2. [Ramulus v1.0](https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0) — Release date, proof documents, source package and verification programs.
+3. [Project README](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md) — How it works, setup requirements, approval and spending limits.
+4. [Delaunay proof guide](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md) — Theorem statements and the scope of the 14 numerical verification programs.
+5. [First-attempt code](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py) — status, checks_passed and Explorer.audit distinguish a checked answer, a disputed result and a conjecture alone..
+6. [Question assessment code](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py) — aggregate, finished and deliverable_text distinguish scores, vetoes and recommendation status from resolution..
+7. [Campaign engine](https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py) — Engine._transition and _finalize validate and journal tree changes. _record_check assigns revisions and close_campaign checks claim identifiers and recorded verdicts..
 
 <a id="deeptb-pilot-system"></a>
 

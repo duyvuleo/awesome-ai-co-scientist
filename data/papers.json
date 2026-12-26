@@ -5762,5 +5762,197 @@
     "checked": "2026-12-26",
     "added_on": "2026-12-26",
     "status": "The v2 arXiv supplement includes scripts for analyzing saved outcomes. Generating fresh programs requires external model access and benchmark data."
+  },
+  {
+    "id": "ramulus",
+    "name": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "kind": "paper",
+    "category": "end-to-end",
+    "year": 2026,
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.41435",
+    "code_url": "https://github.com/MoGuanlin/Ramulus",
+    "summary": "Agents try the first step of a proposed research question before four model judges assess it. On one topic, the authors report four first steps answered and three questions recommended out of ten. Only two questions belonged to both groups. People selected one for a retrieval study. The reported proofs of a longstanding geometry problem came from separate, human-specified campaigns.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "multi-agent",
+      "memory",
+      "verification",
+      "mathematics"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.41435",
+      "https://arxiv.org/pdf/2612.41435v1",
+      "https://github.com/MoGuanlin/Ramulus",
+      "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
+      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
+      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md"
+    ],
+    "related": [
+      "ramulus-system",
+      "ideation-arena",
+      "ideation-execution-gap",
+      "kosmos",
+      "laif-autoresearch"
+    ],
+    "checked": "2026-12-27",
+    "added_on": "2026-12-27"
+  },
+  {
+    "id": "evolvingresearch-paper",
+    "name": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.41016",
+    "code_url": "https://github.com/zjukg/EvolvingResearch",
+    "summary": "Tests whether research agents retain earlier requirements when a user asks for deeper analysis. A model judge scored consecutive reports against the same continuing criteria. All five models lost ground, with mean declines of 10.40–18.75 points on a 100-point scale. In a separate three-model comparison, restating the full brief at each update narrowed the gap with a fresh session. The scripted tasks span technical surveys and business reports.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "interaction-evaluation",
+      "research-agents",
+      "literature-synthesis"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.41016",
+      "https://arxiv.org/pdf/2612.41016v1",
+      "https://arxiv.org/html/2612.41016v1",
+      "https://github.com/zjukg/EvolvingResearch",
+      "https://github.com/zjukg/EvolvingResearch/blob/1dd796fdb6433070ab76a3c42eb59b9d06048e8e/README.md"
+    ],
+    "related": [
+      "evolvingresearch"
+    ],
+    "checked": "2026-12-27",
+    "added_on": "2026-12-27",
+    "status": "The preprint evaluates five models. The authors added six more to the project leaderboard on 26 December 2026. No journal or proceedings record was verified."
+  },
+  {
+    "id": "surrogate-agent-harness-paper",
+    "name": "A harness for evaluating coding agents that build surrogate models",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.39727",
+    "code_url": "https://github.com/PredictiveScienceLab/surrogate-agent-harness",
+    "summary": "Tests whether a coding agent can deliver an accurate, differentiable substitute for a simulator under a deadline. The authors report 283 passes in 300 Claude Code sessions across ten cases and three tool configurations. Only 19 of the 30 combinations of task and tool configuration met their reliability criterion. The largest difference appeared on one case, and the study could not isolate the effect of planning tools from reminders to check the deadline.",
+    "evidence": "preprint",
+    "tags": [
+      "scientific-machine-learning",
+      "research-evaluation",
+      "simulation",
+      "agent-skills"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.39727",
+      "https://arxiv.org/pdf/2612.39727v1",
+      "https://github.com/PredictiveScienceLab/surrogate-agent-harness",
+      "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/README.md",
+      "https://github.com/PredictiveScienceLab/surrogate-agent-harness/blob/216f5cc364a711adb22b04393573c6f1571fe35d/CITATION.cff"
+    ],
+    "related": [
+      "surrogate-agent-harness",
+      "mle-bench",
+      "paperbench"
+    ],
+    "checked": "2026-12-27",
+    "added_on": "2026-12-27"
+  },
+  {
+    "id": "tastegap-survivorship",
+    "name": "Comment on arXiv:2607.01233: Survivorship Bias in Published-Paper Baselines for Research-Idea Distributions",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-07-09",
+    "url": "https://arxiv.org/abs/2609.15996",
+    "summary": "Dahl asks whether publication filters could explain why proposals linking separate strands of work appear more often in model outputs than in published papers. A schematic example shows how the difference could arise even if researchers initially generate the same mix of ideas. The comment proposes giving people and models the same reading lists. It supplies no estimate of how much selection changes the comparison.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "selection-bias",
+      "human-ai-comparison"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2609.15996",
+      "https://arxiv.org/pdf/2609.15996v1",
+      "https://arxiv.org/html/2609.15996v1"
+    ],
+    "related": [
+      "tastegap"
+    ],
+    "checked": "2026-12-27",
+    "added_on": "2026-12-27",
+    "status": "Methodological comment on Measuring the Gap Between Human and LLM Research Ideas. The arXiv record dates the first submission to 9 July 2026."
+  },
+  {
+    "id": "tastegap",
+    "name": "Measuring the Gap Between Human and LLM Research Ideas",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-07-01",
+    "url": "https://arxiv.org/abs/2607.01233",
+    "code_url": "https://github.com/ziyuuc/TasteGap",
+    "summary": "The authors reconstructed contributions and related reading lists from 11,683 published papers. Nine language models each proposed one idea per list. A model annotator classified 47.1–64.2% of generated motivations as attempts to connect disconnected work, compared with 12.1% of the motivations reconstructed from published papers. The comparison leaves open how frequently researchers consider and discard such ideas before publication.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "diversity",
+      "human-ai-comparison"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2607.01233",
+      "https://arxiv.org/pdf/2607.01233v1",
+      "https://arxiv.org/html/2607.01233v1",
+      "https://github.com/ziyuuc/TasteGap",
+      "https://huggingface.co/datasets/idealand/IdeaSeed",
+      "https://api2.openreview.net/notes/search?term=Measuring%20the%20Gap%20Between%20Human%20and%20LLM%20Research%20Ideas&limit=15",
+      "https://lm4sci.github.io/docs/2026/call-for-papers"
+    ],
+    "related": [
+      "ideaseed",
+      "novel-research-ideas-human-study",
+      "ideation-execution-gap",
+      "tastegap-survivorship"
+    ],
+    "checked": "2026-12-27",
+    "added_on": "2026-12-27",
+    "status": "arXiv v1, submitted 1 July 2026. OpenReview lists this work at the non-archival LM4Sci workshop at COLM 2026. No journal or proceedings publication was verified."
+  },
+  {
+    "id": "graphs-of-research",
+    "name": "Graphs of Research: Citation Evolution Graphs as Supervision for Research Idea Generation",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-05-14",
+    "url": "https://arxiv.org/abs/2605.14790",
+    "summary": "Graphs of Research trains a model to predict a paper’s research idea from older papers, their citation links and where the target paper cites them. A model judge ranked three generators on 50 papers. The graph model placed first 25 times, versus 22 for a model trained on the same references without graph annotations. The task uses information from the finished paper that a researcher proposing new work would lack.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "citation-graphs",
+      "supervised-fine-tuning",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2605.14790",
+      "https://arxiv.org/pdf/2605.14790v1",
+      "https://arxiv.org/html/2605.14790v1"
+    ],
+    "related": [
+      "researchagent",
+      "novel-research-ideas-human-study"
+    ],
+    "checked": "2026-12-27",
+    "added_on": "2026-12-27",
+    "status": "The preprint reports conflicting human rater counts. The authors describe plans to release the pipeline. A public implementation and archival publication remain unverified."
   }
 ]
