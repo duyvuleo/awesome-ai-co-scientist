@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 197,
-    "system": 33,
-    "tool": 51,
-    "benchmark": 81
+    "paper": 202,
+    "system": 34,
+    "tool": 52,
+    "benchmark": 82
   },
   "works": [
     {
@@ -64,6 +64,40 @@
       ],
       "has_code": false,
       "added_on": "2026-12-25"
+    },
+    {
+      "id": "camsper",
+      "name": "CAMSPER: a governed agentic AI platform for data-intensive science",
+      "date": "2026-12-23",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "CAMSPER lets research teams decide which documents, models and computing resources an agent can use. The authors tested nine models with and without project retrieval and tools. On 142 questions scored in both settings, their main local model improved from 58 to 111 correct answers. Access rules and missing responses changed which questions counted for each model, limiting comparisons across models.",
+      "entry_ids": [
+        "camsper",
+        "camsper-astro-tools",
+        "camsper-system"
+      ],
+      "themes": [
+        "astronomy",
+        "human-in-the-loop",
+        "literature-retrieval",
+        "memory",
+        "retrieval",
+        "tool-use"
+      ],
+      "kinds": [
+        "paper",
+        "system",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-26"
     },
     {
       "id": "selectively-blinded-reanalyses",
@@ -271,6 +305,34 @@
       ],
       "has_code": false,
       "added_on": "2026-12-23"
+    },
+    {
+      "id": "csforge",
+      "name": "CSForge: Towards Autonomous Construction of Verifiable Environments for Computer Science Research Agents",
+      "date": "2026-12-21",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "CSForge turns papers and their code into tasks that ask agents to improve on reproduced baselines. A task design agent screens papers, checks the scoring rules for shortcuts and builds an executable environment. Of 280 papers sampled after screening, 243 yielded runnable environments and 224 passed expert review. The authors evaluated solvers on a further selection of 49 tasks that excluded unstable baselines and tasks neither screening model could run.",
+      "entry_ids": [
+        "csforge"
+      ],
+      "themes": [
+        "benchmark-construction",
+        "code-generation",
+        "reproduction",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-26"
     },
     {
       "id": "bolebench",
@@ -3205,6 +3267,33 @@
       "added_on": "2026-11-09"
     },
     {
+      "id": "astrotoolbench",
+      "name": "AstroToolBench",
+      "date": "2026-11-01",
+      "year": 2026,
+      "kind": "benchmark",
+      "summary": "Tests whether an agent selects astronomy tools, chains calls and reports checkable answers. The authors separate 73 offline tasks from eight live tasks. Offline replay can reject valid calls when arguments differ from recorded requests. In the authors’ single run of gpt-oss-120b, all three wrong answers occurred on tasks with missing recordings. The tasks were written with the tool descriptions in view.",
+      "entry_ids": [
+        "astrotoolbench"
+      ],
+      "themes": [
+        "astronomy",
+        "research-evaluation",
+        "tool-use"
+      ],
+      "kinds": [
+        "benchmark"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-26"
+    },
+    {
       "id": "confirm",
       "name": "CONFIRM: Governing Scientific Reporting for Trustworthy Agentic Neuroimaging",
       "date": "2026-11-01",
@@ -3238,6 +3327,34 @@
       ],
       "has_code": true,
       "added_on": "2026-11-17"
+    },
+    {
+      "id": "tiger",
+      "name": "TIGER: Learning from Researcher Taste to Generate Tailored Research Ideas",
+      "date": "2026-11-01",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "TIGER learns what individual researchers prefer in a proposal. A separate reward model for each rater guides an idea generator that also receives feedback on scientific quality. Two researchers chose their respective generators over GPT-4.1 in 19 and 17 of 30 comparisons. Only model judges compared generators trained for different raters. The study leaves open whether people benefit from matching the generator to their own ratings.",
+      "entry_ids": [
+        "tiger"
+      ],
+      "themes": [
+        "human-evaluation",
+        "ideation",
+        "preference-learning",
+        "reinforcement-learning"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "ideation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-26"
     },
     {
       "id": "evidence-view-gaming",
@@ -4260,6 +4377,34 @@
       "added_on": "2026-10-23"
     },
     {
+      "id": "actlim-bench",
+      "name": "Where Research Ideation Begins: Forward-Citation Supervision for Actionable Limitation Generation",
+      "date": "2026-10-16",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "ActLim-8B learns to identify specific weaknesses that later papers tried to address. It proposes three limitations using only the source abstract, introduction and conclusion. On 1,512 held-out NLP papers, its graded recall was 0.452 versus 0.262 for the strongest zero-shot baseline. Giving a fixed idea generator one of these limitations improved human ratings of relevance and specificity. The study found no clear gain in novelty or feasibility.",
+      "entry_ids": [
+        "actlim-bench"
+      ],
+      "themes": [
+        "citation-graphs",
+        "ideation",
+        "research-evaluation",
+        "temporal-split"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "ideation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-26"
+    },
+    {
       "id": "physclosurebench",
       "name": "PhysClosureBench",
       "date": "2026-10-15",
@@ -4830,6 +4975,34 @@
       ],
       "has_code": true,
       "added_on": "2026-11-26"
+    },
+    {
+      "id": "implementation-lottery",
+      "name": "The Implementation Lottery: Auditing Idea Reliability in Automated Research",
+      "date": "2026-07-29",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether a research agent can expect the same gain when it rebuilds a winning idea. The authors fixed four approaches per task and compared selected code with fresh implementations on the same test split. Across 18 tabular classification tasks, the primary tests found no clear advantage for averaging scores when choosing an approach. A secondary comparison favored reusing selected code on average, with much smaller gains on the median task.",
+      "entry_ids": [
+        "implementation-lottery"
+      ],
+      "themes": [
+        "autoresearch",
+        "machine-learning",
+        "reproducibility",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-26"
     },
     {
       "id": "hypothesis-evolution-protocol",
@@ -7282,6 +7455,38 @@
       "code_links": []
     },
     {
+      "id": "camsper",
+      "name": "CAMSPER: a governed agentic AI platform for data-intensive science",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39236",
+      "summary": "CAMSPER lets research teams decide which documents, models and computing resources an agent can use. The authors tested nine models with and without project retrieval and tools. On 142 questions scored in both settings, their main local model improved from 58 to 111 correct answers. Access rules and missing responses changed which questions counted for each model, limiting comparisons across models.",
+      "evidence": "preprint",
+      "tags": [
+        "astronomy",
+        "tool-use",
+        "human-in-the-loop",
+        "retrieval"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.39236",
+        "https://arxiv.org/pdf/2612.39236v1",
+        "https://camsper.ast.cam.ac.uk/"
+      ],
+      "related": [
+        "camsper-system",
+        "camsper-astro-tools"
+      ],
+      "checked": "2026-12-26",
+      "added_on": "2026-12-26",
+      "status": "The authors offer the evaluation questions, answer keys and scoring scripts on request. The separate public astronomy package has its own benchmark.",
+      "work_id": "camsper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#camsper",
+      "code_links": []
+    },
+    {
       "id": "selectively-blinded-reanalyses",
       "name": "Replications and specification range analyses with selectively blinded AI agents",
       "kind": "paper",
@@ -7609,6 +7814,40 @@
       "status": "arXiv v1, submitted 21 December 2026. The authors report submission to Artificial Intelligence for the Earth Systems. Journal publication and a public release of the study materials remain unverified.",
       "work_id": "thunderstorm-weight-editing",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#thunderstorm-weight-editing",
+      "code_links": []
+    },
+    {
+      "id": "csforge",
+      "name": "CSForge: Towards Autonomous Construction of Verifiable Environments for Computer Science Research Agents",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35575",
+      "summary": "CSForge turns papers and their code into tasks that ask agents to improve on reproduced baselines. A task design agent screens papers, checks the scoring rules for shortcuts and builds an executable environment. Of 280 papers sampled after screening, 243 yielded runnable environments and 224 passed expert review. The authors evaluated solvers on a further selection of 49 tasks that excluded unstable baselines and tasks neither screening model could run.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "benchmark-construction",
+        "reproduction",
+        "code-generation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.35575",
+        "https://arxiv.org/pdf/2612.35575v1",
+        "https://arxiv.org/html/2612.35575v1",
+        "https://api2.openreview.net/notes/search?term=CSForge&limit=15"
+      ],
+      "related": [
+        "mlrc-bench",
+        "airs-bench-paper",
+        "paperbench"
+      ],
+      "checked": "2026-12-26",
+      "added_on": "2026-12-26",
+      "status": "arXiv v1, submitted 21 December 2026. OpenReview lists a matching ICLR 2027 submission. The authors describe plans to release the pipeline and task collection. A public release and archival publication remain unverified.",
+      "work_id": "csforge",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#csforge",
       "code_links": []
     },
     {
@@ -9825,6 +10064,47 @@
       "code_links": []
     },
     {
+      "id": "camsper-astro-tools",
+      "name": "CAMSPER Astro Tools",
+      "kind": "tool",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-11-28",
+      "url": "https://doi.org/10.5281/zenodo.24623880",
+      "paper_url": "https://arxiv.org/abs/2612.39236",
+      "code_url": "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools",
+      "summary": "Gives agents and scripts a common way to query astronomy archives, search papers, plan observations and inspect local Gaia and WEAVE files. Researchers can use Python, the command line or a Model Context Protocol server. Calculators work offline. Live archive searches depend on external services. The package covers the public astronomy tools within CAMSPER.",
+      "evidence": "project",
+      "tags": [
+        "astronomy",
+        "tool-use",
+        "code-available",
+        "literature-retrieval"
+      ],
+      "sources": [
+        "https://doi.org/10.5281/zenodo.24623880",
+        "https://pypi.org/pypi/camsper-astro-tools/0.5.0/json",
+        "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools",
+        "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/raw/41c0f9eb6e3add597706e6813315fc872dd07eb3/README.md",
+        "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/raw/41c0f9eb6e3add597706e6813315fc872dd07eb3/src/casper_astro_tools/__init__.py",
+        "https://arxiv.org/abs/2612.39236",
+        "https://camsper.ast.cam.ac.uk/"
+      ],
+      "related": [
+        "camsper",
+        "camsper-system",
+        "astrotoolbench"
+      ],
+      "checked": "2026-12-26",
+      "added_on": "2026-12-26",
+      "status": "Zenodo and PyPI date version 0.5.0 to 28 November 2026. PyPI documents the rename from CASPER. The linked Cambridge GitLab revision 41c0f9eb6e3add597706e6813315fc872dd07eb3 still identifies itself as casper-astro-tools 0.4.1.",
+      "work_id": "camsper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#camsper-astro-tools",
+      "code_links": [
+        "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools"
+      ]
+    },
+    {
       "id": "launderbench",
       "name": "LaunderBench",
       "kind": "benchmark",
@@ -12004,6 +12284,40 @@
       ]
     },
     {
+      "id": "astrotoolbench",
+      "name": "AstroToolBench",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-11-01",
+      "url": "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/blob/main/bench/README.md",
+      "summary": "Tests whether an agent selects astronomy tools, chains calls and reports checkable answers. The authors separate 73 offline tasks from eight live tasks. Offline replay can reject valid calls when arguments differ from recorded requests. In the authors’ single run of gpt-oss-120b, all three wrong answers occurred on tasks with missing recordings. The tasks were written with the tool descriptions in view.",
+      "evidence": "project",
+      "tags": [
+        "astronomy",
+        "research-evaluation",
+        "tool-use",
+        "code-available"
+      ],
+      "sources": [
+        "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/blob/main/bench/README.md",
+        "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/tags/v0.1.0",
+        "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/raw/v0.1.0/bench/README.md",
+        "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/raw/41c0f9eb6e3add597706e6813315fc872dd07eb3/bench/README.md",
+        "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/raw/41c0f9eb6e3add597706e6813315fc872dd07eb3/src/casper_astro_tools/bench.py",
+        "https://pypi.org/pypi/camsper-astro-tools/0.5.0/json"
+      ],
+      "related": [
+        "camsper-astro-tools"
+      ],
+      "checked": "2026-12-26",
+      "added_on": "2026-12-26",
+      "status": "The seed benchmark appears in the CASPER Astro Tools v0.1.0 tag. The scoring code reports answer accuracy and tool recall separately. Four offline answers come from the tools themselves. CAMSPER’s 148-question platform evaluation is separate.",
+      "work_id": "astrotoolbench",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#astrotoolbench",
+      "code_links": []
+    },
+    {
       "id": "confirm-tool",
       "name": "CONFIRM (scientific reporting)",
       "kind": "tool",
@@ -12129,6 +12443,39 @@
         "https://github.com/yuxiangwei0808/CONFIRM",
         "https://github.com/yuxiangwei0808/CONFIRM/releases/tag/v0.1.1"
       ]
+    },
+    {
+      "id": "tiger",
+      "name": "TIGER: Learning from Researcher Taste to Generate Tailored Research Ideas",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-11-01",
+      "url": "https://arxiv.org/abs/2611.02234",
+      "summary": "TIGER learns what individual researchers prefer in a proposal. A separate reward model for each rater guides an idea generator that also receives feedback on scientific quality. Two researchers chose their respective generators over GPT-4.1 in 19 and 17 of 30 comparisons. Only model judges compared generators trained for different raters. The study leaves open whether people benefit from matching the generator to their own ratings.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "human-evaluation",
+        "preference-learning",
+        "reinforcement-learning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.02234",
+        "https://arxiv.org/pdf/2611.02234v1",
+        "https://api2.openreview.net/notes/search?term=TIGER%3A+Learning+from+Researcher+Taste&limit=10"
+      ],
+      "related": [
+        "ideation-arena",
+        "researchagent",
+        "scimon"
+      ],
+      "checked": "2026-12-26",
+      "added_on": "2026-12-26",
+      "status": "OpenReview lists an ICLR 2027 submission. Archival publication and a public implementation remain unverified.",
+      "work_id": "tiger",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#tiger",
+      "code_links": []
     },
     {
       "id": "evidence-view-gaming",
@@ -13582,6 +13929,39 @@
       "code_links": []
     },
     {
+      "id": "actlim-bench",
+      "name": "Where Research Ideation Begins: Forward-Citation Supervision for Actionable Limitation Generation",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-10-16",
+      "url": "https://arxiv.org/abs/2610.23038",
+      "summary": "ActLim-8B learns to identify specific weaknesses that later papers tried to address. It proposes three limitations using only the source abstract, introduction and conclusion. On 1,512 held-out NLP papers, its graded recall was 0.452 versus 0.262 for the strongest zero-shot baseline. Giving a fixed idea generator one of these limitations improved human ratings of relevance and specificity. The study found no clear gain in novelty or feasibility.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "research-evaluation",
+        "citation-graphs",
+        "temporal-split"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2610.23038",
+        "https://arxiv.org/pdf/2610.23038v1",
+        "https://arxiv.org/html/2610.23038v1"
+      ],
+      "related": [
+        "scimon",
+        "researchagent",
+        "ideation-execution-gap"
+      ],
+      "checked": "2026-12-26",
+      "added_on": "2026-12-26",
+      "status": "arXiv v1, submitted 16 October 2026. The authors plan to release the ActLim-Bench data and code upon publication. No archival publication or public release was verified.",
+      "work_id": "actlim-bench",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#actlim-bench",
+      "code_links": []
+    },
+    {
       "id": "physclosurebench",
       "name": "PhysClosureBench",
       "kind": "benchmark",
@@ -14463,6 +14843,43 @@
         "https://github.com/pachterlab/paperpush/blob/879e4c0ca148127f3c45f48c5006190bf88c7faf/pyproject.toml",
         "https://github.com/pachterlab/paperpush/blob/d17a0efef5f5e2617a8fcb90302a776ba49d6da8/pyproject.toml"
       ]
+    },
+    {
+      "id": "implementation-lottery",
+      "name": "The Implementation Lottery: Auditing Idea Reliability in Automated Research",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-07-29",
+      "url": "https://arxiv.org/abs/2607.26587",
+      "summary": "Tests whether a research agent can expect the same gain when it rebuilds a winning idea. The authors fixed four approaches per task and compared selected code with fresh implementations on the same test split. Across 18 tabular classification tasks, the primary tests found no clear advantage for averaging scores when choosing an approach. A secondary comparison favored reusing selected code on average, with much smaller gains on the median task.",
+      "evidence": "preprint",
+      "tags": [
+        "autoresearch",
+        "research-evaluation",
+        "reproducibility",
+        "machine-learning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2607.26587",
+        "https://arxiv.org/pdf/2607.26587v2",
+        "https://arxiv.org/src/2607.26587v2/anc/ImplementationLottery/README.md",
+        "https://arxiv.org/src/2607.26587v2/anc/ImplementationLottery/docs/aistats2027_extension_protocol.md",
+        "https://arxiv.org/src/2607.26587v2/anc/ImplementationLottery/scripts/analyze_aistats_extension.py",
+        "https://arxiv.org/src/2607.26587v2/anc/ImplementationLottery/scripts/analyze_premium_robustness.py"
+      ],
+      "related": [
+        "ideation-execution-gap",
+        "ai-scientist",
+        "ai-scientist-v2",
+        "agent-laboratory"
+      ],
+      "checked": "2026-12-26",
+      "added_on": "2026-12-26",
+      "status": "The v2 arXiv supplement includes scripts for analyzing saved outcomes. Generating fresh programs requires external model access and benchmark data.",
+      "work_id": "implementation-lottery",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#implementation-lottery",
+      "code_links": []
     },
     {
       "id": "hypothesis-evolution-protocol",
@@ -15912,6 +16329,40 @@
         "https://github.com/zou-group/BVSR",
         "https://github.com/zou-group/BVSR/blob/188a59b90cc3e78e8b8e846f501dc84081f8aac9/README.md"
       ]
+    },
+    {
+      "id": "camsper-system",
+      "name": "CAMSPER",
+      "kind": "system",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026",
+      "url": "https://camsper.ast.cam.ac.uk/",
+      "paper_url": "https://arxiv.org/abs/2612.39236",
+      "summary": "Cambridge hosts a research assistant that searches project sources, calls specialist tools and prepares computing jobs under each user’s permissions. Researchers can inspect cited passages and approve actions such as job submission. Access requires registration. The paper evaluates answers to prepared questions and leaves the reliability of long research projects open.",
+      "evidence": "project",
+      "tags": [
+        "astronomy",
+        "human-in-the-loop",
+        "tool-use",
+        "memory"
+      ],
+      "sources": [
+        "https://camsper.ast.cam.ac.uk/",
+        "https://arxiv.org/abs/2612.39236",
+        "https://arxiv.org/pdf/2612.39236v1",
+        "https://pypi.org/pypi/camsper-astro-tools/0.5.0/json"
+      ],
+      "related": [
+        "camsper",
+        "camsper-astro-tools"
+      ],
+      "checked": "2026-12-26",
+      "added_on": "2026-12-26",
+      "status": "The hosted service requires registration. Its public release day and a source distribution for the complete platform were unverified.",
+      "work_id": "camsper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#camsper-system",
+      "code_links": []
     },
     {
       "id": "claim-evidence-checker",
@@ -19649,7 +20100,7 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 66
+      "count": 70
     },
     {
       "id": "verification",
@@ -19664,7 +20115,7 @@
     {
       "id": "machine-learning",
       "label": "Machine learning",
-      "count": 31
+      "count": 32
     },
     {
       "id": "multi-agent",
@@ -19682,19 +20133,29 @@
       "count": 22
     },
     {
+      "id": "ideation",
+      "label": "Ideation",
+      "count": 18
+    },
+    {
       "id": "physics",
       "label": "Physics",
       "count": 18
     },
     {
-      "id": "ideation",
-      "label": "Ideation",
-      "count": 16
-    },
-    {
       "id": "research-memory",
       "label": "Research memory",
       "count": 14
+    },
+    {
+      "id": "tool-use",
+      "label": "Tool use",
+      "count": 14
+    },
+    {
+      "id": "human-evaluation",
+      "label": "Human evaluation",
+      "count": 13
     },
     {
       "id": "llm-judge",
@@ -19705,11 +20166,6 @@
       "id": "multidisciplinary",
       "label": "Multidisciplinary",
       "count": 13
-    },
-    {
-      "id": "human-evaluation",
-      "label": "Human evaluation",
-      "count": 12
     },
     {
       "id": "scientific-coding",
@@ -19732,11 +20188,6 @@
       "count": 12
     },
     {
-      "id": "tool-use",
-      "label": "Tool use",
-      "count": 12
-    },
-    {
       "id": "evaluation",
       "label": "Evaluation",
       "count": 11
@@ -19744,6 +20195,11 @@
     {
       "id": "experimentation",
       "label": "Experimentation",
+      "count": 11
+    },
+    {
+      "id": "reproducibility",
+      "label": "Reproducibility",
       "count": 11
     },
     {
@@ -19757,14 +20213,14 @@
       "count": 10
     },
     {
-      "id": "reproducibility",
-      "label": "Reproducibility",
-      "count": 10
-    },
-    {
       "id": "research-integrity",
       "label": "Research integrity",
       "count": 10
+    },
+    {
+      "id": "retrieval",
+      "label": "Retrieval",
+      "count": 9
     },
     {
       "id": "scientific-modeling",
@@ -19775,6 +20231,11 @@
       "id": "statistical-inference",
       "label": "Statistical inference",
       "count": 9
+    },
+    {
+      "id": "autoresearch",
+      "label": "Autoresearch",
+      "count": 8
     },
     {
       "id": "chemistry",
@@ -19802,16 +20263,6 @@
       "count": 8
     },
     {
-      "id": "retrieval",
-      "label": "Retrieval",
-      "count": 8
-    },
-    {
-      "id": "autoresearch",
-      "label": "Autoresearch",
-      "count": 7
-    },
-    {
       "id": "code-execution",
       "label": "Code execution",
       "count": 7
@@ -19837,6 +20288,16 @@
       "count": 6
     },
     {
+      "id": "reproduction",
+      "label": "Reproduction",
+      "count": 6
+    },
+    {
+      "id": "astronomy",
+      "label": "Astronomy",
+      "count": 5
+    },
+    {
       "id": "formal-verification",
       "label": "Formal verification",
       "count": 5
@@ -19852,8 +20313,8 @@
       "count": 5
     },
     {
-      "id": "reproduction",
-      "label": "Reproduction",
+      "id": "reinforcement-learning",
+      "label": "Reinforcement learning",
       "count": 5
     },
     {
@@ -19887,11 +20348,6 @@
       "count": 4
     },
     {
-      "id": "reinforcement-learning",
-      "label": "Reinforcement learning",
-      "count": 4
-    },
-    {
       "id": "scientific-workflows",
       "label": "Scientific workflows",
       "count": 4
@@ -19904,11 +20360,6 @@
     {
       "id": "agent-skills",
       "label": "Agent skills",
-      "count": 3
-    },
-    {
-      "id": "astronomy",
-      "label": "Astronomy",
       "count": 3
     },
     {
@@ -19942,6 +20393,11 @@
       "count": 3
     },
     {
+      "id": "human-in-the-loop",
+      "label": "Human in the loop",
+      "count": 3
+    },
+    {
       "id": "hypothesis",
       "label": "Hypothesis",
       "count": 3
@@ -19954,6 +20410,11 @@
     {
       "id": "latex",
       "label": "LaTeX",
+      "count": 3
+    },
+    {
+      "id": "literature-retrieval",
+      "label": "Literature retrieval",
       "count": 3
     },
     {
@@ -20004,6 +20465,11 @@
     {
       "id": "scientific-discovery",
       "label": "Scientific discovery",
+      "count": 3
+    },
+    {
+      "id": "temporal-split",
+      "label": "Temporal split",
       "count": 3
     },
     {
@@ -20067,6 +20533,11 @@
       "count": 2
     },
     {
+      "id": "citation-graphs",
+      "label": "Citation graphs",
+      "count": 2
+    },
+    {
       "id": "citations",
       "label": "Citations",
       "count": 2
@@ -20074,6 +20545,11 @@
     {
       "id": "claim-verification",
       "label": "Claim verification",
+      "count": 2
+    },
+    {
+      "id": "code-generation",
+      "label": "Code generation",
       "count": 2
     },
     {
@@ -20162,11 +20638,6 @@
       "count": 2
     },
     {
-      "id": "human-in-the-loop",
-      "label": "Human in the loop",
-      "count": 2
-    },
-    {
       "id": "human-oversight",
       "label": "Human oversight",
       "count": 2
@@ -20184,11 +20655,6 @@
     {
       "id": "literature-extraction",
       "label": "Literature extraction",
-      "count": 2
-    },
-    {
-      "id": "literature-retrieval",
-      "label": "Literature retrieval",
       "count": 2
     },
     {
@@ -20219,6 +20685,11 @@
     {
       "id": "orchestration",
       "label": "Orchestration",
+      "count": 2
+    },
+    {
+      "id": "preference-learning",
+      "label": "Preference learning",
       "count": 2
     },
     {
@@ -20309,11 +20780,6 @@
     {
       "id": "taxonomy",
       "label": "Taxonomy",
-      "count": 2
-    },
-    {
-      "id": "temporal-split",
-      "label": "Temporal split",
       "count": 2
     },
     {
@@ -20432,6 +20898,11 @@
       "count": 1
     },
     {
+      "id": "benchmark-construction",
+      "label": "Benchmark construction",
+      "count": 1
+    },
+    {
       "id": "benchmark-generation",
       "label": "Benchmark generation",
       "count": 1
@@ -20462,11 +20933,6 @@
       "count": 1
     },
     {
-      "id": "citation-graphs",
-      "label": "Citation graphs",
-      "count": 1
-    },
-    {
       "id": "citation-provenance",
       "label": "Citation provenance",
       "count": 1
@@ -20484,11 +20950,6 @@
     {
       "id": "climate-science",
       "label": "Climate science",
-      "count": 1
-    },
-    {
-      "id": "code-generation",
-      "label": "Code generation",
       "count": 1
     },
     {
@@ -20892,6 +21353,11 @@
       "count": 1
     },
     {
+      "id": "memory",
+      "label": "Memory",
+      "count": 1
+    },
+    {
       "id": "method-generation",
       "label": "Method generation",
       "count": 1
@@ -21044,11 +21510,6 @@
     {
       "id": "predictive-evaluation",
       "label": "Predictive evaluation",
-      "count": 1
-    },
-    {
-      "id": "preference-learning",
-      "label": "Preference learning",
       "count": 1
     },
     {
@@ -21511,6 +21972,39 @@
       ]
     },
     {
+      "source": "actlim-bench",
+      "target": "ideation-execution-gap",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "actlim-bench",
+          "ideation-execution-gap"
+        ]
+      ]
+    },
+    {
+      "source": "actlim-bench",
+      "target": "researchagent",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "actlim-bench",
+          "researchagent"
+        ]
+      ]
+    },
+    {
+      "source": "actlim-bench",
+      "target": "scimon",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "actlim-bench",
+          "scimon"
+        ]
+      ]
+    },
+    {
       "source": "agent-laboratory",
       "target": "alphaideabench-paper",
       "kind": "catalog-related",
@@ -21518,6 +22012,17 @@
         [
           "agent-laboratory",
           "alphaideabench-paper"
+        ]
+      ]
+    },
+    {
+      "source": "agent-laboratory",
+      "target": "implementation-lottery",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "agent-laboratory",
+          "implementation-lottery"
         ]
       ]
     },
@@ -21648,6 +22153,17 @@
     },
     {
       "source": "ai-scientist",
+      "target": "implementation-lottery",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ai-scientist",
+          "implementation-lottery"
+        ]
+      ]
+    },
+    {
+      "source": "ai-scientist",
       "target": "measure-first",
       "kind": "catalog-related",
       "entry_pairs": [
@@ -21681,6 +22197,17 @@
     },
     {
       "source": "ai-scientist-v2",
+      "target": "implementation-lottery",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ai-scientist-v2",
+          "implementation-lottery"
+        ]
+      ]
+    },
+    {
+      "source": "ai-scientist-v2",
       "target": "measure-first",
       "kind": "catalog-related",
       "entry_pairs": [
@@ -21709,6 +22236,17 @@
         [
           "aide-tool",
           "measure-first"
+        ]
+      ]
+    },
+    {
+      "source": "airs-bench-paper",
+      "target": "csforge",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "airs-bench-paper",
+          "csforge"
         ]
       ]
     },
@@ -21753,6 +22291,17 @@
         [
           "approval-is-not-discovery",
           "ideation-execution-gap"
+        ]
+      ]
+    },
+    {
+      "source": "astrotoolbench",
+      "target": "camsper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "astrotoolbench",
+          "camsper-astro-tools"
         ]
       ]
     },
@@ -21830,6 +22379,28 @@
         [
           "core-bench",
           "limited-numerical-evidence"
+        ]
+      ]
+    },
+    {
+      "source": "csforge",
+      "target": "mlrc-bench",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "csforge",
+          "mlrc-bench"
+        ]
+      ]
+    },
+    {
+      "source": "csforge",
+      "target": "paperbench",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "csforge",
+          "paperbench"
         ]
       ]
     },
@@ -21981,6 +22552,28 @@
       ]
     },
     {
+      "source": "ideation-arena",
+      "target": "tiger",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ideation-arena",
+          "tiger"
+        ]
+      ]
+    },
+    {
+      "source": "ideation-execution-gap",
+      "target": "implementation-lottery",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ideation-execution-gap",
+          "implementation-lottery"
+        ]
+      ]
+    },
+    {
       "source": "ideation-execution-gap",
       "target": "rtaste-paper",
       "kind": "catalog-related",
@@ -22102,6 +22695,17 @@
       ]
     },
     {
+      "source": "researchagent",
+      "target": "tiger",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "researchagent",
+          "tiger"
+        ]
+      ]
+    },
+    {
       "source": "scienceagentbench",
       "target": "sciprogrambench",
       "kind": "catalog-related",
@@ -22124,6 +22728,17 @@
         [
           "scienceboard",
           "sciencecua"
+        ]
+      ]
+    },
+    {
+      "source": "scimon",
+      "target": "tiger",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "scimon",
+          "tiger"
         ]
       ]
     },
@@ -24727,6 +25342,81 @@
         }
       ],
       "checked": "2026-12-22"
+    },
+    {
+      "system_id": "camsper-system",
+      "short_name": "CAMSPER",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Project owners choose permitted resources. Researchers review proposed jobs and confirm changes in the built-in interface. External clients handle their own confirmations.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.39236v1"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The authors describe planning tool calls and answering research questions. They do not establish a procedure for generating and comparing competing hypotheses.",
+          "basis": "not-established",
+          "sources": [
+            "https://arxiv.org/pdf/2612.39236v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "Approved jobs can run locally, in a sandbox, on CAMCEADHUB or through Slurm. The system can submit and monitor processing jobs for authorized users.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.39236v1"
+          ]
+        },
+        "memory": {
+          "text": "Project verifiers accept facts and decisions with their reasons and alternatives. Temporary context expires. Users can review proposed lessons before sharing them.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.39236v1"
+          ]
+        },
+        "verification": {
+          "text": "The chat checks whether cited passages support answers. Logs preserve tool calls and approvals. The authors scored evaluation answers against prepared keys.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.39236v1"
+          ]
+        },
+        "available_code": {
+          "text": "The public astronomy package provides calculators, archive access and tools for local files. The hosted service requires registration. A release of the full platform source remains unverified.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://camsper.ast.cam.ac.uk/",
+            "https://pypi.org/pypi/camsper-astro-tools/0.5.0/json"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "Nine models answered questions with and without retrieval and tools. Of 148 prepared questions, 52 to 142 contributed paired scores per model.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.39236v1"
+          ]
+        }
+      },
+      "limitations": "Account permissions, unconfirmed outbound requests and model fallbacks affected coverage. These paired question scores cannot rank models on a common test set or establish discovery quality.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.39236v1",
+          "label": "CAMSPER v1",
+          "locator": "Sections 2–6, Figure 1 and Tables 1–2 on roles, approvals, retrieval and computing. Section 7 on project memory. Sections 8–9 and Figure 2 on deployments, paired questions and exclusions. Section 11 and Data Availability on access."
+        },
+        {
+          "url": "https://camsper.ast.cam.ac.uk/",
+          "label": "University of Cambridge project page",
+          "locator": "How it works, Open tools, registration and access conditions"
+        },
+        {
+          "url": "https://pypi.org/pypi/camsper-astro-tools/0.5.0/json",
+          "label": "PyPI release metadata and documentation",
+          "locator": "Version 0.5.0 description, tool groups, name change, public benchmark and upload dates"
+        }
+      ],
+      "checked": "2026-12-26"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-24",
+  "reviewed": "2026-12-26",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -2590,6 +2590,81 @@
         }
       ],
       "checked": "2026-12-22"
+    },
+    {
+      "system_id": "camsper-system",
+      "short_name": "CAMSPER",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Project owners choose permitted resources. Researchers review proposed jobs and confirm changes in the built-in interface. External clients handle their own confirmations.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.39236v1"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The authors describe planning tool calls and answering research questions. They do not establish a procedure for generating and comparing competing hypotheses.",
+          "basis": "not-established",
+          "sources": [
+            "https://arxiv.org/pdf/2612.39236v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "Approved jobs can run locally, in a sandbox, on CAMCEADHUB or through Slurm. The system can submit and monitor processing jobs for authorized users.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.39236v1"
+          ]
+        },
+        "memory": {
+          "text": "Project verifiers accept facts and decisions with their reasons and alternatives. Temporary context expires. Users can review proposed lessons before sharing them.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.39236v1"
+          ]
+        },
+        "verification": {
+          "text": "The chat checks whether cited passages support answers. Logs preserve tool calls and approvals. The authors scored evaluation answers against prepared keys.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.39236v1"
+          ]
+        },
+        "available_code": {
+          "text": "The public astronomy package provides calculators, archive access and tools for local files. The hosted service requires registration. A release of the full platform source remains unverified.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://camsper.ast.cam.ac.uk/",
+            "https://pypi.org/pypi/camsper-astro-tools/0.5.0/json"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "Nine models answered questions with and without retrieval and tools. Of 148 prepared questions, 52 to 142 contributed paired scores per model.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.39236v1"
+          ]
+        }
+      },
+      "limitations": "Account permissions, unconfirmed outbound requests and model fallbacks affected coverage. These paired question scores cannot rank models on a common test set or establish discovery quality.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.39236v1",
+          "label": "CAMSPER v1",
+          "locator": "Sections 2–6, Figure 1 and Tables 1–2 on roles, approvals, retrieval and computing. Section 7 on project memory. Sections 8–9 and Figure 2 on deployments, paired questions and exclusions. Section 11 and Data Availability on access."
+        },
+        {
+          "url": "https://camsper.ast.cam.ac.uk/",
+          "label": "University of Cambridge project page",
+          "locator": "How it works, Open tools, registration and access conditions"
+        },
+        {
+          "url": "https://pypi.org/pypi/camsper-astro-tools/0.5.0/json",
+          "label": "PyPI release metadata and documentation",
+          "locator": "Version 0.5.0 description, tool groups, name change, public benchmark and upload dates"
+        }
+      ],
+      "checked": "2026-12-26"
     }
   ]
 }

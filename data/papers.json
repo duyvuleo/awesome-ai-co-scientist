@@ -5608,5 +5608,159 @@
     "checked": "2026-12-25",
     "added_on": "2026-12-25",
     "status": "First submitted 2 October 2026 and revised 9 October. OpenReview lists an ICLR 2027 submission. Archival publication remains unverified. The public dataset card and scoring code differ from the manuscript on test size and the formula for the overall score."
+  },
+  {
+    "id": "camsper",
+    "name": "CAMSPER: a governed agentic AI platform for data-intensive science",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.39236",
+    "summary": "CAMSPER lets research teams decide which documents, models and computing resources an agent can use. The authors tested nine models with and without project retrieval and tools. On 142 questions scored in both settings, their main local model improved from 58 to 111 correct answers. Access rules and missing responses changed which questions counted for each model, limiting comparisons across models.",
+    "evidence": "preprint",
+    "tags": [
+      "astronomy",
+      "tool-use",
+      "human-in-the-loop",
+      "retrieval"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.39236",
+      "https://arxiv.org/pdf/2612.39236v1",
+      "https://camsper.ast.cam.ac.uk/"
+    ],
+    "related": [
+      "camsper-system",
+      "camsper-astro-tools"
+    ],
+    "checked": "2026-12-26",
+    "added_on": "2026-12-26",
+    "status": "The authors offer the evaluation questions, answer keys and scoring scripts on request. The separate public astronomy package has its own benchmark."
+  },
+  {
+    "id": "csforge",
+    "name": "CSForge: Towards Autonomous Construction of Verifiable Environments for Computer Science Research Agents",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-21",
+    "url": "https://arxiv.org/abs/2612.35575",
+    "summary": "CSForge turns papers and their code into tasks that ask agents to improve on reproduced baselines. A task design agent screens papers, checks the scoring rules for shortcuts and builds an executable environment. Of 280 papers sampled after screening, 243 yielded runnable environments and 224 passed expert review. The authors evaluated solvers on a further selection of 49 tasks that excluded unstable baselines and tasks neither screening model could run.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "benchmark-construction",
+      "reproduction",
+      "code-generation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.35575",
+      "https://arxiv.org/pdf/2612.35575v1",
+      "https://arxiv.org/html/2612.35575v1",
+      "https://api2.openreview.net/notes/search?term=CSForge&limit=15"
+    ],
+    "related": [
+      "mlrc-bench",
+      "airs-bench-paper",
+      "paperbench"
+    ],
+    "checked": "2026-12-26",
+    "added_on": "2026-12-26",
+    "status": "arXiv v1, submitted 21 December 2026. OpenReview lists a matching ICLR 2027 submission. The authors describe plans to release the pipeline and task collection. A public release and archival publication remain unverified."
+  },
+  {
+    "id": "tiger",
+    "name": "TIGER: Learning from Researcher Taste to Generate Tailored Research Ideas",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-11-01",
+    "url": "https://arxiv.org/abs/2611.02234",
+    "summary": "TIGER learns what individual researchers prefer in a proposal. A separate reward model for each rater guides an idea generator that also receives feedback on scientific quality. Two researchers chose their respective generators over GPT-4.1 in 19 and 17 of 30 comparisons. Only model judges compared generators trained for different raters. The study leaves open whether people benefit from matching the generator to their own ratings.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "human-evaluation",
+      "preference-learning",
+      "reinforcement-learning"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2611.02234",
+      "https://arxiv.org/pdf/2611.02234v1",
+      "https://api2.openreview.net/notes/search?term=TIGER%3A+Learning+from+Researcher+Taste&limit=10"
+    ],
+    "related": [
+      "ideation-arena",
+      "researchagent",
+      "scimon"
+    ],
+    "checked": "2026-12-26",
+    "added_on": "2026-12-26",
+    "status": "OpenReview lists an ICLR 2027 submission. Archival publication and a public implementation remain unverified."
+  },
+  {
+    "id": "actlim-bench",
+    "name": "Where Research Ideation Begins: Forward-Citation Supervision for Actionable Limitation Generation",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-10-16",
+    "url": "https://arxiv.org/abs/2610.23038",
+    "summary": "ActLim-8B learns to identify specific weaknesses that later papers tried to address. It proposes three limitations using only the source abstract, introduction and conclusion. On 1,512 held-out NLP papers, its graded recall was 0.452 versus 0.262 for the strongest zero-shot baseline. Giving a fixed idea generator one of these limitations improved human ratings of relevance and specificity. The study found no clear gain in novelty or feasibility.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "citation-graphs",
+      "temporal-split"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2610.23038",
+      "https://arxiv.org/pdf/2610.23038v1",
+      "https://arxiv.org/html/2610.23038v1"
+    ],
+    "related": [
+      "scimon",
+      "researchagent",
+      "ideation-execution-gap"
+    ],
+    "checked": "2026-12-26",
+    "added_on": "2026-12-26",
+    "status": "arXiv v1, submitted 16 October 2026. The authors plan to release the ActLim-Bench data and code upon publication. No archival publication or public release was verified."
+  },
+  {
+    "id": "implementation-lottery",
+    "name": "The Implementation Lottery: Auditing Idea Reliability in Automated Research",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-07-29",
+    "url": "https://arxiv.org/abs/2607.26587",
+    "summary": "Tests whether a research agent can expect the same gain when it rebuilds a winning idea. The authors fixed four approaches per task and compared selected code with fresh implementations on the same test split. Across 18 tabular classification tasks, the primary tests found no clear advantage for averaging scores when choosing an approach. A secondary comparison favored reusing selected code on average, with much smaller gains on the median task.",
+    "evidence": "preprint",
+    "tags": [
+      "autoresearch",
+      "research-evaluation",
+      "reproducibility",
+      "machine-learning"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2607.26587",
+      "https://arxiv.org/pdf/2607.26587v2",
+      "https://arxiv.org/src/2607.26587v2/anc/ImplementationLottery/README.md",
+      "https://arxiv.org/src/2607.26587v2/anc/ImplementationLottery/docs/aistats2027_extension_protocol.md",
+      "https://arxiv.org/src/2607.26587v2/anc/ImplementationLottery/scripts/analyze_aistats_extension.py",
+      "https://arxiv.org/src/2607.26587v2/anc/ImplementationLottery/scripts/analyze_premium_robustness.py"
+    ],
+    "related": [
+      "ideation-execution-gap",
+      "ai-scientist",
+      "ai-scientist-v2",
+      "agent-laboratory"
+    ],
+    "checked": "2026-12-26",
+    "added_on": "2026-12-26",
+    "status": "The v2 arXiv supplement includes scripts for analyzing saved outcomes. Generating fresh programs requires external model access and benchmark data."
   }
 ]

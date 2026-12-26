@@ -2386,5 +2386,36 @@
     "checked": "2026-12-25",
     "added_on": "2026-12-25",
     "status": "Checked the public file listing and dataset card at revision 64ab36be959afab06066f8c1e7ea292dba9362e5. The release day was unverified. The review did not inspect individual annotations."
+  },
+  {
+    "id": "astrotoolbench",
+    "name": "AstroToolBench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-11-01",
+    "url": "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/blob/main/bench/README.md",
+    "summary": "Tests whether an agent selects astronomy tools, chains calls and reports checkable answers. The authors separate 73 offline tasks from eight live tasks. Offline replay can reject valid calls when arguments differ from recorded requests. In the authors’ single run of gpt-oss-120b, all three wrong answers occurred on tasks with missing recordings. The tasks were written with the tool descriptions in view.",
+    "evidence": "project",
+    "tags": [
+      "astronomy",
+      "research-evaluation",
+      "tool-use",
+      "code-available"
+    ],
+    "sources": [
+      "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/blob/main/bench/README.md",
+      "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/tags/v0.1.0",
+      "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/raw/v0.1.0/bench/README.md",
+      "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/raw/41c0f9eb6e3add597706e6813315fc872dd07eb3/bench/README.md",
+      "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/raw/41c0f9eb6e3add597706e6813315fc872dd07eb3/src/casper_astro_tools/bench.py",
+      "https://pypi.org/pypi/camsper-astro-tools/0.5.0/json"
+    ],
+    "related": [
+      "camsper-astro-tools"
+    ],
+    "checked": "2026-12-26",
+    "added_on": "2026-12-26",
+    "status": "The seed benchmark appears in the CASPER Astro Tools v0.1.0 tag. The scoring code reports answer accuracy and tool recall separately. Four offline answers come from the tools themselves. CAMSPER’s 148-question platform evaluation is separate."
   }
 ]

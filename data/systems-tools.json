@@ -2553,5 +2553,72 @@
     "checked": "2026-12-25",
     "added_on": "2026-12-25",
     "status": "Inspected revision 82a98a08772eab08d11fd097445afa4a8eaaa5b3. No tagged release date was verified. The repository omits trained adapters, ablation variants and the human study. Its overall score uses a different formula from the paper’s main comparison."
+  },
+  {
+    "id": "camsper-system",
+    "name": "CAMSPER",
+    "kind": "system",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026",
+    "url": "https://camsper.ast.cam.ac.uk/",
+    "paper_url": "https://arxiv.org/abs/2612.39236",
+    "summary": "Cambridge hosts a research assistant that searches project sources, calls specialist tools and prepares computing jobs under each user’s permissions. Researchers can inspect cited passages and approve actions such as job submission. Access requires registration. The paper evaluates answers to prepared questions and leaves the reliability of long research projects open.",
+    "evidence": "project",
+    "tags": [
+      "astronomy",
+      "human-in-the-loop",
+      "tool-use",
+      "memory"
+    ],
+    "sources": [
+      "https://camsper.ast.cam.ac.uk/",
+      "https://arxiv.org/abs/2612.39236",
+      "https://arxiv.org/pdf/2612.39236v1",
+      "https://pypi.org/pypi/camsper-astro-tools/0.5.0/json"
+    ],
+    "related": [
+      "camsper",
+      "camsper-astro-tools"
+    ],
+    "checked": "2026-12-26",
+    "added_on": "2026-12-26",
+    "status": "The hosted service requires registration. Its public release day and a source distribution for the complete platform were unverified."
+  },
+  {
+    "id": "camsper-astro-tools",
+    "name": "CAMSPER Astro Tools",
+    "kind": "tool",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-11-28",
+    "url": "https://doi.org/10.5281/zenodo.24623880",
+    "paper_url": "https://arxiv.org/abs/2612.39236",
+    "code_url": "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools",
+    "summary": "Gives agents and scripts a common way to query astronomy archives, search papers, plan observations and inspect local Gaia and WEAVE files. Researchers can use Python, the command line or a Model Context Protocol server. Calculators work offline. Live archive searches depend on external services. The package covers the public astronomy tools within CAMSPER.",
+    "evidence": "project",
+    "tags": [
+      "astronomy",
+      "tool-use",
+      "code-available",
+      "literature-retrieval"
+    ],
+    "sources": [
+      "https://doi.org/10.5281/zenodo.24623880",
+      "https://pypi.org/pypi/camsper-astro-tools/0.5.0/json",
+      "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools",
+      "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/raw/41c0f9eb6e3add597706e6813315fc872dd07eb3/README.md",
+      "https://gitlab.developers.cam.ac.uk/astronomy/camcead/casper-astro-tools/-/raw/41c0f9eb6e3add597706e6813315fc872dd07eb3/src/casper_astro_tools/__init__.py",
+      "https://arxiv.org/abs/2612.39236",
+      "https://camsper.ast.cam.ac.uk/"
+    ],
+    "related": [
+      "camsper",
+      "camsper-system",
+      "astrotoolbench"
+    ],
+    "checked": "2026-12-26",
+    "added_on": "2026-12-26",
+    "status": "Zenodo and PyPI date version 0.5.0 to 28 November 2026. PyPI documents the rename from CASPER. The linked Cambridge GitLab revision 41c0f9eb6e3add597706e6813315fc872dd07eb3 still identifies itself as casper-astro-tools 0.4.1."
   }
 ]

@@ -2,6 +2,11 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-26
+
+- Added five full-text reviews covering CAMSPER, CSForge, TIGER, ActLim-Bench and The Implementation Lottery. The synthesis now separates research preferences from novelty and rerunning code from rebuilding an idea.
+- Added CAMSPER to the systems catalog and capability matrix. Listed CAMSPER Astro Tools and AstroToolBench separately from the hosted service and its question set.
+
 ## 2026-12-25
 
 - Added five papers on research ideation, experiment selection, blinded reanalysis and active astronomy. Added the IdeaScientist framework, Svalbard Idea Vault and Digital Tycho benchmark.
