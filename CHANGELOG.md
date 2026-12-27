@@ -2,6 +2,11 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-28
+
+- Added seven papers with full-text reviews, three benchmarks and the AI-Taste-Training tool. The new entries cover research preferences, missing implementation details, social science reproduction and how coding agents choose methods.
+- Used the authors’ corrected comparison of model and expert predictions on the same 89 pitches. The synthesis examines how proposal selection differs from predicting journal placement and how much diversity repeated analyses add.
+
 ## 2026-12-27
 
 - Added six papers with full-text reviews. The reviews cover Ramulus, two studies of idea generation, a comment on publication bias, research report revision and surrogate modeling.

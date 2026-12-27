@@ -1889,6 +1889,59 @@
       "record_ids": [
         "graphs-of-research"
       ]
+    },
+    {
+      "id": "econometric-primes",
+      "primary_source": "https://arxiv.org/abs/2612.16805",
+      "record_ids": [
+        "econometric-primes"
+      ]
+    },
+    {
+      "id": "many-analyst-checkpoints",
+      "primary_source": "https://arxiv.org/abs/2612.13140",
+      "record_ids": [
+        "many-analyst-checkpoints"
+      ]
+    },
+    {
+      "id": "individual-scientific-taste",
+      "primary_source": "https://arxiv.org/abs/2610.19719",
+      "record_ids": [
+        "individual-scientific-taste"
+      ]
+    },
+    {
+      "id": "ideaambig-paper",
+      "primary_source": "https://arxiv.org/abs/2609.10539",
+      "record_ids": [
+        "ideaambig-paper",
+        "ideaambig"
+      ]
+    },
+    {
+      "id": "many-analyst-diversity",
+      "primary_source": "https://arxiv.org/abs/2606.11456",
+      "record_ids": [
+        "many-analyst-diversity"
+      ]
+    },
+    {
+      "id": "socsci-repro-bench-paper",
+      "primary_source": "https://arxiv.org/abs/2606.11447",
+      "record_ids": [
+        "socsci-repro-bench-paper",
+        "socsci-repro-bench"
+      ]
+    },
+    {
+      "id": "institutional-traces",
+      "primary_source": "https://arxiv.org/abs/2603.16659",
+      "record_ids": [
+        "institutional-traces",
+        "ai-taste-benchmark",
+        "ai-taste-training"
+      ]
     }
   ],
   "reviews": [
@@ -10737,6 +10790,316 @@
           "url": "https://arxiv.org/html/2605.14790v1",
           "label": "Primary HTML text",
           "locator": "Section 4.3 and Table 1 on novelty comparisons. Appendix F on recruitment and aggregation."
+        }
+      ]
+    },
+    {
+      "id": "econometric-primes",
+      "primary_source": "https://arxiv.org/abs/2612.16805",
+      "record_ids": [
+        "econometric-primes"
+      ],
+      "title": "Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes",
+      "version": "arXiv:2612.16805v1, submitted 10 December 2026. The manuscript title page is dated 11 December.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-28",
+      "coverage": "Reviewed all 64 pages, Figures 1–8, Tables 1–7 and Appendices A–F, including the judge validation, prompt, data dictionary and documents supplied to agents.",
+      "methods": "The authors ran Claude Code with Opus 4.6 and Opus 5 on the same US state panel covering 1990–2022. Each model ran 100 times in each of 16 combinations of identifier, literature summary, methods guide and report form. The authors identified two-way fixed effects from the agents’ estimator descriptions. A Sonnet 5 judge compared logs with reports for five decisions, including treatment definition, estimator and sample period.",
+      "evaluation": "Of 3,200 trials, 3,199 yielded headline estimates. Within a fixed condition, pairs of runs agreed to three significant figures 31% of the time on average for Opus 4.6 and 1% for Opus 5. With the guide and short form, Opus 4.6 reported two-way fixed effects in 13% of runs without either cue, 67% with the negative identifier alone and 97% with both cues. Opus 5 ranged from 0% to 5% across all conditions with the guide. Among 3,185 trials the judge could code, reports included an alternative treatment definition’s result in 47.8% of Opus 4.6 runs and 81.7% of Opus 5 runs that tried one.",
+      "limitations": "The prompt left agents free to choose which effect to estimate. Results can differ in target population, units and time horizon. The experiment cannot resolve the policy question or identify a correct estimator. Human validation covered 16 log and report pairs. Agreement with the judge was weaker for reporting alternative treatment definitions than for reporting alternative estimators. The study did not test whether specifying the target effect in advance improves reliability.",
+      "availability": "Figure 1 and Appendices D–F describe the task inputs. The authors cite public source data. A separate public release of the experimental harness, trial logs or generated reports was not verified. No analyses were rerun.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.16805",
+          "label": "arXiv record",
+          "locator": "Submission history and version date"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.16805v1",
+          "label": "Full preprint",
+          "locator": "Sections 2.1–2.6 and Figure 1 cover data, prompt and scoring. Section 3, Figures 2–8 and Table 4 report variation and context effects. Section 4 discusses proposed safeguards. Appendices A–C, Tables 5–7 give validation, conditional disclosure and token counts. Appendices D–F reproduce the input documents."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.16805v1",
+          "label": "Versioned HTML",
+          "locator": "Introduction and references cite the earlier many-analyst study as arXiv:2606.11456. Figure 4 gives counts for the short form in cells 3, 11 and 15."
+        }
+      ]
+    },
+    {
+      "id": "many-analyst-checkpoints",
+      "primary_source": "https://arxiv.org/abs/2612.13140",
+      "record_ids": [
+        "many-analyst-checkpoints"
+      ],
+      "title": "Evaluating Human Intervention to Mitigate Methodological Homogenization in AI-Assisted Research",
+      "version": "arXiv:2612.13140v1, submitted 8 December 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-28",
+      "coverage": "Reviewed all 39 pages, Figures 1–7, Tables 1–16 and Appendices A–D, including the research prompt, coding checks and comparisons under a shared workflow.",
+      "methods": "On the earlier study’s question about immigration and support for social policy, the authors compared 30 uninterrupted runs per agent with 15 per intervention. Agents listed options for sampling, measurement, modeling and drawing a conclusion. They chose directly, deliberated first, matched a randomly assigned past team or favored an option rarely used by those teams. A fifth procedure selected an option at random. Two research assistants checked the coding of 320 of 3,186 options. They made no live selections.",
+      "evaluation": "The authors compared groups of 15 analysts using 159 methodological decisions. Matching a past team raised mean pairwise differences in decision frequencies from 0.080 to 0.141 for Claude Code and from 0.062 to 0.137 for Codex, against 0.154 for groups drawn from 69 human teams. Random selection yielded 0.137 and 0.117 respectively. For Codex under random selection, the authors detected a gap on the 126 decisions left to implementation, with no clear difference on the 33 settled by the selected option.",
+      "limitations": "The study simulates guidance from historical records. How researchers would respond in real time remains open. Early choices can shape later options, and the authors collected uninterrupted and intervention runs in different months. Human coding of the original analyses restored a collective coverage gap for Claude Code under random and assigned-team selection. Small cohorts limit inference about equivalence. More diverse methods need not yield sounder conclusions.",
+      "availability": "Appendix A gives the task prompt. Appendix D describes the shared workflow, where 15 Opus 4.7 runs and 14 GPT-5.5 runs completed without checkpoints. Only Opus underwent the additional random-choice test there. No independent execution was performed.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13140",
+          "label": "arXiv record",
+          "locator": "Authors, title and submission history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13140v1",
+          "label": "Full preprint",
+          "locator": "Sections 3–6, Figures 1–5 and Appendix A describe selection rules and timing. Tables 1–5 compare method diversity and estimate variation. Appendix C, especially Tables 6, 10 and 13–14, examines coding, selection and implementation. Appendix D and Tables 15–16 compare workflows."
+        },
+        {
+          "url": "https://www.edu.sot.tum.de/hctl/publications/2026/",
+          "label": "Technical University of Munich publication list",
+          "locator": "Alizadeh et al. entry for the intervention study, listed as an arXiv preprint."
+        }
+      ]
+    },
+    {
+      "id": "individual-scientific-taste",
+      "primary_source": "https://arxiv.org/abs/2610.19719",
+      "record_ids": [
+        "individual-scientific-taste"
+      ],
+      "title": "Learning Individual Scientific Taste with Privileged Hindsight Distillation",
+      "version": "arXiv:2610.19719v1, submitted 14 October 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-28",
+      "coverage": "Read all 34 pages, including Figures 1–3, Tables 1–9 and Appendices A–H. Checked the authors’ account and the public submission metadata.",
+      "methods": "The authors rewrote completed quantum research papers as proposals. During training a teacher used later results and community responses to revise a six-criterion rubric, scoring examples and ranking rules. The base model stayed frozen. After checks for leaked outcomes and validation on separate papers, the agent applied the revisions using only evidence available at proposal time. It adjusted criterion weights for each researcher and tested candidate rules by leaving out one past choice at a time.",
+      "evaluation": "Seven quantum researchers each supplied 15 choices for adaptation and 10 test pairs. The authors weighted each test pair by confidence and required correct predictions in both orders. Scores were 0.680 for the shared model, 0.679 after personal reweighting and 0.693 with personal rules. The authors evaluated 100 simulated researchers separately. In a 20-researcher study, users saw competing suggestions side by side in random order with the source hidden. Personalized suggestions drew more engagement in 68.4% of non-tied contests against a single prompt with the same model, candidates and interaction history.",
+      "limitations": "Individual test pairs were new, but proposals could recur across adaptation and testing. In one example personalization recovered both researchers’ opposing choices on three of five disputed pairs, yet one researcher’s overall score fell from seven correct answers in ten to six. A panel of three language models supplied the shared preference labels. The study could not exclude prior model knowledge of the papers. The interactive study tracked inspection, refinement and adoption. It leaves the eventual scientific value of those choices unresolved.",
+      "availability": "The article provides prompts, rubrics, rule tests and an interface illustration. The authors describe the study publicly. No public implementation or accessible deployment was verified. OpenReview records the withdrawal of the ICLR 2027 submission. This appraisal covers arXiv v1.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.19719",
+          "label": "arXiv record",
+          "locator": "Title, authors and submission history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2610.19719v1",
+          "label": "Versioned article",
+          "locator": "Sections 3–4, Figures 1–3 and Tables 1–5. Appendices A–C cover hindsight and panel labels. Appendices D–F cover the paired example in Table 8, splits, baselines and scoring. Appendices G–H cover interleaving, engagement and agent prompts."
+        },
+        {
+          "url": "https://ai-mathematician.net/en/posts/individual-scientific-taste/",
+          "label": "AIM research group account",
+          "locator": "What the Experiments Show and Implications for Research Assistants"
+        },
+        {
+          "url": "https://api2.openreview.net/notes/search?term=Learning%20Individual%20Scientific%20Taste%20with%20Privileged%20Hindsight%20Distillation&limit=15",
+          "label": "OpenReview submission metadata",
+          "locator": "Record VIe8NO0bpF matches the title and all six authors. The venue field records a withdrawn ICLR 2027 submission."
+        }
+      ]
+    },
+    {
+      "id": "ideaambig-paper",
+      "primary_source": "https://arxiv.org/abs/2609.10539",
+      "record_ids": [
+        "ideaambig-paper",
+        "ideaambig"
+      ],
+      "title": "IdeaAMBIG: Benchmarking Implementation-Critical Gaps in Research-Idea Specifications",
+      "version": "arXiv:2609.10539v2, revised 26 November 2026. First submitted 9 September 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-28",
+      "coverage": "Reviewed all 64 pages, Figures 1–14, Tables 1–28 and Appendices A–I, including the prompts. Checked the public project, release documentation and relevant evaluation source.",
+      "methods": "The authors reconstructed 121 gaps from GitHub discussions and 42 from reproduction reports, then introduced 497 more into descriptions of reproduced or executed methods. Each main case isolates one unresolved choice. Thirteen models assessed readiness on 100 complete and 100 incomplete descriptions per subset. They also diagnosed gaps and proposed clarifications on all 163 documented cases and 200 synthetic ones. Claude Opus 4.8 judged whether a proposed action targeted the decision, requested enough information and avoided unsupported assumptions. Each defect category received equal weight.",
+      "evaluation": "On the 163 documented cases, GPT-5.6-Sol’s clarification score rose from 13.6% to 80.6% when the authors supplied the target defect. The 95% interval for the gain was 59.0–75.2 percentage points after resampling sources. In 20 selected cases where the paper contained the answer, an agent given the defect recovered the detail with adequate citations in five. In a separate test of 20 code components, supplying the defect, question and correct answer increased fidelity to the target detail from 30% to 90%.",
+      "limitations": "The tasks concern implementation choices in reconstructed machine-learning methods. They do not measure originality or reproduction of whole studies. In a separate check, the authors confirmed unresolved choices in seven of 24 selected AI proposals from the ideation–execution study. That sample cannot establish a difference from human proposals. Appendix D.2 describes identical prompts. In the released unguided runner, the user prompt asks the model to find a gap while the shared system prompt assumes one has already been identified. The effect on the reported comparison is unknown.",
+      "availability": "The public repository lists both main data files and a separate two-defect study. It includes construction and evaluation scripts. The paper’s 50-case study of revised specifications used blinded human ratings. The repository offers an automated diagnostic for that step. No research data were downloaded or experiments run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2609.10539",
+          "label": "arXiv record",
+          "locator": "Submission history and author-reported EACL acceptance"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2609.10539v2",
+          "label": "Full preprint",
+          "locator": "Sections 3–4 and Tables 1–5 cover construction and results. Appendices D.2–D.7, Tables 11–13 and 21 describe the prompt comparison, artifact search, component tests and uncertainty. Appendices E–I and Tables 19–20 cover annotation, judging, original proposals and scope."
+        },
+        {
+          "url": "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/README.md",
+          "label": "Benchmark release",
+          "locator": "Task inputs, dataset composition, main results and implementation study"
+        },
+        {
+          "url": "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Data/README.md",
+          "label": "Data documentation",
+          "locator": "Single-defect pair definitions, sources and separate two-defect sample"
+        },
+        {
+          "url": "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/README.md",
+          "label": "Evaluation guide",
+          "locator": "Task 3 instructions and optional automated downstream scoring"
+        },
+        {
+          "url": "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/task3/task3_config.py",
+          "label": "Standard clarification prompt",
+          "locator": "SYSTEM_PROMPT and build_user_prompt_v1 describe the supplied defect."
+        },
+        {
+          "url": "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/task3/run_information_bottleneck_e2e.py",
+          "label": "Unguided clarification runner",
+          "locator": "build_e2e_prompt and build_payload pair a request to identify the gap with the shared system prompt."
+        },
+        {
+          "url": "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/task3/score_task3.py",
+          "label": "Clarification scoring",
+          "locator": "The action_success check combines three conditions, then class_macro averages by defect category."
+        }
+      ]
+    },
+    {
+      "id": "many-analyst-diversity",
+      "primary_source": "https://arxiv.org/abs/2606.11456",
+      "record_ids": [
+        "many-analyst-diversity"
+      ],
+      "title": "Do AI Coding Agents Homogenize Research? Evidence from a Many-Analyst Social Science Study",
+      "version": "arXiv:2606.11456v2, revised 6 December 2026. First submitted 9 June.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-28",
+      "coverage": "Read all 68 pages, including Table 1, Figures 1–3, Supporting Information S1–S5, Tables S1–S21 and Figures S1–S13. Checked the prompt variants, coding validation, effect scales, sensitivity analyses and availability statement.",
+      "methods": "The authors asked Claude Code and Codex to design and run analyses of immigration and support for social policy using data from the Crowdsourced Replication Initiative. Each agent completed 100 runs across four prompt conditions. An automated annotator mapped reported analyses to 159 methodological decisions. The authors compared individual runs and matched groups against 69 human teams. A separate analysis of variation in effect estimates used 87 tests by human teams.",
+      "evaluation": "With the default prompt, individual runs covered 34.6% of the decisions for Claude Code and 31.5% for Codex, against 23.2% per human team. Groups of 30 runs covered 55.3% and 46.5%, against 60.7% for matched human groups. The coverage difference for Claude Code was uncertain (permutation p = 0.059). Mixing 15 runs of each agent yielded a mean pairwise difference in decision frequencies of 0.076 versus 0.152 for human teams. Across analysts, effect estimates varied less for the pooled agents under both tests. For each agent alone that difference passed the bootstrap test only.",
+      "limitations": "Human teams faced deadlines and deliberated with peers. Agents worked in isolation and received explicit instructions about sensitivity analyses. The human-derived coding scheme omits some methods the agents used. Automated and manual coding agreed on many individual decisions but correlated only 0.383 on team coverage. Section S5.1 and Table S7 give different totals for reported effects. Similar estimates can arise from repeated choices, so agreement alone cannot establish robustness.",
+      "availability": "The paper provides task instructions, coding checks and detailed summary tables. The named GitHub repository and its public API returned HTTP 404.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.11456",
+          "label": "arXiv record",
+          "locator": "Title and submission history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2606.11456v2",
+          "label": "Full article and supporting information",
+          "locator": "Table 1 and Figures 1–3 compare methods, estimates and directional prompts. Methods and Tables S1, S3–S5 and S7 document coding, samples and reporting. Tables S10, S13–S18 and S20–S21 and Figures S5–S7 give robustness checks."
+        },
+        {
+          "url": "https://arxiv.org/html/2606.11456v2",
+          "label": "Versioned primary text",
+          "locator": "Data Availability names the repository. References 14, 26 and 45 identify the separate reproduction study, ideation study and CORE-Bench."
+        }
+      ]
+    },
+    {
+      "id": "socsci-repro-bench-paper",
+      "primary_source": "https://arxiv.org/abs/2606.11447",
+      "record_ids": [
+        "socsci-repro-bench-paper",
+        "socsci-repro-bench"
+      ],
+      "title": "AI Coding Agents Can Reproduce Social Science Findings",
+      "version": "arXiv:2606.11447v1, submitted 9 June 2026. Compared with the differently titled author-hosted manuscript.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-28",
+      "coverage": "Reviewed all 31 pages, Figures 1–6 and S1, Tables 1, S1 and S2, and Appendices A–F. Compared the earlier manuscript’s abstract and methods with the repository documentation and checked archive metadata.",
+      "methods": "The authors retained outputs that matched the published results on three manual executions and added ten tasks where missing inputs prevented reproduction. Across three runs, Claude Code with Opus 4.6 and Codex with GPT-5.3-Codex worked from anonymized materials. Codex received extra instructions to rebuild scripts and repair dependencies. The study separately tested access to paper PDFs, prompts favoring agreement, research question inference and a subset of CORE-Bench.",
+      "evaluation": "On 221 tasks from 54 papers, the authors report mean accuracy of 93.4% for Claude Code and 62.1% for Codex. Requiring all selected tasks for a paper to pass reduced those figures to 78.0% and 35.8%. Adding the paper PDF raised overall task accuracy to 94.5% and 65.4%, respectively. Both agents initially identified all ten infeasible tasks. With the PDF, accuracy on that subset fell to 63.3% and 90.0%.",
+      "limitations": "The screening excludes unstable outputs and limits generalization. The prompts differed between agents. Codex achieved 47.2% with the original prompt. Metadata tests cannot exclude prior exposure. For the separate confirmatory prompt, Figure 5b plots 88.9% for Codex on infeasible tasks while the caption and text report 60.0%. The PDF comparison above uses Figure S1.",
+      "availability": "The authors’ repository lists tasks, reference answers, research questions, metadata and analysis scripts. DataCite identifies the Harvard Dataverse deposit for all 54 packages. Direct Dataverse access was blocked, so archive contents remain unverified. No data were downloaded or reproduction tasks run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.11447",
+          "label": "arXiv record",
+          "locator": "Submission history and current title"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2606.11447v1",
+          "label": "Full v1 preprint",
+          "locator": "Sections 2–5, Figures 1–6 and Table 1. Section 5.3 and Appendix B distinguish the prompts. Appendices A and D–F show exclusions, failures, the paper list and the PDF comparison. Section 7 identifies the release."
+        },
+        {
+          "url": "https://github.com/malizad/SocSci-Repro-Bench/blob/1e4d70642238bcc6656f509de0c1ff37bd41713d/README.md",
+          "label": "Benchmark README",
+          "locator": "Overview, repository contents, task description and earlier manuscript link"
+        },
+        {
+          "url": "https://malizad.github.io/Alizadeh_et_al_Agents_Reproducibility.pdf",
+          "label": "Author-hosted manuscript",
+          "locator": "Abstract and Section 4.1 describe the same 221 tasks from 54 papers. The abstract states 12 domains and the methods name 11 search domains."
+        },
+        {
+          "url": "https://api.datacite.org/dois/10.7910/dvn/gwnhps",
+          "label": "Harvard Dataverse metadata via DataCite",
+          "locator": "DOI 10.7910/DVN/GWNHPS, version 1.0, description of anonymized packages and date of availability"
+        },
+        {
+          "url": "https://github.com/malizad/SocSci-Repro-Bench/blob/1e4d70642238bcc6656f509de0c1ff37bd41713d/analysis/plot_accuracy_comparison_syco.R",
+          "label": "Confirmation analysis script",
+          "locator": "The plotting script reads separate accuracy summary files and averages three runs per agent."
+        }
+      ]
+    },
+    {
+      "id": "institutional-traces",
+      "primary_source": "https://arxiv.org/abs/2603.16659",
+      "record_ids": [
+        "institutional-traces",
+        "ai-taste-benchmark",
+        "ai-taste-training"
+      ],
+      "title": "LLMs learn scientific taste from institutional traces across the social sciences",
+      "version": "arXiv:2603.16659v3, revised 14 May 2026. First submitted 17 March 2026. Checked the authors’ 25 December 2026 corrections separately.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-28",
+      "coverage": "Reviewed all 63 pages, Figures 1–5, Supplementary Methods 1–9, their inline tables, Tables ST1–ST24 including ST2b, and Figures SF1–SF11. Checked the authors’ audit notes, package documentation and selected source files.",
+      "methods": "Experts assigned journals to four tiers. The authors used Qwen to extract pitches from published papers and hid journal and author names. Three model families trained separately in each field. The evaluation held out 120 pitches in management and 200 in each of seven other fields, balanced by tier. Only management had human comparisons. The authors also tested shorter inputs, transfer to other disciplines and selection by model confidence.",
+      "evaluation": "The authors report higher accuracy than the corresponding base model in all 24 comparisons, averaging a 35 percentage point gain. The strongest model in each field reached 55.0% to 85.5% accuracy. Models trained only on management averaged 32.4% to 37.9% across the other fields. On the same 89 pitches with a clear expert plurality, the December audit reports 55 correct labels for Qwen3-4B and 37 for experts. Table ST23 reports 56 for a two-model ensemble. Its 69 cases correct for either experts or the ensemble give a retrospective ceiling for choosing between their answers.",
+      "limitations": "The labels reflect journal standing and may reward established topics or styles. All pitches came from accepted papers. Although Methods describes removing methods, the extraction prompt and examples in SM5 retain study design and contribution details. The benchmark cannot determine whether screening new proposals this way improves scientific outcomes. The December audit corrects the unfiltered junior panel to 189 raters, of whom 174 remained. It also counts eight invalid outputs as failures in the reinforcement learning comparison, giving 384 correct in 960 attempts.",
+      "availability": "The authors publish benchmark documentation, predictions, analysis scripts and a separate training repository. Their Hugging Face collection lists training data and selected checkpoints. The release omits proprietary weights. This appraisal did not download research data or run the code.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2603.16659",
+          "label": "arXiv record",
+          "locator": "Version history and publication identifiers"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2603.16659v3",
+          "label": "Full v3 preprint",
+          "locator": "Methods and Figures 1–5. SM3–SM5 and ST3–ST11 document the panels, tiers and extraction. SM6–SM9 and ST13–ST17 cover robustness, selective prediction and transfer. ST20 and ST23–ST24 give the original panel counts and paired comparisons."
+        },
+        {
+          "url": "https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/data/supplementary_tables/README.md",
+          "label": "Authors’ December reconciliation",
+          "locator": "Corrections to ST20, tie handling, matched Qwen3-4B comparison, reinforcement learning denominator and updated figures"
+        },
+        {
+          "url": "https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/docs/data_dictionary.md",
+          "label": "Data dictionary",
+          "locator": "Management and cross-field benchmark fields, pitch text and journal labels"
+        },
+        {
+          "url": "https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/scripts/README.md",
+          "label": "Release scripts",
+          "locator": "Table and figure copying and separate management statistics routines"
+        },
+        {
+          "url": "https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/docs/availability.md",
+          "label": "Availability notes",
+          "locator": "Links to the training repository and model collection"
+        },
+        {
+          "url": "https://github.com/FutureTech-OB/AI-Taste-Training/blob/b09cf756a1bad7b323aa48c32e4a8d1025f3ee6d/README.md",
+          "label": "Training framework",
+          "locator": "Scope, model access, prompt presets and validation commands"
+        },
+        {
+          "url": "https://github.com/FutureTech-OB/AI-Taste-Training/blob/b09cf756a1bad7b323aa48c32e4a8d1025f3ee6d/src/practices/article/transformer.py",
+          "label": "Article transformer",
+          "locator": "ArticleDataTransformer.to_messages assembles pitch and label inputs."
+        },
+        {
+          "url": "https://huggingface.co/collections/K1mG0ng/ai-taste-scientific",
+          "label": "Hugging Face collection",
+          "locator": "Public inventory of data and model entries"
         }
       ]
     }

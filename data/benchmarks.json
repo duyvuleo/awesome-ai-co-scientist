@@ -2519,5 +2519,111 @@
     "checked": "2026-12-27",
     "added_on": "2026-12-27",
     "status": "Date refers to the first preprint. Checked the dataset card separately from the public scripts at revision c5da2aac43006b723b2fb0d0c8e92e2d42a4501e. The default detailed prompt specifies lengths absent from the paper’s Figure 6. No proposals were generated or scored."
+  },
+  {
+    "id": "ideaambig",
+    "name": "IdeaAMBIG",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-09-09",
+    "url": "https://github.com/Yiling-Ma/IdeaAMBIG",
+    "paper_url": "https://arxiv.org/abs/2609.10539",
+    "summary": "Pairs 163 reconstructed and 497 deliberately introduced gaps with corrected method descriptions. Researchers can test whether a model recognizes an incomplete specification, identifies the exact decision and proposes a question or an evidence check. The standard clarification task names the gap. The judge estimates whether an answer would suffice, leaving actual retrieval and implementation to separate tests.",
+    "evidence": "project",
+    "tags": [
+      "research-evaluation",
+      "ideation",
+      "reproducibility",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/Yiling-Ma/IdeaAMBIG",
+      "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/README.md",
+      "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Data/README.md",
+      "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/README.md",
+      "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/task3/task3_config.py",
+      "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/task3/run_information_bottleneck_e2e.py",
+      "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/task3/score_task3.py",
+      "https://arxiv.org/abs/2609.10539",
+      "https://arxiv.org/pdf/2609.10539v2"
+    ],
+    "related": [
+      "ideaambig-paper"
+    ],
+    "checked": "2026-12-28",
+    "added_on": "2026-12-28",
+    "status": "Date follows the preprint. The release lists paired cases, construction scripts, model runners and scoring code. The documented evaluation uses external model access. Its optional downstream judge differs from the paper’s blinded human assessment."
+  },
+  {
+    "id": "socsci-repro-bench",
+    "name": "SocSci-Repro-Bench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-03-06",
+    "url": "https://github.com/malizad/SocSci-Repro-Bench",
+    "paper_url": "https://arxiv.org/abs/2606.11447",
+    "summary": "Pairs 54 papers with 221 tasks that ask agents to recover estimates, interpret plots and tables, or flag missing inputs. The authors screened ordinary tasks for agreement across three manual runs and reserved ten for missing materials. A paper passes only when every selected task passes. The score covers selected outputs and does not measure how often a field’s findings replicate on new data.",
+    "evidence": "project",
+    "tags": [
+      "social-science",
+      "reproducibility",
+      "research-evaluation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/malizad/SocSci-Repro-Bench",
+      "https://github.com/malizad/SocSci-Repro-Bench/commit/546415fa72676b212325e3f9e4267bcb07d42f67",
+      "https://github.com/malizad/SocSci-Repro-Bench/blob/1e4d70642238bcc6656f509de0c1ff37bd41713d/README.md",
+      "https://malizad.github.io/Alizadeh_et_al_Agents_Reproducibility.pdf",
+      "https://arxiv.org/abs/2606.11447",
+      "https://arxiv.org/pdf/2606.11447v1",
+      "https://api.datacite.org/dois/10.7910/dvn/gwnhps",
+      "https://github.com/malizad/SocSci-Repro-Bench/blob/1e4d70642238bcc6656f509de0c1ff37bd41713d/analysis/plot_accuracy_comparison_syco.R"
+    ],
+    "related": [
+      "socsci-repro-bench-paper",
+      "core-bench"
+    ],
+    "checked": "2026-12-28",
+    "added_on": "2026-12-28",
+    "status": "The initial GitHub release includes task definitions and reference answers. The README says 12 domains and at most three tasks per paper. The arXiv methods list 13 domains and two to seven tasks per paper. DataCite confirms a separate Harvard Dataverse deposit."
+  },
+  {
+    "id": "ai-taste-benchmark",
+    "name": "AI Taste research pitch benchmarks",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-11-01",
+    "url": "https://github.com/FutureTech-OB/ai-taste",
+    "paper_url": "https://arxiv.org/abs/2603.16659",
+    "summary": "Provides 1,520 research pitches across eight social sciences, split evenly across four journal tiers within each field. Researchers can compare model predictions with management panel votes or study how performance changes when a model abstains. The files include journal and tier metadata alongside the pitch. The study withheld these fields from evaluators.",
+    "evidence": "project",
+    "tags": [
+      "ideation",
+      "social-science",
+      "research-evaluation",
+      "human-evaluation"
+    ],
+    "sources": [
+      "https://github.com/FutureTech-OB/ai-taste",
+      "https://github.com/FutureTech-OB/ai-taste/commit/55e0a513ce33757bf7ef26843ad67b892896aa3d",
+      "https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/README.md",
+      "https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/docs/data_dictionary.md",
+      "https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/data/supplementary_tables/README.md",
+      "https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/scripts/README.md",
+      "https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/scripts/reproduce_tables.py",
+      "https://arxiv.org/abs/2603.16659",
+      "https://arxiv.org/pdf/2603.16659v3"
+    ],
+    "related": [
+      "institutional-traces",
+      "ai-taste-training"
+    ],
+    "checked": "2026-12-28",
+    "added_on": "2026-12-28",
+    "status": "Date refers to the initial repository release. The main table and figure scripts copy existing files and compute checksums. Separate scripts recompute selected management statistics."
   }
 ]

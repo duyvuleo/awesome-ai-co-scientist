@@ -9,7 +9,7 @@ Notes identify the exact source version appraised. Unavailable scientific supple
 
 | Reading coverage | Papers |
 | --- | ---: |
-| Full text appraised | 238 |
+| Full text appraised | 245 |
 | Partial appraisal; access gaps | 13 |
 | Appraisal incomplete | 1 |
 
@@ -68,11 +68,13 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-12-10 | [FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation](#figarchitect) | Full text |
 | 2026-12-10 | [MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature](#matscout) | Full text |
 | 2026-12-10 | [Open-Ended Autonomous Model Research for Recommendation Systems](#recthry) | Full text |
+| 2026-12-10 | [Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes](#econometric-primes) | Full text |
 | 2026-12-09 | [Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification](#citation-grounded-claim-verification) | Full text |
 | 2026-12-09 | [Portable Units of Knowledge for Framework-Free Scientific Agent Systems](#portable-units-of-knowledge) | Full text |
 | 2026-12-08 | [A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](#dec-mem) | Full text |
 | 2026-12-08 | [Accelerating research through human-AI collaboration: A case study in quantum foundations](#opencontexts) | Full text |
 | 2026-12-08 | [AI4Sci-Bench: End-To-End Science Tasks for AI Agents](#ai4sci-bench) | Full text |
+| 2026-12-08 | [Evaluating Human Intervention to Mitigate Methodological Homogenization in AI-Assisted Research](#many-analyst-checkpoints) | Full text |
 | 2026-12-07 | [A Task-Level Analysis of Terminal-Bench-Science](#terminal-bench-science-analysis) | Full text |
 | 2026-12-06 | [ResearchWorld: Evaluating and Improving AI Research Agents](#researchworld) | Full text |
 | 2026-12-04 | [Discovery Net: Aligning Incentives for Open, Cumulative AI Research](#discovery-net) | Full text |
@@ -173,6 +175,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-10-16 | [Where Research Ideation Begins: Forward-Citation Supervision for Actionable Limitation Generation](#actlim-bench) | Full text |
 | 2026-10-15 | [PhysClosureBench](#physclosurebench) | Full text |
 | 2026-10-15 | [SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents](#scipivot) | Full text |
+| 2026-10-14 | [Learning Individual Scientific Taste with Privileged Hindsight Distillation](#individual-scientific-taste) | Full text |
 | 2026-10-13 | [The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery](#agentic-scientist) | Full text |
 | 2026-10-11 | [Brilliance: toward autonomous computational research in particle accelerator physics](#brilliance-accelerator-research) | Full text |
 | 2026-10-04 | [AutoSciBench: Autonomous Benchmark Generation for Evaluating Scientific Agents](#autoscibench) | Full text |
@@ -185,6 +188,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-09-17 | [ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI](#scientist-two) | Full text |
 | 2026-09-15 | [ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents](#sciencebuddy) | Full text |
 | 2026-09-14 | [HypoEvolve: Genetic Algorithms Enable Multi-Agent LLMs to Discover Scientific Hypotheses](#hypoevolve) | Full text |
+| 2026-09-09 | [IdeaAMBIG: Benchmarking Implementation-Critical Gaps in Research-Idea Specifications](#ideaambig-paper) | Full text |
 | 2026-09-01 | [IdeaForecastBench](#ideaforecastbench) | Full text |
 | 2026-08-30 | [Ideation Arena: Evaluating LLM Generated Research Ideas with Battle-style Human Expert Assessment](#ideation-arena) | Full text |
 | 2026-08-27 | [Beyond Execution: Auditing Experimental Fidelity in LLM-Driven Scientific Research](#abe-ralph) | Full text |
@@ -197,6 +201,8 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-07-03 | [ResearchStudio-Reel: Automate the Last Mile of Research from Paper to Poster, Video, and Blog](#researchstudio-reel) | Full text |
 | 2026-07-01 | [Measuring the Gap Between Human and LLM Research Ideas](#tastegap) | Full text |
 | 2026-06-24 | [Automating the science of mind using agent-driven theory discovery and experimentation](#auto-psych-theory-discovery) | Full text |
+| 2026-06-09 | [AI Coding Agents Can Reproduce Social Science Findings](#socsci-repro-bench-paper) | Full text |
+| 2026-06-09 | [Do AI Coding Agents Homogenize Research? Evidence from a Many-Analyst Social Science Study](#many-analyst-diversity) | Full text |
 | 2026-05-28 | [SoundnessBench: Can Your AI Scientist Really Tell Good Research Ideas from Bad Ones?](#soundnessbench-paper) | Full text |
 | 2026-05-25 | [ScientistOne: Towards Human-Level Autonomous Research via Chain-of-Evidence](#scientist-one) | Full text |
 | 2026-05-19 | [Accelerating scientific discovery with Co-Scientist](#google-co-scientist) | Full text |
@@ -212,6 +218,7 @@ Order follows associated catalog dates; these are not inferred publication dates
 | 2026-04-03 | [LitPivot: Developing Well-Situated Research Ideas Through Dynamic Contextualization and Critique within the Literature Landscape](#litpivot) | Partial |
 | 2026-03-25 | [Towards end-to-end automation of AI research](#ai-scientist-nature) | Full text |
 | 2026-03-18 | [An open agentic AI co-scientist for clinical and biomedical discovery](#openscientist) | Full text |
+| 2026-03-17 | [LLMs learn scientific taste from institutional traces across the social sciences](#institutional-traces) | Full text |
 | 2026-03-11 | [RINoBench](#rinobench) | Full text |
 | 2026-03-09 | [EvoScientist: Towards Multi-Agent Evolving AI Scientists for End-to-End Scientific Discovery](#evoscientist) | Full text |
 | 2026-03-04 | [MOOSE-Star: Unlocking Tractable Training for Scientific Discovery by Breaking the Complexity Barrier](#moose-star) | Full text |
@@ -996,6 +1003,22 @@ Sources: [arXiv submission record](https://arxiv.org/abs/2612.16576) — v1 hist
 
 Catalog: [Open-Ended Autonomous Model Research for Recommendation Systems](papers.md#recthry).
 
+<a id="econometric-primes"></a>
+
+## Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes
+
+**Version:** arXiv:2612.16805v1, submitted 10 December 2026. The manuscript title page is dated 11 December.. **Reading status:** Full text. **Recorded:** 2026-12-28. **Coverage:** Reviewed all 64 pages, Figures 1–8, Tables 1–7 and Appendices A–F, including the judge validation, prompt, data dictionary and documents supplied to agents.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors ran Claude Code with Opus 4.6 and Opus 5 on the same US state panel covering 1990–2022. Each model ran 100 times in each of 16 combinations of identifier, literature summary, methods guide and report form. The authors identified two-way fixed effects from the agents’ estimator descriptions. A Sonnet 5 judge compared logs with reports for five decisions, including treatment definition, estimator and sample period. |
+| Evaluation | Of 3,200 trials, 3,199 yielded headline estimates. Within a fixed condition, pairs of runs agreed to three significant figures 31% of the time on average for Opus 4.6 and 1% for Opus 5. With the guide and short form, Opus 4.6 reported two-way fixed effects in 13% of runs without either cue, 67% with the negative identifier alone and 97% with both cues. Opus 5 ranged from 0% to 5% across all conditions with the guide. Among 3,185 trials the judge could code, reports included an alternative treatment definition’s result in 47.8% of Opus 4.6 runs and 81.7% of Opus 5 runs that tried one. |
+| Interpretation and limits | The prompt left agents free to choose which effect to estimate. Results can differ in target population, units and time horizon. The experiment cannot resolve the policy question or identify a correct estimator. Human validation covered 16 log and report pairs. Agreement with the judge was weaker for reporting alternative treatment definitions than for reporting alternative estimators. The study did not test whether specifying the target effect in advance improves reliability. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2612.16805) — Submission history and version date · [Full preprint](https://arxiv.org/pdf/2612.16805v1) — Sections 2.1–2.6 and Figure 1 cover data, prompt and scoring. Section 3, Figures 2–8 and Table 4 report variation and context effects. Section 4 discusses proposed safeguards. Appendices A–C, Tables 5–7 give validation, conditional disclosure and token counts. Appendices D–F reproduce the input documents. · [Versioned HTML](https://arxiv.org/html/2612.16805v1) — Introduction and references cite the earlier many-analyst study as arXiv:2606.11456. Figure 4 gives counts for the short form in cells 3, 11 and 15..
+
+Catalog: [Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes](papers.md#econometric-primes).
+
 <a id="citation-grounded-claim-verification"></a>
 
 ## Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification
@@ -1075,6 +1098,22 @@ Catalog: [Accelerating research through human-AI collaboration: A case study in 
 Sources: [arXiv submission record](https://arxiv.org/abs/2612.13502) — v1 submission history and canonical title · [Complete v1 preprint](https://arxiv.org/pdf/2612.13502v1) — Sections 2–5, Figures 3–6 and Tables 3–6 for task selection, sign-off, metrics and audits. Appendices A–D, especially Tables 7–11 and Figure 10, for denominators, expert feedback and grading scope. · [Pinned benchmark README](https://github.com/scaleapi/ai4sci-benchmark-public/blob/21658b8b76941e7f934354b37cbad0b768f344bd/README.md) — Tasks, Results, What is public and what is gated, and License · [Official benchmark dataset metadata](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) — Gated package identified by the paper and repository. No data files accessed. · [Scale Labs benchmark release](https://labs.scale.com/blog/ai4sci) — Publisher’s launch announcement dated 7 December 2026.
 
 Catalog: [AI4Sci-Bench: End-To-End Science Tasks for AI Agents](papers.md#ai4sci-bench) · [AI4Sci-Bench](benchmarks.md#ai4sci-bench-benchmark).
+
+<a id="many-analyst-checkpoints"></a>
+
+## Evaluating Human Intervention to Mitigate Methodological Homogenization in AI-Assisted Research
+
+**Version:** arXiv:2612.13140v1, submitted 8 December 2026.. **Reading status:** Full text. **Recorded:** 2026-12-28. **Coverage:** Reviewed all 39 pages, Figures 1–7, Tables 1–16 and Appendices A–D, including the research prompt, coding checks and comparisons under a shared workflow.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | On the earlier study’s question about immigration and support for social policy, the authors compared 30 uninterrupted runs per agent with 15 per intervention. Agents listed options for sampling, measurement, modeling and drawing a conclusion. They chose directly, deliberated first, matched a randomly assigned past team or favored an option rarely used by those teams. A fifth procedure selected an option at random. Two research assistants checked the coding of 320 of 3,186 options. They made no live selections. |
+| Evaluation | The authors compared groups of 15 analysts using 159 methodological decisions. Matching a past team raised mean pairwise differences in decision frequencies from 0.080 to 0.141 for Claude Code and from 0.062 to 0.137 for Codex, against 0.154 for groups drawn from 69 human teams. Random selection yielded 0.137 and 0.117 respectively. For Codex under random selection, the authors detected a gap on the 126 decisions left to implementation, with no clear difference on the 33 settled by the selected option. |
+| Interpretation and limits | The study simulates guidance from historical records. How researchers would respond in real time remains open. Early choices can shape later options, and the authors collected uninterrupted and intervention runs in different months. Human coding of the original analyses restored a collective coverage gap for Claude Code under random and assigned-team selection. Small cohorts limit inference about equivalence. More diverse methods need not yield sounder conclusions. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2612.13140) — Authors, title and submission history · [Full preprint](https://arxiv.org/pdf/2612.13140v1) — Sections 3–6, Figures 1–5 and Appendix A describe selection rules and timing. Tables 1–5 compare method diversity and estimate variation. Appendix C, especially Tables 6, 10 and 13–14, examines coding, selection and implementation. Appendix D and Tables 15–16 compare workflows. · [Technical University of Munich publication list](https://www.edu.sot.tum.de/hctl/publications/2026/) — Alizadeh et al. entry for the intervention study, listed as an arXiv preprint..
+
+Catalog: [Evaluating Human Intervention to Mitigate Methodological Homogenization in AI-Assisted Research](papers.md#many-analyst-checkpoints).
 
 <a id="terminal-bench-science-analysis"></a>
 
@@ -2676,6 +2715,22 @@ Sources: [Primary preprint](https://arxiv.org/pdf/2610.21082v1) — Sections 3�
 
 Catalog: [SciPIvot](benchmarks.md#scipivot).
 
+<a id="individual-scientific-taste"></a>
+
+## Learning Individual Scientific Taste with Privileged Hindsight Distillation
+
+**Version:** arXiv:2610.19719v1, submitted 14 October 2026. **Reading status:** Full text. **Recorded:** 2026-12-28. **Coverage:** Read all 34 pages, including Figures 1–3, Tables 1–9 and Appendices A–H. Checked the authors’ account and the public submission metadata.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors rewrote completed quantum research papers as proposals. During training a teacher used later results and community responses to revise a six-criterion rubric, scoring examples and ranking rules. The base model stayed frozen. After checks for leaked outcomes and validation on separate papers, the agent applied the revisions using only evidence available at proposal time. It adjusted criterion weights for each researcher and tested candidate rules by leaving out one past choice at a time. |
+| Evaluation | Seven quantum researchers each supplied 15 choices for adaptation and 10 test pairs. The authors weighted each test pair by confidence and required correct predictions in both orders. Scores were 0.680 for the shared model, 0.679 after personal reweighting and 0.693 with personal rules. The authors evaluated 100 simulated researchers separately. In a 20-researcher study, users saw competing suggestions side by side in random order with the source hidden. Personalized suggestions drew more engagement in 68.4% of non-tied contests against a single prompt with the same model, candidates and interaction history. |
+| Interpretation and limits | Individual test pairs were new, but proposals could recur across adaptation and testing. In one example personalization recovered both researchers’ opposing choices on three of five disputed pairs, yet one researcher’s overall score fell from seven correct answers in ten to six. A panel of three language models supplied the shared preference labels. The study could not exclude prior model knowledge of the papers. The interactive study tracked inspection, refinement and adoption. It leaves the eventual scientific value of those choices unresolved. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2610.19719) — Title, authors and submission history · [Versioned article](https://arxiv.org/pdf/2610.19719v1) — Sections 3–4, Figures 1–3 and Tables 1–5. Appendices A–C cover hindsight and panel labels. Appendices D–F cover the paired example in Table 8, splits, baselines and scoring. Appendices G–H cover interleaving, engagement and agent prompts. · [AIM research group account](https://ai-mathematician.net/en/posts/individual-scientific-taste/) — What the Experiments Show and Implications for Research Assistants · [OpenReview submission metadata](https://api2.openreview.net/notes/search?term=Learning%20Individual%20Scientific%20Taste%20with%20Privileged%20Hindsight%20Distillation&limit=15) — Record VIe8NO0bpF matches the title and all six authors. The venue field records a withdrawn ICLR 2027 submission..
+
+Catalog: [Learning Individual Scientific Taste with Privileged Hindsight Distillation](papers.md#individual-scientific-taste).
+
 <a id="agentic-scientist"></a>
 
 ## The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery
@@ -2868,6 +2923,22 @@ Sources: [arXiv record](https://arxiv.org/abs/2609.15938) — Title, authors, su
 
 Catalog: [HypoEvolve: Genetic Algorithms Enable Multi-Agent LLMs to Discover Scientific Hypotheses](papers.md#hypoevolve).
 
+<a id="ideaambig-paper"></a>
+
+## IdeaAMBIG: Benchmarking Implementation-Critical Gaps in Research-Idea Specifications
+
+**Version:** arXiv:2609.10539v2, revised 26 November 2026. First submitted 9 September 2026.. **Reading status:** Full text. **Recorded:** 2026-12-28. **Coverage:** Reviewed all 64 pages, Figures 1–14, Tables 1–28 and Appendices A–I, including the prompts. Checked the public project, release documentation and relevant evaluation source.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors reconstructed 121 gaps from GitHub discussions and 42 from reproduction reports, then introduced 497 more into descriptions of reproduced or executed methods. Each main case isolates one unresolved choice. Thirteen models assessed readiness on 100 complete and 100 incomplete descriptions per subset. They also diagnosed gaps and proposed clarifications on all 163 documented cases and 200 synthetic ones. Claude Opus 4.8 judged whether a proposed action targeted the decision, requested enough information and avoided unsupported assumptions. Each defect category received equal weight. |
+| Evaluation | On the 163 documented cases, GPT-5.6-Sol’s clarification score rose from 13.6% to 80.6% when the authors supplied the target defect. The 95% interval for the gain was 59.0–75.2 percentage points after resampling sources. In 20 selected cases where the paper contained the answer, an agent given the defect recovered the detail with adequate citations in five. In a separate test of 20 code components, supplying the defect, question and correct answer increased fidelity to the target detail from 30% to 90%. |
+| Interpretation and limits | The tasks concern implementation choices in reconstructed machine-learning methods. They do not measure originality or reproduction of whole studies. In a separate check, the authors confirmed unresolved choices in seven of 24 selected AI proposals from the ideation–execution study. That sample cannot establish a difference from human proposals. Appendix D.2 describes identical prompts. In the released unguided runner, the user prompt asks the model to find a gap while the shared system prompt assumes one has already been identified. The effect on the reported comparison is unknown. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2609.10539) — Submission history and author-reported EACL acceptance · [Full preprint](https://arxiv.org/pdf/2609.10539v2) — Sections 3–4 and Tables 1–5 cover construction and results. Appendices D.2–D.7, Tables 11–13 and 21 describe the prompt comparison, artifact search, component tests and uncertainty. Appendices E–I and Tables 19–20 cover annotation, judging, original proposals and scope. · [Benchmark release](https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/README.md) — Task inputs, dataset composition, main results and implementation study · [Data documentation](https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Data/README.md) — Single-defect pair definitions, sources and separate two-defect sample · [Evaluation guide](https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/README.md) — Task 3 instructions and optional automated downstream scoring · [Standard clarification prompt](https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/task3/task3_config.py) — SYSTEM_PROMPT and build_user_prompt_v1 describe the supplied defect. · [Unguided clarification runner](https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/task3/run_information_bottleneck_e2e.py) — build_e2e_prompt and build_payload pair a request to identify the gap with the shared system prompt. · [Clarification scoring](https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/task3/score_task3.py) — The action_success check combines three conditions, then class_macro averages by defect category..
+
+Catalog: [IdeaAMBIG: Benchmarking Implementation-Critical Gaps in Research-Idea Specifications](papers.md#ideaambig-paper) · [IdeaAMBIG](benchmarks.md#ideaambig).
+
 <a id="ideaforecastbench"></a>
 
 ## IdeaForecastBench
@@ -3059,6 +3130,38 @@ Catalog: [Measuring the Gap Between Human and LLM Research Ideas](papers.md#tast
 Sources: [arXiv version history](https://arxiv.org/abs/2606.26460) — v1 and v2 submission records · [Complete v2 paper and supporting information](https://arxiv.org/pdf/2606.26460v2) — Figures 1–4 and S1–S3, Tables S1–S3. Results pp. 6–12; Methods pp. 14–15; SI A–E pp. 22–34; domain-specific prompts in SI F pp. 35–72. · [Versioned full text](https://arxiv.org/html/2606.26460v2) — Reference games, Number game, Limitations, Materials and Methods and appendices A–F · [OSF reference-game preregistration](https://api.osf.io/v2/registrations/s48jv/) — Public registration metadata, title and registration timestamp, 15 October 2026 · [Pinned framework README](https://github.com/mcfrank/auto-psych/blob/eafaaa3dbf994f693fe1f8891ef237f69e8f9075/README.md) — Inner and outer loops, number-game domain, reference games and participant modes · [Reference-game preregistration software tag](https://github.com/mcfrank/auto-psych/releases/tag/rsa-prereg-final) — rsa-prereg-final release, 15 October 2026 · [Coauthor publication list](https://kushinm.com/publications/) — Earlier auto-psych work listed at COLM 2026 LM4Sci Workshop · [LM4Sci 2026 publication policy](https://lm4sci.github.io/docs/2026/call-for-papers) — Review procedure and nonarchival status of workshop submissions.
 
 Catalog: [Automating the science of mind using agent-driven theory discovery and experimentation](papers.md#auto-psych-theory-discovery) · [auto-psych](systems.md#auto-psych-system).
+
+<a id="socsci-repro-bench-paper"></a>
+
+## AI Coding Agents Can Reproduce Social Science Findings
+
+**Version:** arXiv:2606.11447v1, submitted 9 June 2026. Compared with the differently titled author-hosted manuscript.. **Reading status:** Full text. **Recorded:** 2026-12-28. **Coverage:** Reviewed all 31 pages, Figures 1–6 and S1, Tables 1, S1 and S2, and Appendices A–F. Compared the earlier manuscript’s abstract and methods with the repository documentation and checked archive metadata.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors retained outputs that matched the published results on three manual executions and added ten tasks where missing inputs prevented reproduction. Across three runs, Claude Code with Opus 4.6 and Codex with GPT-5.3-Codex worked from anonymized materials. Codex received extra instructions to rebuild scripts and repair dependencies. The study separately tested access to paper PDFs, prompts favoring agreement, research question inference and a subset of CORE-Bench. |
+| Evaluation | On 221 tasks from 54 papers, the authors report mean accuracy of 93.4% for Claude Code and 62.1% for Codex. Requiring all selected tasks for a paper to pass reduced those figures to 78.0% and 35.8%. Adding the paper PDF raised overall task accuracy to 94.5% and 65.4%, respectively. Both agents initially identified all ten infeasible tasks. With the PDF, accuracy on that subset fell to 63.3% and 90.0%. |
+| Interpretation and limits | The screening excludes unstable outputs and limits generalization. The prompts differed between agents. Codex achieved 47.2% with the original prompt. Metadata tests cannot exclude prior exposure. For the separate confirmatory prompt, Figure 5b plots 88.9% for Codex on infeasible tasks while the caption and text report 60.0%. The PDF comparison above uses Figure S1. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2606.11447) — Submission history and current title · [Full v1 preprint](https://arxiv.org/pdf/2606.11447v1) — Sections 2–5, Figures 1–6 and Table 1. Section 5.3 and Appendix B distinguish the prompts. Appendices A and D–F show exclusions, failures, the paper list and the PDF comparison. Section 7 identifies the release. · [Benchmark README](https://github.com/malizad/SocSci-Repro-Bench/blob/1e4d70642238bcc6656f509de0c1ff37bd41713d/README.md) — Overview, repository contents, task description and earlier manuscript link · [Author-hosted manuscript](https://malizad.github.io/Alizadeh_et_al_Agents_Reproducibility.pdf) — Abstract and Section 4.1 describe the same 221 tasks from 54 papers. The abstract states 12 domains and the methods name 11 search domains. · [Harvard Dataverse metadata via DataCite](https://api.datacite.org/dois/10.7910/dvn/gwnhps) — DOI 10.7910/DVN/GWNHPS, version 1.0, description of anonymized packages and date of availability · [Confirmation analysis script](https://github.com/malizad/SocSci-Repro-Bench/blob/1e4d70642238bcc6656f509de0c1ff37bd41713d/analysis/plot_accuracy_comparison_syco.R) — The plotting script reads separate accuracy summary files and averages three runs per agent..
+
+Catalog: [AI Coding Agents Can Reproduce Social Science Findings](papers.md#socsci-repro-bench-paper) · [SocSci-Repro-Bench](benchmarks.md#socsci-repro-bench).
+
+<a id="many-analyst-diversity"></a>
+
+## Do AI Coding Agents Homogenize Research? Evidence from a Many-Analyst Social Science Study
+
+**Version:** arXiv:2606.11456v2, revised 6 December 2026. First submitted 9 June.. **Reading status:** Full text. **Recorded:** 2026-12-28. **Coverage:** Read all 68 pages, including Table 1, Figures 1–3, Supporting Information S1–S5, Tables S1–S21 and Figures S1–S13. Checked the prompt variants, coding validation, effect scales, sensitivity analyses and availability statement.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | The authors asked Claude Code and Codex to design and run analyses of immigration and support for social policy using data from the Crowdsourced Replication Initiative. Each agent completed 100 runs across four prompt conditions. An automated annotator mapped reported analyses to 159 methodological decisions. The authors compared individual runs and matched groups against 69 human teams. A separate analysis of variation in effect estimates used 87 tests by human teams. |
+| Evaluation | With the default prompt, individual runs covered 34.6% of the decisions for Claude Code and 31.5% for Codex, against 23.2% per human team. Groups of 30 runs covered 55.3% and 46.5%, against 60.7% for matched human groups. The coverage difference for Claude Code was uncertain (permutation p = 0.059). Mixing 15 runs of each agent yielded a mean pairwise difference in decision frequencies of 0.076 versus 0.152 for human teams. Across analysts, effect estimates varied less for the pooled agents under both tests. For each agent alone that difference passed the bootstrap test only. |
+| Interpretation and limits | Human teams faced deadlines and deliberated with peers. Agents worked in isolation and received explicit instructions about sensitivity analyses. The human-derived coding scheme omits some methods the agents used. Automated and manual coding agreed on many individual decisions but correlated only 0.383 on team coverage. Section S5.1 and Table S7 give different totals for reported effects. Similar estimates can arise from repeated choices, so agreement alone cannot establish robustness. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2606.11456) — Title and submission history · [Full article and supporting information](https://arxiv.org/pdf/2606.11456v2) — Table 1 and Figures 1–3 compare methods, estimates and directional prompts. Methods and Tables S1, S3–S5 and S7 document coding, samples and reporting. Tables S10, S13–S18 and S20–S21 and Figures S5–S7 give robustness checks. · [Versioned primary text](https://arxiv.org/html/2606.11456v2) — Data Availability names the repository. References 14, 26 and 45 identify the separate reproduction study, ideation study and CORE-Bench..
+
+Catalog: [Do AI Coding Agents Homogenize Research? Evidence from a Many-Analyst Social Science Study](papers.md#many-analyst-diversity).
 
 <a id="soundnessbench-paper"></a>
 
@@ -3301,6 +3404,22 @@ Catalog: [Towards end-to-end automation of AI research](papers.md#ai-scientist-n
 Sources: [Full text](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13015679/fullTextXML) — Methods; Results cases 1–4; Supplement 1 cases 5–7; Table 1 · [Supplement 1](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13015679/supplementaryFiles) — Cases 5–7, post-audit rerun and Supplementary Table 1 · [Primary article identity](https://doi.org/10.64898/2026.03.15.26348338) — medRxiv v1; complete article read through Europe PMC · [Official journal publication and version record](https://www.nature.com/articles/s41591-026-04808-6) — About this article, publication history. Accepted 10 November, first published 16 November, version of record 15 December 2026. · [Accepted manuscript reviewed in November (link now redirects to final PDF)](https://www.nature.com/articles/s41591-026-04808-6_reference.pdf) — Page numbers refer to the November preview. Results Cases 1–5 and Discussion, PDF pp. 8–16; Table 1, pp. 17–18; Methods, pp. 22–25; main Figures 1–5, pp. 27–31; Extended Data Figures 1–3, pp. 32–34 and Tables 1–3, pp. 35–37; appended reporting summary, pp. 38–40 · [Complete scientific Supplementary Information](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM1_ESM.pdf) — Tables 1–10; Figure 1, p. 13; Case Study 3 Experiments 1–5, pp. 12–17 (external-inference exception and deployment confounds, pp. 13–14; skills, p. 14; iteration, p. 15; KSDS, pp. 16–17); Cases 6–8, pp. 19–27 · [Reporting summary](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM2_ESM.pdf) — All three scanned pages: cohorts, exclusions, repetition, randomization, blinding, and data/code availability. Also appended to the main PDF. · [Official repository publication pointer](https://github.com/openscientist-io/openscientist/blob/fec8ffd6b44f6a66b9938979d2ff8c7f1cec9058/README.md) — README links the Nature Medicine article; matched authors, core case trajectories, 93/88/66 denominator and shared Zenodo concept support the reviewed preprint/journal equivalence. Publisher metadata has no explicit DOI relation..
 
 Catalog: [An open agentic AI co-scientist for clinical and biomedical discovery](papers.md#openscientist) · [OpenScientist](systems.md#openscientist-system).
+
+<a id="institutional-traces"></a>
+
+## LLMs learn scientific taste from institutional traces across the social sciences
+
+**Version:** arXiv:2603.16659v3, revised 14 May 2026. First submitted 17 March 2026. Checked the authors’ 25 December 2026 corrections separately.. **Reading status:** Full text. **Recorded:** 2026-12-28. **Coverage:** Reviewed all 63 pages, Figures 1–5, Supplementary Methods 1–9, their inline tables, Tables ST1–ST24 including ST2b, and Figures SF1–SF11. Checked the authors’ audit notes, package documentation and selected source files.
+
+| Aspect | Appraisal |
+| --- | --- |
+| Method | Experts assigned journals to four tiers. The authors used Qwen to extract pitches from published papers and hid journal and author names. Three model families trained separately in each field. The evaluation held out 120 pitches in management and 200 in each of seven other fields, balanced by tier. Only management had human comparisons. The authors also tested shorter inputs, transfer to other disciplines and selection by model confidence. |
+| Evaluation | The authors report higher accuracy than the corresponding base model in all 24 comparisons, averaging a 35 percentage point gain. The strongest model in each field reached 55.0% to 85.5% accuracy. Models trained only on management averaged 32.4% to 37.9% across the other fields. On the same 89 pitches with a clear expert plurality, the December audit reports 55 correct labels for Qwen3-4B and 37 for experts. Table ST23 reports 56 for a two-model ensemble. Its 69 cases correct for either experts or the ensemble give a retrospective ceiling for choosing between their answers. |
+| Interpretation and limits | The labels reflect journal standing and may reward established topics or styles. All pitches came from accepted papers. Although Methods describes removing methods, the extraction prompt and examples in SM5 retain study design and contribution details. The benchmark cannot determine whether screening new proposals this way improves scientific outcomes. The December audit corrects the unfiltered junior panel to 189 raters, of whom 174 remained. It also counts eight invalid outputs as failures in the reinforcement learning comparison, giving 384 correct in 960 attempts. |
+
+Sources: [arXiv record](https://arxiv.org/abs/2603.16659) — Version history and publication identifiers · [Full v3 preprint](https://arxiv.org/pdf/2603.16659v3) — Methods and Figures 1–5. SM3–SM5 and ST3–ST11 document the panels, tiers and extraction. SM6–SM9 and ST13–ST17 cover robustness, selective prediction and transfer. ST20 and ST23–ST24 give the original panel counts and paired comparisons. · [Authors’ December reconciliation](https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/data/supplementary_tables/README.md) — Corrections to ST20, tie handling, matched Qwen3-4B comparison, reinforcement learning denominator and updated figures · [Data dictionary](https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/docs/data_dictionary.md) — Management and cross-field benchmark fields, pitch text and journal labels · [Release scripts](https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/scripts/README.md) — Table and figure copying and separate management statistics routines · [Availability notes](https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/docs/availability.md) — Links to the training repository and model collection · [Training framework](https://github.com/FutureTech-OB/AI-Taste-Training/blob/b09cf756a1bad7b323aa48c32e4a8d1025f3ee6d/README.md) — Scope, model access, prompt presets and validation commands · [Article transformer](https://github.com/FutureTech-OB/AI-Taste-Training/blob/b09cf756a1bad7b323aa48c32e4a8d1025f3ee6d/src/practices/article/transformer.py) — ArticleDataTransformer.to_messages assembles pitch and label inputs. · [Hugging Face collection](https://huggingface.co/collections/K1mG0ng/ai-taste-scientific) — Public inventory of data and model entries.
+
+Catalog: [LLMs learn scientific taste from institutional traces across the social sciences](papers.md#institutional-traces) · [AI Taste research pitch benchmarks](benchmarks.md#ai-taste-benchmark) · [AI-Taste-Training](tools.md#ai-taste-training).
 
 <a id="rinobench"></a>
 

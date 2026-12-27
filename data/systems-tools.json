@@ -2691,5 +2691,42 @@
     "checked": "2026-12-27",
     "added_on": "2026-12-27",
     "status": "Version 0.4.0 ships a synthetic example. The linked study used the earlier template tagged v0.1.0 and compared one session per condition. The authors audited their own runs. The conference slides and experiment archive document that case study."
+  },
+  {
+    "id": "ai-taste-training",
+    "name": "AI-Taste-Training",
+    "kind": "tool",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-11-01",
+    "url": "https://github.com/FutureTech-OB/AI-Taste-Training",
+    "paper_url": "https://arxiv.org/abs/2603.16659",
+    "summary": "Trains and evaluates classifiers that estimate journal tiers from research pitches. The code pairs a chosen text field with a normalized label and supports local DeepSpeed training or provider fine-tuning. Researchers can vary prompt formats and subject filters. The authors link selected checkpoints separately. Hosted models require provider access.",
+    "evidence": "project",
+    "tags": [
+      "ideation",
+      "social-science",
+      "research-evaluation",
+      "fine-tuning",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/FutureTech-OB/AI-Taste-Training",
+      "https://github.com/FutureTech-OB/AI-Taste-Training/commit/b09cf756a1bad7b323aa48c32e4a8d1025f3ee6d",
+      "https://github.com/FutureTech-OB/AI-Taste-Training/blob/b09cf756a1bad7b323aa48c32e4a8d1025f3ee6d/README.md",
+      "https://github.com/FutureTech-OB/AI-Taste-Training/blob/b09cf756a1bad7b323aa48c32e4a8d1025f3ee6d/src/practices/article/transformer.py",
+      "https://github.com/FutureTech-OB/AI-Taste-Training/blob/b09cf756a1bad7b323aa48c32e4a8d1025f3ee6d/src/practices/article/sft/__main__.py",
+      "https://github.com/FutureTech-OB/AI-Taste-Training/blob/b09cf756a1bad7b323aa48c32e4a8d1025f3ee6d/src/practices/article/validation/__main__.py",
+      "https://huggingface.co/collections/K1mG0ng/ai-taste-scientific",
+      "https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/docs/availability.md",
+      "https://arxiv.org/abs/2603.16659"
+    ],
+    "related": [
+      "institutional-traces",
+      "ai-taste-benchmark"
+    ],
+    "checked": "2026-12-28",
+    "added_on": "2026-12-28",
+    "status": "Inspected the initial release and model collection listing. Training, checkpoint contents and hosted access were not tested."
   }
 ]

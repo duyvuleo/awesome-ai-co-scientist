@@ -5954,5 +5954,229 @@
     "checked": "2026-12-27",
     "added_on": "2026-12-27",
     "status": "The preprint reports conflicting human rater counts. The authors describe plans to release the pipeline. A public implementation and archival publication remain unverified."
+  },
+  {
+    "id": "econometric-primes",
+    "name": "Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-10",
+    "url": "https://arxiv.org/abs/2612.16805",
+    "summary": "Tests how workspace cues affect the methods coding agents choose for a minimum wage analysis. With a methods guide and the short report form, Opus 4.6 selected two-way fixed effects in 13 of 100 runs. Adding an identifier containing “negative” and a one-sided literature summary raised the count to 97. Opus 5 rarely chose that estimator with the guide. The task left the target effect unspecified.",
+    "evidence": "preprint",
+    "tags": [
+      "economics",
+      "social-science",
+      "research-evaluation",
+      "reproducibility",
+      "reporting"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.16805",
+      "https://arxiv.org/pdf/2612.16805v1",
+      "https://arxiv.org/html/2612.16805v1"
+    ],
+    "related": [
+      "many-analyst-diversity"
+    ],
+    "checked": "2026-12-28",
+    "added_on": "2026-12-28"
+  },
+  {
+    "id": "many-analyst-checkpoints",
+    "name": "Evaluating Human Intervention to Mitigate Methodological Homogenization in AI-Assisted Research",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-08",
+    "url": "https://arxiv.org/abs/2612.13140",
+    "summary": "Tests who should choose among methods proposed by coding agents analyzing the same survey data. At four checkpoints, asking agents to match the recorded choices of a randomly assigned research team increased variation across runs for both Claude Code and Codex. Asking agents to weigh their own options still left them less varied than human teams. No researcher made choices during the runs. The study measures diversity on one question, leaving scientific quality open.",
+    "evidence": "preprint",
+    "tags": [
+      "social-science",
+      "research-design",
+      "research-evaluation",
+      "analytical-robustness"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.13140",
+      "https://arxiv.org/pdf/2612.13140v1",
+      "https://www.edu.sot.tum.de/hctl/publications/2026/"
+    ],
+    "related": [
+      "many-analyst-diversity"
+    ],
+    "checked": "2026-12-28",
+    "added_on": "2026-12-28",
+    "status": "The authors include the research prompt and describe the selection rules. A separate public implementation and a journal or proceedings record were not verified."
+  },
+  {
+    "id": "individual-scientific-taste",
+    "name": "Learning Individual Scientific Taste with Privileged Hindsight Distillation",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-10-14",
+    "url": "https://arxiv.org/abs/2610.19719",
+    "summary": "A teacher uses completed research to refine how an agent scores proposals. The agent learns which trade-offs matter to each researcher from 15 pairwise choices. For seven quantum researchers, the shared model scored 0.680 and personalized rules scored 0.693. The authors weighted predictions by confidence and required agreement with the researcher in both presentation orders. A separate study measured immediate engagement with recommendations. Whether personalization improves research outcomes remains open.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "human-evaluation",
+      "preference-learning",
+      "personalization"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2610.19719",
+      "https://arxiv.org/pdf/2610.19719v1",
+      "https://arxiv.org/html/2610.19719v1",
+      "https://ai-mathematician.net/en/posts/individual-scientific-taste/",
+      "https://api2.openreview.net/notes/search?term=Learning%20Individual%20Scientific%20Taste%20with%20Privileged%20Hindsight%20Distillation&limit=15"
+    ],
+    "related": [
+      "tastegap",
+      "ideation-execution-gap",
+      "institutional-traces"
+    ],
+    "checked": "2026-12-28",
+    "added_on": "2026-12-28",
+    "status": "The arXiv preprint remains available. OpenReview marks the ICLR 2027 submission as withdrawn. No archival publication or public implementation was verified."
+  },
+  {
+    "id": "ideaambig-paper",
+    "name": "IdeaAMBIG: Benchmarking Implementation-Critical Gaps in Research-Idea Specifications",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-09-09",
+    "url": "https://arxiv.org/abs/2609.10539",
+    "code_url": "https://github.com/Yiling-Ma/IdeaAMBIG",
+    "summary": "Tests whether models can spot a missing decision before coding a research method. On 163 cases reconstructed from documented problems, GPT-5.6-Sol scored 13.6% for proposing a useful clarification unaided and 80.6% when told which decision was unresolved. A model judge scored the proposals, weighting each defect category equally. A separate test supplied that hint and the relevant paper. The agent recovered the correct detail with supporting evidence in five of 20 selected cases.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "ideation",
+      "reproducibility",
+      "machine-learning"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2609.10539",
+      "https://arxiv.org/pdf/2609.10539v2",
+      "https://yiling-ma.github.io/IdeaAMBIG-website/",
+      "https://github.com/Yiling-Ma/IdeaAMBIG",
+      "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/README.md",
+      "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/task3/task3_config.py",
+      "https://github.com/Yiling-Ma/IdeaAMBIG/blob/841c399b1c2a988b130d07d70e19627144ae2397/Evaluation/task3/run_information_bottleneck_e2e.py"
+    ],
+    "related": [
+      "ideaambig",
+      "ideation-execution-gap"
+    ],
+    "checked": "2026-12-28",
+    "added_on": "2026-12-28",
+    "status": "The authors report acceptance to the EACL 2027 main conference on arXiv. A proceedings record was not verified. The displayed date is the first submission."
+  },
+  {
+    "id": "many-analyst-diversity",
+    "name": "Do AI Coding Agents Homogenize Research? Evidence from a Many-Analyst Social Science Study",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-06-09",
+    "url": "https://arxiv.org/abs/2606.11456",
+    "summary": "Compares the methods coding agents and human teams chose to test the same social science hypothesis. On average, a single agent run explored more options than a single team. Across runs, agents chose more similar methods than teams did. Mixing runs from two models left much of that overlap intact. The study covers one survey analysis and measures variation in methods separately from variation in estimates.",
+    "evidence": "preprint",
+    "tags": [
+      "social-science",
+      "research-design",
+      "research-evaluation",
+      "analytical-robustness"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2606.11456",
+      "https://arxiv.org/pdf/2606.11456v2",
+      "https://arxiv.org/html/2606.11456v2"
+    ],
+    "related": [
+      "core-bench",
+      "novel-research-ideas-human-study",
+      "socsci-repro-bench-paper"
+    ],
+    "checked": "2026-12-28",
+    "added_on": "2026-12-28",
+    "status": "First submitted 9 June 2026 and revised 6 December. The replication repository named on page 15 returned HTTP 404 on 28 December. Public availability remains unverified."
+  },
+  {
+    "id": "socsci-repro-bench-paper",
+    "name": "AI Coding Agents Can Reproduce Social Science Findings",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-06-09",
+    "url": "https://arxiv.org/abs/2606.11447",
+    "code_url": "https://github.com/malizad/SocSci-Repro-Bench",
+    "summary": "Tests whether coding agents can recover specific results from anonymized social science replication packages and recognize when essential materials are missing. Across three runs, giving agents the original papers slightly improved overall task accuracy. On the ten infeasible tasks, correct diagnoses fell from 100% for both agents to 63.3% for Claude Code and 90.0% for Codex. Matching a published answer can obscure a failure to reproduce it.",
+    "evidence": "preprint",
+    "tags": [
+      "reproducibility",
+      "social-science",
+      "research-evaluation",
+      "coding-agents"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2606.11447",
+      "https://arxiv.org/pdf/2606.11447v1",
+      "https://arxiv.org/html/2606.11447v1",
+      "https://github.com/malizad/SocSci-Repro-Bench",
+      "https://github.com/malizad/SocSci-Repro-Bench/blob/1e4d70642238bcc6656f509de0c1ff37bd41713d/README.md",
+      "https://malizad.github.io/Alizadeh_et_al_Agents_Reproducibility.pdf",
+      "https://api.datacite.org/dois/10.7910/dvn/gwnhps"
+    ],
+    "related": [
+      "socsci-repro-bench",
+      "core-bench",
+      "paperbench"
+    ],
+    "checked": "2026-12-28",
+    "added_on": "2026-12-28",
+    "status": "The authors’ manuscript titled Evaluating AI Coding Agents in Social Science Reproducibility describes the same benchmark. The appraisal uses the June arXiv version."
+  },
+  {
+    "id": "institutional-traces",
+    "name": "LLMs learn scientific taste from institutional traces across the social sciences",
+    "kind": "paper",
+    "category": "hypothesis",
+    "year": 2026,
+    "date": "2026-03-17",
+    "url": "https://arxiv.org/abs/2603.16659",
+    "code_url": "https://github.com/FutureTech-OB/ai-taste",
+    "summary": "Tests whether a model can predict the prestige tier of a journal from a research pitch reconstructed from a published article. Fine-tuning by discipline improved accuracy in all 24 model and field comparisons. On 89 management pitches without tied expert votes, the authors’ updated analysis reports 55 correct predictions by Qwen3-4B and 37 by expert plurality. Whether the models can identify promising new ideas remains open.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "social-science",
+      "human-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2603.16659",
+      "https://arxiv.org/pdf/2603.16659v3",
+      "https://github.com/FutureTech-OB/ai-taste",
+      "https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/data/supplementary_tables/README.md",
+      "https://github.com/FutureTech-OB/ai-taste/blob/26f25192a978329510b6fb46487e80a31dbdd3fa/docs/availability.md",
+      "https://github.com/FutureTech-OB/AI-Taste-Training",
+      "https://huggingface.co/collections/K1mG0ng/ai-taste-scientific"
+    ],
+    "related": [
+      "ai-taste-benchmark",
+      "ai-taste-training",
+      "novel-research-ideas-human-study",
+      "ai-scientist",
+      "ai-scientist-v2"
+    ],
+    "checked": "2026-12-28",
+    "added_on": "2026-12-28",
+    "status": "The authors’ December audit matches the model and expert denominators and corrects the junior panel counts in Supplementary Table 20."
   }
 ]
