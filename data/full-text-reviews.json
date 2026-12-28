@@ -1942,6 +1942,75 @@
         "ai-taste-benchmark",
         "ai-taste-training"
       ]
+    },
+    {
+      "id": "researchtree-paper",
+      "primary_source": "https://arxiv.org/abs/2612.39702",
+      "record_ids": [
+        "researchtree-paper",
+        "researchtree"
+      ]
+    },
+    {
+      "id": "bottomless",
+      "primary_source": "https://arxiv.org/abs/2612.20287",
+      "record_ids": [
+        "bottomless"
+      ]
+    },
+    {
+      "id": "abelio",
+      "primary_source": "https://arxiv.org/abs/2611.22988",
+      "record_ids": [
+        "abelio",
+        "abelio-system"
+      ]
+    },
+    {
+      "id": "ideataste-paper",
+      "primary_source": "https://arxiv.org/abs/2611.03424",
+      "record_ids": [
+        "ideataste-paper",
+        "ideataste"
+      ]
+    },
+    {
+      "id": "discovery-certification-protocol",
+      "primary_source": "https://arxiv.org/abs/2609.09219",
+      "record_ids": [
+        "discovery-certification-protocol",
+        "dcp-audit"
+      ]
+    },
+    {
+      "id": "reconstruction-idea-recovery",
+      "primary_source": "https://arxiv.org/abs/2608.16645",
+      "record_ids": [
+        "reconstruction-idea-recovery"
+      ]
+    },
+    {
+      "id": "economics-ideation-bottleneck",
+      "primary_source": "https://arxiv.org/abs/2604.03338",
+      "record_ids": [
+        "economics-ideation-bottleneck"
+      ]
+    },
+    {
+      "id": "hindsight-idea-evaluation",
+      "primary_source": "https://arxiv.org/abs/2603.15164",
+      "record_ids": [
+        "hindsight-idea-evaluation"
+      ]
+    },
+    {
+      "id": "horizonbench-paper",
+      "primary_source": "https://aclanthology.org/2026.aacl-long.202/",
+      "record_ids": [
+        "horizonbench-paper",
+        "horizonbench",
+        "oscar-ideation"
+      ]
     }
   ],
   "reviews": [
@@ -10511,7 +10580,7 @@
       "methods": "Agents turn a topic into candidate questions, each with a goal, a first step and a conjecture. Four model judges read the attempt and its checks. Ranking uses importance, impact and fit. Recommendation also requires novelty, feasibility and precision thresholds and no referee veto. In longer campaigns, a program maintains a tree of claims, records checks and sends rejected proofs for repair. People specified or approved the problems and chose the accepted sources.",
       "evaluation": "The authors report four first steps answered among ten questions and three recommendations. Only two overlapped. The highest-ranked question stayed open. On eight theoretical questions, three answers from short campaigns passed both agent checks. No single-agent answer passed both. Neither approach claimed an answer on the other five. The authors chose the second-ranked question for CapCert, which tests whether any query vector could retrieve the answers from a fixed index. Such a vector existed for all 1,670 multi-answer QUEST queries on each full index. The three original encoders retrieved complete sets for only 11, three and four queries.",
       "limitations": "Each short campaign used 17 or 18 agent tasks. The comparison leaves the effect of extra computation unresolved. No blinded expert study tested whether seeing the attempt improved question selection. The two Delaunay proofs concern a different problem, and the direct proof campaign received the candidate value and suggested directions. The authors checked the proofs and report interval arithmetic for numerical steps. A separate proof cited in Remark 1 concerns the value itself and does not validate Ramulus.",
-      "availability": "The public release includes the question loop, campaign engine, problem statements, two Delaunay proofs and numerical checks. A separate CapCert implementation was not verified. No campaigns or verification programs were run for this appraisal.",
+      "availability": "The authors renamed the software Ramulux on 28 December 2026. The paper and engine retain the name Ramulus. Version 1.1 supplies Lean 4 formalizations of the two main Delaunay results. The authors list 56 numerical hypotheses for the proof through chains and 67 for the direct proof. Separate Python programs check them. The direct formalization omits the explicit bound in Theorem 1.2. No separate CapCert implementation was verified. The 29 December source check did not run the system, build the Lean projects or repeat the numerical checks.",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.41435",
@@ -10567,6 +10636,56 @@
           "url": "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/question-loop.md",
           "label": "Question loop guide",
           "locator": "Initial attempts by question type, optional revisions and spending limits"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
+          "label": "Ramulux v1.1",
+          "locator": "28 December 2026 release of the system and proof artifacts"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md",
+          "label": "Version 1.1.0 changelog",
+          "locator": "Added and Changed identify the new name, retained engine commands and Lean projects."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/README.md",
+          "label": "Ramulux project guide",
+          "locator": "Link to the Ramulus paper, question selection, software requirements and spending limits"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/README.md",
+          "label": "Ramulux proof guide",
+          "locator": "What each folder contains and Checking the Lean theorems distinguish the formal statements from the numerical checks."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/README.md",
+          "label": "Proof through chains of disks",
+          "locator": "The Lean theorem and its 56 numerical hypotheses"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/README.md",
+          "label": "Direct proof",
+          "locator": "The Lean theorem, its 67 numerical hypotheses and the omitted explicit bound in Theorem 1.2"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/lean/DelaunayStretch/Main.lean",
+          "label": "Lean statement for chains",
+          "locator": "The arguments and conclusion of exact_delaunay_stretch"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/lean/DelaunayDirect/Main.lean",
+          "label": "Lean statement for the direct proof",
+          "locator": "The arguments and conclusion of exact_direct_delaunay_stretch"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/verification/lean_hypotheses.py",
+          "label": "Numerical checks for chains",
+          "locator": "The claim groups for the root, lower and upper certificates"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/verification/lean_hypotheses.py",
+          "label": "Numerical checks for the direct proof",
+          "locator": "The claim groups for the initial reading and the lower and upper certificates"
         }
       ]
     },
@@ -11100,6 +11219,543 @@
           "url": "https://huggingface.co/collections/K1mG0ng/ai-taste-scientific",
           "label": "Hugging Face collection",
           "locator": "Public inventory of data and model entries"
+        }
+      ]
+    },
+    {
+      "id": "researchtree-paper",
+      "primary_source": "https://arxiv.org/abs/2612.39702",
+      "record_ids": [
+        "researchtree-paper",
+        "researchtree"
+      ],
+      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+      "version": "arXiv:2612.39702v1, submitted 23 December 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-29",
+      "coverage": "Read all 95 numbered PDF pages, Figures 1–28, Tables 1–20, Algorithm 1 and Appendices A–R. The arXiv comments list 94 pages. Checked the project site, dataset card and released construction, judging and analysis code.",
+      "methods": "A model divided each paper’s main derivation into a tree. A step is a leaf, usually a question the builder expects a prepared graduate student to solve in half a page to one page. The benchmark stops splitting at depth six. Models answered each node separately with access to Python. Claude Sonnet 5 compared each answer with the reference solutions for the leaves below it. The researchers combined those scores by importance and fitted a logistic curve to all nodes against the logarithm of their leaf counts. The horizon is where expected coverage reaches 0.50. A second curve tracks coverage as problems are split into smaller parts.",
+      "evaluation": "Across 40 papers and 1,412 leaves, Claude Opus 5.5 averaged 0.97 on separate steps and 0.60 on the main problems. Its fitted horizon was 32.2 steps, with a 95% interval of 23.1–47.6 from resampling papers. On four papers, switching the tree builder from Opus to GPT-6 Astra changed Astra’s fitted horizon from 16.8 to 30.0 steps and Opus’s from 25.5 to 26.3, reversing their order. In a separate single-turn training study on Qwen3.5-9B, Sonnet 5 scored curriculum training 0.021 above mixed batches on 284 composite problems from 22 held-out papers. Each method ran once. A restart bug left 240 curriculum updates against 256 mixed updates, and the distribution of problem sizes differed.",
+      "limitations": "The horizon describes coverage of a written argument. It has no calibration to human time, exploration or running experiments. Smaller problems can supply results a model must otherwise derive. The judge can penalize alternative proofs and valid objections. The authors’ audit supported three of four objections to the main problems as stated. Among 22 source authors who checked trees for 20 papers, seven said the main question strongly hinted at the method. Eighteen authors also graded answers, averaging 0.82 against the judge’s 0.67 on 783 answer–step pairs. The reported doubling time changes from 3.9 to 9.2 months when the authors add GPT-5 to three releases spanning eleven weeks.",
+      "availability": "The repository provides workflows for building trees and evaluating models, plus scripts for analyzing saved scores. The dataset card describes 20,650 answers and 62,540 judgments. For a new run, the scoring command warns and uses only available judgments when a whole path is missing unless strict mode is enabled. The horizon script checks for scores at every node. No research data were downloaded or code run from the release.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39702",
+          "label": "arXiv record",
+          "locator": "Title, submission history, page count in comments and author-linked resources"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.39702v1",
+          "label": "Full preprint",
+          "locator": "Sections 2–5, Tables 1–2 and Algorithm 1 specify the tasks and main results. Appendices A–C, Figures 7–14 and Tables 4–9 cover supplied premises, author ratings, rebuilt trees and disputed statements. Appendix D.2 and Figure 15 give the applied training budgets. Appendices E–J cover sensitivity and controls. Appendices K–R detail retries, prompts, limits and cost."
+        },
+        {
+          "url": "https://api2.openreview.net/notes/search?term=ResearchTree&content=title&limit=10",
+          "label": "OpenReview submission",
+          "locator": "Title and venue for forum v1Jduui1e1"
+        },
+        {
+          "url": "https://researchtree.online/",
+          "label": "Author project",
+          "locator": "Explanations of score meaning, decomposition and extrapolated field estimates"
+        },
+        {
+          "url": "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/README.md",
+          "label": "Release guide",
+          "locator": "Repository contents, saved-score analysis, fresh model evaluation and building new trees"
+        },
+        {
+          "url": "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/workflows/build.js",
+          "label": "Tree construction",
+          "locator": "The decomposition prompt defines a step. The expansion logic stops at atomic children or the depth cap."
+        },
+        {
+          "url": "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/workflows/eval_split.js",
+          "label": "Evaluation workflow",
+          "locator": "Solver and judge instructions and the loop that grades the answers along each path"
+        },
+        {
+          "url": "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/researchtree/runs.py",
+          "label": "Scoring code",
+          "locator": "prepare, tree_index and score explain reference access, path weights, missing judgments and strict mode."
+        },
+        {
+          "url": "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/analysis/measure.py",
+          "label": "Horizon analysis",
+          "locator": "The main routine checks node coverage, counts leaves, resamples papers and fits scores against log size."
+        },
+        {
+          "url": "https://huggingface.co/datasets/ResearchTree/ResearchTree/blob/2d60ec52cffc27c365d5aa01621b6d55bb481495/README.md",
+          "label": "Dataset card",
+          "locator": "Dataset structure, production protocol and known issues with missing answers, shell artifacts and weights"
+        }
+      ]
+    },
+    {
+      "id": "bottomless",
+      "primary_source": "https://arxiv.org/abs/2612.20287",
+      "record_ids": [
+        "bottomless"
+      ],
+      "title": "How Much of the Validation Gain of an LLM Machine-Learning Loop Is Real? Evidence from Known Data-Generating Processes",
+      "version": "arXiv:2612.20287v1, submitted 12 December 2026, with the separate GitHub v1 supplement",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-29",
+      "coverage": "Read all 25 pages of the preprint, including Figures 1–4 and Tables 1–3, and all 136 pages of the supplement, including S1–S11, all 43 tables and Figures S7.1, S8.1 and S8.2. Checked the release inventory, documentation, selected provisions of the amended plan and relevant code.",
+      "methods": "A hidden data generator supplies the probability of each label. A separate scorer estimates expected log loss on one million private inputs for every accepted edit. The 360 main runs crossed 12 tasks, ten data draws and three validation sizes. Each run gave gpt-6-luna 100 valid proposals and kept edits that reduced validation loss subject to a prediction time limit. An edit counted as a meaningful gain only if it exceeded both five paired Monte Carlo standard errors and 1% of the gap from the starting model to a tuned reference at task selection.",
+      "evaluation": "At 200 validation rows, the summed drop in expected loss was 87.96% of the summed drop in validation loss across 120 runs (95% cluster bootstrap interval 82.73–93.09%). Of the 2,834 accepted edits that missed the threshold, an exploratory analysis classified 1,772 as small gains, 56 as showing no detectable change and 1,006 as losses. Two of eight preregistered predictions passed. At 200 rows, using five-fold training cross-validation for feedback and selection preserved at least 70% of the average gain in expected loss. In an offline comparison pooling runs with 2,000 and 20,000 validation rows, the author matched acceptance rates across ten rules. None reduced the share of accepted edits missing the threshold by more than five percentage points compared with requiring a validation gain above one standard error.",
+      "limitations": "The author selected synthetic tasks with room to improve and resolved an ambiguous selection criterion after seeing pilot results. A stricter reading would have excluded five tasks. The estimated loss still depends on the sampled inputs. At 200 rows, dropping the 1% requirement reduced the share of accepted edits missing the threshold from 70.22% to 27.35%. The cross-validation comparison changed both feedback and acceptance. Of the ten ranked rules, only two ran inside the search, where different choices change later proposals. Tests on six OpenML datasets did not establish that the ranking transfers.",
+      "availability": "GitHub tag v1 provides a study snapshot. Its number checker reformats saved outputs. The master seed, private inputs and proposal-level data are absent. No research datasets were downloaded and no project software was run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.20287",
+          "label": "arXiv record",
+          "locator": "Submission history and links to the code and supplement"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.20287v1",
+          "label": "Full preprint",
+          "locator": "Sections 2–4, Figures 1–4 and Tables 1–3 cover scoring, the search protocol and results. Sections 6–7 and the data statement describe the limits and release"
+        },
+        {
+          "url": "https://github.com/raimondasl/bottomless-tab/blob/v1/paper/supplement.pdf",
+          "label": "Full v1 supplement",
+          "locator": "S2.4–S2.6 and S4–S6 define scoring, admission and the eight tests. Tables S6.4, S7.3–S7.6 and S8.1–S8.7 cover outcomes and sensitivity. Figure S8.2 and S9–S11 document transfer, limitations, amendments and release scope"
+        },
+        {
+          "url": "https://github.com/raimondasl/bottomless-tab/blob/v1/PREREG.md",
+          "label": "Amended study plan",
+          "locator": "Hypothesis H3, the ten ranked gates and amendment 1 on the admission criterion"
+        },
+        {
+          "url": "https://github.com/raimondasl/bottomless-tab/blob/v1/bottomless/risk.py",
+          "label": "Loss calculations",
+          "locator": "log_loss_rows and exact_log_loss_rows compare sampled labels with probability-weighted losses"
+        },
+        {
+          "url": "https://github.com/raimondasl/bottomless-tab/blob/v1/README.md",
+          "label": "Release notes",
+          "locator": "Study files, omissions and requirements for new runs"
+        },
+        {
+          "url": "https://github.com/raimondasl/bottomless-tab/blob/v1/analysis/paper_numbers.py",
+          "label": "Number checks",
+          "locator": "The module guide distinguishes formatting saved values from recomputing results"
+        }
+      ]
+    },
+    {
+      "id": "abelio",
+      "primary_source": "https://arxiv.org/abs/2611.22988",
+      "record_ids": [
+        "abelio",
+        "abelio-system"
+      ],
+      "title": "Structured AI ideation yields physical strategies for epithelial barrier repair",
+      "version": "arXiv:2611.22988v2, revised 21 December 2026, first submitted 17 November 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-29",
+      "coverage": "Read all 34 pages, Figures 1–4 and Appendix A.1–A.4, including the prompts, research objectives, both supplementary figures and the six-page original proposal. There are no numbered tables. Checked the public release documentation, ideation code and analysis scripts.",
+      "methods": "Researchers approve a goal and constraints. Abelio clusters alternative framings and ranks candidates within each cluster for relevance. Agents search for strategies and materials across fields, combine selected elements and debate whether to retain each hypothesis. For the comparison with four web-enabled models, Claude Opus 4.8 summarized only Abelio’s outputs. Three judges sampled from seven models rated grounding, focus and feasibility without seeing the source label. The authors measured diversity with pairwise embedding distances and compared each hypothesis with ten abstracts retrieved for its objective.",
+      "evaluation": "The Ideation Core retained 293 hypotheses across 47 of 50 objectives. The writer produced 212 final reports. The authors report higher soundness scores and diversity than all four comparison models on shared objectives. Diversity comparisons covered 36–39 objectives per model. Distance from retrieved literature was greater than for GPT-5.2 and Claude Opus 4.6. Bypassing reframing reduced diversity and bypassing debate reduced rated soundness. Element selection increased literature distance before refinement in an unadjusted comparison. After refinement the difference was inconclusive (adjusted p = 0.247).",
+      "limitations": "Distance from ten abstracts cannot establish novelty. Bypassing element selection also changed the prompt. For the cell study, an investigator chose one of nine reports and set two narrower goals. The authors report selecting one of eight reports per goal and archiving both before adapting and testing the proposals. One original prediction was unsupported. The other approach showed a reversible effect, but the proposed structure was not directly observed. Investigators knew the group assignments and pooled wells from two experiments per assay. This case cannot establish a general success rate or clinical benefit.",
+      "availability": "The repository documents the Ideation Core, report writer, gateway prompt, proposal files and evaluation scripts. The authors describe a replacement for the production search service and changes in model access, prompts and citation handling. No research datasets were downloaded and no system or experiments were run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.22988",
+          "label": "arXiv record",
+          "locator": "First submission and revision dates"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.22988v2",
+          "label": "Full preprint",
+          "locator": "Sections 2.1–2.3, 4.1–4.9 and 4.17 and Figures 1–2 cover architecture, costs, comparisons and ablations. Sections 2.4–3 and 4.10, Figures 3–4 and Appendix A distinguish investigator choices, original proposals and experimental outcomes"
+        },
+        {
+          "url": "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/README.md",
+          "label": "Release guide",
+          "locator": "Contents, requirements and differences between the paper runs, the paper tag and the main branch"
+        },
+        {
+          "url": "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/data/README.md",
+          "label": "Evaluation documentation",
+          "locator": "Hypothesis and summary counts, missing responses, judge assignments and analysis populations"
+        },
+        {
+          "url": "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/data/analysis/figure.py",
+          "label": "Comparison code",
+          "locator": "restrict and main select the shared objectives and distinguish adjusted and unadjusted tests"
+        },
+        {
+          "url": "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/data/analysis/measures.py",
+          "label": "Scoring functions",
+          "locator": "diversity, literature_novelty, soundness and paired define the estimates and unit of comparison"
+        },
+        {
+          "url": "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/abelio_ideation/src/entrypoint.rs",
+          "label": "Ideation code",
+          "locator": "run_pipeline retains the original goal alongside new formulations. process_single_formulation links element discovery, idea generation and refinement"
+        },
+        {
+          "url": "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/abelio_report/README.md",
+          "label": "Report writer",
+          "locator": "Public interface and Markdown outputs"
+        },
+        {
+          "url": "https://github.com/Asteromorph-Corp/abelio-1.0/blob/paper/README.md",
+          "label": "Paper tag",
+          "locator": "Differences from the reported runs, including the literature search replacement"
+        },
+        {
+          "url": "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/gateway/README.md",
+          "label": "Gateway documentation",
+          "locator": "Scope of the published gateway component"
+        }
+      ]
+    },
+    {
+      "id": "ideataste-paper",
+      "primary_source": "https://arxiv.org/abs/2611.03424",
+      "record_ids": [
+        "ideataste-paper",
+        "ideataste"
+      ],
+      "title": "IdeaTaste: Do LLMs Share the Research Taste of Human Researchers?",
+      "version": "arXiv:2611.03424v1, submitted 2 November 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-29",
+      "coverage": "Read all 53 pages, Figures 1–16, Tables 1–22 and Appendices A–E, including the prompts, review forms, robustness checks and four case studies. Checked the project site, release documentation, dataset card and scoring code.",
+      "methods": "Each agent had up to 20 steps to search records through 2025 and write a proposal. The 96 main groups of 300 proposals varied the model, field and guidance. Across four fields, the authors collected 11,566 reference records from January through August 2026. Citation matching combines the best Jaccard overlaps in both directions. For each reference paper, GPT-5.6 Luna compared five nearby proposals on contribution type, problem, motivation, approach and research plan extracted from abstracts. Each aspect earns credit if any of the five proposals matches it. Rarer agreements carry more weight.",
+      "evaluation": "Across the main groups, the authors report citation and idea matching at about 26% and 18% of the respective scores for papers compared with other papers in the same field. In automated research, 300 DeepSeek-V4-Flash proposals with assigned topics matched 3.35% of the 1,136 papers on problem and 0.09% on research plan. The corresponding paper comparisons gave 19.10% and 2.99%. In a separate study, 11 reviewers supplied two ratings for each of 96 proposals and 96 papers. Mean expected success was 50.39 versus 70.70 on a rescaled 0–100 rating scale. The study did not test those predictions through execution.",
+      "limitations": "Reference sets include preprints and may include AI-assisted work. Researchers could see newer literature and four models may have encountered reference papers during training. Overlap can combine matches from different proposals. The judge check covered 40 selected pairs in automated research, where agreement with majority labels ranged from 70% to 87.5% across four aspects of an idea. Reviewers identified proposals as AI-generated in 86.46% of ratings. Appendix B.5 lists three generation strategies for that sample, but Figure 2 also shows FRONTIER examples.",
+      "availability": "The repository documents generation and evaluation through paid model APIs. The scorer withholds both idea scores when required model calls are incomplete. The GitHub data guide names MITNC-1.0 and the Hugging Face card lists MIT. Both flag publisher rights in abstracts. No research data were downloaded and no experiments were run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.03424",
+          "label": "arXiv record",
+          "locator": "Title, submission history and author-linked project"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.03424v1",
+          "label": "Full preprint",
+          "locator": "Sections 3–5, Equations 1–3 and Tables 1–4 give the metrics, results and human ratings. Appendix A and Tables 7–11 describe the reference. Appendices B–D and Tables 13–17 cover judging and agent settings. Appendix E, Figures 15–16 and Tables 18–22 cover sensitivity, exposure and examples."
+        },
+        {
+          "url": "https://cxcscmu.github.io/IdeaTaste/",
+          "label": "Author project",
+          "locator": "ICLR acceptance announcement, 2026.10 leaderboard design and resource links"
+        },
+        {
+          "url": "https://api2.openreview.net/notes/search?term=ResearchMirror&content=title&limit=5",
+          "label": "OpenReview title record",
+          "locator": "ResearchMirror, forum Ie6jjUf6MX. Its abstract closely matches the study and the venue field says ICLR 2027 Conference Submission."
+        },
+        {
+          "url": "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/README.md",
+          "label": "Release guide",
+          "locator": "Generation, evaluation, paid API calls and method settings"
+        },
+        {
+          "url": "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/src/ideataste/evaluation/pipeline.py",
+          "label": "Evaluation pipeline",
+          "locator": "candidate_pairs and evaluate_population define the five candidates per paper and when to withhold idea scores."
+        },
+        {
+          "url": "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/src/ideataste/evaluation/idea.py",
+          "label": "Idea scoring",
+          "locator": "_matched_slots and match_idea pool agreements by paper before weighting."
+        },
+        {
+          "url": "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/src/ideataste/evaluation/citation.py",
+          "label": "Citation scoring",
+          "locator": "_nearest_jaccard and match_cite aggregate in both directions."
+        },
+        {
+          "url": "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/data/README.md",
+          "label": "Repository data guide",
+          "locator": "Area counts, reference fields and licence statement"
+        },
+        {
+          "url": "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/LICENSE",
+          "label": "Repository licence",
+          "locator": "MITNC-1.0 heading and Sections 1–2"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cx-cmu/IdeaTaste/blob/f834b857b3fbece1e69bc700330847f552253e35/README.md",
+          "label": "Dataset card",
+          "locator": "Area splits, schema, weights and licence statement"
+        }
+      ]
+    },
+    {
+      "id": "discovery-certification-protocol",
+      "primary_source": "https://arxiv.org/abs/2609.09219",
+      "record_ids": [
+        "discovery-certification-protocol",
+        "dcp-audit"
+      ],
+      "title": "Scores Alone Do Not Prove Discovery: The Discovery Certification Protocol for Auditing AI Research Agents",
+      "version": "arXiv:2609.09219v2, revised 28 September 2026, first submitted 7 September 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-29",
+      "coverage": "Read all 24 pages, Figures 1–12, Tables 1–7 and Appendices A–E. Checked the author site, package metadata, public example inventory and relevant verifier and harness code. The paper describes an anonymous supplement with additional records. The public repository lists four controlled examples and omits the three real-data bundles.",
+      "methods": "Core requires a useful gain over a baseline on sealed evaluation data, adequate controls and a low upper bound on recovery with no successful challenger. A fresh matched agent gets the starting materials and any web content the target saw. It may use any valid method but receives neither the run history nor new measurements. One qualifying recovery refutes Core. The optional Evidence decision also requires a large enough effect of truthful versus neutral feedback from a shared checkpoint and an equivalence check between two neutral policies on known-answer tasks.",
+      "evaluation": "On Yacht and Ionosphere, the evaluator scored how well deepseek-flash reconstructed 32 effects of changing individual pipeline settings. Each target combined two public values, eight measurements and six predictions. Both passed Core locally with 45 of 45 file controls and zero recoveries in 96 independent challenger episodes per task. The one-sided 99% upper bound was 4.68% for a fresh episode under each registered setup. Truthful feedback reached the recovery threshold in 9 of 30 and 16 of 30 new trials, respectively, versus zero of 30 with neutral feedback on each task. Both Evidence decisions remained inconclusive. SQLite-Web and virtual catalyst optimization passed both local checks.",
+      "limitations": "The bound concerns the registered challenger, information and budget. It establishes neither historical novelty nor reliable repetition. The Yacht and Ionosphere controls tested file handling. Inserting measurements alone exceeded the minimum useful gain on both real-data tasks, so the score combines access to measurements with predictive skill. A protected observation changed in a Yacht control. Ionosphere missed the effect threshold and the neutral-policy equivalence requirement. Dry Bean passed only under an exploratory rule change after scoring. No audit received independent formal certification.",
+      "availability": "The study used task-specific runners. The public verifier and collection harness serve separate purposes. Appendix E reports replay of 11 bundles and an addendum. The four documented GitHub examples cover SQLite with and without web access, virtual catalyst optimization and device calibration. No research data were downloaded and no experiments or replays were run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2609.09219",
+          "label": "arXiv record",
+          "locator": "Original submission and revision dates"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2609.09219v2",
+          "label": "Full preprint",
+          "locator": "Sections 3–5, Figures 1–7 and Appendices A–C define the three checks and give the controlled trials. Appendix D and Table 6 separate direct measurements from predictions. Appendix E and Table 7 trace the decisions and policy changes"
+        },
+        {
+          "url": "https://github.com/cxcscmu/Discovery-Certification-Protocol/blob/fe671d2baa3e34881ea3c8de6134dc97f690e9f5/README.md",
+          "label": "Software guide",
+          "locator": "Offline replay, prospective collection and included examples"
+        },
+        {
+          "url": "https://github.com/cxcscmu/Discovery-Certification-Protocol/blob/fe671d2baa3e34881ea3c8de6134dc97f690e9f5/examples/README.md",
+          "label": "Public example inventory",
+          "locator": "Four controlled examples and the mapping between SQLite-Web identifiers"
+        },
+        {
+          "url": "https://github.com/cxcscmu/Discovery-Certification-Protocol/blob/fe671d2baa3e34881ea3c8de6134dc97f690e9f5/dcp/bundle.py",
+          "label": "Verifier",
+          "locator": "verify_full_audit_bundle checks file integrity, recomputes the decision and compares the complete saved certificate"
+        },
+        {
+          "url": "https://github.com/cxcscmu/Discovery-Certification-Protocol/blob/fe671d2baa3e34881ea3c8de6134dc97f690e9f5/packages/dcp-harness/README.md",
+          "label": "Collection guide",
+          "locator": "Task adapter, limits of the file controls and scope of local decisions"
+        },
+        {
+          "url": "https://github.com/cxcscmu/Discovery-Certification-Protocol/blob/fe671d2baa3e34881ea3c8de6134dc97f690e9f5/packages/dcp-harness/src/dcp_harness/runtime.py",
+          "label": "Collection code",
+          "locator": "challenge, gate3 and finalize implement the phases and keep formal issuance disabled"
+        },
+        {
+          "url": "https://pypi.org/pypi/dcp-audit/json",
+          "label": "Verifier releases",
+          "locator": "Version 0.4.2 upload date"
+        },
+        {
+          "url": "https://pypi.org/pypi/dcp-harness/json",
+          "label": "Harness releases",
+          "locator": "Versions 0.1.0a1 through 0.1.1 and their upload dates"
+        }
+      ]
+    },
+    {
+      "id": "reconstruction-idea-recovery",
+      "primary_source": "https://arxiv.org/abs/2608.16645",
+      "record_ids": [
+        "reconstruction-idea-recovery"
+      ],
+      "title": "Reconstruction: A Blind Benchmark for Recovering Research Ideas from Pre-Publication Bibliographies",
+      "version": "arXiv:2608.16645v3, revised 24 August 2026. First submitted 17 August.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-29",
+      "coverage": "Read all 27 pages, Figure 1, Tables 1–12 and Appendices A–F, including the scoring instructions, tournament rules, paired comparisons, selection bounds and date splits.",
+      "methods": "The authors retained 643 of 879 target titles from six fields. Proposers saw the same earlier references with anonymous identifiers, titles and abstracts. Each of seven models generated five hypotheses per paper. In a second condition the four highest-scoring models each proposed five, reviewed one another’s work and could revise it. A tournament chose one winner at each of the five list positions. Other models judged each hypothesis against the target title and abstract, excluding the model that wrote it.",
+      "evaluation": "Pooling papers, the authors report a 35.6% match rate for the tournament versus 14.6% for the strongest single model in each field judged by the other three finalists. The ratio was 2.4 with a paper-level bootstrap interval of 2.3 to 2.6 at 95% confidence. The judges’ average share of papers with at least one match among five was 57.1% versus 55.1%. It was slightly lower for the tournament in chemistry and medicine. On 236 papers first public after the latest estimated training cutoff, the tournament’s unweighted mean across fields was 31.1%.",
+      "limitations": "The authors chose the four finalists using the evaluation papers. The tournament used more candidates and computation, produced longer hypotheses and changed which judges could score an answer. Selecting five from twenty under the same budget and judges remains untested. Some training cutoffs were inferred. The reference list itself reflects the target authors’ choices. A binary match measures recovery of a known idea. Human agreement, original contributions and successful execution remain untested.",
+      "availability": "The paper supplies the match rubric, tournament procedure and worked examples. The acknowledgments attribute the implementation to AI-Professor. No public task collection or scoring code was verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2608.16645",
+          "label": "arXiv record",
+          "locator": "Version history and first submission"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2608.16645v3",
+          "label": "Complete v3 manuscript",
+          "locator": "Sections 3–5, Figure 1 and Tables 1–5 describe retention, weighting, candidate counts and outcomes. Appendices A–E explain the judging and resampling. Appendix F and Tables 7–12 give the date splits."
+        },
+        {
+          "url": "https://arxiv.org/html/2608.16645v3",
+          "label": "Online article",
+          "locator": "Sections 2 and 6 on related idea recovery tasks and the distinction between recovery and generation. Acknowledgments on implementation."
+        }
+      ]
+    },
+    {
+      "id": "economics-ideation-bottleneck",
+      "primary_source": "https://arxiv.org/abs/2604.03338",
+      "record_ids": [
+        "economics-ideation-bottleneck"
+      ],
+      "title": "The Ideation Bottleneck: Decomposing the Quality Gap Between AI-Generated and Human Economics Research",
+      "version": "arXiv:2604.03338v1, submitted 3 April 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-29",
+      "coverage": "Reviewed all 21 pages, Figures 1–5, Table 1 and Appendices A–D. Checked the original pitch extraction method, the author’s publication list and the source project.",
+      "methods": "Li compared 912 generated manuscripts with nine American Economic Review papers and 32 from American Economic Journal: Economic Policy. Qwen 3.6 Plus condensed each abstract and introduction into a 120–150 word pitch. Li averaged the probabilities that GPT-4.1-nano-econ and Econ-30B assigned to the highest of four journal tiers. Gemini 3.1 Flash Lite scored each full text on six weighted criteria. The APE tournament used the same judge for separate pairwise comparisons.",
+      "evaluation": "Li reports mean top-tier probabilities of 16.5% for generated papers and 47.1% for published papers. Execution scores averaged 3.84 and 4.38 out of five, respectively. The largest execution gap concerned mechanisms and external validity. Seven generated papers exceeded the human median on both measures, rising to 76 at the lower quartile. Execution correlated more closely with tournament rank even though the standardized group difference was larger for ideas.",
+      "limitations": "The reported 71% matches the idea score gap divided by the sum of the two standardized gaps, 2.23 / (2.23 + 0.90). That ratio cannot identify a causal contribution or the share of tournament outcomes explained. The human sample passed journal selection, and both measures incorporate the identification strategy. Section 4.3 describes mainly management training and a change of extraction model. Section 3.3 gives a correlation of 0.098 between scores while Figure 3b shows 0.123. Section 3.5 gives 0.216 for ideas versus tournament rank while Figure 5b shows 0.222.",
+      "availability": "Appendices A–C provide prompts and a scoring rubric. The APE project now describes a larger collection of 1,000 papers. The earlier journal-tier study supplies the pitch format. No public package for Li’s specific analysis was verified. No research data were downloaded or experiments run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2604.03338",
+          "label": "arXiv record",
+          "locator": "Author, submission history and arXiv DOI"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2604.03338v1",
+          "label": "Full preprint",
+          "locator": "Sections 2.1–2.4 and Appendices A–D describe sampling, scoring and the tournament. Sections 3.1–3.5, Figures 1–5 and Table 1 report score differences, thresholds and ranking correlations. Section 4.3 discusses training and extraction limits."
+        },
+        {
+          "url": "https://arxiv.org/pdf/2603.16659v1",
+          "label": "Earlier journal-tier study",
+          "locator": "The title matches Li’s reference. Methods and Supplementary Methods 4 describe the original extraction model and research question with context."
+        },
+        {
+          "url": "https://ape.socialcatalystlab.org/",
+          "label": "Autonomous Policy Evaluation",
+          "locator": "The project’s account of its first 1,000 papers distinguishes the automated tournament from later verification."
+        },
+        {
+          "url": "https://apply.ainativeorg.net/en",
+          "label": "Ning Li’s research group",
+          "locator": "Selected work lists the economics comparison and the earlier journal-tier study as separate preprints."
+        }
+      ]
+    },
+    {
+      "id": "hindsight-idea-evaluation",
+      "primary_source": "https://arxiv.org/abs/2603.15164",
+      "record_ids": [
+        "hindsight-idea-evaluation"
+      ],
+      "title": "HindSight: Evaluating LLM-Generated Research Ideas via Future Impact",
+      "version": "arXiv:2603.15164v2, revised 17 March 2026. The 16 March submission was titled HindSight: Evaluating Research Idea Generation via Future Impact.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-29",
+      "coverage": "Reviewed all seven pages, Figures 1–5, Tables 1–3 and Appendices A–D. Checked the generator’s model card and the first public date of a highlighted match.",
+      "methods": "Jiang used Llama 3.3 70B Instruct to generate ten ideas per topic in each of ten areas under two conditions. A simplified ResearchAgent started from seed papers and retrieved work published before June 2023 in two stages. The baseline received only a topic and instructions. SPECTER2 matched each problem and proposed method to titles and abstracts from 27,589 papers published from June 2023 through December 2025. Of the 20 nearest papers, those with cosine similarity of at least 0.96 qualified. Each idea took the maximum of 0.6 times the citation count scaled to the pool’s range plus 0.4 for publication at one of seven venues. Unmatched ideas scored zero.",
+      "evaluation": "Jiang reports matches for 81 of 100 ResearchAgent ideas and 42 of 100 baseline ideas. Mean HindSight scores were 0.297 and 0.119, respectively. Qwen3-32B rated each idea three times. Its mean overall ratings were 7.44 and 7.40 out of ten (p = 0.584). The negative correlation between novelty ratings and HindSight was significant within ResearchAgent (Spearman ρ = −0.291, p = 0.003). The baseline estimate was −0.140 (p = 0.164).",
+      "limitations": "The retrieval restriction leaves possible exposure during pretraining. Meta dates the training cutoff to December 2023. IP-Adapter, a highlighted match, appeared in August 2023. Whether the generator saw that paper is unknown. Topic selection required at least 100 later papers per topic. Jiang chose the threshold after comparing the systems, with no separate calibration set reported. The mean score ratio falls from 2.5 at 0.96 to 1.1 at 0.93. More matches give an idea more chances to inherit a high score. The study did not track adoption of generated ideas or specify when citations were counted.",
+      "availability": "The appendices list topics and describe judging and scoring. No author release of the evaluation code, generated ideas or dated paper pool was verified. No research data were downloaded or experiments run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2603.15164",
+          "label": "arXiv record",
+          "locator": "Current title, version dates and arXiv DOI"
+        },
+        {
+          "url": "https://arxiv.org/abs/2603.15164v1",
+          "label": "First submission",
+          "locator": "Original title and version history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2603.15164v2",
+          "label": "Full v2 preprint",
+          "locator": "Sections 3–4, Equations 1–3 and Figure 1 define the split, matching and score. Section 5, Tables 1–2 and Figures 2–3 report results and threshold selection. Section 6, Figure 4 and Table 3 cover examples including IP-Adapter. Section 7, Limitations, Appendices A–D and Figure 5 cover scope, topic selection, judging and correlations."
+        },
+        {
+          "url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+          "label": "Meta model card",
+          "locator": "The Llama 3.3 model table lists the December 2023 knowledge cutoff. Training Data gives the pretraining cutoff."
+        },
+        {
+          "url": "https://arxiv.org/abs/2308.06721",
+          "label": "IP-Adapter preprint",
+          "locator": "Submission history dates the example from Section 6 to 13 August 2023."
+        }
+      ]
+    },
+    {
+      "id": "horizonbench-paper",
+      "primary_source": "https://aclanthology.org/2026.aacl-long.202/",
+      "record_ids": [
+        "horizonbench-paper",
+        "horizonbench",
+        "oscar-ideation"
+      ],
+      "title": "HorizonBench: Evaluating Ideation Agents on Future Scientific Discoveries",
+      "identity_aliases": [
+        "https://doi.org/10.18653/2026.aacl-long.202",
+        "https://openreview.net/forum?id=EcRNKKVL1O"
+      ],
+      "version": "IJCNLP–AACL 2026, Volume 1, Long Papers, November 2026, pages 4466–4479. DOI 10.18653/2026.aacl-long.202.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-29",
+      "coverage": "Reviewed all 14 proceedings pages, Figures 1–5, Tables 1–7 and Appendix A.1–A.7. Checked the earlier submission metadata and selected benchmark and OSCAR source files. The earlier manuscript PDF was inaccessible for version comparison.",
+      "methods": "The authors selected 100 ICLR 2026 papers by review score and report excluding preprints available before January 2025. An LLM extracted each goal while instructed to omit the challenge or method to predict. The authors normalized predictions and references, then used GTE embeddings to score each task separately. Soft Recall averages the best cosine similarity for each paper. The authors report ten runs per agent. OSCAR uses the goal to interpret retrieved methods and generate proposals. The authors trained an insight reranker on 3,591 examples.",
+      "evaluation": "In Table 1, OSCAR with learned reranking scored 0.865 for challenges and 0.807 for methods, compared with 0.798 and 0.805 from the goal alone. Mean method similarity favored the simpler baseline, 0.759 versus 0.753. Table 4 uses GPT-5 nano and compares five earlier agents with the baseline, which led on both tasks. The 20-paper physics comparison in Table 6 omits OSCAR. In the human study, 51 experts supplied 318 ratings of how well proposals fit the stated goal.",
+      "limitations": "The agent receives a goal derived from the very paper it must match. Successful reconstruction leaves originality and experimental viability open. Section 4.1 describes six systems, while Section 4.2 lists seven including OSCAR and cites Table 4, which omits OSCAR. This makes the reported rank correlation of 0.86 difficult to verify. Section 5.1 gives 0.837 for method Soft Recall without reranking, whereas Table 2 gives 0.804. The released goal generator uses titles and abstracts, while Appendix A.4 also supplies full text. The code sets retrieval to 1 April 2024. The paper specifies January 2025.",
+      "availability": "The authors provide benchmark scripts, agent implementations and OSCAR variants. The scorer averages over papers with predictions for each agent. The default learned reranker expects local model files. The exact evaluation inputs, trained checkpoint and anonymous ratings were not verified. No research data were downloaded, code executed or hosted evaluation tested.",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.aacl-long.202/",
+          "label": "ACL Anthology",
+          "locator": "Individual proceedings entry, authors, publication month, pages and DOI"
+        },
+        {
+          "url": "https://aclanthology.org/2026.aacl-long.202.pdf",
+          "label": "Proceedings paper",
+          "locator": "Sections 3–5, Figures 1–4 and Tables 1–2 cover targets, scoring, rankings and ablations. Section 7 and Appendix A.1–A.7, Tables 3–7 and Figure 5 cover scope, model comparisons, training, prompts, physics and the ranking interface."
+        },
+        {
+          "url": "https://api2.openreview.net/notes/search?term=HorizonBench%3A+Evaluating+Ideation+Agents+on+Future+Scientific+Discoveries&limit=25",
+          "label": "Earlier submission",
+          "locator": "ACL ARR May 2026 note EcRNKKVL1O has the same title, study design, expert count and OSCAR description."
+        },
+        {
+          "url": "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/README.md",
+          "label": "Release documentation",
+          "locator": "Setup, local requirements, reimplementations and execution warning"
+        },
+        {
+          "url": "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/horizon_bench/pipeline/A_preprocess_iclr_dataset.py",
+          "label": "ICLR sampling",
+          "locator": "preprocess_iclr_dataset reads a local table and sorts ICLR 2026 papers by mean review score."
+        },
+        {
+          "url": "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/horizon_bench/pipeline/B_make_input_prompts.py",
+          "label": "Goal construction",
+          "locator": "make_input_prompts sends the title and abstract to generate_input_prompt."
+        },
+        {
+          "url": "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/horizon_bench/Config.py",
+          "label": "Release settings",
+          "locator": "GLOBAL_KNOWLEDGE_CUTOFF and default dataset"
+        },
+        {
+          "url": "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/horizon_bench/ss_search_for_papers.py",
+          "label": "Literature retrieval",
+          "locator": "ss_search_for_paper_titles_abstracts applies the configured date in publicationDateOrYear."
+        },
+        {
+          "url": "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/horizon_bench/pipeline/E_generate_histogram.py",
+          "label": "Scoring",
+          "locator": "AGENT_ALIASES, compute_cosine_similarities, compute_soft_recall and compute_mean_similarity"
+        },
+        {
+          "url": "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/oscar/main.py",
+          "label": "OSCAR variants",
+          "locator": "run_oscar_v3 and run_oscar_v4 use target information. run_oscar_v6 selects up to ten ranked insights."
+        },
+        {
+          "url": "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/oscar/best_rerank/reranker_server.py",
+          "label": "Ranking worker",
+          "locator": "The default method and model path in _get_reranker"
+        },
+        {
+          "url": "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/oscar/best_rerank/reranker.py",
+          "label": "Model loader",
+          "locator": "Checks for local adapter or full model files"
+        },
+        {
+          "url": "https://github.com/autonomousvision/horizon-bench/tree/8fc2c1fdc895e55db108b644df5336fd301f934e/src/oscar/best_rerank",
+          "label": "Reranker directory",
+          "locator": "Contents at the reviewed revision"
         }
       ]
     }

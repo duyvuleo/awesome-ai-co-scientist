@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-29
+
+- Added nine papers with full-text reviews on idea generation, research evaluation and experimental feedback. Added one system, two research tools and three benchmarks.
+- Updated the Ramulus paper links and the system entry for Ramulux v1.1. The capability matrix and appraisal distinguish Lean formalizations from separate numerical checks.
+- Compared how often proposals match published work with how many different papers they recover. The synthesis also distinguishes gains across a search from the value of individual edits.
+
 ## 2026-12-28
 
 - Added seven papers with full-text reviews, three benchmarks and the AI-Taste-Training tool. The new entries cover research preferences, missing implementation details, social science reproduction and how coding agents choose methods.

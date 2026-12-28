@@ -5771,7 +5771,7 @@
     "year": 2026,
     "date": "2026-12-24",
     "url": "https://arxiv.org/abs/2612.41435",
-    "code_url": "https://github.com/MoGuanlin/Ramulus",
+    "code_url": "https://github.com/MoGuanlin/ramulux",
     "summary": "Agents try the first step of a proposed research question before four model judges assess it. On one topic, the authors report four first steps answered and three questions recommended out of ten. Only two questions belonged to both groups. People selected one for a retrieval study. The reported proofs of a longstanding geometry problem came from separate, human-specified campaigns.",
     "evidence": "preprint",
     "tags": [
@@ -5782,12 +5782,15 @@
       "mathematics"
     ],
     "sources": [
+      "https://github.com/MoGuanlin/ramulux",
       "https://arxiv.org/abs/2612.41435",
       "https://arxiv.org/pdf/2612.41435v1",
       "https://github.com/MoGuanlin/Ramulus",
       "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
       "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
-      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md"
+      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md",
+      "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
+      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md"
     ],
     "related": [
       "ramulus-system",
@@ -5796,8 +5799,9 @@
       "kosmos",
       "laif-autoresearch"
     ],
-    "checked": "2026-12-27",
-    "added_on": "2026-12-27"
+    "checked": "2026-12-29",
+    "added_on": "2026-12-27",
+    "status": "The preprint retains the name Ramulus. The authors renamed the software Ramulux in v1.1 on 28 December 2026. The paper’s evaluation predates that release."
   },
   {
     "id": "evolvingresearch-paper",
@@ -6178,5 +6182,310 @@
     "checked": "2026-12-28",
     "added_on": "2026-12-28",
     "status": "The authors’ December audit matches the model and expert denominators and corrects the junior panel counts in Supplementary Table 20."
+  },
+  {
+    "id": "researchtree-paper",
+    "name": "ResearchTree: Measuring the Research Horizon of Language Models",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-23",
+    "url": "https://arxiv.org/abs/2612.39702",
+    "code_url": "https://github.com/researchtree-bench/ResearchTree",
+    "summary": "Ten models independently tackled whole derivations and smaller problems drawn from 40 theoretical papers. Claude Opus 5.5 averaged 0.97 on individual steps and 0.60 on whole derivations. Its fitted score fell to 0.50 at 32.2 steps. Each step is a terminal problem in a model-generated tree, typically one graduate exam question. Smaller problems can supply intermediate results, and the judge can give a valid alternative proof little credit.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "scientific-reasoning",
+      "rubric-evaluation",
+      "llm-judge"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.39702",
+      "https://arxiv.org/pdf/2612.39702v1",
+      "https://researchtree.online/",
+      "https://github.com/researchtree-bench/ResearchTree",
+      "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/README.md",
+      "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/workflows/build.js",
+      "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/analysis/measure.py",
+      "https://api2.openreview.net/notes/search?term=ResearchTree&content=title&limit=10"
+    ],
+    "related": [
+      "researchtree",
+      "scicode",
+      "fire-bench",
+      "hindsight-idea-evaluation"
+    ],
+    "checked": "2026-12-29",
+    "added_on": "2026-12-29",
+    "status": "OpenReview lists an ICLR 2027 conference submission. No individual proceedings or journal record was verified."
+  },
+  {
+    "id": "bottomless",
+    "name": "How Much of the Validation Gain of an LLM Machine-Learning Loop Is Real? Evidence from Known Data-Generating Processes",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-12",
+    "url": "https://arxiv.org/abs/2612.20287",
+    "code_url": "https://github.com/raimondasl/bottomless-tab",
+    "summary": "Bottomless uses known label probabilities on synthetic tasks to check gains from repeatedly editing a training script against one validation set. Across 120 runs with 200 validation examples, the estimated drop in expected loss was 88% of the total drop in validation loss. Only 1,202 of 4,036 accepted edits cleared the study’s improvement threshold. Another 1,772 helped slightly.",
+    "evidence": "preprint",
+    "tags": [
+      "autoresearch",
+      "research-evaluation",
+      "machine-learning",
+      "statistical-inference"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.20287",
+      "https://arxiv.org/pdf/2612.20287v1",
+      "https://github.com/raimondasl/bottomless-tab",
+      "https://github.com/raimondasl/bottomless-tab/blob/v1/paper/supplement.pdf",
+      "https://github.com/raimondasl/bottomless-tab/blob/v1/PREREG.md",
+      "https://github.com/raimondasl/bottomless-tab/blob/v1/bottomless/risk.py",
+      "https://github.com/raimondasl/bottomless-tab/blob/v1/README.md",
+      "https://github.com/raimondasl/bottomless-tab/blob/v1/analysis/paper_numbers.py"
+    ],
+    "related": [
+      "implementation-lottery",
+      "placebo-improvement",
+      "discovery-certification-protocol"
+    ],
+    "checked": "2026-12-29",
+    "added_on": "2026-12-29",
+    "status": "The v1 release includes the generator, evaluation code, 12 task descriptions and result summaries. It omits the master seed, private test inputs and individual proposal records needed to audit or repeat the original runs."
+  },
+  {
+    "id": "abelio",
+    "name": "Structured AI ideation yields physical strategies for epithelial barrier repair",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-11-17",
+    "url": "https://arxiv.org/abs/2611.22988",
+    "code_url": "https://github.com/Asteromorph-Corp/abelio-1.0",
+    "summary": "Abelio reframes a research goal, searches other fields for relevant ideas and uses debate to refine hypotheses. Its Ideation Core retained 293 hypotheses for 47 of 50 objectives. On shared objectives, the authors report greater diversity and higher model ratings of scientific soundness than four web-enabled models. The hypotheses were more distant from retrieved abstracts than those of two models. Researchers selected and adapted two follow-up proposals for cell studies. One original prediction lacked experimental support.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "hypothesis-generation",
+      "research-evaluation",
+      "biology"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2611.22988",
+      "https://arxiv.org/pdf/2611.22988v2",
+      "https://github.com/Asteromorph-Corp/abelio-1.0",
+      "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/README.md",
+      "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/data/README.md",
+      "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/data/analysis/figure.py",
+      "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/data/analysis/measures.py"
+    ],
+    "related": [
+      "abelio-system",
+      "google-co-scientist",
+      "robin"
+    ],
+    "checked": "2026-12-29",
+    "added_on": "2026-12-29",
+    "status": "The quantitative comparison uses summaries of hypotheses from the Ideation Core. The experimental evidence comes from one research direction that investigators selected and developed."
+  },
+  {
+    "id": "ideataste-paper",
+    "name": "IdeaTaste: Do LLMs Share the Research Taste of Human Researchers?",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-11-02",
+    "url": "https://arxiv.org/abs/2611.03424",
+    "code_url": "https://github.com/cxcscmu/IdeaTaste",
+    "summary": "IdeaTaste compares collections of generated proposals with research published later. Across four fields, six models and four ways of guiding the agents, citation matching averaged about 26% of the score for comparing 2026 papers with one another. Idea matching reached about 18% of the corresponding baseline. A single score can combine matches from different proposals.",
+    "evidence": "preprint",
+    "tags": [
+      "research-taste",
+      "ideation",
+      "research-evaluation",
+      "human-ai-comparison"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2611.03424",
+      "https://arxiv.org/pdf/2611.03424v1",
+      "https://cxcscmu.github.io/IdeaTaste/",
+      "https://github.com/cxcscmu/IdeaTaste",
+      "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/README.md",
+      "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/src/ideataste/evaluation/idea.py",
+      "https://api2.openreview.net/notes/search?term=ResearchMirror&content=title&limit=5"
+    ],
+    "related": [
+      "ideataste",
+      "tastegap",
+      "hindsight-idea-evaluation",
+      "reconstruction-idea-recovery"
+    ],
+    "checked": "2026-12-29",
+    "added_on": "2026-12-29",
+    "status": "The authors report ICLR 2027 acceptance. No individual proceedings record was verified. OpenReview lists a submission titled ResearchMirror with the same study design and headline results."
+  },
+  {
+    "id": "discovery-certification-protocol",
+    "name": "Scores Alone Do Not Prove Discovery: The Discovery Certification Protocol for Auditing AI Research Agents",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-09-07",
+    "url": "https://arxiv.org/abs/2609.09219",
+    "code_url": "https://github.com/cxcscmu/Discovery-Certification-Protocol",
+    "summary": "Tests whether new agents can match a result without the original run history or fresh measurements. On Yacht and Ionosphere, none of 96 attempts per task reached the threshold for predicting the effects of pipeline choices. With fresh measurements, attempts reached it in 9 of 30 and 16 of 30 trials, respectively. The authors’ separate tests of how much feedback contributed remained inconclusive.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "research-agents",
+      "statistical-inference",
+      "reproducibility"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2609.09219",
+      "https://arxiv.org/pdf/2609.09219v2",
+      "https://cxcscmu.github.io/Discovery-Certification-Protocol/",
+      "https://github.com/cxcscmu/Discovery-Certification-Protocol",
+      "https://github.com/cxcscmu/Discovery-Certification-Protocol/blob/fe671d2baa3e34881ea3c8de6134dc97f690e9f5/README.md",
+      "https://github.com/cxcscmu/Discovery-Certification-Protocol/blob/fe671d2baa3e34881ea3c8de6134dc97f690e9f5/examples/README.md"
+    ],
+    "related": [
+      "dcp-audit",
+      "implementation-lottery"
+    ],
+    "checked": "2026-12-29",
+    "added_on": "2026-12-29",
+    "status": "The authors report local audit decisions. Formal certification requires independent verification and countersigning. The public repository lists four controlled examples. The larger anonymous supplement described in the paper was not verified."
+  },
+  {
+    "id": "reconstruction-idea-recovery",
+    "name": "Reconstruction: A Blind Benchmark for Recovering Research Ideas from Pre-Publication Bibliographies",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-08-17",
+    "url": "https://arxiv.org/abs/2608.16645",
+    "summary": "Can agents recover a hidden paper’s main idea from the earlier works it cites? Four models reviewed, revised and selected five hypotheses from twenty. Across 643 papers, model judges matched 35.6% of the selected hypotheses to the hidden ideas versus 14.6% for the best single model per field. The share of papers with at least one match rose much less, from 55.1% to 57.1%.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "multi-agent",
+      "temporal-split"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2608.16645",
+      "https://arxiv.org/pdf/2608.16645v3",
+      "https://arxiv.org/html/2608.16645v3"
+    ],
+    "related": [
+      "tastegap",
+      "ai-idea-bench-2025",
+      "researchagent",
+      "ideation-execution-gap",
+      "moose-chem",
+      "hindsight-idea-evaluation"
+    ],
+    "checked": "2026-12-29",
+    "added_on": "2026-12-29",
+    "status": "The paper describes the AI-Professor project’s evaluation protocol. A separate public benchmark release, implementation and archival venue were unverified."
+  },
+  {
+    "id": "economics-ideation-bottleneck",
+    "name": "The Ideation Bottleneck: Decomposing the Quality Gap Between AI-Generated and Human Economics Research",
+    "kind": "paper",
+    "category": "hypothesis",
+    "year": 2026,
+    "date": "2026-04-03",
+    "url": "https://arxiv.org/abs/2604.03338",
+    "summary": "Compares 912 papers from the Autonomous Policy Evaluation project with 41 papers by human researchers published in two economics journals. Two models rated ideas reconstructed from each paper. Gemini scored execution from the full text. The published papers led by a larger standardized margin on ideas. Execution scores tracked tournament rankings more closely. Seven generated papers exceeded both human medians. The ratings cannot establish how much improving ideation would change outcomes.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "economics",
+      "social-science"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2604.03338",
+      "https://arxiv.org/pdf/2604.03338v1",
+      "https://arxiv.org/pdf/2603.16659v1",
+      "https://ape.socialcatalystlab.org/",
+      "https://apply.ainativeorg.net/en"
+    ],
+    "related": [
+      "institutional-traces",
+      "novel-research-ideas-human-study"
+    ],
+    "checked": "2026-12-29",
+    "added_on": "2026-12-29"
+  },
+  {
+    "id": "hindsight-idea-evaluation",
+    "name": "HindSight: Evaluating LLM-Generated Research Ideas via Future Impact",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-03-16",
+    "url": "https://arxiv.org/abs/2603.15164",
+    "summary": "Matches generated ideas to papers published from June 2023 through December 2025 and awards each idea the best combined citation and venue score among its matches. Across ten AI topics, 81 of 100 ideas from a simplified ResearchAgent matched at least one paper, compared with 42 of 100 from topic prompts. The generator’s December 2023 training cutoff falls inside that window. The comparison measures resemblance to published work and leaves the impact of pursuing each idea unknown.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "machine-learning"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2603.15164",
+      "https://arxiv.org/pdf/2603.15164v2",
+      "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+      "https://arxiv.org/abs/2308.06721",
+      "https://arxiv.org/abs/2603.15164v1"
+    ],
+    "related": [
+      "researchagent",
+      "scimon",
+      "novel-research-ideas-human-study"
+    ],
+    "checked": "2026-12-29",
+    "added_on": "2026-12-29"
+  },
+  {
+    "id": "horizonbench-paper",
+    "name": "HorizonBench: Evaluating Ideation Agents on Future Scientific Discoveries",
+    "kind": "paper",
+    "category": "benchmark",
+    "date": "2026",
+    "url": "https://aclanthology.org/2026.aacl-long.202/",
+    "code_url": "https://github.com/autonomousvision/horizon-bench",
+    "summary": "Tests whether agents given a research goal extracted from a later paper can recover its challenge or method. For 100 ICLR 2026 targets, the authors report that OSCAR’s best method predictions averaged 0.807 cosine similarity to the reference, against 0.805 with the goal alone. Averaging predictions reversed the order, at 0.753 and 0.759. Matching one published approach can miss other valid solutions.",
+    "evidence": "peer-reviewed",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "human-evaluation",
+      "machine-learning"
+    ],
+    "sources": [
+      "https://aclanthology.org/2026.aacl-long.202/",
+      "https://aclanthology.org/2026.aacl-long.202.pdf",
+      "https://doi.org/10.18653/2026.aacl-long.202",
+      "https://github.com/autonomousvision/horizon-bench",
+      "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/README.md",
+      "https://api2.openreview.net/notes/search?term=HorizonBench%3A+Evaluating+Ideation+Agents+on+Future+Scientific+Discoveries&limit=25"
+    ],
+    "related": [
+      "horizonbench",
+      "oscar-ideation",
+      "hindsight-idea-evaluation",
+      "researchagent"
+    ],
+    "year": 2026,
+    "added_on": "2026-12-29",
+    "checked": "2026-12-29",
+    "status": "IJCNLP–AACL 2026 long paper, November 2026, pages 4466–4479. The proceedings give no individual publication day."
   }
 ]

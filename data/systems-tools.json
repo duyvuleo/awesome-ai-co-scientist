@@ -2623,12 +2623,12 @@
   },
   {
     "id": "ramulus-system",
-    "name": "Ramulus",
+    "name": "Ramulux",
     "kind": "system",
     "category": "end-to-end",
     "year": 2026,
-    "date": "2026-12-26",
-    "url": "https://github.com/MoGuanlin/Ramulus",
+    "date": "2026-12-28",
+    "url": "https://github.com/MoGuanlin/ramulux",
     "paper_url": "https://arxiv.org/abs/2612.41435",
     "summary": "Separate agents propose claims, build proofs and try to refute them. A program records their evidence in a persistent tree so later agents can revisit earlier branches. The question selection code can recommend an open or disputed question. Users can inspect the underlying checks before choosing which question to pursue.",
     "evidence": "project",
@@ -2640,6 +2640,7 @@
       "code-available"
     ],
     "sources": [
+      "https://github.com/MoGuanlin/ramulux",
       "https://github.com/MoGuanlin/Ramulus",
       "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
       "https://arxiv.org/abs/2612.41435",
@@ -2651,14 +2652,24 @@
       "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py",
       "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/prompts/rubric.md",
       "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py",
-      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/question-loop.md"
+      "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/question-loop.md",
+      "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
+      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md",
+      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/README.md",
+      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/README.md",
+      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/README.md",
+      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/README.md",
+      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/lean/DelaunayStretch/Main.lean",
+      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/lean/DelaunayDirect/Main.lean",
+      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/verification/lean_hypotheses.py",
+      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/verification/lean_hypotheses.py"
     ],
     "related": [
       "ramulus"
     ],
-    "checked": "2026-12-27",
+    "checked": "2026-12-29",
     "added_on": "2026-12-27",
-    "status": "Date refers to the v1.0 release. Source inspection used commit 8f14e077dc45392cd1d20ea3f7674a469717de46. Agent campaigns require model access and have no default spending cap. The separate proof scripts check numerical steps."
+    "status": "Version 1.1 renames the system. The engine and its commands retain the name Ramulus. The release adds Lean formalizations of two geometry results with separate numerical checks. Agent runs require model access and have no default spending cap."
   },
   {
     "id": "teta-autoresearch",
@@ -2728,5 +2739,119 @@
     "checked": "2026-12-28",
     "added_on": "2026-12-28",
     "status": "Inspected the initial release and model collection listing. Training, checkpoint contents and hosted access were not tested."
+  },
+  {
+    "id": "abelio-system",
+    "name": "Abelio",
+    "kind": "system",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-11-17",
+    "url": "https://github.com/Asteromorph-Corp/abelio-1.0",
+    "paper_url": "https://arxiv.org/abs/2611.22988",
+    "summary": "Researchers can supply a goal and constraints to generate candidate hypotheses. Abelio keeps the original goal alongside alternative formulations, combines ideas from different fields and uses a reviewer, defender and judge to revise or discard drafts. A separate writer produces referenced reports and short summaries for human selection. The public release supplies the gateway prompt and substitutes a different literature search service.",
+    "evidence": "project",
+    "tags": [
+      "ideation",
+      "hypothesis-generation",
+      "multi-agent",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/Asteromorph-Corp/abelio-1.0",
+      "https://arxiv.org/abs/2611.22988",
+      "https://arxiv.org/pdf/2611.22988v2",
+      "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/README.md",
+      "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/data/README.md",
+      "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/data/analysis/figure.py",
+      "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/data/analysis/measures.py",
+      "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/abelio_ideation/src/entrypoint.rs",
+      "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/abelio_report/README.md",
+      "https://github.com/Asteromorph-Corp/abelio-1.0/blob/paper/README.md",
+      "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/gateway/README.md",
+      "https://github.com/Asteromorph-Corp/abelio-1.0/commit/c6d7c44ec48e63f81a455fc1c085dedb9669c7ec"
+    ],
+    "related": [
+      "abelio",
+      "google-co-scientist-system"
+    ],
+    "checked": "2026-12-29",
+    "added_on": "2026-12-29",
+    "status": "Date follows the initial source commit. The release requires external models, embeddings and reranking. The authors report that the paper tag drops report footnotes with the replacement search service. The main branch corrects citation handling and edits prompts."
+  },
+  {
+    "id": "dcp-audit",
+    "name": "Discovery Certification Protocol (dcp-audit and dcp-harness)",
+    "kind": "tool",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-08-16",
+    "url": "https://github.com/cxcscmu/Discovery-Certification-Protocol",
+    "paper_url": "https://arxiv.org/abs/2609.09219",
+    "summary": "Researchers can use dcp-audit to check a saved audit offline. It verifies file integrity and recomputes the decision, so even a refuted claim can replay successfully. For new audits, dcp-harness wraps Claude Code to record experiments, replay observed web content for challengers and compare feedback policies. The researcher supplies the task adapter, private evaluator and baseline. Local verification leaves formal certification to an independent authority.",
+    "evidence": "project",
+    "tags": [
+      "research-evaluation",
+      "provenance",
+      "reproducibility",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/cxcscmu/Discovery-Certification-Protocol",
+      "https://cxcscmu.github.io/Discovery-Certification-Protocol/",
+      "https://arxiv.org/abs/2609.09219",
+      "https://arxiv.org/pdf/2609.09219v2",
+      "https://pypi.org/project/dcp-audit/",
+      "https://pypi.org/project/dcp-harness/",
+      "https://github.com/cxcscmu/Discovery-Certification-Protocol/blob/fe671d2baa3e34881ea3c8de6134dc97f690e9f5/README.md",
+      "https://github.com/cxcscmu/Discovery-Certification-Protocol/blob/fe671d2baa3e34881ea3c8de6134dc97f690e9f5/examples/README.md",
+      "https://github.com/cxcscmu/Discovery-Certification-Protocol/blob/fe671d2baa3e34881ea3c8de6134dc97f690e9f5/dcp/bundle.py",
+      "https://github.com/cxcscmu/Discovery-Certification-Protocol/blob/fe671d2baa3e34881ea3c8de6134dc97f690e9f5/packages/dcp-harness/README.md",
+      "https://github.com/cxcscmu/Discovery-Certification-Protocol/blob/fe671d2baa3e34881ea3c8de6134dc97f690e9f5/packages/dcp-harness/src/dcp_harness/runtime.py",
+      "https://pypi.org/pypi/dcp-audit/json",
+      "https://pypi.org/pypi/dcp-harness/json"
+    ],
+    "related": [
+      "discovery-certification-protocol"
+    ],
+    "checked": "2026-12-29",
+    "added_on": "2026-12-29",
+    "status": "Date follows the PyPI uploads of dcp-audit 0.4.2 and the dcp-harness 0.1.0a1 prerelease. Reviewed the repository at dcp-harness 0.1.1. The four example bundles are in the repository. New audits require model access and a configured task environment."
+  },
+  {
+    "id": "oscar-ideation",
+    "name": "OSCAR",
+    "kind": "tool",
+    "category": "ideation",
+    "date": "2026-09-30",
+    "url": "https://github.com/autonomousvision/horizon-bench/tree/8fc2c1fdc895e55db108b644df5336fd301f934e/src/oscar",
+    "paper_url": "https://aclanthology.org/2026.aacl-long.202/",
+    "summary": "Turns a research goal into literature queries, extracts reasoning steps from retrieved methods and uses the original goal to draft proposals. The learned reranker selects up to ten insights and generates a separate abstract from each. Two comparison variants use information from the target paper. Keep those results separate when testing with only earlier literature.",
+    "evidence": "project",
+    "tags": [
+      "ideation",
+      "literature-retrieval",
+      "machine-learning",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/autonomousvision/horizon-bench/tree/8fc2c1fdc895e55db108b644df5336fd301f934e/src/oscar",
+      "https://github.com/autonomousvision/horizon-bench/commit/8fc2c1fdc895e55db108b644df5336fd301f934e",
+      "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/oscar/main.py",
+      "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/oscar/best_rerank/reranker_server.py",
+      "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/oscar/best_rerank/reranker.py",
+      "https://github.com/autonomousvision/horizon-bench/tree/8fc2c1fdc895e55db108b644df5336fd301f934e/src/oscar/best_rerank",
+      "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/horizon_bench/pipeline/E_generate_histogram.py",
+      "https://aclanthology.org/2026.aacl-long.202/",
+      "https://aclanthology.org/2026.aacl-long.202.pdf"
+    ],
+    "related": [
+      "horizonbench-paper",
+      "horizonbench"
+    ],
+    "year": 2026,
+    "added_on": "2026-12-29",
+    "checked": "2026-12-29",
+    "status": "Date follows the inspected HorizonBench revision. The learned variant calls a Celery worker. Its default local checkpoint directory is absent from the inspected source tree."
   }
 ]

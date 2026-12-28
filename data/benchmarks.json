@@ -2625,5 +2625,117 @@
     "checked": "2026-12-28",
     "added_on": "2026-12-28",
     "status": "Date refers to the initial repository release. The main table and figure scripts copy existing files and compute checksums. Separate scripts recompute selected management statistics."
+  },
+  {
+    "id": "researchtree",
+    "name": "ResearchTree",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-23",
+    "url": "https://github.com/researchtree-bench/ResearchTree",
+    "paper_url": "https://arxiv.org/abs/2612.39702",
+    "summary": "Provides 2,065 problems from papers in combinatorics, computational complexity, statistical mechanics and high-energy theory. Researchers can compare stored scores or test a new model by posing each problem separately. A judge checks how much of each underlying step the answer covers. The analysis estimates how scores change with problem size and how much credit models gain when given smaller problems. Comparisons across models depend on using the same trees.",
+    "evidence": "project",
+    "tags": [
+      "research-evaluation",
+      "scientific-reasoning",
+      "rubric-evaluation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/researchtree-bench/ResearchTree",
+      "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/README.md",
+      "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/workflows/build.js",
+      "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/workflows/eval_split.js",
+      "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/researchtree/runs.py",
+      "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/analysis/measure.py",
+      "https://huggingface.co/datasets/ResearchTree/ResearchTree/blob/2d60ec52cffc27c365d5aa01621b6d55bb481495/README.md",
+      "https://researchtree.online/",
+      "https://arxiv.org/abs/2612.39702",
+      "https://arxiv.org/pdf/2612.39702v1"
+    ],
+    "related": [
+      "researchtree-paper",
+      "paperbench",
+      "fire-bench"
+    ],
+    "checked": "2026-12-29",
+    "added_on": "2026-12-29",
+    "status": "Date follows the preprint. The analysis uses saved scores. New trees and fresh model evaluations require model access. The dataset card documents missing answers that received credit, including 23 placeholders with positive scores."
+  },
+  {
+    "id": "ideataste",
+    "name": "IdeaTaste",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-11-02",
+    "url": "https://github.com/cxcscmu/IdeaTaste",
+    "paper_url": "https://arxiv.org/abs/2611.03424",
+    "summary": "Compares groups of proposals with January–August 2026 papers in machine learning systems, code generation, world models and automated research. Researchers can vary the topic guidance or let agents consult earlier proposals, then compare citation overlap, agreement on five aspects of an idea and diversity within each group. The score rewards agreement with recorded research choices. Scientific merit and experimental outcomes require separate evaluation.",
+    "evidence": "project",
+    "tags": [
+      "research-taste",
+      "ideation",
+      "research-evaluation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/cxcscmu/IdeaTaste",
+      "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/README.md",
+      "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/data/README.md",
+      "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/LICENSE",
+      "https://huggingface.co/datasets/cx-cmu/IdeaTaste/blob/f834b857b3fbece1e69bc700330847f552253e35/README.md",
+      "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/src/ideataste/evaluation/pipeline.py",
+      "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/src/ideataste/evaluation/idea.py",
+      "https://github.com/cxcscmu/IdeaTaste/blob/ec52bd5bce9815fb7f0f5567c1e3180f4c0e5630/src/ideataste/evaluation/citation.py",
+      "https://cxcscmu.github.io/IdeaTaste/",
+      "https://arxiv.org/abs/2611.03424",
+      "https://arxiv.org/pdf/2611.03424v1"
+    ],
+    "related": [
+      "ideataste-paper"
+    ],
+    "checked": "2026-12-29",
+    "added_on": "2026-12-29",
+    "status": "Date follows the preprint. The documented workflow calls paid model APIs. The repository’s data guide names MITNC-1.0, while the Hugging Face card lists MIT. Both flag publisher rights in abstracts."
+  },
+  {
+    "id": "horizonbench",
+    "name": "HorizonBench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "date": "2026-09-30",
+    "url": "https://github.com/autonomousvision/horizon-bench",
+    "paper_url": "https://aclanthology.org/2026.aacl-long.202/",
+    "summary": "Compares how closely proposals match a challenge or method from a target paper. An extractor turns the paper into a goal while withholding the requested detail. Soft Recall averages the highest embedding similarity per target. The released scorer groups available outputs by agent, so users should check how many papers each agent covered and how many attempts it had.",
+    "evidence": "project",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "machine-learning",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/autonomousvision/horizon-bench",
+      "https://github.com/autonomousvision/horizon-bench/commit/8fc2c1fdc895e55db108b644df5336fd301f934e",
+      "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/README.md",
+      "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/horizon_bench/pipeline/A_preprocess_iclr_dataset.py",
+      "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/horizon_bench/pipeline/B_make_input_prompts.py",
+      "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/horizon_bench/Config.py",
+      "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/horizon_bench/ss_search_for_papers.py",
+      "https://github.com/autonomousvision/horizon-bench/blob/8fc2c1fdc895e55db108b644df5336fd301f934e/src/horizon_bench/pipeline/E_generate_histogram.py",
+      "https://aclanthology.org/2026.aacl-long.202/",
+      "https://aclanthology.org/2026.aacl-long.202.pdf"
+    ],
+    "related": [
+      "horizonbench-paper",
+      "oscar-ideation"
+    ],
+    "year": 2026,
+    "added_on": "2026-12-29",
+    "checked": "2026-12-29",
+    "status": "Date follows the inspected code revision. The scripts expect local paper tables and model access. The README warns that the AI Researcher pipeline allows model-generated code to run on the host."
   }
 ]

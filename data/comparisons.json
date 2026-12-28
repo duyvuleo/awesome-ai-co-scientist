@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-27",
+  "reviewed": "2026-12-29",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -2668,7 +2668,7 @@
     },
     {
       "system_id": "ramulus-system",
-      "short_name": "Ramulus",
+      "short_name": "Ramulux",
       "dimensions": {
         "human_involvement": {
           "text": "People supplied the topic, selected a question to pursue, chose accepted sources and wrote or approved each problem statement. The direct geometry problem included suggested proof directions.",
@@ -2708,12 +2708,13 @@
           ]
         },
         "available_code": {
-          "text": "The repository supplies a question loop, campaign engine, prompts and separate programs for checking numerical steps in two proofs. Live agents require Codex CLI and model access.",
+          "text": "Ramulux v1.1 includes the question loop, the Ramulus engine and two Lean formalizations. Separate Python programs check the numerical hypotheses. Live agents require model access.",
           "basis": "project-documentation",
           "sources": [
-            "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
-            "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
-            "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md"
+            "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
+            "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md",
+            "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/README.md",
+            "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/README.md"
           ]
         },
         "evaluation_setting": {
@@ -2724,8 +2725,8 @@
           ]
         }
       },
-      "limitations": "The short campaigns used more agent tasks. Model judgments and selected examples leave the value of the ranking procedure uncertain. The study did not follow a system-generated question through to closure.",
-      "checked": "2026-12-27",
+      "limitations": "The short campaigns used more agent tasks. Model judgments and selected examples leave the value of the ranking procedure uncertain. The study did not follow a system-generated question through to closure. The Lean files take numerical claims as hypotheses. The authors document separate checks for these claims.",
+      "checked": "2026-12-29",
       "sources": [
         {
           "url": "https://arxiv.org/pdf/2612.41435v1",
@@ -2761,6 +2762,117 @@
           "url": "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py",
           "label": "Campaign engine",
           "locator": "Engine._transition and _finalize validate and journal tree changes. _record_check assigns revisions and close_campaign checks claim identifiers and recorded verdicts."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
+          "label": "Ramulux v1.1",
+          "locator": "28 December 2026 release of the system and proof artifacts"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md",
+          "label": "Version 1.1.0 changelog",
+          "locator": "Added and Changed identify the new name, retained engine commands and Lean projects."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/README.md",
+          "label": "Ramulux project guide",
+          "locator": "Link to the Ramulus paper, question selection, software requirements and spending limits"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/README.md",
+          "label": "Ramulux proof guide",
+          "locator": "What each folder contains and Checking the Lean theorems distinguish the formal statements from the numerical checks."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/README.md",
+          "label": "Proof through chains of disks",
+          "locator": "The Lean theorem and its 56 numerical hypotheses"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/README.md",
+          "label": "Direct proof",
+          "locator": "The Lean theorem, its 67 numerical hypotheses and the omitted explicit bound in Theorem 1.2"
+        }
+      ]
+    },
+    {
+      "system_id": "abelio-system",
+      "short_name": "Abelio",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers approve the objective and constraints. For the prospective case, investigators chose one of nine reports, specified two follow-up goals and selected one proposal from each set of eight.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2611.22988v2"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "Agents reframe the objective, search across disciplines and combine candidate ideas. A defender, reviewer and judge refine or discard each hypothesis.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2611.22988v2"
+          ]
+        },
+        "experiment_execution": {
+          "text": "Abelio handed proposals to researchers. The investigators adapted the designs and performed the reported experiments.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2611.22988v2"
+          ]
+        },
+        "memory": {
+          "text": "The defender retains debate history. Reviewers and judges start each revision without that history. A cache stores intermediate outputs keyed by agent configuration and inputs.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2611.22988v2"
+          ]
+        },
+        "verification": {
+          "text": "Reviewers challenge claims against retrieved literature. The report writer matches citation markers to records. Researchers evaluated two selected proposals experimentally.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2611.22988v2"
+          ]
+        },
+        "available_code": {
+          "text": "Public Rust components cover ideation and report writing. The gateway release contains its prompt. A substitute search service replaces the production backend.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/README.md",
+            "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/abelio_report/README.md",
+            "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/gateway/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The authors compared hypotheses on shared objectives from a set of 50 and tested stage omissions. One human-selected research direction led to two prospective cell studies.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2611.22988v2"
+          ]
+        }
+      },
+      "limitations": "Model ratings and distances from retrieved abstracts measure aspects of proposed ideas. The single experimental case required investigator selection and adaptation. The released search service differs from the one used in the study.",
+      "checked": "2026-12-29",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2611.22988v2",
+          "label": "Full preprint",
+          "locator": "Sections 2.1–2.3, 4.1–4.9 and 4.17 and Figures 1–2 cover architecture, costs, comparisons and ablations. Sections 2.4–3 and 4.10, Figures 3–4 and Appendix A distinguish investigator choices, original proposals and experimental outcomes"
+        },
+        {
+          "url": "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/README.md",
+          "label": "Release guide",
+          "locator": "Contents, requirements and differences between the paper runs, the paper tag and the main branch"
+        },
+        {
+          "url": "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/abelio_report/README.md",
+          "label": "Report writer",
+          "locator": "Public interface and Markdown outputs"
+        },
+        {
+          "url": "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/gateway/README.md",
+          "label": "Gateway documentation",
+          "locator": "Scope of the published gateway component"
         }
       ]
     }
