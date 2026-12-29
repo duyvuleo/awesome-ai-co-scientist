@@ -1317,7 +1317,7 @@
     "year": 2026,
     "date": "2026-03-18",
     "url": "https://www.nature.com/articles/s41591-026-04808-6",
-    "summary": "Evaluates an open iterative research agent combining scientist-specified questions, data analysis, literature retrieval and auditable reports. Five featured biomedical cases and three supplementary cases include a hidden survival holdout, external-cohort and randomized-control tests, repeated runs and blinded human–AI comparison. Human prompt/data refinement, residual false positives and model/harness differences limit generalization. Network-isolated benchmarks retain external inference; computational agreement does not establish prospective clinical or mechanistic validation.",
+    "summary": "OpenScientist investigates questions set by researchers through iterative data analysis, literature searches and reports. In one prespecified comparison, an independent expert found that the human and AI reports agreed on the primary null result but shared only three of 19 findings. In another case, the agent computed corrections that removed apparent signals in randomized data, then omitted that analysis from its report. Selected cases and human input limit claims of autonomous discovery.",
     "evidence": "peer-reviewed",
     "tags": [
       "biomedicine",
@@ -1337,15 +1337,16 @@
       "https://www.nature.com/articles/s41591-026-04808-6_reference.pdf",
       "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM1_ESM.pdf",
       "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM2_ESM.pdf",
-      "https://github.com/openscientist-io/openscientist/blob/fec8ffd6b44f6a66b9938979d2ff8c7f1cec9058/README.md"
+      "https://github.com/openscientist-io/openscientist/blob/fec8ffd6b44f6a66b9938979d2ff8c7f1cec9058/README.md",
+      "https://www.nature.com/articles/s41591-026-04808-6.pdf"
     ],
     "code_url": "https://github.com/openscientist-io/openscientist",
-    "checked": "2026-12-20",
+    "checked": "2026-12-30",
     "added_on": "2026-10-26",
     "related": [
       "openscientist-system"
     ],
-    "status": "Nature Medicine first published the accepted manuscript on 16 November 2026 and posted the version of record on 15 December. The catalog date preserves the 18 March medRxiv posting. The full-text appraisal covers the accepted manuscript and its supplements. The December check verified publication metadata only."
+    "status": "Nature Medicine first published the accepted manuscript on 16 November 2026 and posted the version of record on 15 December. The catalog date preserves the 18 March medRxiv posting. The appraisal now covers the final article, scientific supplement and reporting summary."
   },
   {
     "id": "litpivot",
@@ -1467,7 +1468,7 @@
     "year": 2026,
     "date": "2026-10-27",
     "url": "https://arxiv.org/abs/2610.37649",
-    "summary": "Introduces LongChang, where agents choose investigations and construct apparatus in simulated worlds with altered physical laws. Separate agents generate scenes and judge reports against hidden laws and exploration records. Evaluation distinguishes law correctness from experimental support and compares guidance, turn budgets, and apparatus access. Findings concern fixed simulated scenes and model-based judgments, not discovery of unknown real-world laws or independently validated scientific results.",
+    "summary": "LongChang lets agents choose what to investigate and build instruments in simulated worlds with altered physics. Judges check both the inferred law and the experiments supporting the report. In v2, GPT-6-Astra averaged 38.9% discovery under free exploration and 59.5% with an explicit search goal. Increasing the turn limit fivefold yielded 38.1%. The agent usually stopped early. These results concern simulated laws and model judgments.",
     "evidence": "preprint",
     "tags": [
       "physics",
@@ -1479,11 +1480,20 @@
     "sources": [
       "https://arxiv.org/abs/2610.37649",
       "https://arxiv.org/html/2610.37649v1",
-      "https://api.github.com/repos/EnVision-Research/LongChang/git/trees/bfad4c7e63d39ada518f39cd39903044bf5bb002?recursive=1"
+      "https://api.github.com/repos/EnVision-Research/LongChang/git/trees/bfad4c7e63d39ada518f39cd39903044bf5bb002?recursive=1",
+      "https://arxiv.org/pdf/2610.37649v2",
+      "https://arxiv.org/html/2610.37649v2",
+      "https://zhenyangcs.github.io/LongChang-website/",
+      "https://github.com/EnVision-Research/LongChang/blob/b9f2072daefb253cfe9ff687c4c48213ed889f3d/README.md",
+      "https://api.github.com/repos/EnVision-Research/LongChang/git/trees/b9f2072daefb253cfe9ff687c4c48213ed889f3d?recursive=1",
+      "https://arxiv.org/pdf/2610.37649v1"
     ],
-    "status": "The author-linked repository snapshot bfad4c7e63d3 contains a README and presentation assets, but no experiment source files despite documented run commands. Public implementation availability remains unverified.",
-    "checked": "2026-11-09",
-    "added_on": "2026-10-30"
+    "status": "The 26 December revision uses three judges. The public project page offers demonstrations and replay links. The linked repository still contains documentation and presentation assets only. The README explicitly says the source is unavailable.",
+    "checked": "2026-12-30",
+    "added_on": "2026-10-30",
+    "related": [
+      "scigame"
+    ]
   },
   {
     "id": "autoscibench",
@@ -1519,7 +1529,7 @@
     "date": "2026-10-28",
     "url": "https://arxiv.org/abs/2610.38332",
     "code_url": "https://github.com/hr-jin/MUSE",
-    "summary": "Extracts global checks, problem-level approaches, and implementation lessons from completed coding attempts, then selectively injects relevant experience and review advice during execution. Comparisons span numerical solvers, GPU kernels, and scientific software repair. Memory banks are frozen before evaluation; transfer is tested between two kernel benchmarks using one agent and model family. Reported coding gains do not establish continual learning or end-to-end scientific discovery.",
+    "summary": "Extracts global checks, problem-level approaches and implementation lessons from completed coding attempts, then selectively injects relevant experience and review advice during execution. With frozen memory, the agent solved 92.2% of 451 partial differential equation tasks against 44.8% without memory. Keeping the same initial memory and sending the closest runtime match without review yielded 90.7%. The paired test could not distinguish that result from full MUSE. A second model and harness were tested only on one GPU kernel benchmark.",
     "evidence": "preprint",
     "tags": [
       "research-memory",
@@ -1531,9 +1541,10 @@
     "sources": [
       "https://arxiv.org/abs/2610.38332",
       "https://arxiv.org/html/2610.38332v1",
-      "https://github.com/hr-jin/MUSE"
+      "https://github.com/hr-jin/MUSE",
+      "https://arxiv.org/pdf/2610.38332v2"
     ],
-    "checked": "2026-11-09",
+    "checked": "2026-12-30",
     "added_on": "2026-11-01",
     "related": [
       "muse-tool"
@@ -3163,14 +3174,17 @@
       "https://arxiv.org/pdf/2611.35868v2",
       "https://deltascience.bohrium.com/",
       "https://arxiv.org/html/2611.35868v3",
-      "https://arxiv.org/pdf/2611.35868v3"
+      "https://arxiv.org/pdf/2611.35868v3",
+      "https://arxiv.org/html/2611.35868v4",
+      "https://arxiv.org/pdf/2611.35868v4",
+      "https://github.com/deepmodeling/DeltaScience/blob/972edf07b41f997f97e5589e9afd56a9a5458022/README.md"
     ],
-    "status": "Technical report v3, revised 9 December 2026, evaluating benchmark v1.0. The revised report identifies the original Terminal-Bench-Science software release in reference 10. The main leaderboard agrees with v2.",
+    "status": "The 28 December 2026 arXiv revision still reports DeltaScience v1.0. It updates contributor and institutional credits. The 65-task results are unchanged from v3. The project documents a separate 120-task leaderboard for v1.1.",
     "related": [
       "deltascience-benchmark"
     ],
     "added_on": "2026-12-03",
-    "checked": "2026-12-11"
+    "checked": "2026-12-30"
   },
   {
     "id": "scicrest-dataset-analysis",
@@ -6487,5 +6501,280 @@
     "added_on": "2026-12-29",
     "checked": "2026-12-29",
     "status": "IJCNLP–AACL 2026 long paper, November 2026, pages 4466–4479. The proceedings give no individual publication day."
+  },
+  {
+    "id": "evidence-revision-bench",
+    "name": "An Executable Benchmark for Faithful Evidence Revision in LLM-Based Scientific Synthesis",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-28",
+    "url": "https://arxiv.org/abs/2612.44205",
+    "summary": "EvidenceRevisionBench asks whether a research synthesis changes in the right places after a study becomes ineligible, a duplicate appears or an estimate changes. On 48 simulated cases with a late update, Claude Sonnet 4.6 gave the correct conclusion 39 times. Only 23 responses also passed checks on the pooled effect and study count. The test uses supplied reports and one statistical estimator.",
+    "evidence": "preprint",
+    "tags": [
+      "evidence-synthesis",
+      "research-evaluation",
+      "meta-analysis",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.44205",
+      "https://arxiv.org/pdf/2612.44205v1",
+      "https://arxiv.org/html/2612.44205v1"
+    ],
+    "related": [],
+    "checked": "2026-12-30",
+    "added_on": "2026-12-30",
+    "status": "The reproducibility statement describes a locally prepared package and a planned public release. A public benchmark or scorer was unverified."
+  },
+  {
+    "id": "e4-agent",
+    "name": "Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-27",
+    "url": "https://arxiv.org/abs/2612.43635",
+    "code_url": "https://github.com/shu-ozawa/E4-agent",
+    "summary": "Three language models searched for solid electrolytes starting from the same lithium conductor, LGPS. Among proposals structurally distant from LGPS, 34–43% passed the computational screens and exceeded its simulated lithium diffusivity when prompts alternated exploration with refinement. Exploration alone yielded 4–18%. Faster diffusion need not raise conductivity. The oxide with 9.4 times the reference diffusivity at 600 K had much lower lithium density and roughly the same estimated ionic conductivity.",
+    "evidence": "preprint",
+    "tags": [
+      "materials-science",
+      "simulation",
+      "scientific-reasoning",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.43635",
+      "https://arxiv.org/pdf/2612.43635v1",
+      "https://github.com/shu-ozawa/E4-agent",
+      "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/README.md",
+      "https://zenodo.org/records/25549733"
+    ],
+    "related": [
+      "e4-agent-system"
+    ],
+    "checked": "2026-12-30",
+    "added_on": "2026-12-30",
+    "status": "First submitted 27 December 2026. The linked repository and dataset use the title variant ending in LLM-Driven Materials Discovery. No journal or proceedings record was verified."
+  },
+  {
+    "id": "scientific-team-case",
+    "name": "Reconfiguring Scientific Work with AI Agents: A Team Case Study",
+    "kind": "paper",
+    "category": "infrastructure",
+    "year": 2026,
+    "date": "2026-12-27",
+    "url": "https://arxiv.org/abs/2612.43932",
+    "summary": "Follows four members of a scientific team as they began using agents to plan studies, analyze data and draft manuscripts. A shared project repository and written study plans let domain scientists run analyses themselves. In one case, a colleague’s independent analysis prompted a scientist to challenge a test that answered a different question. The observations show where verification work moved within this team. They do not measure productivity gains.",
+    "evidence": "preprint",
+    "tags": [
+      "human-ai-collaboration",
+      "research-design",
+      "human-in-the-loop",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.43932",
+      "https://arxiv.org/pdf/2612.43932v1",
+      "https://arxiv.org/html/2612.43932v1"
+    ],
+    "related": [
+      "google-co-scientist"
+    ],
+    "checked": "2026-12-30",
+    "added_on": "2026-12-30",
+    "status": "The authors describe a custom workflow inside one organization. A separate public release of the team’s agent was unverified."
+  },
+  {
+    "id": "science-intelligence-index-paper",
+    "name": "Science Intelligence Index: Measuring How AI Agents Discover, Test, and Improve Scientific Programs",
+    "kind": "paper",
+    "category": "benchmark",
+    "date": "2026-12-27",
+    "url": "https://arxiv.org/abs/2612.44011",
+    "code_url": "https://huggingface.co/datasets/hhhhhhejia/sciopt",
+    "summary": "Ten agents revised starter programs on 124 scientific and engineering tasks. The authors compared practice scores with performance on unseen inputs and traced ideas through the agents’ logs. For 193 ideas tried by all six agents in the highest and lowest groups, the top three fully implemented the idea in 486 of 579 attempts. The bottom three did so in 287 of 579. A model selected the ideas after seeing outcomes, so the comparison is exploratory.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "experimental-design",
+      "scientific-coding",
+      "multidisciplinary"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.44011",
+      "https://arxiv.org/pdf/2612.44011v1",
+      "https://scienceintelligence.org/rsi",
+      "https://scienceintelligence.org/sii-paper.pdf",
+      "https://huggingface.co/datasets/hhhhhhejia/sciopt",
+      "https://huggingface.co/datasets/hhhhhhejia/sciopt/blob/c7008f05193a4be8bd220fc60390489004c28228/README.md"
+    ],
+    "related": [
+      "science-intelligence-index",
+      "agent4sci"
+    ],
+    "year": 2026,
+    "added_on": "2026-12-30",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "noted-not-checked",
+    "name": "Noted, Not Checked: A Colleague's Answer Can End an LLM Agent's Search for Evidence",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-27",
+    "url": "https://arxiv.org/abs/2612.43858",
+    "summary": "Tests whether a research agent still obtains and analyzes the underlying data when another agent reports an answer. Across 118 paired runs with seven models on nine synthetic scientific claims, the recipient checked in 115 runs without a note and 32 with a false note when the team allowed quoting archived results. The recipient repeated the error in all 86 false-note runs without a check. The authors pooled these batches after seeing results.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "multi-agent",
+      "data-analysis",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.43858",
+      "https://arxiv.org/pdf/2612.43858v1",
+      "https://arxiv.org/src/2612.43858v1/anc/supplement.pdf"
+    ],
+    "related": [
+      "discoverybench"
+    ],
+    "checked": "2026-12-30",
+    "added_on": "2026-12-30",
+    "status": "The preprint and separate supplement document the experimental setup, decisions and scoring. No separate public implementation was verified."
+  },
+  {
+    "id": "fluid-research-agent",
+    "name": "Autonomous scientific discovery in fluid mechanics using Fluid Research Agent",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-27",
+    "url": "https://arxiv.org/abs/2612.43379",
+    "summary": "Fluid Research Agent coordinates theory, simulation and review across three studies of particles in fluids. Researchers withheld two target papers during reproduction attempts. In the third study, they asked whether stable spinning and tumbling could coexist. The agent mapped where both motions were stable and refined the boundaries after further guidance. The authors report separate numerical checks and contributed the mathematical explanation for how the coexistence region narrows at high inertia.",
+    "evidence": "preprint",
+    "tags": [
+      "fluid-mechanics",
+      "multi-agent",
+      "numerical-validation",
+      "human-ai-collaboration"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.43379",
+      "https://arxiv.org/pdf/2612.43379v1"
+    ],
+    "related": [
+      "agent-laboratory",
+      "evoscientist"
+    ],
+    "checked": "2026-12-30",
+    "added_on": "2026-12-30",
+    "status": "The preprint describes the system and summarizes researcher instructions. No public implementation or complete execution logs were verified."
+  },
+  {
+    "id": "autoresearch-sql",
+    "name": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+    "kind": "paper",
+    "category": "experimentation",
+    "year": 2026,
+    "date": "2026-12-24",
+    "url": "https://arxiv.org/abs/2612.41495",
+    "summary": "Tests whether agents can turn research proposals into better text-to-SQL models. Six agents each trained Gemma 4 12B under a 384 GPU-hour cap. On 1,534 BIRD development questions, the two highest-rated initial proposals reduced greedy execution accuracy by 4.24 and 1.76 percentage points against their matched baselines. All four agents tested with adaptive plans improved, but changes in compute use and feedback make it hard to isolate the effect of replanning.",
+    "evidence": "preprint",
+    "tags": [
+      "autoresearch",
+      "machine-learning",
+      "research-evaluation",
+      "experimental-design",
+      "text-to-sql"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.41495",
+      "https://arxiv.org/pdf/2612.41495v1"
+    ],
+    "related": [
+      "agent-laboratory",
+      "ideation-execution-gap"
+    ],
+    "checked": "2026-12-30",
+    "added_on": "2026-12-30"
+  },
+  {
+    "id": "lab-games-paper",
+    "name": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-06",
+    "url": "https://arxiv.org/abs/2612.09581",
+    "code_url": "https://github.com/xieTwim/Lab-Games",
+    "summary": "Coding agents probe 12 deterministic simulations with incomplete rulebooks, then submit a predictor and a decision policy. The authors rescored predictors against versions of three tasks with altered hidden rules. All 13 agents’ mean prediction scores fell on the print shop and flood control tasks. On the pipe organ task, eight agents’ scores barely changed. Sensitivity to a rule change shows that predictions depend on the original setting. It cannot identify the exact rule an agent learned.",
+    "evidence": "preprint",
+    "tags": [
+      "experimental-design",
+      "model-discovery",
+      "counterfactual-evaluation",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.09581",
+      "https://arxiv.org/pdf/2612.09581v2",
+      "https://github.com/xieTwim/Lab-Games",
+      "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/README.md",
+      "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/BENCHMARK_CARD.md",
+      "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/crossover.py",
+      "https://huggingface.co/datasets/xieTwim/Lab-Games"
+    ],
+    "related": [
+      "lab-games",
+      "boxinggym",
+      "scigame"
+    ],
+    "checked": "2026-12-30",
+    "added_on": "2026-12-30",
+    "status": "Date follows the first submission. The 28 December revision expands the evaluation from six to twelve environments. No archival journal or proceedings record was verified."
+  },
+  {
+    "id": "beneath-the-diff",
+    "name": "Beneath the Diff: Diagnosing and Mitigating Algorithmic Mode Collapse in Code-Level Autonomous Research Loops",
+    "kind": "paper",
+    "category": "experimentation",
+    "date": "2026-08-31",
+    "url": "https://aclanthology.org/2026.emnlp-main.1029/",
+    "code_url": "https://github.com/BokwaiHo/arl-mode-collapse",
+    "summary": "Shows how agents can keep changing different lines of training code while repeatedly trying the same algorithmic ideas. Diversity-Aware Proposal Sampling favors underused changes, filters near duplicates and reverses edits when validation gains lag. Across four language tasks at 300 iterations, the authors report a mean ratio of blind evaluation gain to optimization gain of 0.74, versus 0.41 for the original loop and 0.62 for validation rollback alone. The public evaluation scripts simulate scores, so they cannot verify these ratios.",
+    "evidence": "peer-reviewed",
+    "tags": [
+      "autoresearch",
+      "research-evaluation",
+      "machine-learning",
+      "reproducibility"
+    ],
+    "sources": [
+      "https://aclanthology.org/2026.emnlp-main.1029/",
+      "https://aclanthology.org/2026.emnlp-main.1029.pdf",
+      "https://doi.org/10.18653/2026.emnlp-main.1029",
+      "https://arxiv.org/abs/2609.00077",
+      "https://arxiv.org/pdf/2609.00077v1",
+      "https://github.com/BokwaiHo/arl-mode-collapse",
+      "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/README.md",
+      "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t1_nanogpt/eval_heldout.py",
+      "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t2_instrtune/eval_heldout.py",
+      "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t3_reason/eval_heldout.py",
+      "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t4_prompt/eval_heldout.py"
+    ],
+    "related": [
+      "daps-tool",
+      "bottomless",
+      "agent-laboratory"
+    ],
+    "year": 2026,
+    "added_on": "2026-12-30",
+    "checked": "2026-12-30",
+    "status": "EMNLP 2026 main conference, October 2026, pages 23652–23669. The displayed date follows the first arXiv submission."
   }
 ]

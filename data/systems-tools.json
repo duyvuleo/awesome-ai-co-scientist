@@ -969,7 +969,7 @@
     "date": "2026",
     "url": "https://github.com/openscientist-io/openscientist",
     "paper_url": "https://www.nature.com/articles/s41591-026-04808-6",
-    "summary": "Runs iterative investigations from researcher questions and datasets, combining executable analysis, literature retrieval, hypothesis tracking, persistent state and reports. Pinned code supports researcher feedback and database-backed records. The expanded journal study reports selected biomedical cases and computational controls across heterogeneous configurations. Network-isolated tests retain external inference, and statistical false positives remain; source availability and peer review do not establish independent reproduction or prospective clinical validity.",
+    "summary": "Combines Python analysis, literature searches and hypothesis tracking in repeated investigations. Researchers can give feedback between iterations and inspect stored findings and reports. In one published study, the agent could reread drafts and logs when researchers withheld its structured knowledge state. Runs with restricted network access still used external model inference. Neither test establishes how the system performs without any prior records or with fully local inference.",
     "evidence": "peer-reviewed",
     "tags": [
       "biomedicine",
@@ -986,14 +986,17 @@
       "https://github.com/openscientist-io/openscientist/blob/9513b998cea591995cd63ece71d0bbf23eb1c846/src/openscientist/knowledge_state.py",
       "https://doi.org/10.64898/2026.03.15.26348338",
       "https://www.nature.com/articles/s41591-026-04808-6",
-      "https://github.com/openscientist-io/openscientist/blob/fec8ffd6b44f6a66b9938979d2ff8c7f1cec9058/README.md"
+      "https://github.com/openscientist-io/openscientist/blob/fec8ffd6b44f6a66b9938979d2ff8c7f1cec9058/README.md",
+      "https://www.nature.com/articles/s41591-026-04808-6.pdf",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM1_ESM.pdf",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM2_ESM.pdf"
     ],
-    "checked": "2026-11-22",
+    "checked": "2026-12-30",
     "added_on": "2026-10-26",
     "related": [
       "openscientist"
     ],
-    "status": "Software capability inspection remains pinned to 9513b998cea5 without execution; the journal accepted manuscript is a separately appraised scientific version published 16 November 2026. The year is not an established first software-release day. Hosted-service behavior and current software execution were not tested."
+    "status": "Software inspection remains pinned to 9513b998cea5. The version of record published on 15 December 2026 describes tests across several configurations. The first software release day remains unverified. This appraisal did not test the current software or hosted service."
   },
   {
     "id": "paperscorer-tool",
@@ -1076,10 +1079,14 @@
     "sources": [
       "https://github.com/hr-jin/MUSE",
       "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/README.md",
-      "https://arxiv.org/abs/2610.38332"
+      "https://arxiv.org/abs/2610.38332",
+      "https://arxiv.org/pdf/2610.38332v2",
+      "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/docs/benchmarks.md",
+      "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/docs/inputs.md",
+      "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/muse/runtime.py"
     ],
-    "status": "Public README and component tree inspected at 524ddcd70fa5 without installation, model calls, or benchmark execution. Precise initial software-release date was not established.",
-    "checked": "2026-11-01",
+    "status": "The public repository remains at 524ddcd70fa5. Users supply the historical attempts, model services, coding agent and benchmark environments. The release omits the original distributed evaluation setup. Inspected without installation, model calls or benchmark execution. The precise initial software release date remains unverified.",
+    "checked": "2026-12-30",
     "added_on": "2026-11-01",
     "related": [
       "muse"
@@ -2853,5 +2860,80 @@
     "added_on": "2026-12-29",
     "checked": "2026-12-29",
     "status": "Date follows the inspected HorizonBench revision. The learned variant calls a Celery worker. Its default local checkpoint directory is absent from the inspected source tree."
+  },
+  {
+    "id": "e4-agent-system",
+    "name": "E4 Agent",
+    "kind": "system",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-27",
+    "url": "https://github.com/shu-ozawa/E4-agent",
+    "paper_url": "https://arxiv.org/abs/2612.43635",
+    "summary": "An agent edits crystal structures in Python, predicts lithium diffusivity and revisits its predictions after simulations. Users can alternate between searching new structural families and refining promising candidates. The program ranks candidates by simulated diffusivity only if they pass checks on host motion, band gap and energy above the convex hull. The quick start uses a mock model and mock evaluations.",
+    "evidence": "project",
+    "tags": [
+      "materials-science",
+      "simulation",
+      "scientific-computing",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/shu-ozawa/E4-agent",
+      "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/README.md",
+      "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/loop.py",
+      "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/controllers.py",
+      "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/models.py",
+      "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/config.py",
+      "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/prompts.py",
+      "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/properties.py",
+      "https://arxiv.org/abs/2612.43635",
+      "https://arxiv.org/pdf/2612.43635v1",
+      "https://zenodo.org/records/25549733"
+    ],
+    "related": [
+      "e4-agent"
+    ],
+    "checked": "2026-12-30",
+    "added_on": "2026-12-30",
+    "status": "Date follows the preprint. The documented scientific workflow requires a GPU, model and Materials Project access, and VASP on a Slurm cluster. Static inspection only."
+  },
+  {
+    "id": "daps-tool",
+    "name": "Diversity-Aware Proposal Sampling (DAPS)",
+    "kind": "tool",
+    "category": "experimentation",
+    "date": "2026-05-26",
+    "url": "https://github.com/BokwaiHo/arl-mode-collapse",
+    "paper_url": "https://aclanthology.org/2026.emnlp-main.1029/",
+    "summary": "Tracks the wording, intent and algorithmic category of proposed code changes. The loop can reject changes similar to recent edits, favor neglected categories and restore an earlier checkpoint. The public task scripts simulate the validation metrics. Researchers would need to supply real evaluators and a separate blind test to check the reported transfer gains.",
+    "evidence": "project",
+    "tags": [
+      "autoresearch",
+      "experiment-tracking",
+      "machine-learning",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/BokwaiHo/arl-mode-collapse",
+      "https://github.com/BokwaiHo/arl-mode-collapse/commit/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6",
+      "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/README.md",
+      "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/arl/loop.py",
+      "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/arl/tasks/t2_instrtune.py",
+      "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t2_instrtune/train.py",
+      "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t1_nanogpt/eval_heldout.py",
+      "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t2_instrtune/eval_heldout.py",
+      "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t3_reason/eval_heldout.py",
+      "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t4_prompt/eval_heldout.py",
+      "https://aclanthology.org/2026.emnlp-main.1029/",
+      "https://aclanthology.org/2026.emnlp-main.1029.pdf"
+    ],
+    "related": [
+      "beneath-the-diff"
+    ],
+    "year": 2026,
+    "added_on": "2026-12-30",
+    "checked": "2026-12-30",
+    "status": "Date follows the inspected commit. The instruction-tuning script estimates its optimization score from token loss. Its validation script generates synthetic scores even outside explicit mock mode."
   }
 ]

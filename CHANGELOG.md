@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-30
+
+- Added nine papers with full-text reviews, the Science Intelligence Index and Lab-Games benchmarks, E4 Agent and the DAPS tool. The new reviews include AutoResearch-SQL, a study of how research teams check agent outputs and a test of evidence revision.
+- Updated seven records across four studies. LongChang v2 changes the judging procedure, MUSE v2 adds paired tests, and DeltaScience v4 retains the 65-task evaluation despite the project’s newer 120-task leaderboard. The OpenScientist review now covers the final journal article and both supplements.
+- Documented the simulated validation scores in the public DAPS scripts and distinguished the results of checking a colleague’s claim from the costs of doing so.
+
 ## 2026-12-29
 
 - Added nine papers with full-text reviews on idea generation, research evaluation and experimental feedback. Added one system, two research tools and three benchmarks.

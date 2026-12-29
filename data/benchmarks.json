@@ -1487,14 +1487,14 @@
   },
   {
     "id": "deltascience-benchmark",
-    "name": "DeltaScience v1.0",
+    "name": "DeltaScience",
     "kind": "benchmark",
     "category": "benchmark",
     "year": 2026,
     "date": "2026-11-26",
     "url": "https://deltascience.bohrium.com/",
     "paper_url": "https://arxiv.org/abs/2611.35868",
-    "summary": "Evaluates versioned model and harness pairs on 65 computational research tasks. Each task defines inputs, resource limits, expected deliverables, a continuous score and a threshold for acceptance. The authors publish a task directory and leaderboard. Their repository lists seven example task packages. Access to the complete evaluation suite is controlled, and the published terms prohibit training on benchmark material.",
+    "summary": "Evaluates each model and software harness on computational research tasks with specified inputs, resource limits, deliverables, continuous scores and acceptance thresholds. The v1.1 leaderboard covers 13 configurations across the original 65 tasks and 55 additions. A separate track evaluates electron microscopy image segmentation. The repository lists 15 examples from v1.0. The full suite remains private, and the project prohibits training on benchmark material.",
     "evidence": "project",
     "tags": [
       "research-evaluation",
@@ -1508,14 +1508,23 @@
       "https://arxiv.org/html/2611.35868v2",
       "https://arxiv.org/pdf/2611.35868v2",
       "https://arxiv.org/html/2611.35868v3",
-      "https://arxiv.org/pdf/2611.35868v3"
+      "https://arxiv.org/pdf/2611.35868v3",
+      "https://arxiv.org/html/2611.35868v4",
+      "https://arxiv.org/pdf/2611.35868v4",
+      "https://github.com/deepmodeling/DeltaScience",
+      "https://github.com/deepmodeling/DeltaScience/blob/e651f19f41dacb53607b80c31772c00bda07a54a/README.md",
+      "https://github.com/deepmodeling/DeltaScience/tree/v1.1",
+      "https://github.com/deepmodeling/DeltaScience/blob/edf66c3c58de77183f0a576289389e2d67e6b21d/README.md",
+      "https://github.com/deepmodeling/DeltaScience/blob/972edf07b41f997f97e5589e9afd56a9a5458022/README.md",
+      "https://github.com/deepmodeling/DeltaScience/blob/972edf07b41f997f97e5589e9afd56a9a5458022/tasks/README.md",
+      "https://deltascience.bohrium.com/report"
     ],
-    "status": "Date refers to the first public preprint describing benchmark v1.0. The official website responded with a JavaScript landing page. The v1.0 exemplar repository tag points to e651f19f41dacb53607b80c31772c00bda07a54a. Full-suite local execution and interactive platform access were not verified.",
+    "status": "Date refers to the first v1.0 preprint. The README at the v1.1 tag still describes the 65-task evaluation. The later 28 December README describes the combined 120-task leaderboard. The hosted pages required JavaScript. Full-suite execution and interactive access were not verified.",
     "related": [
       "deltascience"
     ],
     "added_on": "2026-12-03",
-    "checked": "2026-12-11"
+    "checked": "2026-12-30"
   },
   {
     "id": "egal-benchmark-1000",
@@ -2737,5 +2746,77 @@
     "added_on": "2026-12-29",
     "checked": "2026-12-29",
     "status": "Date follows the inspected code revision. The scripts expect local paper tables and model access. The README warns that the AI Researcher pipeline allows model-generated code to run on the host."
+  },
+  {
+    "id": "science-intelligence-index",
+    "name": "Science Intelligence Index (SII)",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "date": "2026-12-25",
+    "url": "https://huggingface.co/datasets/hhhhhhejia/sciopt",
+    "paper_url": "https://arxiv.org/abs/2612.44011",
+    "summary": "Lets researchers compare successive versions of a scientific program on practice and previously hidden inputs. The release lists ten task packages, 100 run archives, analysis scripts and results for the broader index. Nine public tasks count toward the rating. Nickel-strain illustrates a mismatch between practice and grading metrics. The released tasks expose answers and reference programs, so new scores on them need separate reporting.",
+    "evidence": "project",
+    "tags": [
+      "research-evaluation",
+      "scientific-coding",
+      "multidisciplinary",
+      "code-available"
+    ],
+    "sources": [
+      "https://huggingface.co/datasets/hhhhhhejia/sciopt",
+      "https://huggingface.co/datasets/hhhhhhejia/sciopt/blob/c7008f05193a4be8bd220fc60390489004c28228/README.md",
+      "https://huggingface.co/datasets/hhhhhhejia/sciopt/tree/c7008f05193a4be8bd220fc60390489004c28228",
+      "https://huggingface.co/api/datasets/hhhhhhejia/sciopt/revision/c7008f05193a4be8bd220fc60390489004c28228",
+      "https://scienceintelligence.org/rsi",
+      "https://arxiv.org/abs/2612.44011",
+      "https://arxiv.org/pdf/2612.44011v1"
+    ],
+    "related": [
+      "science-intelligence-index-paper",
+      "agent4sci"
+    ],
+    "year": 2026,
+    "added_on": "2026-12-30",
+    "checked": "2026-12-30",
+    "status": "Date follows the inspected Hugging Face revision. The authors withhold packages and traces for 115 scored tasks. Some scripts require unreleased records and some tables retain an earlier set of 126 tasks."
+  },
+  {
+    "id": "lab-games",
+    "name": "Lab-Games v2.0",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-29",
+    "url": "https://github.com/xieTwim/Lab-Games",
+    "paper_url": "https://arxiv.org/abs/2612.09581",
+    "summary": "Researchers can test whether agents learn hidden rules from experiments by scoring their predictions on unseen states separately from the decisions they make. Six Foundational environments allow 200 episodes each. Six Standard environments introduce interacting rules and restricted observations. Three of them also limit probes more tightly and support offline comparisons after changing the hidden rules. Prediction scores use different weights across tiers.",
+    "evidence": "project",
+    "tags": [
+      "experimental-design",
+      "model-discovery",
+      "simulation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/xieTwim/Lab-Games",
+      "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/README.md",
+      "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/BENCHMARK_CARD.md",
+      "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/CHANGELOG.md",
+      "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/lg_run.py",
+      "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/exam_sets.py",
+      "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/score.py",
+      "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/crossover.py",
+      "https://huggingface.co/datasets/xieTwim/Lab-Games",
+      "https://arxiv.org/abs/2612.09581",
+      "https://arxiv.org/pdf/2612.09581v2"
+    ],
+    "related": [
+      "lab-games-paper",
+      "boxinggym-benchmark"
+    ],
+    "checked": "2026-12-30",
+    "added_on": "2026-12-30",
+    "status": "Date follows the project’s v2.0 release announcement. The public launcher and scoring scripts support both tiers. The project packages the engines and test cases in a sealed archive. Access to the session records requires an acknowledgment. No archive was opened or evaluation run."
   }
 ]

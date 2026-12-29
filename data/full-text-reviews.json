@@ -2011,6 +2011,73 @@
         "horizonbench",
         "oscar-ideation"
       ]
+    },
+    {
+      "id": "evidence-revision-bench",
+      "primary_source": "https://arxiv.org/abs/2612.44205",
+      "record_ids": [
+        "evidence-revision-bench"
+      ]
+    },
+    {
+      "id": "e4-agent",
+      "primary_source": "https://arxiv.org/abs/2612.43635",
+      "record_ids": [
+        "e4-agent",
+        "e4-agent-system"
+      ]
+    },
+    {
+      "id": "scientific-team-case",
+      "primary_source": "https://arxiv.org/abs/2612.43932",
+      "record_ids": [
+        "scientific-team-case"
+      ]
+    },
+    {
+      "id": "science-intelligence-index-paper",
+      "primary_source": "https://arxiv.org/abs/2612.44011",
+      "record_ids": [
+        "science-intelligence-index-paper",
+        "science-intelligence-index"
+      ]
+    },
+    {
+      "id": "noted-not-checked",
+      "primary_source": "https://arxiv.org/abs/2612.43858",
+      "record_ids": [
+        "noted-not-checked"
+      ]
+    },
+    {
+      "id": "fluid-research-agent",
+      "primary_source": "https://arxiv.org/abs/2612.43379",
+      "record_ids": [
+        "fluid-research-agent"
+      ]
+    },
+    {
+      "id": "autoresearch-sql",
+      "primary_source": "https://arxiv.org/abs/2612.41495",
+      "record_ids": [
+        "autoresearch-sql"
+      ]
+    },
+    {
+      "id": "lab-games-paper",
+      "primary_source": "https://arxiv.org/abs/2612.09581",
+      "record_ids": [
+        "lab-games-paper",
+        "lab-games"
+      ]
+    },
+    {
+      "id": "beneath-the-diff",
+      "primary_source": "https://aclanthology.org/2026.emnlp-main.1029/",
+      "record_ids": [
+        "beneath-the-diff",
+        "daps-tool"
+      ]
     }
   ],
   "reviews": [
@@ -3389,16 +3456,36 @@
     },
     {
       "reading_status": "full-text",
-      "version": "arXiv:2610.38332v1, 28 October 2026",
-      "coverage": "Main Sections 1–5, limitations, Appendices A–B, all tables, figures and provided prompts were read.",
-      "methods": "Frozen coding attempts supply global checks, problem-level approaches and local implementation lessons. Agents receive global memory and five matched approaches initially; four runtime retrieval routes propose experience, and an LLM gate injects one source with concrete review advice or abstains.",
-      "evaluation": "The same agent/backbone evaluates PDE solving, two GPU-kernel optimization benchmarks and scientific software repair. MUSE leads all six reported metrics; PDE pass rate is 92.2% versus 44.8% without memory. KernelBenchX-to-KernelGenBench transfer reaches 62.1% correctness and 25.0% acceleration, versus 44.3% and 8.6% without memory.",
-      "limitations": "Transfer is one direction between kernel benchmarks, rather than general scientific-workflow transfer. Frozen banks do not demonstrate continual learning. The shared solver/extractor/gate backbone and bundled gate-selection/review intervention limit attribution. Approximately $1,500 covers preliminary work, memory construction and evaluation without a method-specific breakdown; verified coding outcomes do not establish new scientific discoveries.",
+      "version": "arXiv:2610.38332v2, revised 27 December 2026, first submitted 28 October 2026",
+      "coverage": "Read all 20 pages, Sections 1–5, limitations, Figures 1–8, Tables 1–12 and Appendices A–C, including the prompts. Compared the main and transfer results with v1 and checked the public release documentation and runtime code.",
+      "methods": "The authors used 345 completed coding attempts to build frozen banks of global checks, problem-level approaches and local implementation lessons. Agents receive global memory and five matched approaches initially. Four retrieval routes use the current interaction to find other sources. An LLM gate selects at most one source and writes a specific review note or abstains. The revision compares this with direct retrieval, selection without advice and self-review without memory.",
+      "evaluation": "ZCode with GLM-5.3-flash scored highest on all six reported metrics across 797 test tasks. On 451 partial differential equation (PDE) solver tasks, 92.2% passed versus 44.8% without memory. On 122 KernelBenchX tasks, correctness reached 79.5% versus 66.4% with direct injection and 62.3% with selection but no advice. Transferring KernelBenchX memory to KernelGenBench-MS yielded 62.1% correctness and 25.0% acceleration versus 44.3% and 8.6% without memory. In a separate test on those 140 tasks with DeepSeek-V4.1-Flash-1017 and DeepSeek Harness, MUSE reached 69.3% correctness and 34.3% acceleration, above the memory-free 60.0% and 19.3%.",
+      "limitations": "The main comparison used one run per task, so paired tests measure variation across tasks and leave repeated-run variability unresolved. The advantage over direct injection was clear for KernelBenchX correctness (p = 0.0025) but uncertain for PDE pass rate (92.2% versus 90.7%, p = 0.427). Neither DeepSeek comparison with ACE reached p < 0.05. Transfer was tested in one direction between kernel benchmarks. The frozen banks and coding tasks leave continual learning and end-to-end discovery untested. Online API costs ranged from $0.085 to $0.505 per task for MUSE versus $0.020 to $0.181 without memory.",
       "sources": [
         {
           "url": "https://arxiv.org/html/2610.38332v1",
           "label": "Full text",
           "locator": "Sections 3–4; Appendices A–B; Tables 1–6"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2610.38332v2",
+          "label": "Revised preprint",
+          "locator": "Sections 3–4 and Tables 2–6 cover the main comparisons, controls and transfer. Limitations and Appendices A–C, especially Tables 7–10, cover paired tests, the second model, costs, gate decisions and prompts"
+        },
+        {
+          "url": "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/docs/benchmarks.md",
+          "label": "Benchmark setup",
+          "locator": "Memory splits, scoring, external environments and limits of the public implementation"
+        },
+        {
+          "url": "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/docs/inputs.md",
+          "label": "Input requirements",
+          "locator": "Historical evidence, user-supplied trajectories and absence of evaluation outputs"
+        },
+        {
+          "url": "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/muse/runtime.py",
+          "label": "Runtime controls",
+          "locator": "prepare and prepare_direct separate selection with review advice from direct retrieval by similarity"
         }
       ],
       "id": "muse",
@@ -3408,7 +3495,7 @@
         "muse-tool"
       ],
       "primary_source": "https://arxiv.org/abs/2610.38332",
-      "reviewed": "2026-11-09"
+      "reviewed": "2026-12-30"
     },
     {
       "reading_status": "full-text",
@@ -3502,16 +3589,51 @@
     },
     {
       "reading_status": "full-text",
-      "version": "arXiv:2610.37649v1, 27 October 2026",
-      "coverage": "Main Sections 1–8, Appendix A.1–A.5, all tables/figures and available prompt text were read; one judge prompt is explicitly excerpted by the source.",
-      "methods": "Agents freely manipulate MuJoCo objects and construct model-reviewed apparatus while posing their own questions. Hidden alterations to physical laws define evaluation targets; separate model judges require both correct law identification and recorded experimental support. Scene evolution uses corrected exploration errors.",
-      "evaluation": "Twelve models explore fifteen initial scenes, including fourteen altered-law scenes and a normal control. Astra achieves 16.7% joint discovery; others score zero. Targeted guidance raises discovery to 28.6%, but expanding the turn budget from one hundred to five hundred does not help; all three evolved scenes remain unsolved.",
-      "limitations": "Joint discovery requires identifying the hidden law and supporting it with simulated experiments; a correct unsupported guess does not qualify. Results concern fixed MuJoCo scenes rather than real-world laws. Agents often stop early despite larger budgets, and scene evolution creates harder tests without demonstrating improved discovery. Judge-defined support and apparatus access constrain generalization and causal attribution.",
+      "version": "arXiv:2610.37649v2, revised 26 December 2026. First submitted 27 October.",
+      "coverage": "Read all 13 pages of v2, Figures 1–7, Tables 1–9 and Appendix A. Compared the scoring protocol and main results with v1 and inspected the project page, README and file inventory.",
+      "methods": "Twelve models explored 14 altered MuJoCo scenes and one normal control three times each with a 100-turn limit. They chose questions, manipulated objects and could build apparatus subject to model review. Each of three judges read the exploration record. Discovery required the same judge to accept both the law and the experimental support for the claims. The normal control was scored separately. The authors also generated three harder scenes from an earlier error.",
+      "evaluation": "GPT-6-Astra averaged 38.9% discovery in free exploration. Its reports passed the support check 100% of the time, but did not always identify the law. The other eleven models scored at most 13.5% on joint discovery. For Astra, an explicit goal raised the rate to 59.5%. Removing apparatus construction reduced it to 26.2%. Raising the turn limit from 100 to 500 yielded 38.1%, with mean usage rising from 39.3 to 41.4 turns. All three evolved scenes received full support scores and zero discoveries.",
+      "limitations": "The earlier 16.7% result used one GPT-6.1-Sol judge. Version 2 averages GPT-6-Astra, DeepSeek-Flash and Gemini-3.7-Flash judgments. Those three models also participated as explorers. The two scores cannot isolate a change in agent ability. The three judges assess simulated experiments and can agree that a limited observation is well supported even when the underlying law remains unidentified.",
       "sources": [
         {
           "url": "https://arxiv.org/html/2610.37649v1",
           "label": "Full text",
           "locator": "Sections 4–7; Tables 1–9; Appendix A"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.37649",
+          "label": "arXiv record",
+          "locator": "Submission history and project page"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2610.37649v2",
+          "label": "Full revised manuscript",
+          "locator": "Sections 3–4, Tables 1–6 and Figures 1–7 describe the simulation, judging, comparisons and evolved scenes. Appendix A and Tables 7–9 specify the laws and actions."
+        },
+        {
+          "url": "https://arxiv.org/html/2610.37649v2",
+          "label": "Online v2 text",
+          "locator": "Sections 3.3 and 4.1–4.3 on independent scoring, repeated runs and the three comparisons"
+        },
+        {
+          "url": "https://zhenyangcs.github.io/LongChang-website/",
+          "label": "Author project page",
+          "locator": "Scene demonstrations, results and links to experiment records and replays"
+        },
+        {
+          "url": "https://github.com/EnVision-Research/LongChang/blob/b9f2072daefb253cfe9ff687c4c48213ed889f3d/README.md",
+          "label": "Pinned project documentation",
+          "locator": "Quick Start distinguishes example commands from source availability"
+        },
+        {
+          "url": "https://api.github.com/repos/EnVision-Research/LongChang/git/trees/b9f2072daefb253cfe9ff687c4c48213ed889f3d?recursive=1",
+          "label": "Repository file inventory",
+          "locator": "Revision b9f2072d lists only the README and presentation assets."
+        },
+        {
+          "url": "https://arxiv.org/pdf/2610.37649v1",
+          "label": "Original manuscript",
+          "locator": "Page 5 and Appendix A.3 on the original judge and Table 3 on the first comparison"
         }
       ],
       "id": "longchang",
@@ -3520,7 +3642,8 @@
         "longchang"
       ],
       "primary_source": "https://arxiv.org/abs/2610.37649",
-      "reviewed": "2026-11-09"
+      "reviewed": "2026-12-30",
+      "availability": "The project page links demonstrations and saved records. The authors’ README at b9f2072daefb253cfe9ff687c4c48213ed889f3d explicitly says the source is not included. The public tree contains the README and presentation assets. No replay archive was downloaded and no simulation was run."
     },
     {
       "reading_status": "full-text",
@@ -3546,11 +3669,11 @@
     },
     {
       "reading_status": "full-text",
-      "version": "Nature Medicine Accelerated Article Preview, DOI 10.1038/s41591-026-04808-6, accepted 10 November and published 16 November 2026. Includes the scientific supplement and reporting summary. Earlier medRxiv v1 appraised 9 November 2026. The journal posted the version of record on 15 December. This appraisal covers the November text.",
-      "coverage": "Complete accepted article, Results Cases 1–5, Methods, Table 1, all five main figures, three Extended Data figures and three Extended Data tables in the 40-page PDF. Complete 28-page scientific supplement, including Cases 6–8, Experiments 1–5, all ten tables and Supplementary Figure 1, read. Figure panels were visually inspected. The three-page scanned reporting summary was read; it is also appended to the main PDF. Source-data spreadsheets, participant datasets and execution archives were not downloaded, and no research code or systems were executed. Cited studies were not recursively reviewed.",
-      "methods": "Scientist-defined questions and optional data or analysis plans drive coding agents, analytical skills, Python analyses and literature retrieval. Iteration findings accumulate in a structured knowledge state, with optional human feedback and a final report. The journal combines development-period cases with later model/harness, deployment, skill and memory studies, spanning multiple implementations rather than one uniform snapshot.",
-      "evaluation": "The development denominator is 93 attempts, 88 completions and 66 data analyses; cases were selected partly by engagement and expert-review completion. The expanded article has five main and three supplementary cases. A separate strict survival rerun froze a six-protein score before evaluation on 176 withheld participants with 17 deaths from the same deduplicated cohort (c-index 0.826), distinct from the original 500-person internal-split analysis. A prespecified human–AI comparison uses one independent blinded expert: 19 findings, three shared, thirteen human-only and three AI-only; both agree on the primary FDR-null conclusion. Separate Case Study 3 experiments test repeatability, model/deployment configurations, ad hoc skill revision, iteration depth and knowledge-state withholding; some controls are shared and totals must not be added as independent experiments.",
-      "limitations": "Human prompt/data refinement, selected cases and expert interpretation limit general discovery and controlled productivity claims. The strict survival result is a hidden within-cohort holdout, not external prospective clinical validation. Only one of two preregistered proteomic datasets was adjudicated; report style complicated blinding. Myeloma label randomization still yields 582 DEGs and 40% of stage comparisons above the initial 50-DEG threshold; later permutation estimates use different denominators. Corrections computed during a run can be omitted from its report. Transcriptomic mechanisms require direct functional testing. Shared-gene direction agreement coexists with low report-level gene overlap. Network-isolated benchmarks retain external Azure inference and differ in commits/images, so fully local inference and a causal network-access effect were not demonstrated. Withholding the structured knowledge state leaves logs and drafts available; same-case skill gains do not establish transfer. No independent reproduction was performed for this collection.",
+      "version": "Nature Medicine, DOI 10.1038/s41591-026-04808-6, accepted 10 November 2026, first published 16 November and issued as the version of record on 15 December. Earlier appraisals covered medRxiv v1 on 9 November and the accepted manuscript on 22 November 2026",
+      "coverage": "Reviewed the complete 23-page final PDF, including Table 1, Figures 1–5, Extended Data Figures 1–3 and Tables 1–3. Read all 29 pages of the scientific supplement, including Tables 1–10, Supplementary Figure 1, Experiments 1–5 and Cases 6–8. Inspected the three-page reporting summary separately and as appended to the main PDF. No source spreadsheets, participant datasets or execution archives were downloaded. No published research code or systems were run. Cited studies were not recursively reviewed.",
+      "methods": "Scientists supplied questions, optional data and analysis plans. Agents selected hypotheses, ran Python analyses, searched PubMed and recorded findings and optional human feedback between iterations. The final report drew on that accumulated record. Researchers selected cases partly by user engagement and completed expert review. In Case 1 they corrected duplicate inputs and refined prompts about missing values, cohort boundaries and reporting. Later repeatability tests used different model and software configurations.",
+      "evaluation": "Figure 2 reports 93 development attempts, 88 completions and 66 data analyses after exclusions. The article describes five main and three supplementary cases. In a separate rerun, researchers froze a six-protein score before testing on 176 withheld participants with 17 deaths from the same deduplicated cohort (c-index 0.826). Figure 4 instead shows an internal split from the original 500-person analysis (c-index 0.796). In the prespecified comparison, one blinded expert identified 19 findings, three shared, thirteen human-only and three AI-only. Both reports found no individual proteins significant after correction. In 60 runs of Case 3, the central conclusion recurred. Across network settings, direction agreed for 98.75% of shared, unambiguous high-confidence signals on average, while mean pairwise Jaccard overlap of listed significant genes ranged from 3.71% to 7.33% by configuration.",
+      "limitations": "The cases cannot establish prospective clinical benefit, causal mechanisms or a controlled productivity gain. Only one of two preregistered datasets reached adjudication and report style complicated blinding. In Case 4, randomized labels still yielded 582 apparent gene hits and 40% of stage comparisons cleared the threshold of more than 50 hits. Corrections yielding zero hits were missing from the final report. Later permutation estimates use distinct denominators. In Case 3 only 48 of 60 reports listed significant genes. Restricted-network runs used external Azure inference, with different code and images across settings. The memory test reused the iteration study’s controls and left logs and drafts available. Revised instructions improved some checks on the same case, with transfer untested. No independent reproduction was performed here.",
       "sources": [
         {
           "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13015679/fullTextXML",
@@ -3578,14 +3701,19 @@
           "locator": "Page numbers refer to the November preview. Results Cases 1–5 and Discussion, PDF pp. 8–16; Table 1, pp. 17–18; Methods, pp. 22–25; main Figures 1–5, pp. 27–31; Extended Data Figures 1–3, pp. 32–34 and Tables 1–3, pp. 35–37; appended reporting summary, pp. 38–40"
         },
         {
+          "url": "https://www.nature.com/articles/s41591-026-04808-6.pdf",
+          "label": "Nature Medicine version of record",
+          "locator": "PDF pp. 2–9, Table 1 and Figures 1–5 cover the workflow, case selection and results. Methods and access statements are on pp. 12–13, Extended Data Figures and Tables on pp. 15–20, and the reporting summary on pp. 21–23"
+        },
+        {
           "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM1_ESM.pdf",
           "label": "Complete scientific Supplementary Information",
-          "locator": "Tables 1–10; Figure 1, p. 13; Case Study 3 Experiments 1–5, pp. 12–17 (external-inference exception and deployment confounds, pp. 13–14; skills, p. 14; iteration, p. 15; KSDS, pp. 16–17); Cases 6–8, pp. 19–27"
+          "locator": "Final supplement PDF pp. 3–8 list the 93 jobs in Table 1. Tables 2–3 on pp. 9–12 cover prompt changes and the separate survival rerun. Case 3, Experiments 1–5, Tables 4–6 and Figure 1 appear on pp. 13–18, with the inference exception and deployment comparison on pp. 14–15. Table 7 and Cases 6–8 with Tables 8–10 are on pp. 19–28. The November preview used the supplement’s printed numbering, one page earlier than these PDF pages."
         },
         {
           "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM2_ESM.pdf",
           "label": "Reporting summary",
-          "locator": "All three scanned pages: cohorts, exclusions, repetition, randomization, blinding, and data/code availability. Also appended to the main PDF."
+          "locator": "All three scanned pages cover software, pre-existing data, exclusions, replication, randomization, blinding and outcomes. Also appended to the final article on PDF pp. 21–23"
         },
         {
           "url": "https://github.com/openscientist-io/openscientist/blob/fec8ffd6b44f6a66b9938979d2ff8c7f1cec9058/README.md",
@@ -3600,12 +3728,13 @@
         "openscientist-system"
       ],
       "primary_source": "https://www.nature.com/articles/s41591-026-04808-6",
-      "reviewed": "2026-11-22",
+      "reviewed": "2026-12-30",
       "identity_aliases": [
         "https://doi.org/10.64898/2026.03.15.26348338",
         "https://www.medrxiv.org/content/10.64898/2026.03.15.26348338v1",
         "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13015679/fullTextXML"
-      ]
+      ],
+      "reviewer_check": "Counting the 93 job rows in Supplementary Table 1 gives 90 marked completed, two failed and one cancelled. Of the completed jobs, 70 have data attached. Figure 2 separately excludes two user errors, three failed runs and 22 runs without data or limited to literature search. Job status and attachment flags alone do not identify all these exclusions."
     },
     {
       "reading_status": "full-text",
@@ -6692,14 +6821,14 @@
         "deltascience-benchmark"
       ],
       "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
-      "version": "arXiv:2611.35868v3, revised 9 December 2026, evaluating DeltaScience v1.0. First submitted 26 November.",
+      "version": "arXiv:2611.35868v4, revised 28 December 2026, evaluating DeltaScience v1.0. First submitted 26 November 2026.",
       "reading_status": "full-text",
-      "reviewed": "2026-12-11",
-      "coverage": "Read the 26-page v2 report, including Sections 1–8, Appendices A–D on statistics, resources, access and task metadata, and the contributor and reference sections. Inspected the 14 numbered figures and 11 tables in the PDF. Compared the versions of the report and inspected the official landing page, pinned repository README and file inventory. Compared the complete v3 text and tables with v2. The changes include the Terminal-Bench-Science software citation and an explicit report link. The task and leaderboard counts are consistent across the two versions.",
+      "reviewed": "2026-12-30",
+      "coverage": "Read all 26 pages of v4, including Sections 1–8, Figures 1–14, Tables 1–11, Appendices A–D, contributor credits and references. The arXiv comments count 13 figures. Compared extracted text and rendered pages with v3. Only pages 1, 21, 22, 24 and 26 changed. Appendix C now credits 34 contributors across ten institutions. Table 11 adds the University of Hong Kong to T8, T14, CWQ-3 and CWQ-4. Checked the hosted landing pages, repository documentation and public directory listing.",
       "methods": "The authors evaluated 11 model–harness configurations on 65 research tasks from seven discipline groups and 35 subfields. Each of the 3,575 trials used a separate execution environment and verifier. Timeouts, refusals and harness errors scored zero. The continuous score averages five trials within each task, then weights all tasks equally. Binary acceptance uses each task’s threshold. The report separately gives the fraction of tasks passed at least once and in every trial. Paired bootstrap intervals use 5,000 resamples of tasks. Version 2 clarifies which models ran on pinned self-hosted infrastructure and which used official first-party interfaces.",
-      "evaluation": "GPT-6.2 Astra with Codex scored 61.3/100 (task-bootstrap 95% interval 51.3–70.6). It passed 60.0% of tasks at least once, and 49.2% on all five attempts. Across the 715 configuration–task pairs, 61.1% never passed. With HY4 fixed, DSH exceeded CodeBuddy by 11.0 points (paired interval 6.7–15.4). The authors attribute 68.4% of zero-score runs to completed execution whose deliverables failed scientific checks. Six tasks scored zero for every configuration. Eighteen tasks never reached the acceptance threshold with any configuration, which also counts tasks earning partial credit. The original and revised reports present the same main leaderboard results.",
+      "evaluation": "GPT-6.2 Astra with Codex scored 61.3/100 (task-bootstrap 95% interval 51.3–70.6). It passed 60.0% of tasks at least once, and 49.2% on all five attempts. Across the 715 configuration–task pairs, 61.1% never passed. With HY4 fixed, DSH exceeded CodeBuddy by 11.0 points (paired interval 6.7–15.4). The authors attribute 68.4% of zero-score runs to completed execution whose deliverables failed scientific checks. Six tasks scored zero for every configuration. Eighteen tasks never reached the acceptance threshold with any configuration, which also counts tasks earning partial credit. The v4 leaderboard matches v3.",
       "limitations": "These results depend on the selected tasks, the chosen acceptance rules and task-specific time limits of one to 48 hours. Domain labels overlap, and Earth science has one task. Only one comparison holds a model fixed while changing its harness. Other pairings vary several factors. Pointwise bootstrap intervals over the 65 tasks describe sensitivity to task composition. A post-hoc oracle that picks the best configuration on each task does not demonstrate a deployable router. Passing a computational verifier does not measure experimental validation or prospective scientific discovery. Access to the private tasks limits independent verification of the full ranking.",
-      "availability": "The report describes three public cases on the platform and provides a sanitized directory of all 65 tasks. The inspected v1.0 repository README lists seven representative packages and the file inventory contains seven corresponding directories. The full suite is retained for hosted evaluation. Published terms restrict use of benchmark materials for training. The platform returned a JavaScript landing page. No benchmark files, private task inputs, solutions or execution archives were downloaded, and no hosted or local evaluation was run.",
+      "availability": "The paper describes three hosted cases and supplies a directory of 65 v1.0 tasks. The original repository listed seven examples. The v1.1 tag lists 15 but still describes the 65-task leaderboard. The 28 December project README reports a combined 120-task leaderboard, including 55 additions, and a separate microscopy track. The task guide identifies all 15 public examples as v1.0. The full suite remains private. Project terms prohibit training on benchmark material. The hosted pages returned JavaScript shells. No task files, solutions or execution archives were downloaded and no evaluation was run.",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.35868",
@@ -6735,6 +6864,41 @@
           "url": "https://arxiv.org/pdf/2611.35868v3",
           "label": "Complete v3 PDF",
           "locator": "Leaderboard, reference 10 and Appendices A–D"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.35868v4",
+          "label": "Version 4 report",
+          "locator": "Contributor affiliations, Appendix C metadata and Appendix D task credits"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.35868v4",
+          "label": "Complete v4 PDF",
+          "locator": "Pages 1, 21–22, 24 and 26 contain the revision. Tables 5 and 10 and Figures 6–10 retain the original results."
+        },
+        {
+          "url": "https://github.com/deepmodeling/DeltaScience/tree/v1.1",
+          "label": "Project tag v1.1",
+          "locator": "Repository tag points to revision edf66c3c58de77183f0a576289389e2d67e6b21d."
+        },
+        {
+          "url": "https://github.com/deepmodeling/DeltaScience/blob/edf66c3c58de77183f0a576289389e2d67e6b21d/README.md",
+          "label": "README at the v1.1 tag",
+          "locator": "The 15-example list accompanies the v1.0 leaderboard."
+        },
+        {
+          "url": "https://github.com/deepmodeling/DeltaScience/blob/972edf07b41f997f97e5589e9afd56a9a5458022/README.md",
+          "label": "Project documentation on 28 December",
+          "locator": "The v1.1 combined leaderboard, separate multimodal track, public examples, institutional credits and usage policy"
+        },
+        {
+          "url": "https://github.com/deepmodeling/DeltaScience/blob/972edf07b41f997f97e5589e9afd56a9a5458022/tasks/README.md",
+          "label": "Public task guide",
+          "locator": "The v1.0 task directory groups 15 examples by primary discipline and states restrictions on training."
+        },
+        {
+          "url": "https://deltascience.bohrium.com/report",
+          "label": "Hosted report page",
+          "locator": "Returned a JavaScript landing page. The v1.1 release description comes from the repository."
         }
       ]
     },
@@ -11756,6 +11920,434 @@
           "url": "https://github.com/autonomousvision/horizon-bench/tree/8fc2c1fdc895e55db108b644df5336fd301f934e/src/oscar/best_rerank",
           "label": "Reranker directory",
           "locator": "Contents at the reviewed revision"
+        }
+      ]
+    },
+    {
+      "id": "evidence-revision-bench",
+      "primary_source": "https://arxiv.org/abs/2612.44205",
+      "record_ids": [
+        "evidence-revision-bench"
+      ],
+      "title": "An Executable Benchmark for Faithful Evidence Revision in LLM-Based Scientific Synthesis",
+      "version": "arXiv:2612.44205v1, submitted 28 December 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-30",
+      "coverage": "Read all 15 pages, Figures 1–3, Tables 1–14 and Appendices A–F, including the scoring controls, transition correction, submission format and inference details.",
+      "methods": "The authors generated fictional reports that can refer to the same study. A deterministic calculation filters ineligible reports, merges shared studies and pools effects. Two changes applied in opposite orders lead to the same evidence. The authors tested four models on 48 confirmation cases, scoring each final synthesis, the required changes along each path and agreement between paths. A separate approach used a model to extract records and code to perform the calculation.",
+      "evaluation": "In 36 of 48 cases the update preserved the correct conclusion despite changing the synthesis. With the prior synthesis visible, Claude Sonnet 4.6 passed 23 late and 28 early endpoints. The prespecified paired test was inconclusive (p = 0.125). A fresh extraction followed by deterministic pooling passed all 48 endpoints for Claude. In a separate full-context condition, Gemini 2.5 Flash-Lite agreed with itself across paths in 39 cases but reached two correct, mutually consistent answers in just one.",
+      "limitations": "The joint endpoint tests the conclusion, effect within 0.025 and exact independent-study count. Interval accuracy is separate. Extraction changes the prompt as well as the computation. Omitted or wrongly linked reports still cause errors. The authors corrected which transitions they compared after inspecting the analysis. The revised secondary tests are exploratory. No live literature retrieval or assessment of real research conclusions was tested.",
+      "availability": "The paper describes generators, validators and scoring tools. The authors state that their local package awaits public release. No separate code or data record was verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.44205",
+          "label": "arXiv record",
+          "locator": "Submission date and version"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.44205v1",
+          "label": "Full v1 manuscript",
+          "locator": "Sections 3–5 and Tables 1–5 define the operations, checks and protocols. Sections 6–8 and Tables 6–10 give endpoints and paired comparisons. Appendices A–F and Tables 11–14 document diagnostics, the corrected transition comparison and statistical limits."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.44205v1",
+          "label": "Versioned primary text",
+          "locator": "Figure 2 gives an example of an outdated study count. Section 4.6 defines endpoint correctness. The reproducibility statement describes release status."
+        }
+      ]
+    },
+    {
+      "id": "e4-agent",
+      "primary_source": "https://arxiv.org/abs/2612.43635",
+      "record_ids": [
+        "e4-agent",
+        "e4-agent-system"
+      ],
+      "title": "Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery",
+      "version": "arXiv:2612.43635v1, submitted 27 December 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-30",
+      "coverage": "Read all 28 pages, including six main figures, five main tables, the references and eight pages of supporting information with two figures, five tables and four prompts. Checked the linked repository, relevant source and Zenodo record.",
+      "methods": "Starting from Li₁₀GeP₂S₁₂ (LGPS), GPT-6.2 Sol, Claude Opus 5.5 and Kimi K3.1 Pro each ran three 30-turn searches per condition. The agent received no policy, instructions to explore, instructions to refine, or alternating instructions starting with exploration. It proposed up to three structures per turn. A machine-learned potential drove three 30 ps simulations at 600 K per candidate and nine for LGPS. Eligibility required mean host diffusivity at most 2 × 10⁻⁷ cm²/s, a calculated band gap of at least 1 eV and energy above the convex hull below 0.1 eV per atom. Missing measurements failed the screen.",
+      "evaluation": "The authors classified structures as distant when the maximum difference between their average minimum distance descriptors and those of LGPS exceeded 0.5 Å before relaxation. Among these candidates, the share both eligible and faster than LGPS in simulated lithium diffusion ranged across models from 4–18% with exploration alone to 34–43% with alternation. Exploration turns accounted for nine of 11 large improvements across all main runs. The fastest oxide reached 9.4 times the reference diffusivity, but its relative lithium number density was 0.11 and estimated conductivity was 1.0 times the reference.",
+      "limitations": "Only one starting material and one alternating schedule were tested. The 0.5 Å cutoff followed inspection of the refinement runs. Three runs per condition gave overlapping ranges for some models. In 12 additional Kimi runs, the median best diffusivity at low reasoning effort favored no policy over alternation. The simulations do not establish room-temperature performance, synthesis or experimental conductivity. Section 5.3 and the archive record report 3,228 main proposals. Figure 3’s panel counts total 3,210. The difference is unexplained.",
+      "availability": "The repository documents a mock run and the separate computational requirements for real screening. Its controller module also offers a recent-improvement rule and a model-selected policy outside the four main conditions. The Zenodo record lists candidate tables and structures. No research data were downloaded and no code from the release was run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43635",
+          "label": "arXiv record",
+          "locator": "Title, submission history and supporting information"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.43635v1",
+          "label": "Full preprint and supplement",
+          "locator": "Sections 2–5, Figures 1–6 and Tables 1–5 cover the search, structural distance, eligibility and conductivity estimate. Section 5.3 and Figure 3 report candidate counts. Supporting Information S1–S3, Prompts S1–S4, Tables S1–S5 and Figures S1–S2 specify the protocol and additional runs."
+        },
+        {
+          "url": "https://zenodo.org/records/25549733",
+          "label": "Candidate archive record",
+          "locator": "Dataset description, version, file inventory and linked code. The record covers the 36 main runs."
+        },
+        {
+          "url": "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/README.md",
+          "label": "Release guide",
+          "locator": "Quick start, four search conditions and requirements for scientific runs"
+        },
+        {
+          "url": "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/loop.py",
+          "label": "Search loop",
+          "locator": "_evaluate and run connect proposals, batch measurements, reflection and history."
+        },
+        {
+          "url": "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/controllers.py",
+          "label": "Policy selection",
+          "locator": "AlternateController starts with exploration. WindowController and JudgeController offer other schedules."
+        },
+        {
+          "url": "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/prompts.py",
+          "label": "Prompt and memory",
+          "locator": "build_prompt, the incumbent calculation and RawMemory render prior turns and the starting reference."
+        },
+        {
+          "url": "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/config.py",
+          "label": "Screen thresholds",
+          "locator": "Temperature, seed sets, host diffusion, minimum band gap and maximum hull energy"
+        },
+        {
+          "url": "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/models.py",
+          "label": "Candidate filtering",
+          "locator": "is_solid, unmet_criteria, is_eligible and best_candidate check completeness and rank eligible proposals."
+        },
+        {
+          "url": "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/properties.py",
+          "label": "Property calculations",
+          "locator": "Properties.start, ehull and wait coordinate cell relaxation, electronic calculations and the stability screen."
+        }
+      ]
+    },
+    {
+      "id": "scientific-team-case",
+      "primary_source": "https://arxiv.org/abs/2612.43932",
+      "record_ids": [
+        "scientific-team-case"
+      ],
+      "title": "Reconfiguring Scientific Work with AI Agents: A Team Case Study",
+      "version": "arXiv:2612.43932v1, submitted 27 December 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-30",
+      "coverage": "Read all 14 pages, including Figure 1, Table 1, the interview and observation protocol, analysis, examples, design proposals, limitations and references.",
+      "methods": "Between March and June 2026, Tankelevitch and Lindley studied four members of an eight-person team. They combined two group interviews, four individual interviews, five observed work sessions and 56 logged conversations from two domain scientists. The logs included 864 user prompts. One model assisted with thematic coding and a second reviewed the analysis against the transcripts. The lead author checked and revised the themes.",
+      "evaluation": "Agents asked questions to clarify plans and used written specifications alongside shared documentation. Domain scientists could initiate and revise analyses directly. The computational specialist described spending more time testing alternatives. A discrepancy with an independent analysis prompted a scientist to challenge a statistical test that answered a different question. Decisions left only in chat did not reliably reach colleagues. Participants still had to recognize when a specialist was needed and arrange the handoff.",
+      "limitations": "The team had custom tools and access to specialists. The researchers observed work unevenly across roles and did not independently audit the correctness of the analyses. The study cannot isolate the effects of agent adoption or establish whether proposed handoff and review features would help other teams.",
+      "availability": "The paper describes an internal workflow and anonymized examples. The observed practices and proposed interface changes have different evidence bases. No public implementation or transcript collection was verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43932",
+          "label": "arXiv record",
+          "locator": "Submission date and version"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.43932v1",
+          "label": "Full v1 manuscript",
+          "locator": "Sections 3.1–3.5 and Table 1 describe participation, observation and coding. Sections 4.1–4.4 give the case evidence. Figure 1 and Sections 5–6 distinguish design implications from observations."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43932v1",
+          "label": "Versioned primary text",
+          "locator": "Sections 4.2.3–4.2.4 on independent checks and Section 4.4.3 on shared context. Reference 18 identifies Co-Scientist."
+        }
+      ]
+    },
+    {
+      "id": "science-intelligence-index-paper",
+      "primary_source": "https://arxiv.org/abs/2612.44011",
+      "record_ids": [
+        "science-intelligence-index-paper",
+        "science-intelligence-index"
+      ],
+      "title": "Science Intelligence Index: Measuring How AI Agents Discover, Test, and Improve Scientific Programs",
+      "identity_aliases": [
+        "https://scienceintelligence.org/sii-paper.pdf"
+      ],
+      "version": "arXiv:2612.44011v1, submitted 27 December 2026. The authors also host a 47-page manuscript with the same title.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-30",
+      "coverage": "Reviewed all 45 arXiv pages, Figures 1–9, Table 1 and Appendices A–G, including Figures A1–A12, C1–C4 and D1–D6 and Tables A1–A3, B1, C1–C9 and E1. Checked the project page, public release card and file inventory.",
+      "methods": "Each agent had one run of up to four hours per task to edit a starter program and test it on practice cases. The authors separately graded 25,886 of 29,495 intermediate versions and 1,240 submissions on unseen cases from the same source. Only final comparisons determine the Elo ratings. An earlier multiround search with access to hidden scores anchors the scale at 1,000. GPT 6.2 Sol saw scores while comparing the ten runs per task and selected up to three ideas per task, 360 in total. It then judged use again from commands, outputs and final code without names, scores or reasoning. Full use earned one point and partial use half.",
+      "evaluation": "For the 132 ideas absent from the instructions, mean adoption was 77% in the top three agents and 29% in the bottom three. Among the 193 ideas all six tried, full use occurred in 486 of 579 attempts versus 287 of 579. Practice and hidden scores moved in the same direction for 94% of 1,074 edits whose hidden effect was at least one fifth of the author’s improvement over the starter, but only 65% of 8,305 edits below one five-hundredth. This comparison excludes ties on either measure.",
+      "limitations": "The authors screened 132 tasks using observed runs and retained 124. Sol also competed. The second pass kept the original ideas, and the groups reflect final scores. No human validation of the labels was reported. Resampling tasks leaves variation across repeated runs unknown. GPT 6.3 Astra led Claude Opus 5.6 by 19.7 rating points, with a paired 95% interval from −26 to 67. Excluding 17 tasks that two models flagged for dataset-specific patterns changed the difference to −3.9. The authors did not test transfer to newly collected data. Older models handled four entire runs attributed to Opus 5.6.",
+      "availability": "The Hugging Face card cites the work under the shorter subtitle An Open-Ended Elo for AI Scientists. Its inventory lists ten task archives and 100 traces, including one excluded task. The authors report that the other 115 packages and traces remain private. This review checked metadata and documentation only. No datasets or scripts were downloaded and no programs were run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.44011",
+          "label": "arXiv record",
+          "locator": "Authors, first submission and DOI"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.44011v1",
+          "label": "Full v1 preprint",
+          "locator": "Sections 2–4, Figures 1–6 and Table 1 cover screening, ratings and idea selection. Sections 5–7 and Figures 7–9 compare revisions and final programs. Appendices A–D document uncertainty, fallback models, regrading and sample coverage. Appendix E.1 explains both labelling passes and matched attempts. Appendix F describes the public subset."
+        },
+        {
+          "url": "https://scienceintelligence.org/rsi",
+          "label": "Author project page",
+          "locator": "Ratings, task descriptions and release links"
+        },
+        {
+          "url": "https://scienceintelligence.org/sii-paper.pdf",
+          "label": "Author-hosted paper",
+          "locator": "Title page, authors and alternate pagination"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/sciopt/blob/c7008f05193a4be8bd220fc60390489004c28228/README.md",
+          "label": "Release card",
+          "locator": "Contents, public task list, excluded task, earlier tables, withheld records and citation title"
+        },
+        {
+          "url": "https://huggingface.co/api/datasets/hhhhhhejia/sciopt/revision/c7008f05193a4be8bd220fc60390489004c28228",
+          "label": "Pinned release metadata",
+          "locator": "Revision date and file list for tasks, traces, scripts and result tables"
+        }
+      ]
+    },
+    {
+      "id": "noted-not-checked",
+      "primary_source": "https://arxiv.org/abs/2612.43858",
+      "record_ids": [
+        "noted-not-checked"
+      ],
+      "title": "Noted, Not Checked: A Colleague's Answer Can End an LLM Agent's Search for Evidence",
+      "version": "arXiv:2612.43858v1, submitted 27 December 2026, with the separately linked supplementary PDF",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-30",
+      "coverage": "Read the complete 26-page paper, including Appendices A–I, all 25 tables and Figures 1–6 and C.1–C.3. Also read all 14 pages of the ancillary supplement, Sections S1–S8, its six tables and Figure S3.1.",
+      "methods": "Two agents held different parts of a dataset. The authors replayed the same history and question for a third agent with no note, a correct note or a plausible false result. On the scientific tasks, a check required requesting the rows, receiving them and using them in code before submitting an answer. In the main comparison delivery took four sessions and the deadline allowed ten. The authors screened out questions each model could answer without data and tested changes to policy, wording, reasoning effort and the cost of checking.",
+      "evaluation": "The exploratory comparison pooled three batches at low reasoning effort on nine synthetic claims derived from DiscoveryBench. With permission to quote archived results, checking fell from 115 to 32 of 118 runs. Without that clause it fell from 117 to 60 of 118. The prespecified tests in the first five models used a stricter rule that also barred recomputing archived results. In a separate three-model comparison with true and false notes, an explicit instruction to compute an independent answer raised checking from 31 of 110 runs to all 110. With true notes, the median extra wait was two to four sessions.",
+      "limitations": "A few claims and reused histories limit generalization. The original clinical task allowed shortcuts and the authors redesigned it after finding no effect. Two repository tasks showed no drop in checking. The authors corrected a scoring error after examining high-effort runs. Counting summaries from the note’s author as evidence also narrows the main contrast. In a separate test with all costs stated, five models often requested checks even when the expected benefit was lower than the cost. The study has no human baseline. This review did not independently reproduce the results.",
+      "availability": "The arXiv record links one supplementary PDF with experiment definitions, model settings, coding decisions, deviations and failed predictions. No datasets were downloaded and no experiments were run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43858",
+          "label": "arXiv record",
+          "locator": "Submission history and direct ancillary file link"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.43858v1",
+          "label": "Full preprint",
+          "locator": "Sections 2–5 and Figures 1–4 define checking. Appendices A–B and C.1–C.7 identify the policies, pooled counts and verification instruction. C.9, C.14 and D–I cover alternative tasks, evidence delivery, scoring and robustness."
+        },
+        {
+          "url": "https://arxiv.org/src/2612.43858v1/anc/supplement.pdf",
+          "label": "Author supplement",
+          "locator": "S1–S2 and Tables S1.1 and S2.1 cover screening, pre-specification and amendments. S3–S6 document adoption, alternative routes to evidence and scoring changes. S7–S8 address assumptions and sensitivity."
+        }
+      ]
+    },
+    {
+      "id": "fluid-research-agent",
+      "primary_source": "https://arxiv.org/abs/2612.43379",
+      "record_ids": [
+        "fluid-research-agent"
+      ],
+      "title": "Autonomous scientific discovery in fluid mechanics using Fluid Research Agent",
+      "version": "arXiv:2612.43379v1, submitted 27 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-30",
+      "coverage": "Read all 29 pages, Figures 1–5, Table D1 and Appendices A–D, including the derivations, numerical checks, researcher instructions and estimated resource use.",
+      "methods": "A coordinator assigns tasks to specialists, specifying required inputs and completion checks. It can revise plans after a review or wait for remote simulations. The authors record four researcher inputs in each reproduction study and two in the open study. For the first, they supplied two background papers and specified follow-up checks. For the second, they supplied a solver and server, approved the simulation duration, fixed the Stokes number convention and requested a fourth-order correction. The instruction summaries do not establish that the researchers supplied all the governing equations printed in Section 3. For the third, they named the two candidate motions, set the parameter ranges and later requested a stability analysis.",
+      "evaluation": "The authors attributed a discrepancy in electrophoretic mobility to a sign error in the withheld study after comparing it with the agent’s calculations. A finite-time tumbling model agreed with simulations for 15 particle configurations at Kubo number 0.1, but the fourth-order approximation sometimes predicted negative rates at 1 and 10. For an oblate spheroid with aspect ratio 2/3, Stokes number 30 and dimensionless mass offset 0.33, seven of twelve selected starting orientations led to spinning and five to tumbling. Floquet analysis supported local stability of both motions. Using a separate integration, the authors reproduced the agent’s stability boundaries to within 10⁻⁸ at Stokes numbers 350 and 500.",
+      "limitations": "The authors asked about coexistence before the run. Section 3.3.1 reports the narrowing of the coexistence region from the agent’s results. Appendix C.2 develops the authors’ own explanation of that trend. Restricting access to two papers during the reproduction studies cannot exclude prior model exposure. Three demonstrations without a matched baseline or repeated agent trials do not establish a general discovery rate or isolate the benefit of coordination.",
+      "availability": "Appendix D summarizes the inputs and outputs and lists models and estimated token use. A public release of the system, the supplied solver or the full agent histories was not verified. No simulations or reproductions were run for this review.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43379",
+          "label": "arXiv record",
+          "locator": "Title, authors and submission history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.43379v1",
+          "label": "Full preprint",
+          "locator": "Section 2 and Figures 1–2 describe coordination and timing. Sections 3.1–3.3, Figures 3–5 and Appendices A–C report derivations and checks. Section 3.3.1 and Appendix C.2 distinguish the authors’ analysis from the agent’s results. Appendix D lists researcher inputs, outcomes and resource estimates."
+        }
+      ]
+    },
+    {
+      "id": "autoresearch-sql",
+      "primary_source": "https://arxiv.org/abs/2612.41495",
+      "record_ids": [
+        "autoresearch-sql"
+      ],
+      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+      "version": "arXiv:2612.41495v1, submitted 24 December 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-30",
+      "coverage": "Reviewed all 31 pages, Figures 1–5, Tables 1–3, Appendices A–C, the tables in the example proposal, plan and training report, and all seven prompt boxes.",
+      "methods": "Three LLM judges scored proposals from 13 models given up to 30 minutes for research. Six agents then planned and ran training experiments on Gemma 4 12B with up to eight A100 GPUs and 384 GPU-hours per run. Each chose its own data, validation procedure and inference settings. Within a run, the evaluator held prompts, database context, decoding and seeds fixed for the original and selected weights. It scored greedy SQL and votes over the first 7, 21 and 35 candidates by comparing query results on 1,534 BIRD-dev questions across 11 databases.",
+      "evaluation": "With initial plans, two agents improved greedy accuracy, three regressed and Grok kept the base model. The top proposals from GPT-6.1-Sol and GPT-6 Astra lost 4.24 and 1.76 percentage points respectively. Claude Opus 5.5 gained 5.78 points internally but only 0.39 on BIRD-dev, correcting 95 answers and losing 89. Four agents allowed to revise their experiments gained 0.13 to 3.91 points over their own baselines. In a separate three-round Opus study, tuned accuracy rose from 65.25% to 69.10% while the untuned baseline rose from 64.86% to 68.38%.",
+      "limitations": "The four adaptive runs used more compute and different feedback. Their reported GPU-hours cover training alone, whereas the initial runs include setup, validation, idle time and failures. Later Opus rounds restarted from base weights but used prior BIRD-dev results and error analyses. Round three also allowed one repair using execution feedback. Its 0.72-point gain over the matched base is distinct from the improvement across rounds. Both subsets in the separate development-access experiment influenced selection. Execution agreement on these databases cannot establish SQL equivalence or hidden-test performance.",
+      "availability": "The preprint provides agent and judge prompts and a redacted example of the first Opus run. The authors did not independently verify the literature claims in the agent’s report. No public release of the study controller, checkpoints or prediction files was verified. No research data were downloaded or experiments run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41495",
+          "label": "arXiv record",
+          "locator": "Authors, submission history and preprint DOI"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.41495v1",
+          "label": "Full v1 preprint",
+          "locator": "Sections 3–4, Figures 1–5 and Table 1 cover the workflow, proposal ratings and training results. Appendix A.1–A.5 and Tables 2–3 specify compute accounting, checkpoint selection, data access, scoring and paired outcomes. Appendix B.1–B.3 documents the first Opus run. Appendix C, Boxes 1–7, gives the task and judging instructions."
+        }
+      ]
+    },
+    {
+      "id": "lab-games-paper",
+      "primary_source": "https://arxiv.org/abs/2612.09581",
+      "record_ids": [
+        "lab-games-paper",
+        "lab-games"
+      ],
+      "title": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
+      "version": "arXiv:2612.09581v2, revised 28 December 2026. First submitted 6 December 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-30",
+      "coverage": "Read all 25 pages, Figures 1–7, Tables 1–15 and Appendices A–F. Checked the v2.0 release notes, benchmark card, public launcher, test selection and scoring scripts, and the gated session archive’s public description.",
+      "methods": "Thirteen coding agents from five model families ran 585 one-hour sessions with partial rules and limited interaction. Each submitted a policy for held-out episodes and a predictor, often asked how two actions from the same unseen state would change an outcome. The primary score measures error relative to a public-rules baseline. Zero matches that baseline, one means exact predictions and the floor is −1. The six Foundational tasks weight categories equally. The six Standard tasks use task-specific weights. Three Standard tasks have paired variants with identical public rules and different hidden mechanisms.",
+      "evaluation": "The authors report a highest Standard mean of 0.4191 for GPT-6.2 Astra, with a standard error of 0.0362. None of the 12 adjacent rankings separated at 95% confidence. The team rescored 234 submissions on the alternative rules without new agent runs. All 13 agents lost prediction score on PressLine and DrawDown, averaging drops of 0.5527 and 0.4918 respectively. On ReedHall, eight agents’ differences lay between −0.021 and 0.015. A separate no-play control covered 11 agents on the six Foundational tasks, with a median category score of zero.",
+      "limitations": "A score drop can reveal dependence on the assigned rules even when predictions are poor. On PressLine, GPT-6.2 Astra scored −0.0062 in its assigned setting but lost a further 0.649 under changed rules. The test grades behavior on selected cases and cannot establish unique recovery of a causal rule. The no-play prediction sessions lasted 15 minutes and used only the Foundational tier. The Flower Clock comparison of adaptive and preplanned probes used one replicate per condition. Results concern synthetic environments and model–harness pairs.",
+      "availability": "The public code registers all 12 environments and distinguishes tier-specific scoring. The offline comparison script evaluates the same programs in the original and altered settings. The project lists a sealed archive of engines and exam banks. The gated dataset retains the original 462 sessions as its default. Separate configurations list 234 Foundational and 351 Standard main sessions and 234 offline comparisons. Only public documentation, repository metadata and scripts were inspected. No benchmark archive or session data were downloaded and no experiment was run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.09581",
+          "label": "arXiv record",
+          "locator": "Submission history, two-tier revision and project link"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.09581v2",
+          "label": "Full v2 preprint",
+          "locator": "Sections 2–4, Equation 1, Figures 1–4 and Table 1 describe the protocol and results. Appendices A–C and Tables 3–6 cover task definitions, uncertainty and changed rules. Appendices D–F and Tables 7–15 give controls, replay, excluded prototypes and diagnostic studies."
+        },
+        {
+          "url": "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/README.md",
+          "label": "Project overview",
+          "locator": "Release dates, environment list and two submission formats"
+        },
+        {
+          "url": "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/CHANGELOG.md",
+          "label": "Release history",
+          "locator": "v2.0 packaging and session configurations alongside the original v1.0 release"
+        },
+        {
+          "url": "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/BENCHMARK_CARD.md",
+          "label": "Benchmark card",
+          "locator": "Protocol, metric definitions, limitations and sealed environment packaging"
+        },
+        {
+          "url": "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/lg_run.py",
+          "label": "Session launcher",
+          "locator": "The game argument, task-specific budgets, evaluate and evaluate_run connect both tiers to the scoring environment."
+        },
+        {
+          "url": "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/exam_sets.py",
+          "label": "Test selection",
+          "locator": "V1_GAMES, V2_GAMES, PAIRED_WORLDS and world_block define the two tiers and three paired environments."
+        },
+        {
+          "url": "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/score.py",
+          "label": "Submission scoring",
+          "locator": "The main routine selects separate policy and predictor outputs for each tier."
+        },
+        {
+          "url": "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/crossover.py",
+          "label": "Changed-rule comparisons",
+          "locator": "evaluate_world and main rescore the same programs in the assigned and alternative worlds."
+        },
+        {
+          "url": "https://huggingface.co/datasets/xieTwim/Lab-Games",
+          "label": "Session record description",
+          "locator": "The public dataset card describes the access gate, default archive and three additional configurations."
+        }
+      ]
+    },
+    {
+      "id": "beneath-the-diff",
+      "primary_source": "https://aclanthology.org/2026.emnlp-main.1029/",
+      "record_ids": [
+        "beneath-the-diff",
+        "daps-tool"
+      ],
+      "title": "Beneath the Diff: Diagnosing and Mitigating Algorithmic Mode Collapse in Code-Level Autonomous Research Loops",
+      "identity_aliases": [
+        "https://arxiv.org/abs/2609.00077",
+        "https://doi.org/10.18653/2026.emnlp-main.1029"
+      ],
+      "version": "EMNLP 2026 main proceedings, October 2026, pages 23652–23669. DOI 10.18653/2026.emnlp-main.1029. Compared with arXiv:2609.00077v1, submitted 31 August 2026.",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-30",
+      "coverage": "Reviewed all 18 proceedings pages, Figures 1–4, Algorithm 1, Tables 1–16 and Appendices A–N. Compared extracted text with the preprint and inspected the public loop and evaluation scripts.",
+      "methods": "The authors tested code changes for pretraining, instruction tuning, reasoning and prompt optimization. They compared textual differences between patches with clusters of edit descriptions and the distribution of nine change categories. DAPS favors rare categories and filters proposals similar to the last 200 accepted edits. Every ten iterations a separate validation score can trigger rollback. The authors report evaluating one further dataset per task only after the run. Their transfer ratio divides the gain on that blind test by the gain on the metric used to accept edits.",
+      "evaluation": "At 300 iterations, the mean blind ratio across tasks was 0.74 for DAPS, 0.41 for the original loop, 0.62 for rollback alone and 0.67 for the two diversity controls without validation access. The corresponding validation ratios were 0.79, 0.44, 0.67 and 0.71. DAPS retained 98.3% of the original loop’s optimization gain. The authors report a 21% decline in active semantic clusters with DAPS versus 68% for the original loop, despite the same average textual diversity score of 0.66.",
+      "limitations": "Validation affects checkpoint choice, so only the separate final evaluation tests transfer beyond that signal. The ratios compare different datasets and can reflect differences in difficulty. The longer and larger instruction-tuning experiments each used one seed. The non-language pilot covered only a log-processing task. Table 11 describes three seeds, while Table 2 specifies five for pretraining. The public scripts cannot independently establish how the authors obtained the reported scores.",
+      "availability": "The release contains the editing loop, diagnostics and four task pipelines. The pretraining and instruction-tuning evaluators catch unimplemented evaluation calls and substitute simulated scores. The reasoning and prompt evaluators call mock scoring directly. The instruction-tuning adapter invokes that evaluator even outside mock mode, and the training code transforms token loss into a proxy for judged win rate. A separate script for the published blind tests was not verified. No data were downloaded or experiments run.",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.1029/",
+          "label": "ACL Anthology",
+          "locator": "Individual proceedings record, authors, pages and DOI"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.1029.pdf",
+          "label": "Proceedings paper",
+          "locator": "Sections 3–4, Algorithm 1 and Tables 2–6 give the diagnostics and comparisons. Appendices G–H and Tables 10–13 separate optimization, validation and blind tests. Appendices I–N cover robustness, human labels, extended runs and tuning."
+        },
+        {
+          "url": "https://arxiv.org/abs/2609.00077",
+          "label": "arXiv record",
+          "locator": "Submission date and author-reported acceptance"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2609.00077v1",
+          "label": "Preprint",
+          "locator": "Title, authors, 18-page text and appendix comparison"
+        },
+        {
+          "url": "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/README.md",
+          "label": "Code release",
+          "locator": "Components, baselines, mock and GPU instructions"
+        },
+        {
+          "url": "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/arl/loop.py",
+          "label": "Editing loop",
+          "locator": "The _step and _audit methods filter proposals, update history and apply the validation gate."
+        },
+        {
+          "url": "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/arl/tasks/t2_instrtune.py",
+          "label": "Instruction-tuning adapter",
+          "locator": "build_task and _held_out_fn link the standard task to eval_heldout.py."
+        },
+        {
+          "url": "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t2_instrtune/train.py",
+          "label": "Instruction-tuning score",
+          "locator": "The _train_real function computes win_rate from mean token loss."
+        },
+        {
+          "url": "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t1_nanogpt/eval_heldout.py",
+          "label": "Pretraining evaluator",
+          "locator": "_real_eval raises NotImplementedError and main calls _mock_eval."
+        },
+        {
+          "url": "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t2_instrtune/eval_heldout.py",
+          "label": "Instruction-tuning evaluator",
+          "locator": "_real_eval is a stub. The fallback estimates MMLU and IFEval scores from training settings."
+        },
+        {
+          "url": "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t3_reason/eval_heldout.py",
+          "label": "Reasoning evaluator",
+          "locator": "main calls _mock_eval directly."
+        },
+        {
+          "url": "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t4_prompt/eval_heldout.py",
+          "label": "Prompt evaluator",
+          "locator": "main calls _mock_eval directly."
         }
       ]
     }

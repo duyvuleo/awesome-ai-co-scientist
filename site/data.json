@@ -1,14 +1,216 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 224,
-    "system": 36,
-    "tool": 56,
-    "benchmark": 91
+    "paper": 233,
+    "system": 37,
+    "tool": 57,
+    "benchmark": 93
   },
   "works": [
+    {
+      "id": "evidence-revision-bench",
+      "name": "An Executable Benchmark for Faithful Evidence Revision in LLM-Based Scientific Synthesis",
+      "date": "2026-12-28",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "EvidenceRevisionBench asks whether a research synthesis changes in the right places after a study becomes ineligible, a duplicate appears or an estimate changes. On 48 simulated cases with a late update, Claude Sonnet 4.6 gave the correct conclusion 39 times. Only 23 responses also passed checks on the pooled effect and study count. The test uses supplied reports and one statistical estimator.",
+      "entry_ids": [
+        "evidence-revision-bench"
+      ],
+      "themes": [
+        "evidence-synthesis",
+        "meta-analysis",
+        "research-evaluation",
+        "verification"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-30"
+    },
+    {
+      "id": "fluid-research-agent",
+      "name": "Autonomous scientific discovery in fluid mechanics using Fluid Research Agent",
+      "date": "2026-12-27",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Fluid Research Agent coordinates theory, simulation and review across three studies of particles in fluids. Researchers withheld two target papers during reproduction attempts. In the third study, they asked whether stable spinning and tumbling could coexist. The agent mapped where both motions were stable and refined the boundaries after further guidance. The authors report separate numerical checks and contributed the mathematical explanation for how the coexistence region narrows at high inertia.",
+      "entry_ids": [
+        "fluid-research-agent"
+      ],
+      "themes": [
+        "fluid-mechanics",
+        "human-ai-collaboration",
+        "multi-agent",
+        "numerical-validation"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-30"
+    },
+    {
+      "id": "e4-agent",
+      "name": "Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery",
+      "date": "2026-12-27",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Three language models searched for solid electrolytes starting from the same lithium conductor, LGPS. Among proposals structurally distant from LGPS, 34–43% passed the computational screens and exceeded its simulated lithium diffusivity when prompts alternated exploration with refinement. Exploration alone yielded 4–18%. Faster diffusion need not raise conductivity. The oxide with 9.4 times the reference diffusivity at 600 K had much lower lithium density and roughly the same estimated ionic conductivity.",
+      "entry_ids": [
+        "e4-agent",
+        "e4-agent-system"
+      ],
+      "themes": [
+        "materials-science",
+        "research-evaluation",
+        "scientific-computing",
+        "scientific-reasoning",
+        "simulation"
+      ],
+      "kinds": [
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-30"
+    },
+    {
+      "id": "noted-not-checked",
+      "name": "Noted, Not Checked: A Colleague's Answer Can End an LLM Agent's Search for Evidence",
+      "date": "2026-12-27",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether a research agent still obtains and analyzes the underlying data when another agent reports an answer. Across 118 paired runs with seven models on nine synthetic scientific claims, the recipient checked in 115 runs without a note and 32 with a false note when the team allowed quoting archived results. The recipient repeated the error in all 86 false-note runs without a check. The authors pooled these batches after seeing results.",
+      "entry_ids": [
+        "noted-not-checked"
+      ],
+      "themes": [
+        "data-analysis",
+        "multi-agent",
+        "research-evaluation",
+        "verification"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-30"
+    },
+    {
+      "id": "scientific-team-case",
+      "name": "Reconfiguring Scientific Work with AI Agents: A Team Case Study",
+      "date": "2026-12-27",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Follows four members of a scientific team as they began using agents to plan studies, analyze data and draft manuscripts. A shared project repository and written study plans let domain scientists run analyses themselves. In one case, a colleague’s independent analysis prompted a scientist to challenge a test that answered a different question. The observations show where verification work moved within this team. They do not measure productivity gains.",
+      "entry_ids": [
+        "scientific-team-case"
+      ],
+      "themes": [
+        "human-ai-collaboration",
+        "human-in-the-loop",
+        "research-design",
+        "verification"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "infrastructure"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-30"
+    },
+    {
+      "id": "science-intelligence-index-paper",
+      "name": "Science Intelligence Index: Measuring How AI Agents Discover, Test, and Improve Scientific Programs",
+      "date": "2026-12-27",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Ten agents revised starter programs on 124 scientific and engineering tasks. The authors compared practice scores with performance on unseen inputs and traced ideas through the agents’ logs. For 193 ideas tried by all six agents in the highest and lowest groups, the top three fully implemented the idea in 486 of 579 attempts. The bottom three did so in 287 of 579. A model selected the ideas after seeing outcomes, so the comparison is exploratory.",
+      "entry_ids": [
+        "science-intelligence-index-paper",
+        "science-intelligence-index"
+      ],
+      "themes": [
+        "experimental-design",
+        "multidisciplinary",
+        "research-evaluation",
+        "scientific-coding"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-30"
+    },
+    {
+      "id": "autoresearch-sql",
+      "name": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+      "date": "2026-12-24",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Tests whether agents can turn research proposals into better text-to-SQL models. Six agents each trained Gemma 4 12B under a 384 GPU-hour cap. On 1,534 BIRD development questions, the two highest-rated initial proposals reduced greedy execution accuracy by 4.24 and 1.76 percentage points against their matched baselines. All four agents tested with adaptive plans improved, but changes in compute use and feedback make it hard to isolate the effect of replanning.",
+      "entry_ids": [
+        "autoresearch-sql"
+      ],
+      "themes": [
+        "autoresearch",
+        "experimental-design",
+        "machine-learning",
+        "research-evaluation",
+        "text-to-sql"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-30"
+    },
     {
       "id": "evolvingresearch-paper",
       "name": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
@@ -1649,6 +1851,37 @@
       "added_on": "2026-12-10"
     },
     {
+      "id": "lab-games-paper",
+      "name": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
+      "date": "2026-12-06",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Coding agents probe 12 deterministic simulations with incomplete rulebooks, then submit a predictor and a decision policy. The authors rescored predictors against versions of three tasks with altered hidden rules. All 13 agents’ mean prediction scores fell on the print shop and flood control tasks. On the pipe organ task, eight agents’ scores barely changed. Sensitivity to a rule change shows that predictions depend on the original setting. It cannot identify the exact rule an agent learned.",
+      "entry_ids": [
+        "lab-games-paper",
+        "lab-games"
+      ],
+      "themes": [
+        "counterfactual-evaluation",
+        "experimental-design",
+        "model-discovery",
+        "research-evaluation",
+        "simulation"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-30"
+    },
+    {
       "id": "researchworld",
       "name": "ResearchWorld: Evaluating and Improving AI Research Agents",
       "date": "2026-12-06",
@@ -2321,7 +2554,7 @@
       "categories": [
         "benchmark"
       ],
-      "has_code": false,
+      "has_code": true,
       "added_on": "2026-12-03"
     },
     {
@@ -3802,7 +4035,7 @@
       "date": "2026-10-28",
       "year": 2026,
       "kind": "paper",
-      "summary": "Extracts global checks, problem-level approaches, and implementation lessons from completed coding attempts, then selectively injects relevant experience and review advice during execution. Comparisons span numerical solvers, GPU kernels, and scientific software repair. Memory banks are frozen before evaluation; transfer is tested between two kernel benchmarks using one agent and model family. Reported coding gains do not establish continual learning or end-to-end scientific discovery.",
+      "summary": "Extracts global checks, problem-level approaches and implementation lessons from completed coding attempts, then selectively injects relevant experience and review advice during execution. With frozen memory, the agent solved 92.2% of 451 partial differential equation tasks against 44.8% without memory. Keeping the same initial memory and sending the closest runtime match without review yielded 90.7%. The paired test could not distinguish that result from full MUSE. A second model and harness were tested only on one GPU kernel benchmark.",
       "entry_ids": [
         "muse",
         "muse-tool"
@@ -3833,7 +4066,7 @@
       "date": "2026-10-27",
       "year": 2026,
       "kind": "paper",
-      "summary": "Introduces LongChang, where agents choose investigations and construct apparatus in simulated worlds with altered physical laws. Separate agents generate scenes and judge reports against hidden laws and exploration records. Evaluation distinguishes law correctness from experimental support and compares guidance, turn budgets, and apparatus access. Findings concern fixed simulated scenes and model-based judgments, not discovery of unknown real-world laws or independently validated scientific results.",
+      "summary": "LongChang lets agents choose what to investigate and build instruments in simulated worlds with altered physics. Judges check both the inferred law and the experiments supporting the report. In v2, GPT-6-Astra averaged 38.9% discovery under free exploration and 59.5% with an explicit search goal. Increasing the turn limit fivefold yielded 38.1%. The agent usually stopped early. These results concern simulated laws and model judgments.",
       "entry_ids": [
         "longchang"
       ],
@@ -3853,7 +4086,7 @@
       "categories": [
         "experimentation"
       ],
-      "has_code": false,
+      "has_code": true,
       "added_on": "2026-10-30"
     },
     {
@@ -5231,6 +5464,37 @@
       "added_on": "2026-10-22"
     },
     {
+      "id": "beneath-the-diff",
+      "name": "Beneath the Diff: Diagnosing and Mitigating Algorithmic Mode Collapse in Code-Level Autonomous Research Loops",
+      "date": "2026-08-31",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Shows how agents can keep changing different lines of training code while repeatedly trying the same algorithmic ideas. Diversity-Aware Proposal Sampling favors underused changes, filters near duplicates and reverses edits when validation gains lag. Across four language tasks at 300 iterations, the authors report a mean ratio of blind evaluation gain to optimization gain of 0.74, versus 0.41 for the original loop and 0.62 for validation rollback alone. The public evaluation scripts simulate scores, so they cannot verify these ratios.",
+      "entry_ids": [
+        "beneath-the-diff",
+        "daps-tool"
+      ],
+      "themes": [
+        "autoresearch",
+        "experiment-tracking",
+        "machine-learning",
+        "reproducibility",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-30"
+    },
+    {
       "id": "ideation-arena",
       "name": "Ideation Arena: Evaluating LLM Generated Research Ideas with Battle-style Human Expert Assessment",
       "date": "2026-08-30",
@@ -6130,7 +6394,7 @@
       "date": "2026-03-18",
       "year": 2026,
       "kind": "paper",
-      "summary": "Evaluates an open iterative research agent combining scientist-specified questions, data analysis, literature retrieval and auditable reports. Five featured biomedical cases and three supplementary cases include a hidden survival holdout, external-cohort and randomized-control tests, repeated runs and blinded human–AI comparison. Human prompt/data refinement, residual false positives and model/harness differences limit generalization. Network-isolated benchmarks retain external inference; computational agreement does not establish prospective clinical or mechanistic validation.",
+      "summary": "OpenScientist investigates questions set by researchers through iterative data analysis, literature searches and reports. In one prespecified comparison, an independent expert found that the human and AI reports agreed on the primary null result but shared only three of 19 findings. In another case, the agent computed corrections that removed apparent signals in randomized data, then omitted that analysis from its report. Selected cases and human input limit claims of autonomous discovery.",
       "entry_ids": [
         "openscientist",
         "openscientist-system"
@@ -8071,6 +8335,85 @@
   ],
   "records": [
     {
+      "id": "lab-games",
+      "name": "Lab-Games v2.0",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-29",
+      "url": "https://github.com/xieTwim/Lab-Games",
+      "paper_url": "https://arxiv.org/abs/2612.09581",
+      "summary": "Researchers can test whether agents learn hidden rules from experiments by scoring their predictions on unseen states separately from the decisions they make. Six Foundational environments allow 200 episodes each. Six Standard environments introduce interacting rules and restricted observations. Three of them also limit probes more tightly and support offline comparisons after changing the hidden rules. Prediction scores use different weights across tiers.",
+      "evidence": "project",
+      "tags": [
+        "experimental-design",
+        "model-discovery",
+        "simulation",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/xieTwim/Lab-Games",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/README.md",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/BENCHMARK_CARD.md",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/CHANGELOG.md",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/lg_run.py",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/exam_sets.py",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/score.py",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/crossover.py",
+        "https://huggingface.co/datasets/xieTwim/Lab-Games",
+        "https://arxiv.org/abs/2612.09581",
+        "https://arxiv.org/pdf/2612.09581v2"
+      ],
+      "related": [
+        "lab-games-paper",
+        "boxinggym-benchmark"
+      ],
+      "checked": "2026-12-30",
+      "added_on": "2026-12-30",
+      "status": "Date follows the project’s v2.0 release announcement. The public launcher and scoring scripts support both tiers. The project packages the engines and test cases in a sealed archive. Access to the session records requires an acknowledgment. No archive was opened or evaluation run.",
+      "work_id": "lab-games-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#lab-games",
+      "code_links": [
+        "https://github.com/xieTwim/Lab-Games",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/README.md",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/BENCHMARK_CARD.md",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/CHANGELOG.md",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/lg_run.py",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/exam_sets.py",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/score.py",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/crossover.py"
+      ]
+    },
+    {
+      "id": "evidence-revision-bench",
+      "name": "An Executable Benchmark for Faithful Evidence Revision in LLM-Based Scientific Synthesis",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44205",
+      "summary": "EvidenceRevisionBench asks whether a research synthesis changes in the right places after a study becomes ineligible, a duplicate appears or an estimate changes. On 48 simulated cases with a late update, Claude Sonnet 4.6 gave the correct conclusion 39 times. Only 23 responses also passed checks on the pooled effect and study count. The test uses supplied reports and one statistical estimator.",
+      "evidence": "preprint",
+      "tags": [
+        "evidence-synthesis",
+        "research-evaluation",
+        "meta-analysis",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.44205",
+        "https://arxiv.org/pdf/2612.44205v1",
+        "https://arxiv.org/html/2612.44205v1"
+      ],
+      "related": [],
+      "checked": "2026-12-30",
+      "added_on": "2026-12-30",
+      "status": "The reproducibility statement describes a locally prepared package and a planned public release. A public benchmark or scorer was unverified.",
+      "work_id": "evidence-revision-bench",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#evidence-revision-bench",
+      "code_links": []
+    },
+    {
       "id": "ramulus-system",
       "name": "Ramulux",
       "kind": "system",
@@ -8144,6 +8487,290 @@
         "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/verification/lean_hypotheses.py",
         "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/verification/lean_hypotheses.py"
       ]
+    },
+    {
+      "id": "fluid-research-agent",
+      "name": "Autonomous scientific discovery in fluid mechanics using Fluid Research Agent",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-27",
+      "url": "https://arxiv.org/abs/2612.43379",
+      "summary": "Fluid Research Agent coordinates theory, simulation and review across three studies of particles in fluids. Researchers withheld two target papers during reproduction attempts. In the third study, they asked whether stable spinning and tumbling could coexist. The agent mapped where both motions were stable and refined the boundaries after further guidance. The authors report separate numerical checks and contributed the mathematical explanation for how the coexistence region narrows at high inertia.",
+      "evidence": "preprint",
+      "tags": [
+        "fluid-mechanics",
+        "multi-agent",
+        "numerical-validation",
+        "human-ai-collaboration"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.43379",
+        "https://arxiv.org/pdf/2612.43379v1"
+      ],
+      "related": [
+        "agent-laboratory",
+        "evoscientist"
+      ],
+      "checked": "2026-12-30",
+      "added_on": "2026-12-30",
+      "status": "The preprint describes the system and summarizes researcher instructions. No public implementation or complete execution logs were verified.",
+      "work_id": "fluid-research-agent",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#fluid-research-agent",
+      "code_links": []
+    },
+    {
+      "id": "e4-agent-system",
+      "name": "E4 Agent",
+      "kind": "system",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-27",
+      "url": "https://github.com/shu-ozawa/E4-agent",
+      "paper_url": "https://arxiv.org/abs/2612.43635",
+      "summary": "An agent edits crystal structures in Python, predicts lithium diffusivity and revisits its predictions after simulations. Users can alternate between searching new structural families and refining promising candidates. The program ranks candidates by simulated diffusivity only if they pass checks on host motion, band gap and energy above the convex hull. The quick start uses a mock model and mock evaluations.",
+      "evidence": "project",
+      "tags": [
+        "materials-science",
+        "simulation",
+        "scientific-computing",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/shu-ozawa/E4-agent",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/README.md",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/loop.py",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/controllers.py",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/models.py",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/config.py",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/prompts.py",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/properties.py",
+        "https://arxiv.org/abs/2612.43635",
+        "https://arxiv.org/pdf/2612.43635v1",
+        "https://zenodo.org/records/25549733"
+      ],
+      "related": [
+        "e4-agent"
+      ],
+      "checked": "2026-12-30",
+      "added_on": "2026-12-30",
+      "status": "Date follows the preprint. The documented scientific workflow requires a GPU, model and Materials Project access, and VASP on a Slurm cluster. Static inspection only.",
+      "work_id": "e4-agent",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#e4-agent-system",
+      "code_links": [
+        "https://github.com/shu-ozawa/E4-agent",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/README.md",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/loop.py",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/controllers.py",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/models.py",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/config.py",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/prompts.py",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/properties.py"
+      ]
+    },
+    {
+      "id": "e4-agent",
+      "name": "Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-27",
+      "url": "https://arxiv.org/abs/2612.43635",
+      "code_url": "https://github.com/shu-ozawa/E4-agent",
+      "summary": "Three language models searched for solid electrolytes starting from the same lithium conductor, LGPS. Among proposals structurally distant from LGPS, 34–43% passed the computational screens and exceeded its simulated lithium diffusivity when prompts alternated exploration with refinement. Exploration alone yielded 4–18%. Faster diffusion need not raise conductivity. The oxide with 9.4 times the reference diffusivity at 600 K had much lower lithium density and roughly the same estimated ionic conductivity.",
+      "evidence": "preprint",
+      "tags": [
+        "materials-science",
+        "simulation",
+        "scientific-reasoning",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.43635",
+        "https://arxiv.org/pdf/2612.43635v1",
+        "https://github.com/shu-ozawa/E4-agent",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/README.md",
+        "https://zenodo.org/records/25549733"
+      ],
+      "related": [
+        "e4-agent-system"
+      ],
+      "checked": "2026-12-30",
+      "added_on": "2026-12-30",
+      "status": "First submitted 27 December 2026. The linked repository and dataset use the title variant ending in LLM-Driven Materials Discovery. No journal or proceedings record was verified.",
+      "work_id": "e4-agent",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#e4-agent",
+      "code_links": [
+        "https://github.com/shu-ozawa/E4-agent",
+        "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/README.md"
+      ]
+    },
+    {
+      "id": "noted-not-checked",
+      "name": "Noted, Not Checked: A Colleague's Answer Can End an LLM Agent's Search for Evidence",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-27",
+      "url": "https://arxiv.org/abs/2612.43858",
+      "summary": "Tests whether a research agent still obtains and analyzes the underlying data when another agent reports an answer. Across 118 paired runs with seven models on nine synthetic scientific claims, the recipient checked in 115 runs without a note and 32 with a false note when the team allowed quoting archived results. The recipient repeated the error in all 86 false-note runs without a check. The authors pooled these batches after seeing results.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "multi-agent",
+        "data-analysis",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.43858",
+        "https://arxiv.org/pdf/2612.43858v1",
+        "https://arxiv.org/src/2612.43858v1/anc/supplement.pdf"
+      ],
+      "related": [
+        "discoverybench"
+      ],
+      "checked": "2026-12-30",
+      "added_on": "2026-12-30",
+      "status": "The preprint and separate supplement document the experimental setup, decisions and scoring. No separate public implementation was verified.",
+      "work_id": "noted-not-checked",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#noted-not-checked",
+      "code_links": []
+    },
+    {
+      "id": "scientific-team-case",
+      "name": "Reconfiguring Scientific Work with AI Agents: A Team Case Study",
+      "kind": "paper",
+      "category": "infrastructure",
+      "year": 2026,
+      "date": "2026-12-27",
+      "url": "https://arxiv.org/abs/2612.43932",
+      "summary": "Follows four members of a scientific team as they began using agents to plan studies, analyze data and draft manuscripts. A shared project repository and written study plans let domain scientists run analyses themselves. In one case, a colleague’s independent analysis prompted a scientist to challenge a test that answered a different question. The observations show where verification work moved within this team. They do not measure productivity gains.",
+      "evidence": "preprint",
+      "tags": [
+        "human-ai-collaboration",
+        "research-design",
+        "human-in-the-loop",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.43932",
+        "https://arxiv.org/pdf/2612.43932v1",
+        "https://arxiv.org/html/2612.43932v1"
+      ],
+      "related": [
+        "google-co-scientist"
+      ],
+      "checked": "2026-12-30",
+      "added_on": "2026-12-30",
+      "status": "The authors describe a custom workflow inside one organization. A separate public release of the team’s agent was unverified.",
+      "work_id": "scientific-team-case",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#scientific-team-case",
+      "code_links": []
+    },
+    {
+      "id": "science-intelligence-index-paper",
+      "name": "Science Intelligence Index: Measuring How AI Agents Discover, Test, and Improve Scientific Programs",
+      "kind": "paper",
+      "category": "benchmark",
+      "date": "2026-12-27",
+      "url": "https://arxiv.org/abs/2612.44011",
+      "code_url": "https://huggingface.co/datasets/hhhhhhejia/sciopt",
+      "summary": "Ten agents revised starter programs on 124 scientific and engineering tasks. The authors compared practice scores with performance on unseen inputs and traced ideas through the agents’ logs. For 193 ideas tried by all six agents in the highest and lowest groups, the top three fully implemented the idea in 486 of 579 attempts. The bottom three did so in 287 of 579. A model selected the ideas after seeing outcomes, so the comparison is exploratory.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "experimental-design",
+        "scientific-coding",
+        "multidisciplinary"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.44011",
+        "https://arxiv.org/pdf/2612.44011v1",
+        "https://scienceintelligence.org/rsi",
+        "https://scienceintelligence.org/sii-paper.pdf",
+        "https://huggingface.co/datasets/hhhhhhejia/sciopt",
+        "https://huggingface.co/datasets/hhhhhhejia/sciopt/blob/c7008f05193a4be8bd220fc60390489004c28228/README.md"
+      ],
+      "related": [
+        "science-intelligence-index",
+        "agent4sci"
+      ],
+      "year": 2026,
+      "added_on": "2026-12-30",
+      "checked": "2026-12-30",
+      "work_id": "science-intelligence-index-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#science-intelligence-index-paper",
+      "code_links": [
+        "https://huggingface.co/datasets/hhhhhhejia/sciopt"
+      ]
+    },
+    {
+      "id": "science-intelligence-index",
+      "name": "Science Intelligence Index (SII)",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "date": "2026-12-25",
+      "url": "https://huggingface.co/datasets/hhhhhhejia/sciopt",
+      "paper_url": "https://arxiv.org/abs/2612.44011",
+      "summary": "Lets researchers compare successive versions of a scientific program on practice and previously hidden inputs. The release lists ten task packages, 100 run archives, analysis scripts and results for the broader index. Nine public tasks count toward the rating. Nickel-strain illustrates a mismatch between practice and grading metrics. The released tasks expose answers and reference programs, so new scores on them need separate reporting.",
+      "evidence": "project",
+      "tags": [
+        "research-evaluation",
+        "scientific-coding",
+        "multidisciplinary",
+        "code-available"
+      ],
+      "sources": [
+        "https://huggingface.co/datasets/hhhhhhejia/sciopt",
+        "https://huggingface.co/datasets/hhhhhhejia/sciopt/blob/c7008f05193a4be8bd220fc60390489004c28228/README.md",
+        "https://huggingface.co/datasets/hhhhhhejia/sciopt/tree/c7008f05193a4be8bd220fc60390489004c28228",
+        "https://huggingface.co/api/datasets/hhhhhhejia/sciopt/revision/c7008f05193a4be8bd220fc60390489004c28228",
+        "https://scienceintelligence.org/rsi",
+        "https://arxiv.org/abs/2612.44011",
+        "https://arxiv.org/pdf/2612.44011v1"
+      ],
+      "related": [
+        "science-intelligence-index-paper",
+        "agent4sci"
+      ],
+      "year": 2026,
+      "added_on": "2026-12-30",
+      "checked": "2026-12-30",
+      "status": "Date follows the inspected Hugging Face revision. The authors withhold packages and traces for 115 scored tasks. Some scripts require unreleased records and some tables retain an earlier set of 126 tasks.",
+      "work_id": "science-intelligence-index-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#science-intelligence-index",
+      "code_links": []
+    },
+    {
+      "id": "autoresearch-sql",
+      "name": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41495",
+      "summary": "Tests whether agents can turn research proposals into better text-to-SQL models. Six agents each trained Gemma 4 12B under a 384 GPU-hour cap. On 1,534 BIRD development questions, the two highest-rated initial proposals reduced greedy execution accuracy by 4.24 and 1.76 percentage points against their matched baselines. All four agents tested with adaptive plans improved, but changes in compute use and feedback make it hard to isolate the effect of replanning.",
+      "evidence": "preprint",
+      "tags": [
+        "autoresearch",
+        "machine-learning",
+        "research-evaluation",
+        "experimental-design",
+        "text-to-sql"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.41495",
+        "https://arxiv.org/pdf/2612.41495v1"
+      ],
+      "related": [
+        "agent-laboratory",
+        "ideation-execution-gap"
+      ],
+      "checked": "2026-12-30",
+      "added_on": "2026-12-30",
+      "work_id": "autoresearch-sql",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#autoresearch-sql",
+      "code_links": []
     },
     {
       "id": "evolvingresearch",
@@ -10529,6 +11156,49 @@
       ]
     },
     {
+      "id": "lab-games-paper",
+      "name": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09581",
+      "code_url": "https://github.com/xieTwim/Lab-Games",
+      "summary": "Coding agents probe 12 deterministic simulations with incomplete rulebooks, then submit a predictor and a decision policy. The authors rescored predictors against versions of three tasks with altered hidden rules. All 13 agents’ mean prediction scores fell on the print shop and flood control tasks. On the pipe organ task, eight agents’ scores barely changed. Sensitivity to a rule change shows that predictions depend on the original setting. It cannot identify the exact rule an agent learned.",
+      "evidence": "preprint",
+      "tags": [
+        "experimental-design",
+        "model-discovery",
+        "counterfactual-evaluation",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.09581",
+        "https://arxiv.org/pdf/2612.09581v2",
+        "https://github.com/xieTwim/Lab-Games",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/README.md",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/BENCHMARK_CARD.md",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/crossover.py",
+        "https://huggingface.co/datasets/xieTwim/Lab-Games"
+      ],
+      "related": [
+        "lab-games",
+        "boxinggym",
+        "scigame"
+      ],
+      "checked": "2026-12-30",
+      "added_on": "2026-12-30",
+      "status": "Date follows the first submission. The 28 December revision expands the evaluation from six to twelve environments. No archival journal or proceedings record was verified.",
+      "work_id": "lab-games-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#lab-games-paper",
+      "code_links": [
+        "https://github.com/xieTwim/Lab-Games",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/README.md",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/BENCHMARK_CARD.md",
+        "https://github.com/xieTwim/Lab-Games/blob/337dcb9a3eb37b8f26d025953d1a0d306737ac42/scripts/crossover.py"
+      ]
+    },
+    {
       "id": "researchworld-benchmark",
       "name": "ResearchWorld end-to-end research tasks",
       "kind": "benchmark",
@@ -11528,14 +12198,14 @@
     },
     {
       "id": "deltascience-benchmark",
-      "name": "DeltaScience v1.0",
+      "name": "DeltaScience",
       "kind": "benchmark",
       "category": "benchmark",
       "year": 2026,
       "date": "2026-11-26",
       "url": "https://deltascience.bohrium.com/",
       "paper_url": "https://arxiv.org/abs/2611.35868",
-      "summary": "Evaluates versioned model and harness pairs on 65 computational research tasks. Each task defines inputs, resource limits, expected deliverables, a continuous score and a threshold for acceptance. The authors publish a task directory and leaderboard. Their repository lists seven example task packages. Access to the complete evaluation suite is controlled, and the published terms prohibit training on benchmark material.",
+      "summary": "Evaluates each model and software harness on computational research tasks with specified inputs, resource limits, deliverables, continuous scores and acceptance thresholds. The v1.1 leaderboard covers 13 configurations across the original 65 tasks and 55 additions. A separate track evaluates electron microscopy image segmentation. The repository lists 15 examples from v1.0. The full suite remains private, and the project prohibits training on benchmark material.",
       "evidence": "project",
       "tags": [
         "research-evaluation",
@@ -11549,17 +12219,33 @@
         "https://arxiv.org/html/2611.35868v2",
         "https://arxiv.org/pdf/2611.35868v2",
         "https://arxiv.org/html/2611.35868v3",
-        "https://arxiv.org/pdf/2611.35868v3"
+        "https://arxiv.org/pdf/2611.35868v3",
+        "https://arxiv.org/html/2611.35868v4",
+        "https://arxiv.org/pdf/2611.35868v4",
+        "https://github.com/deepmodeling/DeltaScience",
+        "https://github.com/deepmodeling/DeltaScience/blob/e651f19f41dacb53607b80c31772c00bda07a54a/README.md",
+        "https://github.com/deepmodeling/DeltaScience/tree/v1.1",
+        "https://github.com/deepmodeling/DeltaScience/blob/edf66c3c58de77183f0a576289389e2d67e6b21d/README.md",
+        "https://github.com/deepmodeling/DeltaScience/blob/972edf07b41f997f97e5589e9afd56a9a5458022/README.md",
+        "https://github.com/deepmodeling/DeltaScience/blob/972edf07b41f997f97e5589e9afd56a9a5458022/tasks/README.md",
+        "https://deltascience.bohrium.com/report"
       ],
-      "status": "Date refers to the first public preprint describing benchmark v1.0. The official website responded with a JavaScript landing page. The v1.0 exemplar repository tag points to e651f19f41dacb53607b80c31772c00bda07a54a. Full-suite local execution and interactive platform access were not verified.",
+      "status": "Date refers to the first v1.0 preprint. The README at the v1.1 tag still describes the 65-task evaluation. The later 28 December README describes the combined 120-task leaderboard. The hosted pages required JavaScript. Full-suite execution and interactive access were not verified.",
       "related": [
         "deltascience"
       ],
       "added_on": "2026-12-03",
-      "checked": "2026-12-11",
+      "checked": "2026-12-30",
       "work_id": "deltascience",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#deltascience-benchmark",
-      "code_links": []
+      "code_links": [
+        "https://github.com/deepmodeling/DeltaScience",
+        "https://github.com/deepmodeling/DeltaScience/blob/e651f19f41dacb53607b80c31772c00bda07a54a/README.md",
+        "https://github.com/deepmodeling/DeltaScience/tree/v1.1",
+        "https://github.com/deepmodeling/DeltaScience/blob/edf66c3c58de77183f0a576289389e2d67e6b21d/README.md",
+        "https://github.com/deepmodeling/DeltaScience/blob/972edf07b41f997f97e5589e9afd56a9a5458022/README.md",
+        "https://github.com/deepmodeling/DeltaScience/blob/972edf07b41f997f97e5589e9afd56a9a5458022/tasks/README.md"
+      ]
     },
     {
       "id": "deltascience",
@@ -11583,17 +12269,22 @@
         "https://arxiv.org/pdf/2611.35868v2",
         "https://deltascience.bohrium.com/",
         "https://arxiv.org/html/2611.35868v3",
-        "https://arxiv.org/pdf/2611.35868v3"
+        "https://arxiv.org/pdf/2611.35868v3",
+        "https://arxiv.org/html/2611.35868v4",
+        "https://arxiv.org/pdf/2611.35868v4",
+        "https://github.com/deepmodeling/DeltaScience/blob/972edf07b41f997f97e5589e9afd56a9a5458022/README.md"
       ],
-      "status": "Technical report v3, revised 9 December 2026, evaluating benchmark v1.0. The revised report identifies the original Terminal-Bench-Science software release in reference 10. The main leaderboard agrees with v2.",
+      "status": "The 28 December 2026 arXiv revision still reports DeltaScience v1.0. It updates contributor and institutional credits. The 65-task results are unchanged from v3. The project documents a separate 120-task leaderboard for v1.1.",
       "related": [
         "deltascience-benchmark"
       ],
       "added_on": "2026-12-03",
-      "checked": "2026-12-11",
+      "checked": "2026-12-30",
       "work_id": "deltascience",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#deltascience",
-      "code_links": []
+      "code_links": [
+        "https://github.com/deepmodeling/DeltaScience/blob/972edf07b41f997f97e5589e9afd56a9a5458022/README.md"
+      ]
     },
     {
       "id": "fig-mac",
@@ -14199,7 +14890,7 @@
       "date": "2026-10-28",
       "url": "https://arxiv.org/abs/2610.38332",
       "code_url": "https://github.com/hr-jin/MUSE",
-      "summary": "Extracts global checks, problem-level approaches, and implementation lessons from completed coding attempts, then selectively injects relevant experience and review advice during execution. Comparisons span numerical solvers, GPU kernels, and scientific software repair. Memory banks are frozen before evaluation; transfer is tested between two kernel benchmarks using one agent and model family. Reported coding gains do not establish continual learning or end-to-end scientific discovery.",
+      "summary": "Extracts global checks, problem-level approaches and implementation lessons from completed coding attempts, then selectively injects relevant experience and review advice during execution. With frozen memory, the agent solved 92.2% of 451 partial differential equation tasks against 44.8% without memory. Keeping the same initial memory and sending the closest runtime match without review yielded 90.7%. The paired test could not distinguish that result from full MUSE. A second model and harness were tested only on one GPU kernel benchmark.",
       "evidence": "preprint",
       "tags": [
         "research-memory",
@@ -14211,9 +14902,10 @@
       "sources": [
         "https://arxiv.org/abs/2610.38332",
         "https://arxiv.org/html/2610.38332v1",
-        "https://github.com/hr-jin/MUSE"
+        "https://github.com/hr-jin/MUSE",
+        "https://arxiv.org/pdf/2610.38332v2"
       ],
-      "checked": "2026-11-09",
+      "checked": "2026-12-30",
       "added_on": "2026-11-01",
       "related": [
         "muse-tool"
@@ -14232,7 +14924,7 @@
       "year": 2026,
       "date": "2026-10-27",
       "url": "https://arxiv.org/abs/2610.37649",
-      "summary": "Introduces LongChang, where agents choose investigations and construct apparatus in simulated worlds with altered physical laws. Separate agents generate scenes and judge reports against hidden laws and exploration records. Evaluation distinguishes law correctness from experimental support and compares guidance, turn budgets, and apparatus access. Findings concern fixed simulated scenes and model-based judgments, not discovery of unknown real-world laws or independently validated scientific results.",
+      "summary": "LongChang lets agents choose what to investigate and build instruments in simulated worlds with altered physics. Judges check both the inferred law and the experiments supporting the report. In v2, GPT-6-Astra averaged 38.9% discovery under free exploration and 59.5% with an explicit search goal. Increasing the turn limit fivefold yielded 38.1%. The agent usually stopped early. These results concern simulated laws and model judgments.",
       "evidence": "preprint",
       "tags": [
         "physics",
@@ -14244,14 +14936,25 @@
       "sources": [
         "https://arxiv.org/abs/2610.37649",
         "https://arxiv.org/html/2610.37649v1",
-        "https://api.github.com/repos/EnVision-Research/LongChang/git/trees/bfad4c7e63d39ada518f39cd39903044bf5bb002?recursive=1"
+        "https://api.github.com/repos/EnVision-Research/LongChang/git/trees/bfad4c7e63d39ada518f39cd39903044bf5bb002?recursive=1",
+        "https://arxiv.org/pdf/2610.37649v2",
+        "https://arxiv.org/html/2610.37649v2",
+        "https://zhenyangcs.github.io/LongChang-website/",
+        "https://github.com/EnVision-Research/LongChang/blob/b9f2072daefb253cfe9ff687c4c48213ed889f3d/README.md",
+        "https://api.github.com/repos/EnVision-Research/LongChang/git/trees/b9f2072daefb253cfe9ff687c4c48213ed889f3d?recursive=1",
+        "https://arxiv.org/pdf/2610.37649v1"
       ],
-      "status": "The author-linked repository snapshot bfad4c7e63d3 contains a README and presentation assets, but no experiment source files despite documented run commands. Public implementation availability remains unverified.",
-      "checked": "2026-11-09",
+      "status": "The 26 December revision uses three judges. The public project page offers demonstrations and replay links. The linked repository still contains documentation and presentation assets only. The README explicitly says the source is unavailable.",
+      "checked": "2026-12-30",
       "added_on": "2026-10-30",
+      "related": [
+        "scigame"
+      ],
       "work_id": "longchang",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#longchang",
-      "code_links": []
+      "code_links": [
+        "https://github.com/EnVision-Research/LongChang/blob/b9f2072daefb253cfe9ff687c4c48213ed889f3d/README.md"
+      ]
     },
     {
       "id": "claimnov",
@@ -16282,6 +16985,55 @@
       "code_links": []
     },
     {
+      "id": "beneath-the-diff",
+      "name": "Beneath the Diff: Diagnosing and Mitigating Algorithmic Mode Collapse in Code-Level Autonomous Research Loops",
+      "kind": "paper",
+      "category": "experimentation",
+      "date": "2026-08-31",
+      "url": "https://aclanthology.org/2026.emnlp-main.1029/",
+      "code_url": "https://github.com/BokwaiHo/arl-mode-collapse",
+      "summary": "Shows how agents can keep changing different lines of training code while repeatedly trying the same algorithmic ideas. Diversity-Aware Proposal Sampling favors underused changes, filters near duplicates and reverses edits when validation gains lag. Across four language tasks at 300 iterations, the authors report a mean ratio of blind evaluation gain to optimization gain of 0.74, versus 0.41 for the original loop and 0.62 for validation rollback alone. The public evaluation scripts simulate scores, so they cannot verify these ratios.",
+      "evidence": "peer-reviewed",
+      "tags": [
+        "autoresearch",
+        "research-evaluation",
+        "machine-learning",
+        "reproducibility"
+      ],
+      "sources": [
+        "https://aclanthology.org/2026.emnlp-main.1029/",
+        "https://aclanthology.org/2026.emnlp-main.1029.pdf",
+        "https://doi.org/10.18653/2026.emnlp-main.1029",
+        "https://arxiv.org/abs/2609.00077",
+        "https://arxiv.org/pdf/2609.00077v1",
+        "https://github.com/BokwaiHo/arl-mode-collapse",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/README.md",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t1_nanogpt/eval_heldout.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t2_instrtune/eval_heldout.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t3_reason/eval_heldout.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t4_prompt/eval_heldout.py"
+      ],
+      "related": [
+        "daps-tool",
+        "bottomless",
+        "agent-laboratory"
+      ],
+      "year": 2026,
+      "added_on": "2026-12-30",
+      "checked": "2026-12-30",
+      "status": "EMNLP 2026 main conference, October 2026, pages 23652–23669. The displayed date follows the first arXiv submission.",
+      "work_id": "beneath-the-diff",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#beneath-the-diff",
+      "code_links": [
+        "https://github.com/BokwaiHo/arl-mode-collapse",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/README.md",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t1_nanogpt/eval_heldout.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t2_instrtune/eval_heldout.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t3_reason/eval_heldout.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t4_prompt/eval_heldout.py"
+      ]
+    },
+    {
       "id": "ideation-arena-eval",
       "name": "Ideation Arena and Ideation Arena-Eval",
       "kind": "benchmark",
@@ -17158,6 +17910,58 @@
       ]
     },
     {
+      "id": "daps-tool",
+      "name": "Diversity-Aware Proposal Sampling (DAPS)",
+      "kind": "tool",
+      "category": "experimentation",
+      "date": "2026-05-26",
+      "url": "https://github.com/BokwaiHo/arl-mode-collapse",
+      "paper_url": "https://aclanthology.org/2026.emnlp-main.1029/",
+      "summary": "Tracks the wording, intent and algorithmic category of proposed code changes. The loop can reject changes similar to recent edits, favor neglected categories and restore an earlier checkpoint. The public task scripts simulate the validation metrics. Researchers would need to supply real evaluators and a separate blind test to check the reported transfer gains.",
+      "evidence": "project",
+      "tags": [
+        "autoresearch",
+        "experiment-tracking",
+        "machine-learning",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/BokwaiHo/arl-mode-collapse",
+        "https://github.com/BokwaiHo/arl-mode-collapse/commit/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/README.md",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/arl/loop.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/arl/tasks/t2_instrtune.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t2_instrtune/train.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t1_nanogpt/eval_heldout.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t2_instrtune/eval_heldout.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t3_reason/eval_heldout.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t4_prompt/eval_heldout.py",
+        "https://aclanthology.org/2026.emnlp-main.1029/",
+        "https://aclanthology.org/2026.emnlp-main.1029.pdf"
+      ],
+      "related": [
+        "beneath-the-diff"
+      ],
+      "year": 2026,
+      "added_on": "2026-12-30",
+      "checked": "2026-12-30",
+      "status": "Date follows the inspected commit. The instruction-tuning script estimates its optimization score from token loss. Its validation script generates synthetic scores even outside explicit mock mode.",
+      "work_id": "beneath-the-diff",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#daps-tool",
+      "code_links": [
+        "https://github.com/BokwaiHo/arl-mode-collapse",
+        "https://github.com/BokwaiHo/arl-mode-collapse/commit/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/README.md",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/arl/loop.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/arl/tasks/t2_instrtune.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t2_instrtune/train.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t1_nanogpt/eval_heldout.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t2_instrtune/eval_heldout.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t3_reason/eval_heldout.py",
+        "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t4_prompt/eval_heldout.py"
+      ]
+    },
+    {
       "id": "scientistone-system",
       "name": "ScientistOne",
       "kind": "system",
@@ -17882,7 +18686,7 @@
       "year": 2026,
       "date": "2026-03-18",
       "url": "https://www.nature.com/articles/s41591-026-04808-6",
-      "summary": "Evaluates an open iterative research agent combining scientist-specified questions, data analysis, literature retrieval and auditable reports. Five featured biomedical cases and three supplementary cases include a hidden survival holdout, external-cohort and randomized-control tests, repeated runs and blinded human–AI comparison. Human prompt/data refinement, residual false positives and model/harness differences limit generalization. Network-isolated benchmarks retain external inference; computational agreement does not establish prospective clinical or mechanistic validation.",
+      "summary": "OpenScientist investigates questions set by researchers through iterative data analysis, literature searches and reports. In one prespecified comparison, an independent expert found that the human and AI reports agreed on the primary null result but shared only three of 19 findings. In another case, the agent computed corrections that removed apparent signals in randomized data, then omitted that analysis from its report. Selected cases and human input limit claims of autonomous discovery.",
       "evidence": "peer-reviewed",
       "tags": [
         "biomedicine",
@@ -17902,15 +18706,16 @@
         "https://www.nature.com/articles/s41591-026-04808-6_reference.pdf",
         "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM1_ESM.pdf",
         "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM2_ESM.pdf",
-        "https://github.com/openscientist-io/openscientist/blob/fec8ffd6b44f6a66b9938979d2ff8c7f1cec9058/README.md"
+        "https://github.com/openscientist-io/openscientist/blob/fec8ffd6b44f6a66b9938979d2ff8c7f1cec9058/README.md",
+        "https://www.nature.com/articles/s41591-026-04808-6.pdf"
       ],
       "code_url": "https://github.com/openscientist-io/openscientist",
-      "checked": "2026-12-20",
+      "checked": "2026-12-30",
       "added_on": "2026-10-26",
       "related": [
         "openscientist-system"
       ],
-      "status": "Nature Medicine first published the accepted manuscript on 16 November 2026 and posted the version of record on 15 December. The catalog date preserves the 18 March medRxiv posting. The full-text appraisal covers the accepted manuscript and its supplements. The December check verified publication metadata only.",
+      "status": "Nature Medicine first published the accepted manuscript on 16 November 2026 and posted the version of record on 15 December. The catalog date preserves the 18 March medRxiv posting. The appraisal now covers the final article, scientific supplement and reporting summary.",
       "work_id": "openscientist",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#openscientist",
       "code_links": [
@@ -19536,10 +20341,14 @@
       "sources": [
         "https://github.com/hr-jin/MUSE",
         "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/README.md",
-        "https://arxiv.org/abs/2610.38332"
+        "https://arxiv.org/abs/2610.38332",
+        "https://arxiv.org/pdf/2610.38332v2",
+        "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/docs/benchmarks.md",
+        "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/docs/inputs.md",
+        "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/muse/runtime.py"
       ],
-      "status": "Public README and component tree inspected at 524ddcd70fa5 without installation, model calls, or benchmark execution. Precise initial software-release date was not established.",
-      "checked": "2026-11-01",
+      "status": "The public repository remains at 524ddcd70fa5. Users supply the historical attempts, model services, coding agent and benchmark environments. The release omits the original distributed evaluation setup. Inspected without installation, model calls or benchmark execution. The precise initial software release date remains unverified.",
+      "checked": "2026-12-30",
       "added_on": "2026-11-01",
       "related": [
         "muse"
@@ -19548,7 +20357,10 @@
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#muse-tool",
       "code_links": [
         "https://github.com/hr-jin/MUSE",
-        "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/README.md"
+        "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/README.md",
+        "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/docs/benchmarks.md",
+        "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/docs/inputs.md",
+        "https://github.com/hr-jin/MUSE/blob/524ddcd70fa5412e24601fa69d367fab2838170c/muse/runtime.py"
       ]
     },
     {
@@ -19745,7 +20557,7 @@
       "date": "2026",
       "url": "https://github.com/openscientist-io/openscientist",
       "paper_url": "https://www.nature.com/articles/s41591-026-04808-6",
-      "summary": "Runs iterative investigations from researcher questions and datasets, combining executable analysis, literature retrieval, hypothesis tracking, persistent state and reports. Pinned code supports researcher feedback and database-backed records. The expanded journal study reports selected biomedical cases and computational controls across heterogeneous configurations. Network-isolated tests retain external inference, and statistical false positives remain; source availability and peer review do not establish independent reproduction or prospective clinical validity.",
+      "summary": "Combines Python analysis, literature searches and hypothesis tracking in repeated investigations. Researchers can give feedback between iterations and inspect stored findings and reports. In one published study, the agent could reread drafts and logs when researchers withheld its structured knowledge state. Runs with restricted network access still used external model inference. Neither test establishes how the system performs without any prior records or with fully local inference.",
       "evidence": "peer-reviewed",
       "tags": [
         "biomedicine",
@@ -19762,14 +20574,17 @@
         "https://github.com/openscientist-io/openscientist/blob/9513b998cea591995cd63ece71d0bbf23eb1c846/src/openscientist/knowledge_state.py",
         "https://doi.org/10.64898/2026.03.15.26348338",
         "https://www.nature.com/articles/s41591-026-04808-6",
-        "https://github.com/openscientist-io/openscientist/blob/fec8ffd6b44f6a66b9938979d2ff8c7f1cec9058/README.md"
+        "https://github.com/openscientist-io/openscientist/blob/fec8ffd6b44f6a66b9938979d2ff8c7f1cec9058/README.md",
+        "https://www.nature.com/articles/s41591-026-04808-6.pdf",
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM1_ESM.pdf",
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM2_ESM.pdf"
       ],
-      "checked": "2026-11-22",
+      "checked": "2026-12-30",
       "added_on": "2026-10-26",
       "related": [
         "openscientist"
       ],
-      "status": "Software capability inspection remains pinned to 9513b998cea5 without execution; the journal accepted manuscript is a separately appraised scientific version published 16 November 2026. The year is not an established first software-release day. Hosted-service behavior and current software execution were not tested.",
+      "status": "Software inspection remains pinned to 9513b998cea5. The version of record published on 15 December 2026 describes tests across several configurations. The first software release day remains unverified. This appraisal did not test the current software or hosted service.",
       "work_id": "openscientist",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#openscientist-system",
       "code_links": [
@@ -22355,22 +23170,22 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 90
+      "count": 97
     },
     {
       "id": "verification",
       "label": "Verification",
-      "count": 49
+      "count": 52
     },
     {
       "id": "machine-learning",
       "label": "Machine learning",
-      "count": 37
+      "count": 39
     },
     {
       "id": "human-ai-collaboration",
       "label": "Human–AI collaboration",
-      "count": 33
+      "count": 35
     },
     {
       "id": "ideation",
@@ -22380,7 +23195,7 @@
     {
       "id": "multi-agent",
       "label": "Multi-agent systems",
-      "count": 26
+      "count": 28
     },
     {
       "id": "hypothesis-generation",
@@ -22405,11 +23220,16 @@
     {
       "id": "reproducibility",
       "label": "Reproducibility",
-      "count": 15
+      "count": 16
     },
     {
       "id": "llm-judge",
       "label": "LLM evaluation",
+      "count": 14
+    },
+    {
+      "id": "multidisciplinary",
+      "label": "Multidisciplinary",
       "count": 14
     },
     {
@@ -22418,28 +23238,28 @@
       "count": 14
     },
     {
+      "id": "scientific-reasoning",
+      "label": "Scientific reasoning",
+      "count": 14
+    },
+    {
       "id": "tool-use",
       "label": "Tool use",
       "count": 14
     },
     {
-      "id": "multidisciplinary",
-      "label": "Multidisciplinary",
-      "count": 13
-    },
-    {
-      "id": "scientific-reasoning",
-      "label": "Scientific reasoning",
-      "count": 13
-    },
-    {
       "id": "scientific-coding",
       "label": "Scientific coding",
-      "count": 12
+      "count": 13
     },
     {
       "id": "scientific-computing",
       "label": "Scientific computing",
+      "count": 13
+    },
+    {
+      "id": "autoresearch",
+      "label": "Autoresearch",
       "count": 12
     },
     {
@@ -22448,8 +23268,18 @@
       "count": 12
     },
     {
+      "id": "data-analysis",
+      "label": "Data analysis",
+      "count": 11
+    },
+    {
       "id": "evaluation",
       "label": "Evaluation",
+      "count": 11
+    },
+    {
+      "id": "experimental-design",
+      "label": "Experimental design",
       "count": 11
     },
     {
@@ -22463,24 +23293,24 @@
       "count": 11
     },
     {
-      "id": "autoresearch",
-      "label": "Autoresearch",
-      "count": 10
-    },
-    {
       "id": "biomedicine",
       "label": "Biomedicine",
-      "count": 10
-    },
-    {
-      "id": "data-analysis",
-      "label": "Data analysis",
       "count": 10
     },
     {
       "id": "research-integrity",
       "label": "Research integrity",
       "count": 10
+    },
+    {
+      "id": "experiment-tracking",
+      "label": "Experiment tracking",
+      "count": 9
+    },
+    {
+      "id": "materials-science",
+      "label": "Materials science",
+      "count": 9
     },
     {
       "id": "retrieval",
@@ -22498,23 +23328,8 @@
       "count": 8
     },
     {
-      "id": "experiment-tracking",
-      "label": "Experiment tracking",
-      "count": 8
-    },
-    {
-      "id": "experimental-design",
-      "label": "Experimental design",
-      "count": 8
-    },
-    {
       "id": "laboratory-automation",
       "label": "Laboratory automation",
-      "count": 8
-    },
-    {
-      "id": "materials-science",
-      "label": "Materials science",
       "count": 8
     },
     {
@@ -22530,6 +23345,11 @@
     {
       "id": "mathematics",
       "label": "Mathematics",
+      "count": 7
+    },
+    {
+      "id": "simulation",
+      "label": "Simulation",
       "count": 7
     },
     {
@@ -22598,11 +23418,6 @@
       "count": 5
     },
     {
-      "id": "simulation",
-      "label": "Simulation",
-      "count": 5
-    },
-    {
       "id": "agent-skills",
       "label": "Agent skills",
       "count": 4
@@ -22610,6 +23425,11 @@
     {
       "id": "experience-reuse",
       "label": "Experience reuse",
+      "count": 4
+    },
+    {
+      "id": "human-in-the-loop",
+      "label": "Human in the loop",
       "count": 4
     },
     {
@@ -22625,6 +23445,11 @@
     {
       "id": "research-agents",
       "label": "Research agents",
+      "count": 4
+    },
+    {
+      "id": "research-design",
+      "label": "Research design",
       "count": 4
     },
     {
@@ -22663,6 +23488,11 @@
       "count": 3
     },
     {
+      "id": "counterfactual-evaluation",
+      "label": "Counterfactual evaluation",
+      "count": 3
+    },
+    {
       "id": "cross-domain",
       "label": "Cross domain",
       "count": 3
@@ -22680,11 +23510,6 @@
     {
       "id": "human-ai-comparison",
       "label": "Human ai comparison",
-      "count": 3
-    },
-    {
-      "id": "human-in-the-loop",
-      "label": "Human in the loop",
       "count": 3
     },
     {
@@ -22718,8 +23543,18 @@
       "count": 3
     },
     {
+      "id": "model-discovery",
+      "label": "Model discovery",
+      "count": 3
+    },
+    {
       "id": "multimodal",
       "label": "Multimodal",
+      "count": 3
+    },
+    {
+      "id": "numerical-validation",
+      "label": "Numerical validation",
       "count": 3
     },
     {
@@ -22740,11 +23575,6 @@
     {
       "id": "rediscovery",
       "label": "Rediscovery",
-      "count": 3
-    },
-    {
-      "id": "research-design",
-      "label": "Research design",
       "count": 3
     },
     {
@@ -22873,11 +23703,6 @@
       "count": 2
     },
     {
-      "id": "counterfactual-evaluation",
-      "label": "Counterfactual evaluation",
-      "count": 2
-    },
-    {
       "id": "earth-observation",
       "label": "Earth observation",
       "count": 2
@@ -22978,11 +23803,6 @@
       "count": 2
     },
     {
-      "id": "model-discovery",
-      "label": "Model discovery",
-      "count": 2
-    },
-    {
       "id": "negative-results",
       "label": "Negative results",
       "count": 2
@@ -22990,11 +23810,6 @@
     {
       "id": "neuroimaging",
       "label": "Neuroimaging",
-      "count": 2
-    },
-    {
-      "id": "numerical-validation",
-      "label": "Numerical validation",
       "count": 2
     },
     {
@@ -23393,6 +24208,11 @@
       "count": 1
     },
     {
+      "id": "evidence-synthesis",
+      "label": "Evidence synthesis",
+      "count": 1
+    },
+    {
       "id": "execution",
       "label": "Execution",
       "count": 1
@@ -23450,6 +24270,11 @@
     {
       "id": "fine-tuning",
       "label": "Fine tuning",
+      "count": 1
+    },
+    {
+      "id": "fluid-mechanics",
+      "label": "Fluid mechanics",
       "count": 1
     },
     {
@@ -23645,6 +24470,11 @@
     {
       "id": "measurement-noise",
       "label": "Measurement noise",
+      "count": 1
+    },
+    {
+      "id": "meta-analysis",
+      "label": "Meta analysis",
       "count": 1
     },
     {
@@ -24163,6 +24993,11 @@
       "count": 1
     },
     {
+      "id": "text-to-sql",
+      "label": "Text to sql",
+      "count": 1
+    },
+    {
       "id": "theoretical-physics",
       "label": "Theoretical physics",
       "count": 1
@@ -24338,6 +25173,39 @@
         [
           "agent-laboratory",
           "alphaideabench-paper"
+        ]
+      ]
+    },
+    {
+      "source": "agent-laboratory",
+      "target": "autoresearch-sql",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "agent-laboratory",
+          "autoresearch-sql"
+        ]
+      ]
+    },
+    {
+      "source": "agent-laboratory",
+      "target": "beneath-the-diff",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "agent-laboratory",
+          "beneath-the-diff"
+        ]
+      ]
+    },
+    {
+      "source": "agent-laboratory",
+      "target": "fluid-research-agent",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "agent-laboratory",
+          "fluid-research-agent"
         ]
       ]
     },
@@ -24665,6 +25533,43 @@
       ]
     },
     {
+      "source": "automating-ml-for-science",
+      "target": "science-intelligence-index-paper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "agent4sci",
+          "science-intelligence-index"
+        ],
+        [
+          "agent4sci",
+          "science-intelligence-index-paper"
+        ]
+      ]
+    },
+    {
+      "source": "autoresearch-sql",
+      "target": "ideation-execution-gap",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "autoresearch-sql",
+          "ideation-execution-gap"
+        ]
+      ]
+    },
+    {
+      "source": "beneath-the-diff",
+      "target": "bottomless",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "beneath-the-diff",
+          "bottomless"
+        ]
+      ]
+    },
+    {
       "source": "black-hole-recoil-modeling",
       "target": "gwagent",
       "kind": "catalog-related",
@@ -24749,6 +25654,21 @@
         [
           "bottomless",
           "placebo-improvement"
+        ]
+      ]
+    },
+    {
+      "source": "boxinggym",
+      "target": "lab-games-paper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "boxinggym",
+          "lab-games-paper"
+        ],
+        [
+          "boxinggym-benchmark",
+          "lab-games"
         ]
       ]
     },
@@ -24845,6 +25765,17 @@
       ]
     },
     {
+      "source": "discoverybench",
+      "target": "noted-not-checked",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "discoverybench",
+          "noted-not-checked"
+        ]
+      ]
+    },
+    {
       "source": "earth-system-parameterization-agents",
       "target": "thunderstorm-weight-editing",
       "kind": "catalog-related",
@@ -24912,6 +25843,17 @@
     },
     {
       "source": "evoscientist",
+      "target": "fluid-research-agent",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "evoscientist",
+          "fluid-research-agent"
+        ]
+      ]
+    },
+    {
+      "source": "evoscientist",
       "target": "recurscibench",
       "kind": "catalog-related",
       "entry_pairs": [
@@ -24933,6 +25875,17 @@
         [
           "fire-bench",
           "researchtree-paper"
+        ]
+      ]
+    },
+    {
+      "source": "google-co-scientist",
+      "target": "scientific-team-case",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "google-co-scientist",
+          "scientific-team-case"
         ]
       ]
     },
@@ -25304,6 +26257,17 @@
       ]
     },
     {
+      "source": "lab-games-paper",
+      "target": "scigame",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "lab-games-paper",
+          "scigame"
+        ]
+      ]
+    },
+    {
       "source": "laif-autoresearch",
       "target": "ramulus",
       "kind": "catalog-related",
@@ -25333,6 +26297,17 @@
         [
           "limited-numerical-evidence",
           "scienceagentbench"
+        ]
+      ]
+    },
+    {
+      "source": "longchang",
+      "target": "scigame",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "longchang",
+          "scigame"
         ]
       ]
     },
@@ -26817,15 +27792,16 @@
           ]
         },
         "evaluation_setting": {
-          "text": "Five featured and three supplementary biomedical cases, a 93-attempt development denominator, and separate hidden-survival, external-cohort/control, repeated-run and prespecified blinded comparisons. Selection and heterogeneous implementations remain explicit.",
+          "text": "Five main and three supplementary cases include a hidden within-cohort test, an external cohort and randomized control, repeated runs on one question and a prespecified comparison assessed by one blinded expert.",
+          "basis": "paper-report",
           "sources": [
-            "https://www.nature.com/articles/s41591-026-04808-6_reference.pdf",
-            "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM1_ESM.pdf"
-          ],
-          "basis": "paper-report"
+            "https://www.nature.com/articles/s41591-026-04808-6.pdf",
+            "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM1_ESM.pdf",
+            "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM2_ESM.pdf"
+          ]
         }
       },
-      "limitations": "Human prompt/data refinement and selected cases limit generalization. Randomized controls retain false positives; the survival holdout is within-cohort and blinded comparison uses one expert. Network-isolated tests allow external inference and differ in deployment snapshots. Withholding KSDS leaves logs and drafts. Pinned code inspection and heterogeneous scientific configurations are distinct. Capability cells retain their separately pinned October source inspection; the journal scientific evaluation does not validate that code snapshot.",
+      "limitations": "Investigators corrected inputs and refined prompts. The randomized control retained false positives in the final report. Network restrictions allowed external inference and the software differed across settings. Withholding structured state left draft reports and logs available. The six capability cells retain the separate October source assessment. The published analyses span several software configurations.",
       "sources": [
         {
           "url": "https://github.com/openscientist-io/openscientist/blob/9513b998cea591995cd63ece71d0bbf23eb1c846/README.md",
@@ -26868,17 +27844,22 @@
           "locator": "Page numbers refer to the November preview. Results Cases 1–5 and Discussion, PDF pp. 8–16; Table 1, pp. 17–18; Methods, pp. 22–25; main Figures 1–5, pp. 27–31; Extended Data Figures 1–3, pp. 32–34 and Tables 1–3, pp. 35–37; appended reporting summary, pp. 38–40"
         },
         {
+          "url": "https://www.nature.com/articles/s41591-026-04808-6.pdf",
+          "label": "Nature Medicine version of record",
+          "locator": "PDF pp. 2–9, Table 1 and Figures 1–5 cover the workflow, case selection and results. Methods and access statements are on pp. 12–13, Extended Data Figures and Tables on pp. 15–20, and the reporting summary on pp. 21–23"
+        },
+        {
           "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM1_ESM.pdf",
           "label": "Complete scientific Supplementary Information",
-          "locator": "Tables 1–10; Figure 1, p. 13; Case Study 3 Experiments 1–5, pp. 12–17 (external-inference exception and deployment confounds, pp. 13–14; skills, p. 14; iteration, p. 15; KSDS, pp. 16–17); Cases 6–8, pp. 19–27"
+          "locator": "Final supplement PDF pp. 3–8 list the 93 jobs in Table 1. Tables 2–3 on pp. 9–12 cover prompt changes and the separate survival rerun. Case 3, Experiments 1–5, Tables 4–6 and Figure 1 appear on pp. 13–18, with the inference exception and deployment comparison on pp. 14–15. Table 7 and Cases 6–8 with Tables 8–10 are on pp. 19–28. The November preview used the supplement’s printed numbering, one page earlier than these PDF pages."
         },
         {
           "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04808-6/MediaObjects/41591_2026_4808_MOESM2_ESM.pdf",
           "label": "Reporting summary",
-          "locator": "All three scanned pages: cohorts, exclusions, repetition, randomization, blinding, and data/code availability. Also appended to the main PDF."
+          "locator": "All three scanned pages cover software, pre-existing data, exclusions, replication, randomization, blinding and outcomes. Also appended to the final article on PDF pp. 21–23"
         }
       ],
-      "checked": "2026-11-22"
+      "checked": "2026-12-30"
     },
     {
       "system_id": "astrophysics-auto-research-system",
@@ -28498,6 +29479,97 @@
           "url": "https://github.com/Asteromorph-Corp/abelio-1.0/blob/4be5e5f8c7e294e4b099b28aa38fb988ba28d2bb/gateway/README.md",
           "label": "Gateway documentation",
           "locator": "Scope of the published gateway component"
+        }
+      ]
+    },
+    {
+      "system_id": "e4-agent-system",
+      "short_name": "E4 Agent",
+      "dimensions": {
+        "human_involvement": {
+          "text": "Researchers set the starting material, objective, acceptance thresholds and prompting schedule. The agent iterates within that setup.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.43635v1"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "The agent proposes up to three crystal edits per turn in Python and records a rationale and predicted lithium diffusivity before evaluation.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.43635v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "Molecular dynamics estimates lithium and host diffusion at 600 K. The workflow uses density functional theory for the band gap and a machine-learned potential for stability.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.43635v1"
+          ]
+        },
+        "memory": {
+          "text": "RawMemory retains the reference structure and earlier turns. The loop records proposal code, predictions, measurements and reflections for later prompts.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/loop.py",
+            "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/prompts.py"
+          ]
+        },
+        "verification": {
+          "text": "The code checks host diffusion, band gap and energy above the convex hull. Unmeasured criteria block eligibility. It ranks eligible proposals by lithium diffusivity.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/config.py",
+            "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/models.py"
+          ]
+        },
+        "available_code": {
+          "text": "The public release includes fixed and alternating policy examples. The mock demonstration bypasses the model and scientific calculations. Full runs require external services, GPU resources and VASP on Slurm.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The main comparison covers three models, four policies and three runs per combination, each lasting 30 turns from LGPS. A separate Kimi study varies reasoning effort.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.43635v1"
+          ]
+        }
+      },
+      "limitations": "One starting structure, short high-temperature simulations and a single alternating schedule limit generalization. A high diffusion coefficient alone cannot establish improved ionic conductivity.",
+      "checked": "2026-12-30",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.43635v1",
+          "label": "Full preprint and supplement",
+          "locator": "Sections 2–5, Figures 1–6 and Tables 1–5 cover the search, structural distance, eligibility and conductivity estimate. Section 5.3 and Figure 3 report candidate counts. Supporting Information S1–S3, Prompts S1–S4, Tables S1–S5 and Figures S1–S2 specify the protocol and additional runs."
+        },
+        {
+          "url": "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/README.md",
+          "label": "Release guide",
+          "locator": "Quick start, four search conditions and requirements for scientific runs"
+        },
+        {
+          "url": "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/loop.py",
+          "label": "Search loop",
+          "locator": "_evaluate and run connect proposals, batch measurements, reflection and history."
+        },
+        {
+          "url": "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/prompts.py",
+          "label": "Prompt and memory",
+          "locator": "build_prompt, the incumbent calculation and RawMemory render prior turns and the starting reference."
+        },
+        {
+          "url": "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/config.py",
+          "label": "Screen thresholds",
+          "locator": "Temperature, seed sets, host diffusion, minimum band gap and maximum hull energy"
+        },
+        {
+          "url": "https://github.com/shu-ozawa/E4-agent/blob/190101a4d10497097eb2b12917455598c2cee7c5/src/eve/models.py",
+          "label": "Candidate filtering",
+          "locator": "is_solid, unmet_criteria, is_eligible and best_candidate check completeness and rank eligible proposals."
         }
       ]
     }
