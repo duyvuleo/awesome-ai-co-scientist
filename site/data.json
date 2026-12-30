@@ -1,14 +1,101 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 233,
+    "paper": 239,
     "system": 37,
-    "tool": 57,
-    "benchmark": 93
+    "tool": 58,
+    "benchmark": 96
   },
   "works": [
+    {
+      "id": "creathink",
+      "name": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
+      "date": "2026-12-29",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "CreaThink asks a model to label how it develops a research idea, from testing a hypothesis to borrowing a mechanism from another field. It then turns the chosen mechanism into a proposal. On 47 InnoEval questions, researchers blinded to system names gave CreaThink’s GLM-5.3 proposals a mean overall rating of 6.94 out of 10, versus 6.25 for AI-Researcher. The authors tested one selected idea offline.",
+      "entry_ids": [
+        "creathink"
+      ],
+      "themes": [
+        "human-evaluation",
+        "ideation",
+        "research-evaluation",
+        "supervised-fine-tuning"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "ideation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-31"
+    },
+    {
+      "id": "explicit-mechanics",
+      "name": "Discovering explicit mechanics formulations with agentic AI",
+      "date": "2026-12-29",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Across eight mechanics problems, agents used controlled simulations to identify where standard equations failed and derive alternatives. In welding, holding a plate down suppressed bending with little change in shrinkage. A correction based on that distinction predicted the angle after release to within 0.002° of the numerical reference on two held-down plates. With a three-axis grip, it underestimated the angle by 37%.",
+      "entry_ids": [
+        "explicit-mechanics"
+      ],
+      "themes": [
+        "model-discovery",
+        "multi-agent",
+        "physics",
+        "simulation",
+        "verification"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "domain-science"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-31"
+    },
+    {
+      "id": "sr-cert",
+      "name": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
+      "date": "2026-12-29",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "SR-Cert uses a language model to propose equation terms and a numerical solver to fit them. It checks each observation against its own error tolerance, compares predictions on new inputs and tests one fixed equation on reserved data. Across 480 runs on 240 LLM-SRBench tasks with two models, a separate model judged 259 formulas correct. The verifier accepted 232 formulas, including 221 judged correct. Some errors surfaced only when the authors changed the simulation’s initial conditions.",
+      "entry_ids": [
+        "sr-cert",
+        "sr-cert-tool"
+      ],
+      "themes": [
+        "equation-discovery",
+        "held-out-evaluation",
+        "symbolic-regression",
+        "verification"
+      ],
+      "kinds": [
+        "paper",
+        "tool"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-31"
+    },
     {
       "id": "evidence-revision-bench",
       "name": "An Executable Benchmark for Faithful Evidence Revision in LLM-Based Scientific Synthesis",
@@ -303,34 +390,6 @@
       "added_on": "2026-12-27"
     },
     {
-      "id": "agentagora",
-      "name": "AgentAgora: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
-      "date": "2026-12-23",
-      "year": 2026,
-      "kind": "paper",
-      "summary": "AgentAgora turns clusters of papers into perspectives that can change during a discussion. Researchers inspect which sources informed a change and decide whether to revise their hypothesis. A model judge rated gains in plausibility higher with AgentAgora in two small studies. The novelty advantage appeared only against group chat. The studies assessed written hypotheses before experimental testing.",
-      "entry_ids": [
-        "agentagora"
-      ],
-      "themes": [
-        "human-ai-collaboration",
-        "ideation",
-        "literature-grounding",
-        "multi-agent"
-      ],
-      "kinds": [
-        "paper"
-      ],
-      "years": [
-        2026
-      ],
-      "categories": [
-        "ideation"
-      ],
-      "has_code": false,
-      "added_on": "2026-12-25"
-    },
-    {
       "id": "approval-is-not-discovery",
       "name": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
       "date": "2026-12-23",
@@ -391,6 +450,34 @@
       ],
       "has_code": true,
       "added_on": "2026-12-26"
+    },
+    {
+      "id": "agentagora",
+      "name": "PerspectEvolver: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
+      "date": "2026-12-23",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "PerspectEvolver turns clusters of papers into points of view that agents can revise during a discussion. Researchers inspect the sources behind each change and decide how to edit their hypothesis. A model judge rated gains in plausibility higher with this interface than with group chat or fixed personas. Only the group chat comparison showed an advantage in novelty. Both studies assessed written hypotheses before experimental testing.",
+      "entry_ids": [
+        "agentagora"
+      ],
+      "themes": [
+        "human-ai-collaboration",
+        "ideation",
+        "literature-grounding",
+        "multi-agent"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "ideation"
+      ],
+      "has_code": false,
+      "added_on": "2026-12-25"
     },
     {
       "id": "selectively-blinded-reanalyses",
@@ -941,7 +1028,7 @@
       "categories": [
         "hypothesis"
       ],
-      "has_code": false,
+      "has_code": true,
       "added_on": "2026-12-19"
     },
     {
@@ -1849,6 +1936,67 @@
       ],
       "has_code": false,
       "added_on": "2026-12-10"
+    },
+    {
+      "id": "rsi4s-bench-paper",
+      "name": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+      "date": "2026-12-07",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "A supervisor could rewrite the agent running each scientific project. Allowing it to rewrite itself as well produced 183 wins, 30 ties and 171 losses across eight models and 48 projects with four hours each. In 191 of those 384 runs the supervisor never changed itself. A smaller control kept both programs fixed while experiments continued. It beat the fully editable pair in 15 of 18 comparisons.",
+      "entry_ids": [
+        "rsi4s-bench-paper",
+        "rsi4s-bench"
+      ],
+      "themes": [
+        "compute-budget",
+        "multidisciplinary",
+        "research-evaluation",
+        "self-improvement"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-31"
+    },
+    {
+      "id": "her-bench-paper",
+      "name": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+      "date": "2026-12-06",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "HER-Bench asks an agent to write and revise the software that guides a fixed model through research tasks. After four rounds of development feedback, all seven builders chose versions that improved on their initial programs across 66 held-out tasks from 15 papers. The mean score rose from 0.54 to 2.08 out of four. Early revisions fixed failures to produce required files. Six builders increased execution costs.",
+      "entry_ids": [
+        "her-bench-paper",
+        "her-bench"
+      ],
+      "themes": [
+        "held-out-evaluation",
+        "machine-learning",
+        "research-evaluation",
+        "scientific-workflows",
+        "self-improvement"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-31"
     },
     {
       "id": "lab-games-paper",
@@ -5107,6 +5255,36 @@
       "added_on": "2026-10-31"
     },
     {
+      "id": "priced-guidance",
+      "name": "Priced Guidance: Can Language Models Generate Future Research Ideas?",
+      "date": "2026-10-04",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Measures how many bits of help a model needs to recover a specific paper’s research idea. The model assigns probabilities to possible answers to its own questions. A guide sees the hidden summary and chooses answers, with surprising choices costing more. On 87 deep-learning papers, the median cost to recover the defining mechanism was 69.9 bits for Fable 5.1 and 55.8 for a three-model mixture. These guided trials leave actual unaided discovery rates unknown.",
+      "entry_ids": [
+        "priced-guidance",
+        "priced-guidance-benchmark"
+      ],
+      "themes": [
+        "ideation",
+        "llm-judge",
+        "machine-learning",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2026-12-31"
+    },
+    {
       "id": "ideascientist",
       "name": "IdeaScientist: Orchestrating Agents for Grounded Scientific Ideation",
       "date": "2026-10-02",
@@ -8335,6 +8513,150 @@
   ],
   "records": [
     {
+      "id": "ramulus-system",
+      "name": "Ramulux",
+      "kind": "system",
+      "category": "end-to-end",
+      "year": 2026,
+      "date": "2026-12-30",
+      "url": "https://github.com/MoGuanlin/ramulux",
+      "paper_url": "https://arxiv.org/abs/2612.41435",
+      "summary": "Separate agents propose claims, build proofs and try to refute them. A program records their evidence in a persistent tree so later agents can revisit earlier branches. The question selection code can recommend an open or disputed question. Users can inspect the underlying checks before choosing which question to pursue.",
+      "evidence": "project",
+      "tags": [
+        "multi-agent",
+        "ideation",
+        "memory",
+        "verification",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/MoGuanlin/ramulux",
+        "https://github.com/MoGuanlin/Ramulus",
+        "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
+        "https://arxiv.org/abs/2612.41435",
+        "https://arxiv.org/pdf/2612.41435v1",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/code-map.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/prompts/rubric.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/question-loop.md",
+        "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/README.md",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/README.md",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/README.md",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/README.md",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/lean/DelaunayStretch/Main.lean",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/lean/DelaunayDirect/Main.lean",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/verification/lean_hypotheses.py",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/verification/lean_hypotheses.py",
+        "https://github.com/MoGuanlin/ramulux/releases/tag/v1.2",
+        "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/CHANGELOG.md",
+        "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/README.md",
+        "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/README.md",
+        "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/problem_packs/README.md"
+      ],
+      "related": [
+        "ramulus"
+      ],
+      "checked": "2026-12-31",
+      "added_on": "2026-12-27",
+      "status": "GitHub published v1.2 on 30 December UTC. It adds the original problem statements and two revised geometry proofs. The Lean theorems assume numerical bounds that separate programs check. Agent runs require model access and have no default spending cap.",
+      "work_id": "ramulus",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#ramulus-system",
+      "code_links": [
+        "https://github.com/MoGuanlin/ramulux",
+        "https://github.com/MoGuanlin/Ramulus",
+        "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/code-map.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/prompts/rubric.md",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py",
+        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/question-loop.md",
+        "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/README.md",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/README.md",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/README.md",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/README.md",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/lean/DelaunayStretch/Main.lean",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/lean/DelaunayDirect/Main.lean",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/verification/lean_hypotheses.py",
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/verification/lean_hypotheses.py",
+        "https://github.com/MoGuanlin/ramulux/releases/tag/v1.2",
+        "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/CHANGELOG.md",
+        "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/README.md",
+        "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/README.md",
+        "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/problem_packs/README.md"
+      ]
+    },
+    {
+      "id": "creathink",
+      "name": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.45905",
+      "summary": "CreaThink asks a model to label how it develops a research idea, from testing a hypothesis to borrowing a mechanism from another field. It then turns the chosen mechanism into a proposal. On 47 InnoEval questions, researchers blinded to system names gave CreaThink’s GLM-5.3 proposals a mean overall rating of 6.94 out of 10, versus 6.25 for AI-Researcher. The authors tested one selected idea offline.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "supervised-fine-tuning",
+        "human-evaluation",
+        "research-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.45905",
+        "https://arxiv.org/pdf/2612.45905v1"
+      ],
+      "related": [
+        "novel-research-ideas-human-study",
+        "ai-researcher"
+      ],
+      "checked": "2026-12-31",
+      "added_on": "2026-12-31",
+      "status": "The preprint describes training CreaThink-8B. An official checkpoint, training corpus, code release and peer-reviewed publication remain unverified.",
+      "work_id": "creathink",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#creathink",
+      "code_links": []
+    },
+    {
+      "id": "explicit-mechanics",
+      "name": "Discovering explicit mechanics formulations with agentic AI",
+      "kind": "paper",
+      "category": "domain-science",
+      "year": 2026,
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46805",
+      "summary": "Across eight mechanics problems, agents used controlled simulations to identify where standard equations failed and derive alternatives. In welding, holding a plate down suppressed bending with little change in shrinkage. A correction based on that distinction predicted the angle after release to within 0.002° of the numerical reference on two held-down plates. With a three-axis grip, it underestimated the angle by 37%.",
+      "evidence": "preprint",
+      "tags": [
+        "physics",
+        "model-discovery",
+        "simulation",
+        "multi-agent",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.46805",
+        "https://arxiv.org/pdf/2612.46805v1"
+      ],
+      "checked": "2026-12-31",
+      "added_on": "2026-12-31",
+      "status": "First submitted 29 December 2026. The authors omit the separate supplement from v1 and describe code and data as in preparation. No journal or proceedings record was verified.",
+      "work_id": "explicit-mechanics",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#explicit-mechanics",
+      "code_links": []
+    },
+    {
       "id": "lab-games",
       "name": "Lab-Games v2.0",
       "kind": "benchmark",
@@ -8385,6 +8707,96 @@
       ]
     },
     {
+      "id": "sr-cert",
+      "name": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
+      "kind": "paper",
+      "category": "experimentation",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46862",
+      "code_url": "https://github.com/ZDB932-ai/SR-Cert",
+      "summary": "SR-Cert uses a language model to propose equation terms and a numerical solver to fit them. It checks each observation against its own error tolerance, compares predictions on new inputs and tests one fixed equation on reserved data. Across 480 runs on 240 LLM-SRBench tasks with two models, a separate model judged 259 formulas correct. The verifier accepted 232 formulas, including 221 judged correct. Some errors surfaced only when the authors changed the simulation’s initial conditions.",
+      "evidence": "preprint",
+      "tags": [
+        "equation-discovery",
+        "symbolic-regression",
+        "verification",
+        "held-out-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.46862",
+        "https://arxiv.org/pdf/2612.46862v1",
+        "https://github.com/ZDB932-ai/SR-Cert",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/REPRODUCIBILITY.md",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/configs/paper.json"
+      ],
+      "related": [
+        "sr-cert-tool"
+      ],
+      "year": 2026,
+      "added_on": "2026-12-31",
+      "checked": "2026-12-31",
+      "status": "arXiv v1 submitted 29 December 2026. No individual proceedings or journal record was verified.",
+      "work_id": "sr-cert",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#sr-cert",
+      "code_links": [
+        "https://github.com/ZDB932-ai/SR-Cert",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/REPRODUCIBILITY.md",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/configs/paper.json"
+      ]
+    },
+    {
+      "id": "sr-cert-tool",
+      "name": "SR-Cert",
+      "kind": "tool",
+      "category": "experimentation",
+      "date": "2026-12-29",
+      "url": "https://github.com/ZDB932-ai/SR-Cert",
+      "paper_url": "https://arxiv.org/abs/2612.46862",
+      "summary": "Fits equations to numeric CSV files or arrays and reports the formula and acceptance decision separately. Researchers can start with a local library of terms or connect a language model to suggest more. The offline example supplies fixed terms. A separate test changes held-out targets to check that the same formula can receive a different verdict. The release omits the paper’s integrations with other agents.",
+      "evidence": "project",
+      "tags": [
+        "equation-discovery",
+        "symbolic-regression",
+        "verification",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/ZDB932-ai/SR-Cert",
+        "https://github.com/ZDB932-ai/SR-Cert/commit/e9b5860b467504579547365b3a1a833f7116bd07",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/README.md",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/REPRODUCIBILITY.md",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/configs/paper.json",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/run.py",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/sr_cert/data.py",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/sr_cert/certify.py",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/sr_cert/loop.py",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/tests/test_release.py",
+        "https://arxiv.org/abs/2612.46862",
+        "https://arxiv.org/pdf/2612.46862v1"
+      ],
+      "related": [
+        "sr-cert"
+      ],
+      "year": 2026,
+      "added_on": "2026-12-31",
+      "checked": "2026-12-31",
+      "status": "Date follows the inspected commit. Benchmark runs require separate data. The grading command also needs the SRHarness engine and an online judge. Code and test inspection only.",
+      "work_id": "sr-cert",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/tools.md#sr-cert-tool",
+      "code_links": [
+        "https://github.com/ZDB932-ai/SR-Cert",
+        "https://github.com/ZDB932-ai/SR-Cert/commit/e9b5860b467504579547365b3a1a833f7116bd07",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/README.md",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/REPRODUCIBILITY.md",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/configs/paper.json",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/run.py",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/sr_cert/data.py",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/sr_cert/certify.py",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/sr_cert/loop.py",
+        "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/tests/test_release.py"
+      ]
+    },
+    {
       "id": "evidence-revision-bench",
       "name": "An Executable Benchmark for Faithful Evidence Revision in LLM-Based Scientific Synthesis",
       "kind": "paper",
@@ -8412,81 +8824,6 @@
       "work_id": "evidence-revision-bench",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#evidence-revision-bench",
       "code_links": []
-    },
-    {
-      "id": "ramulus-system",
-      "name": "Ramulux",
-      "kind": "system",
-      "category": "end-to-end",
-      "year": 2026,
-      "date": "2026-12-28",
-      "url": "https://github.com/MoGuanlin/ramulux",
-      "paper_url": "https://arxiv.org/abs/2612.41435",
-      "summary": "Separate agents propose claims, build proofs and try to refute them. A program records their evidence in a persistent tree so later agents can revisit earlier branches. The question selection code can recommend an open or disputed question. Users can inspect the underlying checks before choosing which question to pursue.",
-      "evidence": "project",
-      "tags": [
-        "multi-agent",
-        "ideation",
-        "memory",
-        "verification",
-        "code-available"
-      ],
-      "sources": [
-        "https://github.com/MoGuanlin/ramulux",
-        "https://github.com/MoGuanlin/Ramulus",
-        "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
-        "https://arxiv.org/abs/2612.41435",
-        "https://arxiv.org/pdf/2612.41435v1",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/code-map.md",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/prompts/rubric.md",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/question-loop.md",
-        "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/README.md",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/README.md",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/README.md",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/README.md",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/lean/DelaunayStretch/Main.lean",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/lean/DelaunayDirect/Main.lean",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/verification/lean_hypotheses.py",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/verification/lean_hypotheses.py"
-      ],
-      "related": [
-        "ramulus"
-      ],
-      "checked": "2026-12-29",
-      "added_on": "2026-12-27",
-      "status": "Version 1.1 renames the system. The engine and its commands retain the name Ramulus. The release adds Lean formalizations of two geometry results with separate numerical checks. Agent runs require model access and have no default spending cap.",
-      "work_id": "ramulus",
-      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#ramulus-system",
-      "code_links": [
-        "https://github.com/MoGuanlin/ramulux",
-        "https://github.com/MoGuanlin/Ramulus",
-        "https://github.com/MoGuanlin/Ramulus/releases/tag/v1.0",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/code-map.md",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/explore.py",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/qloop/judge.py",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/prompts/rubric.md",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/engine/ramulus-v6/ramulus/engine/engine.py",
-        "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/docs/question-loop.md",
-        "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/README.md",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/README.md",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/README.md",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/README.md",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/lean/DelaunayStretch/Main.lean",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/lean/DelaunayDirect/Main.lean",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/verification/lean_hypotheses.py",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/verification/lean_hypotheses.py"
-      ]
     },
     {
       "id": "fluid-research-agent",
@@ -8876,7 +9213,10 @@
         "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
         "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md",
         "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md"
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md",
+        "https://github.com/MoGuanlin/ramulux/releases/tag/v1.2",
+        "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/CHANGELOG.md",
+        "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/README.md"
       ],
       "related": [
         "ramulus-system",
@@ -8885,9 +9225,9 @@
         "kosmos",
         "laif-autoresearch"
       ],
-      "checked": "2026-12-29",
+      "checked": "2026-12-31",
       "added_on": "2026-12-27",
-      "status": "The preprint retains the name Ramulus. The authors renamed the software Ramulux in v1.1 on 28 December 2026. The paper’s evaluation predates that release.",
+      "status": "The preprint retains the name Ramulus. The authors renamed the software Ramulux in v1.1. Version 1.2 archives the two proofs described in the preprint separately from two later proofs.",
       "work_id": "ramulus",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#ramulus",
       "code_links": [
@@ -8897,7 +9237,10 @@
         "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
         "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md",
         "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
-        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md"
+        "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md",
+        "https://github.com/MoGuanlin/ramulux/releases/tag/v1.2",
+        "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/CHANGELOG.md",
+        "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/README.md"
       ]
     },
     {
@@ -8986,37 +9329,6 @@
       ]
     },
     {
-      "id": "agentagora",
-      "name": "AgentAgora: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
-      "kind": "paper",
-      "category": "ideation",
-      "year": 2026,
-      "date": "2026-12-23",
-      "url": "https://arxiv.org/abs/2612.39896",
-      "summary": "AgentAgora turns clusters of papers into perspectives that can change during a discussion. Researchers inspect which sources informed a change and decide whether to revise their hypothesis. A model judge rated gains in plausibility higher with AgentAgora in two small studies. The novelty advantage appeared only against group chat. The studies assessed written hypotheses before experimental testing.",
-      "evidence": "preprint",
-      "tags": [
-        "ideation",
-        "human-ai-collaboration",
-        "literature-grounding",
-        "multi-agent"
-      ],
-      "sources": [
-        "https://arxiv.org/abs/2612.39896",
-        "https://arxiv.org/pdf/2612.39896v1",
-        "https://arxiv.org/html/2612.39896v1"
-      ],
-      "related": [
-        "novel-research-ideas-human-study"
-      ],
-      "checked": "2026-12-25",
-      "added_on": "2026-12-25",
-      "status": "arXiv v1. The authors report CHI 2027 acceptance. The DOI printed in the manuscript did not resolve during review. A proceedings entry and public implementation remain unverified.",
-      "work_id": "agentagora",
-      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#agentagora",
-      "code_links": []
-    },
-    {
       "id": "approval-is-not-discovery",
       "name": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
       "kind": "paper",
@@ -9079,6 +9391,39 @@
       "status": "The authors offer the evaluation questions, answer keys and scoring scripts on request. The separate public astronomy package has its own benchmark.",
       "work_id": "camsper",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#camsper",
+      "code_links": []
+    },
+    {
+      "id": "agentagora",
+      "name": "PerspectEvolver: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39896",
+      "summary": "PerspectEvolver turns clusters of papers into points of view that agents can revise during a discussion. Researchers inspect the sources behind each change and decide how to edit their hypothesis. A model judge rated gains in plausibility higher with this interface than with group chat or fixed personas. Only the group chat comparison showed an advantage in novelty. Both studies assessed written hypotheses before experimental testing.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "human-ai-collaboration",
+        "literature-grounding",
+        "multi-agent"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.39896",
+        "https://arxiv.org/pdf/2612.39896v1",
+        "https://arxiv.org/html/2612.39896v1",
+        "https://arxiv.org/pdf/2612.39896v2",
+        "https://arxiv.org/html/2612.39896v2"
+      ],
+      "related": [
+        "novel-research-ideas-human-study"
+      ],
+      "checked": "2026-12-31",
+      "added_on": "2026-12-25",
+      "status": "Version 2 renames AgentAgora to PerspectEvolver. The authors report CHI 2027 acceptance. The printed DOI did not resolve during review. A proceedings entry and public implementation remain unverified.",
+      "work_id": "agentagora",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#agentagora",
       "code_links": []
     },
     {
@@ -9200,6 +9545,52 @@
         "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/README.md",
         "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/workflows/build.js",
         "https://github.com/researchtree-bench/ResearchTree/blob/f31e21125f29a0ef8593e3853fa82d0f79cb2b78/analysis/measure.py"
+      ]
+    },
+    {
+      "id": "rsi4s-bench",
+      "name": "RSI4S-Bench",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-23",
+      "url": "https://github.com/PKU-YuanGroup/RSI4S",
+      "paper_url": "https://arxiv.org/abs/2612.10785",
+      "summary": "Tests which changes to a research agent carry over to a new project. Researchers can freeze the supervisor, let it revise itself or transfer both agent programs and research notes. On 46 projects the agent starts with 10% of training labels and can request another 50% of the pool. The two simulators report the best completed episode on a repeated scenario and have no independent test set.",
+      "evidence": "project",
+      "tags": [
+        "research-evaluation",
+        "self-improvement",
+        "multidisciplinary",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/PKU-YuanGroup/RSI4S",
+        "https://github.com/PKU-YuanGroup/RSI4S/commit/8f188e47649a964e48041545dc395f7d20f5622e",
+        "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/README.md",
+        "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/rsi/harness.py",
+        "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/rsi/chain.py",
+        "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/rsi/providers.py",
+        "https://modelscope.cn/datasets/purshow/RSI4S-Bench",
+        "https://arxiv.org/abs/2612.10785",
+        "https://arxiv.org/pdf/2612.10785v3"
+      ],
+      "related": [
+        "rsi4s-bench-paper",
+        "airs-bench"
+      ],
+      "checked": "2026-12-31",
+      "added_on": "2026-12-31",
+      "status": "Date follows the inspected repository revision. The guide specifies eight GPUs and warns that the separate data bundle contains test labels. Keep it outside the agent workspace. Three evaluated models lack direct identifiers in this release. Static inspection only.",
+      "work_id": "rsi4s-bench-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#rsi4s-bench",
+      "code_links": [
+        "https://github.com/PKU-YuanGroup/RSI4S",
+        "https://github.com/PKU-YuanGroup/RSI4S/commit/8f188e47649a964e48041545dc395f7d20f5622e",
+        "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/README.md",
+        "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/rsi/harness.py",
+        "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/rsi/chain.py",
+        "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/rsi/providers.py"
       ]
     },
     {
@@ -9883,7 +10274,7 @@
       "year": 2026,
       "date": "2026-12-17",
       "added_on": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-31",
       "category": "hypothesis",
       "url": "https://arxiv.org/abs/2612.28704",
       "summary": "Researchers specify the population quantity they want to estimate before a model proposes patterns in text. The method screens candidates, fixes the selected claims and tests them on held-out papers. In a study of ICLR submissions and reviews, human and model measurements gave the same effect direction for 23 of 24 hypotheses. The judgments concern how authors and reviewers described the research. Scientific merit requires separate assessment.",
@@ -9897,12 +10288,17 @@
       "sources": [
         "https://arxiv.org/abs/2612.28704",
         "https://arxiv.org/pdf/2612.28704v1",
-        "https://arxiv.org/html/2612.28704v1"
+        "https://arxiv.org/html/2612.28704v1",
+        "https://github.com/NuoJohnChen/EA-Hypo",
+        "https://github.com/NuoJohnChen/EA-Hypo/blob/3dc3b18fcb634cc232479240888887db15b1ca67/README.md"
       ],
-      "status": "The authors identify the paper with ICLR 2027. An individual proceedings record remains unverified. The named repository had no public commits at review.",
+      "status": "The authors identify the paper with ICLR 2027. An individual proceedings record remains unverified. On 31 December the EA-Hypo repository contained only a README announcing a planned January release.",
       "work_id": "estimand-aligned-hypothesis-discovery",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#estimand-aligned-hypothesis-discovery",
-      "code_links": []
+      "code_links": [
+        "https://github.com/NuoJohnChen/EA-Hypo",
+        "https://github.com/NuoJohnChen/EA-Hypo/blob/3dc3b18fcb634cc232479240888887db15b1ca67/README.md"
+      ]
     },
     {
       "id": "texagent",
@@ -10865,6 +11261,54 @@
       "code_links": []
     },
     {
+      "id": "her-bench",
+      "name": "HER-Bench",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "date": "2026-12-09",
+      "url": "https://github.com/kekekawaii2839/her-bench",
+      "paper_url": "https://arxiv.org/abs/2612.09903",
+      "summary": "Evaluates one program across literature review, hypothesis generation, CPU experiments and writing. Builders can inspect scores and traces from 98 development tasks. A separate set of 66 tasks comes from different papers. The platform combines file checks with model grading against private reference evidence. The final report assigns zero for missing or placeholder deliverables. The feedback used for revision omits that blanket penalty.",
+      "evidence": "project",
+      "tags": [
+        "research-evaluation",
+        "self-improvement",
+        "scientific-workflows",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/kekekawaii2839/her-bench",
+        "https://github.com/kekekawaii2839/her-bench/commit/e70c669350837a13a50714f6a825f81179afa4e6",
+        "https://github.com/kekekawaii2839/her-bench/commit/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb",
+        "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/README.md",
+        "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/evolution.py",
+        "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/evaluation.py",
+        "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/scoring.py",
+        "https://drive.google.com/drive/folders/1PfjQLqKXCPBiIACka9BRq8yDv-thY-OM",
+        "https://arxiv.org/abs/2612.09903",
+        "https://arxiv.org/pdf/2612.09903v2"
+      ],
+      "related": [
+        "her-bench-paper",
+        "paperbench"
+      ],
+      "year": 2026,
+      "added_on": "2026-12-31",
+      "checked": "2026-12-31",
+      "status": "Date follows the initial code release. Running the benchmark requires Docker, external model access and separate task packages. The literature library requires a separate download from arXiv. Only the public directory listing and source code were inspected.",
+      "work_id": "her-bench-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#her-bench",
+      "code_links": [
+        "https://github.com/kekekawaii2839/her-bench",
+        "https://github.com/kekekawaii2839/her-bench/commit/e70c669350837a13a50714f6a825f81179afa4e6",
+        "https://github.com/kekekawaii2839/her-bench/commit/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb",
+        "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/README.md",
+        "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/evolution.py",
+        "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/evaluation.py",
+        "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/scoring.py"
+      ]
+    },
+    {
       "id": "opencontexts-platform",
       "name": "OpenContexts",
       "kind": "tool",
@@ -11153,6 +11597,85 @@
       "code_links": [
         "https://github.com/scaleapi/ai4sci-benchmark-public",
         "https://github.com/scaleapi/ai4sci-benchmark-public/blob/21658b8b76941e7f934354b37cbad0b768f344bd/README.md"
+      ]
+    },
+    {
+      "id": "rsi4s-bench-paper",
+      "name": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10785",
+      "code_url": "https://github.com/PKU-YuanGroup/RSI4S",
+      "summary": "A supervisor could rewrite the agent running each scientific project. Allowing it to rewrite itself as well produced 183 wins, 30 ties and 171 losses across eight models and 48 projects with four hours each. In 191 of those 384 runs the supervisor never changed itself. A smaller control kept both programs fixed while experiments continued. It beat the fully editable pair in 15 of 18 comparisons.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "self-improvement",
+        "multidisciplinary",
+        "compute-budget"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.10785",
+        "https://arxiv.org/pdf/2612.10785v3",
+        "https://github.com/PKU-YuanGroup/RSI4S",
+        "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/README.md"
+      ],
+      "related": [
+        "rsi4s-bench",
+        "airs-bench-paper"
+      ],
+      "checked": "2026-12-31",
+      "added_on": "2026-12-31",
+      "status": "First submitted 7 December 2026. The appraisal covers the 23 December revision. No individual proceedings or journal record was verified.",
+      "work_id": "rsi4s-bench-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#rsi4s-bench-paper",
+      "code_links": [
+        "https://github.com/PKU-YuanGroup/RSI4S",
+        "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/README.md"
+      ]
+    },
+    {
+      "id": "her-bench-paper",
+      "name": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+      "kind": "paper",
+      "category": "benchmark",
+      "date": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09903",
+      "code_url": "https://github.com/kekekawaii2839/her-bench",
+      "summary": "HER-Bench asks an agent to write and revise the software that guides a fixed model through research tasks. After four rounds of development feedback, all seven builders chose versions that improved on their initial programs across 66 held-out tasks from 15 papers. The mean score rose from 0.54 to 2.08 out of four. Early revisions fixed failures to produce required files. Six builders increased execution costs.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "self-improvement",
+        "machine-learning",
+        "held-out-evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.09903",
+        "https://arxiv.org/pdf/2612.09903v2",
+        "https://arxiv.org/pdf/2612.09903v1",
+        "https://github.com/kekekawaii2839/her-bench",
+        "https://github.com/kekekawaii2839/her-bench/commit/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb",
+        "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/README.md",
+        "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/evaluation.py"
+      ],
+      "related": [
+        "her-bench",
+        "paperbench"
+      ],
+      "year": 2026,
+      "added_on": "2026-12-31",
+      "checked": "2026-12-31",
+      "status": "First submitted 6 December 2026. The 28 December revision changes how the Build-Evolve Index handles declines. No journal or proceedings record was verified.",
+      "work_id": "her-bench-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#her-bench-paper",
+      "code_links": [
+        "https://github.com/kekekawaii2839/her-bench",
+        "https://github.com/kekekawaii2839/her-bench/commit/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb",
+        "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/README.md",
+        "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/evaluation.py"
       ]
     },
     {
@@ -16382,6 +16905,94 @@
       "work_id": "autoscibench",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#autoscibench",
       "code_links": []
+    },
+    {
+      "id": "priced-guidance-benchmark",
+      "name": "Priced Guidance (Idea Arena)",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-10-04",
+      "url": "https://github.com/WhenWen/priced-guidance",
+      "paper_url": "https://arxiv.org/abs/2610.04976",
+      "summary": "Lets researchers compare how much guidance models need to recover a hidden paper’s research direction and then its defining mechanism. The local package includes 40 development cases, 87 test cases and evaluator answers. Keep those answers away from generators. For comparison with the paper, add the cost of switching stages once to each successful raw Essence score and retain failed targets at infinite cost.",
+      "evidence": "project",
+      "tags": [
+        "ideation",
+        "research-evaluation",
+        "llm-judge",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/WhenWen/priced-guidance",
+        "https://github.com/WhenWen/priced-guidance/commit/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/README.md",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/docs/RELEASE_SCOPE.md",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/paper/README.md",
+        "https://github.com/WhenWen/priced-guidance/tree/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/src/tech_tree_arena/data/target_packs",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/src/tech_tree_arena/evaluation/research.py",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/tools/promotion_cost.py",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/tools/rebuild_paper_results.py",
+        "https://arxiv.org/abs/2610.04976",
+        "https://arxiv.org/pdf/2610.04976v1"
+      ],
+      "related": [
+        "priced-guidance"
+      ],
+      "checked": "2026-12-31",
+      "added_on": "2026-12-31",
+      "status": "Date follows the inspected commit in UTC. The offline example requires no model calls. Full comparisons require provider access. The public export omits historical private transcripts and some earlier runtime versions.",
+      "work_id": "priced-guidance",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#priced-guidance-benchmark",
+      "code_links": [
+        "https://github.com/WhenWen/priced-guidance",
+        "https://github.com/WhenWen/priced-guidance/commit/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/README.md",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/docs/RELEASE_SCOPE.md",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/paper/README.md",
+        "https://github.com/WhenWen/priced-guidance/tree/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/src/tech_tree_arena/data/target_packs",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/src/tech_tree_arena/evaluation/research.py",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/tools/promotion_cost.py",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/tools/rebuild_paper_results.py"
+      ]
+    },
+    {
+      "id": "priced-guidance",
+      "name": "Priced Guidance: Can Language Models Generate Future Research Ideas?",
+      "kind": "paper",
+      "category": "benchmark",
+      "year": 2026,
+      "date": "2026-10-04",
+      "url": "https://arxiv.org/abs/2610.04976",
+      "code_url": "https://github.com/WhenWen/priced-guidance",
+      "summary": "Measures how many bits of help a model needs to recover a specific paper’s research idea. The model assigns probabilities to possible answers to its own questions. A guide sees the hidden summary and chooses answers, with surprising choices costing more. On 87 deep-learning papers, the median cost to recover the defining mechanism was 69.9 bits for Fable 5.1 and 55.8 for a three-model mixture. These guided trials leave actual unaided discovery rates unknown.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "research-evaluation",
+        "llm-judge",
+        "machine-learning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2610.04976",
+        "https://arxiv.org/pdf/2610.04976v1",
+        "https://whenwen.github.io/publications/",
+        "https://github.com/WhenWen/priced-guidance",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/paper/README.md"
+      ],
+      "related": [
+        "priced-guidance-benchmark",
+        "reconstruction-idea-recovery"
+      ],
+      "checked": "2026-12-31",
+      "added_on": "2026-12-31",
+      "status": "The first author lists this as a preprint. The paper’s code link identifies the repository despite the placeholder arXiv link in its README.",
+      "work_id": "priced-guidance",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#priced-guidance",
+      "code_links": [
+        "https://github.com/WhenWen/priced-guidance",
+        "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/paper/README.md"
+      ]
     },
     {
       "id": "ideascientist",
@@ -23170,17 +23781,17 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 97
+      "count": 101
     },
     {
       "id": "verification",
       "label": "Verification",
-      "count": 52
+      "count": 54
     },
     {
       "id": "machine-learning",
       "label": "Machine learning",
-      "count": 39
+      "count": 41
     },
     {
       "id": "human-ai-collaboration",
@@ -23190,12 +23801,12 @@
     {
       "id": "ideation",
       "label": "Ideation",
-      "count": 31
+      "count": 33
     },
     {
       "id": "multi-agent",
       "label": "Multi-agent systems",
-      "count": 28
+      "count": 29
     },
     {
       "id": "hypothesis-generation",
@@ -23210,12 +23821,12 @@
     {
       "id": "physics",
       "label": "Physics",
-      "count": 18
+      "count": 19
     },
     {
       "id": "human-evaluation",
       "label": "Human evaluation",
-      "count": 16
+      "count": 17
     },
     {
       "id": "reproducibility",
@@ -23225,12 +23836,12 @@
     {
       "id": "llm-judge",
       "label": "LLM evaluation",
-      "count": 14
+      "count": 15
     },
     {
       "id": "multidisciplinary",
       "label": "Multidisciplinary",
-      "count": 14
+      "count": 15
     },
     {
       "id": "research-memory",
@@ -23338,8 +23949,18 @@
       "count": 8
     },
     {
+      "id": "simulation",
+      "label": "Simulation",
+      "count": 8
+    },
+    {
       "id": "code-execution",
       "label": "Code execution",
+      "count": 7
+    },
+    {
+      "id": "held-out-evaluation",
+      "label": "Held out evaluation",
       "count": 7
     },
     {
@@ -23348,8 +23969,8 @@
       "count": 7
     },
     {
-      "id": "simulation",
-      "label": "Simulation",
+      "id": "self-improvement",
+      "label": "Self improvement",
       "count": 7
     },
     {
@@ -23388,11 +24009,6 @@
       "count": 5
     },
     {
-      "id": "held-out-evaluation",
-      "label": "Held out evaluation",
-      "count": 5
-    },
-    {
       "id": "literature-synthesis",
       "label": "Literature synthesis",
       "count": 5
@@ -23408,18 +24024,23 @@
       "count": 5
     },
     {
+      "id": "scientific-workflows",
+      "label": "Scientific workflows",
+      "count": 5
+    },
+    {
       "id": "scientific-writing",
       "label": "Scientific writing",
       "count": 5
     },
     {
-      "id": "self-improvement",
-      "label": "Self improvement",
-      "count": 5
-    },
-    {
       "id": "agent-skills",
       "label": "Agent skills",
+      "count": 4
+    },
+    {
+      "id": "compute-budget",
+      "label": "Compute budget",
       "count": 4
     },
     {
@@ -23443,6 +24064,11 @@
       "count": 4
     },
     {
+      "id": "model-discovery",
+      "label": "Model discovery",
+      "count": 4
+    },
+    {
       "id": "research-agents",
       "label": "Research agents",
       "count": 4
@@ -23450,11 +24076,6 @@
     {
       "id": "research-design",
       "label": "Research design",
-      "count": 4
-    },
-    {
-      "id": "scientific-workflows",
-      "label": "Scientific workflows",
       "count": 4
     },
     {
@@ -23483,11 +24104,6 @@
       "count": 3
     },
     {
-      "id": "compute-budget",
-      "label": "Compute budget",
-      "count": 3
-    },
-    {
       "id": "counterfactual-evaluation",
       "label": "Counterfactual evaluation",
       "count": 3
@@ -23495,6 +24111,11 @@
     {
       "id": "cross-domain",
       "label": "Cross domain",
+      "count": 3
+    },
+    {
+      "id": "equation-discovery",
+      "label": "Equation discovery",
       "count": 3
     },
     {
@@ -23540,11 +24161,6 @@
     {
       "id": "metascience",
       "label": "Metascience",
-      "count": 3
-    },
-    {
-      "id": "model-discovery",
-      "label": "Model discovery",
       "count": 3
     },
     {
@@ -23600,6 +24216,11 @@
     {
       "id": "scientific-discovery",
       "label": "Scientific discovery",
+      "count": 3
+    },
+    {
+      "id": "symbolic-regression",
+      "label": "Symbolic regression",
       "count": 3
     },
     {
@@ -23710,11 +24331,6 @@
     {
       "id": "economics",
       "label": "Economics",
-      "count": 2
-    },
-    {
-      "id": "equation-discovery",
-      "label": "Equation discovery",
       "count": 2
     },
     {
@@ -23888,8 +24504,8 @@
       "count": 2
     },
     {
-      "id": "symbolic-regression",
-      "label": "Symbolic regression",
+      "id": "supervised-fine-tuning",
+      "label": "Supervised fine tuning",
       "count": 2
     },
     {
@@ -24963,11 +25579,6 @@
       "count": 1
     },
     {
-      "id": "supervised-fine-tuning",
-      "label": "Supervised fine tuning",
-      "count": 1
-    },
-    {
       "id": "surrogate-modeling",
       "label": "Surrogate modeling",
       "count": 1
@@ -25314,6 +25925,17 @@
     },
     {
       "source": "ai-researcher",
+      "target": "creathink",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ai-researcher",
+          "creathink"
+        ]
+      ]
+    },
+    {
+      "source": "ai-researcher",
       "target": "ideascientist",
       "kind": "catalog-related",
       "entry_pairs": [
@@ -25474,6 +26096,21 @@
         [
           "airs-bench-paper",
           "csforge"
+        ]
+      ]
+    },
+    {
+      "source": "airs-bench-paper",
+      "target": "rsi4s-bench-paper",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "airs-bench",
+          "rsi4s-bench"
+        ],
+        [
+          "airs-bench-paper",
+          "rsi4s-bench-paper"
         ]
       ]
     },
@@ -25721,6 +26358,17 @@
       ]
     },
     {
+      "source": "creathink",
+      "target": "novel-research-ideas-human-study",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "creathink",
+          "novel-research-ideas-human-study"
+        ]
+      ]
+    },
+    {
       "source": "csforge",
       "target": "mlrc-bench",
       "kind": "catalog-related",
@@ -25934,6 +26582,21 @@
         [
           "gwbenchmarks-benchmark",
           "gwskills-library"
+        ]
+      ]
+    },
+    {
+      "source": "her-bench-paper",
+      "target": "paperbench",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "her-bench",
+          "paperbench"
+        ],
+        [
+          "her-bench-paper",
+          "paperbench"
         ]
       ]
     },
@@ -26473,6 +27136,17 @@
         [
           "paperwritingbench",
           "texagent"
+        ]
+      ]
+    },
+    {
+      "source": "priced-guidance",
+      "target": "reconstruction-idea-recovery",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "priced-guidance",
+          "reconstruction-idea-recovery"
         ]
       ]
     },
@@ -29314,13 +29988,14 @@
           ]
         },
         "available_code": {
-          "text": "Ramulux v1.1 includes the question loop, the Ramulus engine and two Lean formalizations. Separate Python programs check the numerical hypotheses. Live agents require model access.",
+          "text": "Ramulux v1.2 includes the question loop, engine, campaign inputs and both original and revised proofs. The Lean formalizations take numerical bounds as inputs. Separate programs check those bounds. Live agents require model access.",
           "basis": "project-documentation",
           "sources": [
-            "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
-            "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md",
-            "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/README.md",
-            "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/README.md"
+            "https://github.com/MoGuanlin/ramulux/releases/tag/v1.2",
+            "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/CHANGELOG.md",
+            "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/README.md",
+            "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/README.md",
+            "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/problem_packs/README.md"
           ]
         },
         "evaluation_setting": {
@@ -29332,7 +30007,7 @@
         }
       },
       "limitations": "The short campaigns used more agent tasks. Model judgments and selected examples leave the value of the ranking procedure uncertain. The study did not follow a system-generated question through to closure. The Lean files take numerical claims as hypotheses. The authors document separate checks for these claims.",
-      "checked": "2026-12-29",
+      "checked": "2026-12-31",
       "sources": [
         {
           "url": "https://arxiv.org/pdf/2612.41435v1",
@@ -29398,6 +30073,31 @@
           "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/README.md",
           "label": "Direct proof",
           "locator": "The Lean theorem, its 67 numerical hypotheses and the omitted explicit bound in Theorem 1.2"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/releases/tag/v1.2",
+          "label": "Ramulux v1.2",
+          "locator": "GitHub publication time on 30 December 2026 UTC, revised proofs, problem packs and archive"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/CHANGELOG.md",
+          "label": "Version 1.2.0 changes",
+          "locator": "The entry dated 31 December lists the new proof lengths, engine directory and location of the original pair."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/README.md",
+          "label": "Version 1.2 project guide",
+          "locator": "Question loop, engine, model access and spending limits"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/README.md",
+          "label": "Proof archive and verification",
+          "locator": "The folder table separates the two new proofs from the arXiv v1 pair. The Lean projects take numerical bounds as parameters."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/problem_packs/README.md",
+          "label": "Campaign inputs",
+          "locator": "Starting bounds and allowed proof methods for each campaign"
         }
       ]
     },

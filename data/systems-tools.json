@@ -2634,7 +2634,7 @@
     "kind": "system",
     "category": "end-to-end",
     "year": 2026,
-    "date": "2026-12-28",
+    "date": "2026-12-30",
     "url": "https://github.com/MoGuanlin/ramulux",
     "paper_url": "https://arxiv.org/abs/2612.41435",
     "summary": "Separate agents propose claims, build proofs and try to refute them. A program records their evidence in a persistent tree so later agents can revisit earlier branches. The question selection code can recommend an open or disputed question. Users can inspect the underlying checks before choosing which question to pursue.",
@@ -2669,14 +2669,19 @@
       "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/lean/DelaunayStretch/Main.lean",
       "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/lean/DelaunayDirect/Main.lean",
       "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/chains/verification/lean_hypotheses.py",
-      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/verification/lean_hypotheses.py"
+      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/verification/lean_hypotheses.py",
+      "https://github.com/MoGuanlin/ramulux/releases/tag/v1.2",
+      "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/CHANGELOG.md",
+      "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/README.md",
+      "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/README.md",
+      "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/problem_packs/README.md"
     ],
     "related": [
       "ramulus"
     ],
-    "checked": "2026-12-29",
+    "checked": "2026-12-31",
     "added_on": "2026-12-27",
-    "status": "Version 1.1 renames the system. The engine and its commands retain the name Ramulus. The release adds Lean formalizations of two geometry results with separate numerical checks. Agent runs require model access and have no default spending cap."
+    "status": "GitHub published v1.2 on 30 December UTC. It adds the original problem statements and two revised geometry proofs. The Lean theorems assume numerical bounds that separate programs check. Agent runs require model access and have no default spending cap."
   },
   {
     "id": "teta-autoresearch",
@@ -2935,5 +2940,43 @@
     "added_on": "2026-12-30",
     "checked": "2026-12-30",
     "status": "Date follows the inspected commit. The instruction-tuning script estimates its optimization score from token loss. Its validation script generates synthetic scores even outside explicit mock mode."
+  },
+  {
+    "id": "sr-cert-tool",
+    "name": "SR-Cert",
+    "kind": "tool",
+    "category": "experimentation",
+    "date": "2026-12-29",
+    "url": "https://github.com/ZDB932-ai/SR-Cert",
+    "paper_url": "https://arxiv.org/abs/2612.46862",
+    "summary": "Fits equations to numeric CSV files or arrays and reports the formula and acceptance decision separately. Researchers can start with a local library of terms or connect a language model to suggest more. The offline example supplies fixed terms. A separate test changes held-out targets to check that the same formula can receive a different verdict. The release omits the paper’s integrations with other agents.",
+    "evidence": "project",
+    "tags": [
+      "equation-discovery",
+      "symbolic-regression",
+      "verification",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/ZDB932-ai/SR-Cert",
+      "https://github.com/ZDB932-ai/SR-Cert/commit/e9b5860b467504579547365b3a1a833f7116bd07",
+      "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/README.md",
+      "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/REPRODUCIBILITY.md",
+      "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/configs/paper.json",
+      "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/run.py",
+      "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/sr_cert/data.py",
+      "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/sr_cert/certify.py",
+      "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/sr_cert/loop.py",
+      "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/tests/test_release.py",
+      "https://arxiv.org/abs/2612.46862",
+      "https://arxiv.org/pdf/2612.46862v1"
+    ],
+    "related": [
+      "sr-cert"
+    ],
+    "year": 2026,
+    "added_on": "2026-12-31",
+    "checked": "2026-12-31",
+    "status": "Date follows the inspected commit. Benchmark runs require separate data. The grading command also needs the SRHarness engine and an online judge. Code and test inspection only."
   }
 ]

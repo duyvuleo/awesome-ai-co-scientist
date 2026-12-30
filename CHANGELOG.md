@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2026-12-31
+
+- Added six papers, three benchmarks and the SR-Cert tool. Five new appraisals cover the full text. The mechanics study remains partial because the authors omitted the separate supplement from the preprint.
+- Updated four records. PerspectEvolver v2 retains the original AgentAgora entry. The Ramulus paper and Ramulux v1.2 system now distinguish the original proofs from the later ones. EA-Hypo has a release notice but no public implementation.
+- Compared how researchers assess an idea, how much guidance a model needs to recover it and how new test conditions can expose a wrong equation. The synthesis also separates permission to edit an agent from actual edits.
+
 ## 2026-12-30
 
 - Added nine papers with full-text reviews, the Science Intelligence Index and Lab-Games benchmarks, E4 Agent and the DAPS tool. The new reviews include AutoResearch-SQL, a study of how research teams check agent outputs and a test of evidence revision.

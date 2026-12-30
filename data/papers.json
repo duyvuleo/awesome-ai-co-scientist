@@ -4555,7 +4555,7 @@
     "year": 2026,
     "date": "2026-12-17",
     "added_on": "2026-12-19",
-    "checked": "2026-12-19",
+    "checked": "2026-12-31",
     "category": "hypothesis",
     "url": "https://arxiv.org/abs/2612.28704",
     "summary": "Researchers specify the population quantity they want to estimate before a model proposes patterns in text. The method screens candidates, fixes the selected claims and tests them on held-out papers. In a study of ICLR submissions and reviews, human and model measurements gave the same effect direction for 23 of 24 hypotheses. The judgments concern how authors and reviewers described the research. Scientific merit requires separate assessment.",
@@ -4569,9 +4569,11 @@
     "sources": [
       "https://arxiv.org/abs/2612.28704",
       "https://arxiv.org/pdf/2612.28704v1",
-      "https://arxiv.org/html/2612.28704v1"
+      "https://arxiv.org/html/2612.28704v1",
+      "https://github.com/NuoJohnChen/EA-Hypo",
+      "https://github.com/NuoJohnChen/EA-Hypo/blob/3dc3b18fcb634cc232479240888887db15b1ca67/README.md"
     ],
-    "status": "The authors identify the paper with ICLR 2027. An individual proceedings record remains unverified. The named repository had no public commits at review."
+    "status": "The authors identify the paper with ICLR 2027. An individual proceedings record remains unverified. On 31 December the EA-Hypo repository contained only a README announcing a planned January release."
   },
   {
     "id": "cosmological-wavefunction-research-teams",
@@ -5471,13 +5473,13 @@
   },
   {
     "id": "agentagora",
-    "name": "AgentAgora: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
+    "name": "PerspectEvolver: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
     "kind": "paper",
     "category": "ideation",
     "year": 2026,
     "date": "2026-12-23",
     "url": "https://arxiv.org/abs/2612.39896",
-    "summary": "AgentAgora turns clusters of papers into perspectives that can change during a discussion. Researchers inspect which sources informed a change and decide whether to revise their hypothesis. A model judge rated gains in plausibility higher with AgentAgora in two small studies. The novelty advantage appeared only against group chat. The studies assessed written hypotheses before experimental testing.",
+    "summary": "PerspectEvolver turns clusters of papers into points of view that agents can revise during a discussion. Researchers inspect the sources behind each change and decide how to edit their hypothesis. A model judge rated gains in plausibility higher with this interface than with group chat or fixed personas. Only the group chat comparison showed an advantage in novelty. Both studies assessed written hypotheses before experimental testing.",
     "evidence": "preprint",
     "tags": [
       "ideation",
@@ -5488,14 +5490,16 @@
     "sources": [
       "https://arxiv.org/abs/2612.39896",
       "https://arxiv.org/pdf/2612.39896v1",
-      "https://arxiv.org/html/2612.39896v1"
+      "https://arxiv.org/html/2612.39896v1",
+      "https://arxiv.org/pdf/2612.39896v2",
+      "https://arxiv.org/html/2612.39896v2"
     ],
     "related": [
       "novel-research-ideas-human-study"
     ],
-    "checked": "2026-12-25",
+    "checked": "2026-12-31",
     "added_on": "2026-12-25",
-    "status": "arXiv v1. The authors report CHI 2027 acceptance. The DOI printed in the manuscript did not resolve during review. A proceedings entry and public implementation remain unverified."
+    "status": "Version 2 renames AgentAgora to PerspectEvolver. The authors report CHI 2027 acceptance. The printed DOI did not resolve during review. A proceedings entry and public implementation remain unverified."
   },
   {
     "id": "approval-is-not-discovery",
@@ -5804,7 +5808,10 @@
       "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/README.md",
       "https://github.com/MoGuanlin/Ramulus/blob/8f14e077dc45392cd1d20ea3f7674a469717de46/delaunay-stretch-factor/README.md",
       "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
-      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md"
+      "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md",
+      "https://github.com/MoGuanlin/ramulux/releases/tag/v1.2",
+      "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/CHANGELOG.md",
+      "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/README.md"
     ],
     "related": [
       "ramulus-system",
@@ -5813,9 +5820,9 @@
       "kosmos",
       "laif-autoresearch"
     ],
-    "checked": "2026-12-29",
+    "checked": "2026-12-31",
     "added_on": "2026-12-27",
-    "status": "The preprint retains the name Ramulus. The authors renamed the software Ramulux in v1.1 on 28 December 2026. The paper’s evaluation predates that release."
+    "status": "The preprint retains the name Ramulus. The authors renamed the software Ramulux in v1.1. Version 1.2 archives the two proofs described in the preprint separately from two later proofs."
   },
   {
     "id": "evolvingresearch-paper",
@@ -6776,5 +6783,186 @@
     "added_on": "2026-12-30",
     "checked": "2026-12-30",
     "status": "EMNLP 2026 main conference, October 2026, pages 23652–23669. The displayed date follows the first arXiv submission."
+  },
+  {
+    "id": "creathink",
+    "name": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
+    "kind": "paper",
+    "category": "ideation",
+    "year": 2026,
+    "date": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.45905",
+    "summary": "CreaThink asks a model to label how it develops a research idea, from testing a hypothesis to borrowing a mechanism from another field. It then turns the chosen mechanism into a proposal. On 47 InnoEval questions, researchers blinded to system names gave CreaThink’s GLM-5.3 proposals a mean overall rating of 6.94 out of 10, versus 6.25 for AI-Researcher. The authors tested one selected idea offline.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "supervised-fine-tuning",
+      "human-evaluation",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.45905",
+      "https://arxiv.org/pdf/2612.45905v1"
+    ],
+    "related": [
+      "novel-research-ideas-human-study",
+      "ai-researcher"
+    ],
+    "checked": "2026-12-31",
+    "added_on": "2026-12-31",
+    "status": "The preprint describes training CreaThink-8B. An official checkpoint, training corpus, code release and peer-reviewed publication remain unverified."
+  },
+  {
+    "id": "sr-cert",
+    "name": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
+    "kind": "paper",
+    "category": "experimentation",
+    "date": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.46862",
+    "code_url": "https://github.com/ZDB932-ai/SR-Cert",
+    "summary": "SR-Cert uses a language model to propose equation terms and a numerical solver to fit them. It checks each observation against its own error tolerance, compares predictions on new inputs and tests one fixed equation on reserved data. Across 480 runs on 240 LLM-SRBench tasks with two models, a separate model judged 259 formulas correct. The verifier accepted 232 formulas, including 221 judged correct. Some errors surfaced only when the authors changed the simulation’s initial conditions.",
+    "evidence": "preprint",
+    "tags": [
+      "equation-discovery",
+      "symbolic-regression",
+      "verification",
+      "held-out-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.46862",
+      "https://arxiv.org/pdf/2612.46862v1",
+      "https://github.com/ZDB932-ai/SR-Cert",
+      "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/REPRODUCIBILITY.md",
+      "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/configs/paper.json"
+    ],
+    "related": [
+      "sr-cert-tool"
+    ],
+    "year": 2026,
+    "added_on": "2026-12-31",
+    "checked": "2026-12-31",
+    "status": "arXiv v1 submitted 29 December 2026. No individual proceedings or journal record was verified."
+  },
+  {
+    "id": "explicit-mechanics",
+    "name": "Discovering explicit mechanics formulations with agentic AI",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-29",
+    "url": "https://arxiv.org/abs/2612.46805",
+    "summary": "Across eight mechanics problems, agents used controlled simulations to identify where standard equations failed and derive alternatives. In welding, holding a plate down suppressed bending with little change in shrinkage. A correction based on that distinction predicted the angle after release to within 0.002° of the numerical reference on two held-down plates. With a three-axis grip, it underestimated the angle by 37%.",
+    "evidence": "preprint",
+    "tags": [
+      "physics",
+      "model-discovery",
+      "simulation",
+      "multi-agent",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.46805",
+      "https://arxiv.org/pdf/2612.46805v1"
+    ],
+    "checked": "2026-12-31",
+    "added_on": "2026-12-31",
+    "status": "First submitted 29 December 2026. The authors omit the separate supplement from v1 and describe code and data as in preparation. No journal or proceedings record was verified."
+  },
+  {
+    "id": "rsi4s-bench-paper",
+    "name": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.10785",
+    "code_url": "https://github.com/PKU-YuanGroup/RSI4S",
+    "summary": "A supervisor could rewrite the agent running each scientific project. Allowing it to rewrite itself as well produced 183 wins, 30 ties and 171 losses across eight models and 48 projects with four hours each. In 191 of those 384 runs the supervisor never changed itself. A smaller control kept both programs fixed while experiments continued. It beat the fully editable pair in 15 of 18 comparisons.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "self-improvement",
+      "multidisciplinary",
+      "compute-budget"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.10785",
+      "https://arxiv.org/pdf/2612.10785v3",
+      "https://github.com/PKU-YuanGroup/RSI4S",
+      "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/README.md"
+    ],
+    "related": [
+      "rsi4s-bench",
+      "airs-bench-paper"
+    ],
+    "checked": "2026-12-31",
+    "added_on": "2026-12-31",
+    "status": "First submitted 7 December 2026. The appraisal covers the 23 December revision. No individual proceedings or journal record was verified."
+  },
+  {
+    "id": "her-bench-paper",
+    "name": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+    "kind": "paper",
+    "category": "benchmark",
+    "date": "2026-12-06",
+    "url": "https://arxiv.org/abs/2612.09903",
+    "code_url": "https://github.com/kekekawaii2839/her-bench",
+    "summary": "HER-Bench asks an agent to write and revise the software that guides a fixed model through research tasks. After four rounds of development feedback, all seven builders chose versions that improved on their initial programs across 66 held-out tasks from 15 papers. The mean score rose from 0.54 to 2.08 out of four. Early revisions fixed failures to produce required files. Six builders increased execution costs.",
+    "evidence": "preprint",
+    "tags": [
+      "research-evaluation",
+      "self-improvement",
+      "machine-learning",
+      "held-out-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.09903",
+      "https://arxiv.org/pdf/2612.09903v2",
+      "https://arxiv.org/pdf/2612.09903v1",
+      "https://github.com/kekekawaii2839/her-bench",
+      "https://github.com/kekekawaii2839/her-bench/commit/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb",
+      "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/README.md",
+      "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/evaluation.py"
+    ],
+    "related": [
+      "her-bench",
+      "paperbench"
+    ],
+    "year": 2026,
+    "added_on": "2026-12-31",
+    "checked": "2026-12-31",
+    "status": "First submitted 6 December 2026. The 28 December revision changes how the Build-Evolve Index handles declines. No journal or proceedings record was verified."
+  },
+  {
+    "id": "priced-guidance",
+    "name": "Priced Guidance: Can Language Models Generate Future Research Ideas?",
+    "kind": "paper",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-10-04",
+    "url": "https://arxiv.org/abs/2610.04976",
+    "code_url": "https://github.com/WhenWen/priced-guidance",
+    "summary": "Measures how many bits of help a model needs to recover a specific paper’s research idea. The model assigns probabilities to possible answers to its own questions. A guide sees the hidden summary and chooses answers, with surprising choices costing more. On 87 deep-learning papers, the median cost to recover the defining mechanism was 69.9 bits for Fable 5.1 and 55.8 for a three-model mixture. These guided trials leave actual unaided discovery rates unknown.",
+    "evidence": "preprint",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "llm-judge",
+      "machine-learning"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2610.04976",
+      "https://arxiv.org/pdf/2610.04976v1",
+      "https://whenwen.github.io/publications/",
+      "https://github.com/WhenWen/priced-guidance",
+      "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/paper/README.md"
+    ],
+    "related": [
+      "priced-guidance-benchmark",
+      "reconstruction-idea-recovery"
+    ],
+    "checked": "2026-12-31",
+    "added_on": "2026-12-31",
+    "status": "The first author lists this as a preprint. The paper’s code link identifies the repository despite the placeholder arXiv link in its README."
   }
 ]

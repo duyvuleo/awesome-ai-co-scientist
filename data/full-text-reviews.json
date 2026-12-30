@@ -2078,6 +2078,52 @@
         "beneath-the-diff",
         "daps-tool"
       ]
+    },
+    {
+      "id": "creathink",
+      "primary_source": "https://arxiv.org/abs/2612.45905",
+      "record_ids": [
+        "creathink"
+      ]
+    },
+    {
+      "id": "sr-cert",
+      "primary_source": "https://arxiv.org/abs/2612.46862",
+      "record_ids": [
+        "sr-cert",
+        "sr-cert-tool"
+      ]
+    },
+    {
+      "id": "explicit-mechanics",
+      "primary_source": "https://arxiv.org/abs/2612.46805",
+      "record_ids": [
+        "explicit-mechanics"
+      ]
+    },
+    {
+      "id": "rsi4s-bench-paper",
+      "primary_source": "https://arxiv.org/abs/2612.10785",
+      "record_ids": [
+        "rsi4s-bench-paper",
+        "rsi4s-bench"
+      ]
+    },
+    {
+      "id": "her-bench-paper",
+      "primary_source": "https://arxiv.org/abs/2612.09903",
+      "record_ids": [
+        "her-bench-paper",
+        "her-bench"
+      ]
+    },
+    {
+      "id": "priced-guidance",
+      "primary_source": "https://arxiv.org/abs/2610.04976",
+      "record_ids": [
+        "priced-guidance",
+        "priced-guidance-benchmark"
+      ]
     }
   ],
   "reviews": [
@@ -8958,7 +9004,7 @@
       "methods": "A researcher declares the population, target quantity and design checks. A language model proposes statements that can be tested against individual documents. The authors screen those statements on validation data and freeze the chosen statements, measurement rules, directions and estimators before confirmation. They group reviews from the same paper together across splits and adjust bounds for multiple comparisons. The temporal study estimates shifts in contribution and review language. The predictive study tests how much specific judgments add to a model using rating and year.",
       "evaluation": "The ICLR panel spans 2017–2026 and contains 42,123 accepted or rejected submissions and 161,469 reviews. Ten experts supplied 3,840 initial judgments on 1,920 text–statement pairs. Effect directions agreed with the automated estimates in 23 of 24 cases, and 18 automated estimates fell within the corresponding human 95% intervals. In a separate retrospective analysis, the authors shuffled a fixed pool of 1,544 candidates 200 times. At a cosine similarity threshold of 0.85, reaching a match for each of the three highest-ranked reference statements took a median of 426 candidates, versus 1,311 for all eight.",
       "limitations": "Recovery depends on the similarity threshold and a reference set chosen from the same pool. The analysis cannot estimate how many valid discoveries were absent from that pool. Reviewer language, submission mix and scoring conventions may shift over time. Temporal associations cannot identify causal effects of AI use. The statistical bounds are conditional on the measurement rules, and expert agreement on a text label cannot establish the truth of the underlying research claim.",
-      "availability": "The paper specifies the models, statistical procedures and prompts. Its linked EA-Hypo project was publicly identifiable on GitHub but returned an empty branch list and no accessible implementation. The public OpenReview index lists a conference submission. The individual forum required browser verification.",
+      "availability": "The paper specifies the models, statistical procedures and prompts. The public OpenReview index lists a conference submission. The individual forum required browser verification. On 31 December 2026 the authors’ EA-Hypo repository contained only a README describing ongoing cleanup and a planned January release. No implementation was available there.",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.28704",
@@ -8974,6 +9020,16 @@
           "url": "https://arxiv.org/html/2612.28704v1",
           "label": "Versioned methods and results",
           "locator": "Sections 3.2 and 4.4 on confirmation and annotation"
+        },
+        {
+          "url": "https://github.com/NuoJohnChen/EA-Hypo",
+          "label": "EA-Hypo project",
+          "locator": "Main branch file list on 31 December 2026"
+        },
+        {
+          "url": "https://github.com/NuoJohnChen/EA-Hypo/blob/3dc3b18fcb634cc232479240888887db15b1ca67/README.md",
+          "label": "Release notice",
+          "locator": "README at commit 3dc3b18 describes a planned January release"
         }
       ]
     },
@@ -10320,13 +10376,13 @@
       "record_ids": [
         "agentagora"
       ],
-      "title": "AgentAgora: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
-      "version": "arXiv:2612.39896v1, submitted 23 December 2026",
-      "reviewed": "2026-12-25",
+      "title": "PerspectEvolver: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation",
+      "version": "arXiv:2612.39896v2, revised 29 December 2026. Version 1 used the name AgentAgora",
+      "reviewed": "2026-12-31",
       "reading_status": "full-text",
-      "coverage": "Read all 26 pages, including Figures 1–11, Tables 1–6, the six-person formative study and Appendix A on coding, interview questions, grading and implementation.",
-      "methods": "The system clusters related papers and gives each agent a framing, position, scope, explanation, approach and rationale for significance. A thread summary can update those perspectives automatically. The researcher approves changes to the working document. In two counterbalanced studies each participant drafted hypotheses for two different research problems, one per condition, and used each interface for 30 minutes. Four experts rated 15 examples to help select a model judge. The authors averaged ten judgments by Claude Opus 5 for each pair of initial and final drafts.",
-      "evaluation": "With ten participants, the average improvement over group chat on a seven-point scale was 1.67 points for novelty and 0.70 for plausibility. With eight other participants, the gain over fixed personas was 0.57 points for plausibility. The second comparison found no reliable between-condition difference in novelty, significance, testability or evidence support. Participants reported lower workload in both studies. In the second study, the average of participants’ median synthesis times rose from 61.3 to 89.0 seconds.",
+      "coverage": "Read all 25 pages of the revised PDF, including Figures 1–11, Tables 1–6, the six-person formative study and Appendix A on coding, interviews, grading and implementation. The arXiv comment still lists 26 pages.",
+      "methods": "The system clusters related papers and gives each agent a framing, position, scope, explanation, approach and rationale for significance. After each discussion the agents can revise their framing or position automatically. Both conditions in the second study retained ideas across discussions. The researcher approves changes to the working document. In two counterbalanced studies each participant drafted hypotheses for two different research problems, one per condition, and used each interface for 30 minutes. Four experts rated 15 examples to help select a model judge. The authors averaged ten judgments by Claude Opus 5 for each pair of initial and final drafts.",
+      "evaluation": "With ten participants, the model judge rated initial-to-final gains 1.67 points higher for novelty and 0.70 higher for plausibility than with group chat on a seven-point scale. With eight other participants, the gain over fixed personas was 0.57 points for plausibility. All eight participants’ drafts showed a larger gain on this measure. The other four dimensions showed no reliable between-condition difference in this comparison. Participants reported less workload in both studies. In the second, the average of participants’ median synthesis times rose from 61.3 to 89.0 seconds.",
       "limitations": "The first comparison changed several interface features together. The second changed how the agents represented perspectives as well as how they revised them. Participants worked on different topics across conditions. Short sessions and model ratings cannot establish the originality or success of the research after execution. The authors report that participants rejected only two of 91 proposed edits in the first study and one of 53 in the second. These counts alone cannot distinguish useful revisions from overreliance.",
       "availability": "The manuscript describes the interface, retrieval pipeline and workflow. No public code or hosted research service was verified.",
       "sources": [
@@ -10344,6 +10400,16 @@
           "url": "https://arxiv.org/html/2612.39896v1",
           "label": "Article text",
           "locator": "Section 4.3 on researcher control, Appendix A.3 on assessment criteria and reference 56 on human evaluation of research ideas."
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.39896v2",
+          "label": "Revised manuscript",
+          "locator": "Title and page count on pp. 1–2. Sections 5.4, 6 and 7, Figures 6–9 and Tables 5–6 cover the judge, comparisons and latency. Section 8.2 reports acceptance of suggested edits"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.39896v2",
+          "label": "Revised article text",
+          "locator": "Sections 4.2–4.3 and Appendix A.4 distinguish automatic perspective updates from researcher approval of edits. Appendix A.3 defines the five rating criteria"
         }
       ]
     },
@@ -10744,7 +10810,7 @@
       "methods": "Agents turn a topic into candidate questions, each with a goal, a first step and a conjecture. Four model judges read the attempt and its checks. Ranking uses importance, impact and fit. Recommendation also requires novelty, feasibility and precision thresholds and no referee veto. In longer campaigns, a program maintains a tree of claims, records checks and sends rejected proofs for repair. People specified or approved the problems and chose the accepted sources.",
       "evaluation": "The authors report four first steps answered among ten questions and three recommendations. Only two overlapped. The highest-ranked question stayed open. On eight theoretical questions, three answers from short campaigns passed both agent checks. No single-agent answer passed both. Neither approach claimed an answer on the other five. The authors chose the second-ranked question for CapCert, which tests whether any query vector could retrieve the answers from a fixed index. Such a vector existed for all 1,670 multi-answer QUEST queries on each full index. The three original encoders retrieved complete sets for only 11, three and four queries.",
       "limitations": "Each short campaign used 17 or 18 agent tasks. The comparison leaves the effect of extra computation unresolved. No blinded expert study tested whether seeing the attempt improved question selection. The two Delaunay proofs concern a different problem, and the direct proof campaign received the candidate value and suggested directions. The authors checked the proofs and report interval arithmetic for numerical steps. A separate proof cited in Remark 1 concerns the value itself and does not validate Ramulus.",
-      "availability": "The authors renamed the software Ramulux on 28 December 2026. The paper and engine retain the name Ramulus. Version 1.1 supplies Lean 4 formalizations of the two main Delaunay results. The authors list 56 numerical hypotheses for the proof through chains and 67 for the direct proof. Separate Python programs check them. The direct formalization omits the explicit bound in Theorem 1.2. No separate CapCert implementation was verified. The 29 December source check did not run the system, build the Lean projects or repeat the numerical checks.",
+      "availability": "The authors renamed the software Ramulux on 28 December 2026. The paper and engine retain the name Ramulus. Version 1.1 supplies Lean 4 formalizations of the two main Delaunay results. The authors list 56 numerical hypotheses for the proof through chains and 67 for the direct proof. Separate Python programs check them. The direct formalization omits the explicit bound in Theorem 1.2. No separate CapCert implementation was verified. The 29 December source check did not run the system, build the Lean projects or repeat the numerical checks. On 30 December UTC, the authors published v1.2 with the two campaign inputs and new proofs of 56 and 50 pages. The original proofs of 101 and 115 pages are archived under arxiv-v1. The 31 December inspection covered the release and its documentation. It did not independently verify the proofs or their numerical bounds.",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.41435",
@@ -10850,6 +10916,31 @@
           "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/verification/lean_hypotheses.py",
           "label": "Numerical checks for the direct proof",
           "locator": "The claim groups for the initial reading and the lower and upper certificates"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/releases/tag/v1.2",
+          "label": "Ramulux v1.2",
+          "locator": "GitHub publication time on 30 December 2026 UTC, revised proofs, problem packs and archive"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/CHANGELOG.md",
+          "label": "Version 1.2.0 changes",
+          "locator": "The entry dated 31 December lists the new proof lengths, engine directory and location of the original pair."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/README.md",
+          "label": "Version 1.2 project guide",
+          "locator": "Question loop, engine, model access and spending limits"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/README.md",
+          "label": "Proof archive and verification",
+          "locator": "The folder table separates the two new proofs from the arXiv v1 pair. The Lean projects take numerical bounds as parameters."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/problem_packs/README.md",
+          "label": "Campaign inputs",
+          "locator": "Starting bounds and allowed proof methods for each campaign"
         }
       ]
     },
@@ -12348,6 +12439,324 @@
           "url": "https://github.com/BokwaiHo/arl-mode-collapse/blob/bb64b6f76bd0d8dc10fb07e2fca22f6a3dad08b6/pipelines/t4_prompt/eval_heldout.py",
           "label": "Prompt evaluator",
           "locator": "main calls _mock_eval directly."
+        }
+      ]
+    },
+    {
+      "id": "creathink",
+      "primary_source": "https://arxiv.org/abs/2612.45905",
+      "record_ids": [
+        "creathink"
+      ],
+      "title": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
+      "version": "arXiv:2612.45905v1, submitted 29 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-31",
+      "coverage": "Read all 21 pages, Figures 1–10, Tables 1–12 and Appendices A–J, including the rater instructions, prior-art search, leakage audit and worked examples.",
+      "methods": "Given a research gap, seed concepts and references, the model chooses among three ways to examine the current idea and three ways to change it. It can search the literature before choosing a mechanism and writing a five-part proposal. In a separate training study, GLM-5.1 saw the target paper’s contribution and reconstructed a route to it using earlier literature. The authors filtered for leakage and agreement with the target, then fine-tuned Qwen3-8B on 161,047 retained examples from computer science.",
+      "evaluation": "All five methods used GLM-5.3, which also judged their proposals. On the 47 of 50 InnoEval questions with valid proposals from every method, it scored CreaThink 6.73 against ResearchTown’s 6.18. Nineteen AI researchers rated three systems, with three raters per question. Their mean overall ratings were 6.94 for CreaThink, 6.25 for AI-Researcher and 6.17 for ResearchTown. Across 220 LiveIdeaBench keywords, GLM-5.3 scored CreaThink 6.87 versus 6.65 for AI-Researcher, with lower feasibility for CreaThink. In the distillation comparison on 78 InnoEval questions with valid outputs from every system, CreaThink-8B scored 5.97 versus 5.03 for ResearchTown on Qwen3-8B.",
+      "limitations": "In the main automated assessment one model played all five reviewer roles in a single call. Claude Opus 5.5 scored every method on only 143 LiveIdeaBench keywords, where the lead shrank to 5.61 versus 5.59. Human ratings covered only machine learning. For InnoEval, Section 4.4 gives 6.22 for reasoning alone, 6.26 for direct prompting and 6.83 after proposal writing. Table 3 gives 6.86 for the full method. A model audit flagged possible hindsight in two of ten sampled training traces. The prior-art check considered at most ten abstracts per idea and found partial overlap for 70% of CreaThink’s InnoEval proposals. The authors tested one selected idea, MetaAlign, by simulating when to switch from short answers to deliberation on recorded GLM-5.2 outputs for MATH-500.",
+      "availability": "The paper provides training settings, filtering rules and a worked example. No official release of the code, training traces or distilled weights was verified. No research data were downloaded or experiments run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.45905",
+          "label": "arXiv record",
+          "locator": "Authors, submission history and arXiv DOI"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.45905v1",
+          "label": "Versioned preprint",
+          "locator": "Section 3 and Figures 1–3 describe the operations. Sections 4.1–4.7 and Tables 1–5 separate main results, ablations and distillation. Appendices A–E detail training and judging. Appendices F–J cover prior art, the MATH-500 simulation, leakage, operator use and reconstructions"
+        }
+      ]
+    },
+    {
+      "id": "sr-cert",
+      "primary_source": "https://arxiv.org/abs/2612.46862",
+      "record_ids": [
+        "sr-cert",
+        "sr-cert-tool"
+      ],
+      "title": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
+      "version": "arXiv:2612.46862v1, submitted 29 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-31",
+      "coverage": "Read all 17 pages, including Figures 1–7, Tables 1–8 and Appendices A–H. Inspected the solver, command line, test definitions and research guide at commit e9b5860. No code was run or research data downloaded.",
+      "methods": "The solver fits combinations of library terms and language model proposals. It scales each residual by the predicted effects of input and output rounding, numerical error and declared noise. After pruning redundant terms, it checks whether surviving equations agree on 2,000 inputs within the observed ranges and 2,000 over wider ranges. A lone survivor passes this check by default. The verifier tests one fixed equation on the reserved 20% of rows. A separate model grades symbolic equivalence even when the verifier abstains.",
+      "evaluation": "With 200,000 tokens and 900 seconds per task and the same search rows, SR-Cert recovered 147 of 240 equations with GPT-6.1-Terra and 112 with GPT-6-Luna. SRHarness recovered 125 and 72 respectively. Table 1 uses different budgets. Across both models, SR-Cert accepted 232 of 480 outputs and GPT-6.2-Sol judged 221 of those correct. At 232 acceptances from the same predictions, ranking by validation error left 40 errors and SR-Cert left 11. Rerunning without the agreement check raised coverage from 48.3% to 64.0% and lowered precision from 95.3% to 80.5%.",
+      "limitations": "Agreement depends on which alternatives the search finds. In a simulation covering 67 accepted Synth fits with their original coefficients, seven of ten wrong formulas passed all 500 checks from the training state. None passed when the same number of checks spanned four new states. The number of correct formulas passing also fell from 50 of 57 to 47 of 57. Understating the noise scale by half eliminated all acceptances in a separate 196-task test. Component ablations used one run per task and condition. Token counts omit grading and do not measure local numerical work. The original benchmark abstract lists 239 problems. The authors report 240 at revision 4f22d481, including 37 development tasks.",
+      "availability": "The public solver supports local search, optional model proposals and a separate benchmark judge. Its research guide excludes the other agents’ integrations, baseline pipelines, ERBench, SRSD and ablation sweeps. The benchmark files and the SRHarness engine used for grading must be obtained separately.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.46862",
+          "label": "arXiv record",
+          "locator": "Submission history and author link to the software"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.46862v1",
+          "label": "Full paper",
+          "locator": "Sections 3–4 and Figures 1–5 explain the search and acceptance rules. Tables 1, 3 and 4 distinguish recovery, replay and reruns. Appendices A–F give splits, matched budgets, judge controls, noise tests and ablations. Figure 7 and Appendices G–H cover agent integrations and new initial states"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v267/shojaee25a.html",
+          "label": "Original benchmark",
+          "locator": "The ICML 2025 proceedings abstract describes 239 problems. SR-Cert specifies its own dataset revision in Appendix B"
+        },
+        {
+          "url": "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/README.md",
+          "label": "Project overview",
+          "locator": "Quick start, CSV and array examples, verification and comparisons at matched coverage"
+        },
+        {
+          "url": "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/REPRODUCIBILITY.md",
+          "label": "Research guide",
+          "locator": "Scope, data revision, 37 development tasks, search budgets, grading dependencies and exclusions"
+        },
+        {
+          "url": "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/configs/paper.json",
+          "label": "Run settings",
+          "locator": "Dataset revision, proposer models, five rounds, time and token limits and separate judge"
+        },
+        {
+          "url": "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/run.py",
+          "label": "Command line",
+          "locator": "ExampleProposer, search and grade separate the fixed example, local search, optional model requests and symbolic grading"
+        },
+        {
+          "url": "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/sr_cert/data.py",
+          "label": "Task preparation",
+          "locator": "split, Task.from_arrays, load_csv and load_benchmark reserve rows from the supplied data and use training rows for the benchmark"
+        },
+        {
+          "url": "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/sr_cert/certify.py",
+          "label": "Numerical decisions",
+          "locator": "same_function and decide_levels compare surviving predictions in both directions and distinguish agreement on functions from agreement on structures"
+        },
+        {
+          "url": "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/sr_cert/loop.py",
+          "label": "Search and holdout",
+          "locator": "_search_rows and _solve_impl separate search from the final check of the selected formula"
+        },
+        {
+          "url": "https://github.com/ZDB932-ai/SR-Cert/blob/e9b5860b467504579547365b3a1a833f7116bd07/tests/test_release.py",
+          "label": "Test specification",
+          "locator": "test_holdout_changes_decision_not_proposal expects the same prompt and formula after changing the reserved targets, with acceptance changing to abstention"
+        }
+      ]
+    },
+    {
+      "id": "explicit-mechanics",
+      "primary_source": "https://arxiv.org/abs/2612.46805",
+      "record_ids": [
+        "explicit-mechanics"
+      ],
+      "title": "Discovering explicit mechanics formulations with agentic AI",
+      "version": "arXiv:2612.46805v1, submitted 29 December 2026",
+      "reading_status": "partial",
+      "reviewed": "2026-12-31",
+      "coverage": "Read all 23 pages of v1, including Figures 1–3, the references, Extended Data Figure 1 and Extended Data Tables 1–4. Page 16 explicitly excludes the separate Supplementary Information. Notes 1–10 on task instructions, workflow records, derivations, solver settings and comparator protocols remain unreviewed.",
+      "methods": "A researcher set the goals, scope, resources and milestones. GPT-6 Pro prepared the tasks, sometimes supplying candidate hypotheses or diagnostic tests, and later reviewed the work. Claude Fable 5.2 coordinated workers in Claude Code. They inspected simulated fields, varied physical conditions and derived models that could make predictions from engineering inputs alone. After revisions, the team fixed each model and tested it on fresh configurations against numerical references.",
+      "evaluation": "For welding, agents held the thermal history fixed and compared clamped and free plates. Clamping suppressed bending while barely changing shrinkage. Using the ratio of simulated strip angles to correct the free-plate prediction reduced absolute angle errors from 0.7563° and 0.2477° to 0.001580° and 0.001847° on T3 and T4. Under three-axis gripping on T6 the error rose to 0.1649°, worse than both data-driven comparators. In heat conduction the agents recovered a known finite-plate solution. Numerical uncertainty prevented ranking the finite-plate methods.",
+      "limitations": "These eight cases do not estimate success on new problems, variation across runs or the contribution of each agent role. Some confirmation inputs were known in advance. For shell buckling the agents revised the model after two failed blind tests, and workers running reference calculations had incomplete blinding. Solver settings also affected the comparisons. Across four lubrication histories, reducing a comparator’s time step by a factor of four lowered its pooled root mean square error in minimum film thickness from 4.70 to 2.22 nm, reversing its ranking against the agents’ 4.02 nm.",
+      "availability": "The authors say they are preparing the code and data for public release. No separate public supplement, implementation or benchmark was verified. No experiments were rerun.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.46805",
+          "label": "arXiv record",
+          "locator": "Title, authors, submission history and description of the included materials"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.46805v1",
+          "label": "Preprint and Extended Data",
+          "locator": "Figures 1–3 and pp. 7, 10–11 cover the workflow, welding and heat conduction. Discussion and Methods on pp. 12–15 explain role assignments and blinding. Page 16 gives release and supplement status. Extended Data Figure 1g shows the failed tests. Extended Data Tables 1–3 describe the models and Table 4 (panels c, e and f) gives errors and the time-step comparison"
+        }
+      ]
+    },
+    {
+      "id": "rsi4s-bench-paper",
+      "primary_source": "https://arxiv.org/abs/2612.10785",
+      "record_ids": [
+        "rsi4s-bench-paper",
+        "rsi4s-bench"
+      ],
+      "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+      "version": "arXiv:2612.10785v3, revised 23 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-31",
+      "coverage": "Read all 36 pages, including Figures 1–4, Tables 1–4, the references and Appendices A–E with Figures B.1 and D.1, all 16 appendix tables, seed prompts and example edits. Recounted the 384 outcomes in Table E.3 and inspected the public release guide, selected source files and dataset listing.",
+      "methods": "Eight models each tackled 48 projects in five domains. Base model weights stayed fixed. The task agent ran experiments and the supervisor used validation history to select work, acquire labels and revise the task agent. At L3 the supervisor stayed fixed. At L4 it could also edit itself. The two agents shared four hours and at most 40 task rounds per project. L5 carried both programs and distilled notes along two chains, leaving data and model checkpoints behind. The host scored one selected submission on held-out data for each of the 46 data projects. The other two used offline simulators.",
+      "evaluation": "L4 won 183 of 354 decisive comparisons against L3 for the same model and project (51.7%, reported 95% interval 46.4–57.0%, sign-test p = 0.5588). The other 30 comparisons were ties. Supervisors actually changed in 193 of 384 L4 runs, with a median of four task rounds across all L4 runs. On six projects and three models, keeping both agent programs fixed beat L3 in 13 of 18 comparisons and L4 in 15. Across five downstream projects with six evaluation settings, full transfer beat fresh L4 runs in 19 of 48 comparisons.",
+      "limitations": "Each condition used a single run per model and project. The main comparison measures permission to edit, and agents chose whether to exercise it. Four MiniMax control comparisons also span minor software changes. Six additional checks across four projects changed 28 of 48 judgments about which level did better, including six moves to or from ties. Only two checks directly replaced the primary metrics. Those substitutions left the overall model ranking unchanged.",
+      "availability": "The public runner allows up to 30 minutes by default outside the research budget to prepare each transfer. The guide requires eight GPUs and says the separate data bundle includes test labels. The provider list lacks direct identifiers for Qwen4-Max, MiniMax-M4 and Hunyuan-4. No research data were downloaded and no benchmark code was run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10785",
+          "label": "arXiv record",
+          "locator": "Version history, title and author link to the release"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10785v3",
+          "label": "Version 3 and appendices",
+          "locator": "Sections 3–7 and Figures 1–4 explain the comparison. Appendix B and Tables B.1–B.7 describe task splits, editing and controls. Appendix C gives permissions and prompts. Tables D.1–D.3 and Figure D.1 give tests and audit transitions. Tables E.1–E.4 give native scores, individual edit records and downstream transfer results"
+        },
+        {
+          "url": "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/README.md",
+          "label": "Release guide",
+          "locator": "Evaluation protocol and Quick start, including model coverage, requirements, data separation, chains and simulator scoring"
+        },
+        {
+          "url": "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/rsi/harness.py",
+          "label": "Research and transfer stages",
+          "locator": "Fixed supervisor check, repeated simulator episodes, chain_distillation_start outside the research budget and reporting of simulator episodes"
+        },
+        {
+          "url": "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/rsi/chain.py",
+          "label": "Transfer policy",
+          "locator": "DISTILLATION_SECONDS, handoff checks and research_experience.md"
+        },
+        {
+          "url": "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/rsi/providers.py",
+          "label": "Model support",
+          "locator": "SUPPORTED_MODELS and provider declarations"
+        },
+        {
+          "url": "https://modelscope.cn/datasets/purshow/RSI4S-Bench",
+          "label": "ModelScope listing",
+          "locator": "Public description of the 48-task data bundle"
+        }
+      ]
+    },
+    {
+      "id": "her-bench-paper",
+      "primary_source": "https://arxiv.org/abs/2612.09903",
+      "record_ids": [
+        "her-bench-paper",
+        "her-bench"
+      ],
+      "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+      "version": "arXiv:2612.09903v2, revised 28 December 2026 after the 6 December submission",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-31",
+      "coverage": "Read all 20 pages, Figures 1–12, Tables 1–10 and Appendices A–I. Compared the index formula with v1 and inspected the benchmark at commit 5de585f. Only the public directory listing was checked for the separate data release. No tasks, traces or software were downloaded or run.",
+      "methods": "Builders write an initial program from a specification before seeing tasks. They can then inspect earlier programs, scores, feedback and execution traces on 98 tasks from 22 ICLR 2025 papers. Each builder selects a single version across all task types. Claude Haiku 5.5 executes the tasks. Claude Opus 5.5 helped construct them and grades the outputs against private evidence. The protocol averages by paper within each type, combines text and figures into writing, then weights four research stages equally. The revised Build-Evolve Index combines initial quality with improvement relative to remaining headroom and divides declines by four.",
+      "evaluation": "On 66 held-out tasks from 15 other papers, all seven builders improved after selecting among five versions. The mean rose from 0.54 to 2.08 out of four. Three initial programs scored zero on every held-out task. Early revisions repaired problems such as omitted tool arguments. Six selected programs cost more per task to run. The two builders extended to nine rounds showed little further improvement. GPT-6.1-sol in Codex reached 2.84 on held-out tasks at round two, above the 2.77 of the version it selected at round four.",
+      "limitations": "The study evaluates stages independently, with CPU-only tasks from one venue and one run per version and task. It does not isolate the effect of additional executor spending. Figure 6 excludes judging costs. Figure 5c gives DeepSeek’s initial development score as 0.47 and Table 9 gives 0.00. The released code applies a blanket zero for missing or placeholder files in reports and omits it from development feedback. That distinction could explain the discrepancy, but the run records were not checked. The code also permits up to 10% unscored tasks after retries and excludes them from averages.",
+      "availability": "The repository contains the controller, scoring functions and model configuration instructions. The public data directory lists tasks, library metadata, a data card and separate split indexes. The authors require a separate fetch for the underlying literature. Completeness of the task packages, evolved programs and traces was not verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.09903",
+          "label": "arXiv record",
+          "locator": "First submission, revision and author link to the benchmark"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.09903v2",
+          "label": "Revised paper",
+          "locator": "Sections 3–4, Figures 1–4 and Tables 1–4 cover scoring, splits and costs. Section 5 and Figure 5 trace repairs. Appendices A–E detail construction, models and accounting. Appendices F–I include failure cases, Tables 9–10 and five example tasks"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.09903v1",
+          "label": "Original version",
+          "locator": "Equation 2 on page 5 gives the previous treatment of score decreases. Section 4.6 and Table 2 provide comparisons with v2"
+        },
+        {
+          "url": "https://github.com/kekekawaii2839/her-bench/commit/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb",
+          "label": "Index revision",
+          "locator": "The 28 December change updates the score for regressions in the implementation, tests and README"
+        },
+        {
+          "url": "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/README.md",
+          "label": "Benchmark instructions",
+          "locator": "Model and Docker requirements, data setup, library completeness, execution and test fixtures"
+        },
+        {
+          "url": "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/evolution.py",
+          "label": "Builder and reporting paths",
+          "locator": "evaluate, builder_view, select, test, build_evolve_index and report separate development feedback from test results and apply the missing-file rule in the final report"
+        },
+        {
+          "url": "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/evaluation.py",
+          "label": "Score handling",
+          "locator": "missing_deliverable, aggregate_version and complete_scores specify placeholder checks, missing-output penalties, retries and exclusions"
+        },
+        {
+          "url": "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/scoring.py",
+          "label": "Aggregation",
+          "locator": "validate_grade and aggregate define the scored dimensions, per-paper averages and equal weighting of four research stages"
+        },
+        {
+          "url": "https://drive.google.com/drive/folders/1PfjQLqKXCPBiIACka9BRq8yDv-thY-OM",
+          "label": "Public data directory",
+          "locator": "Top-level listing only. Visible entries include task and library folders, a data card, a manifest and separate search and test indexes"
+        }
+      ]
+    },
+    {
+      "id": "priced-guidance",
+      "primary_source": "https://arxiv.org/abs/2610.04976",
+      "record_ids": [
+        "priced-guidance",
+        "priced-guidance-benchmark"
+      ],
+      "title": "Priced Guidance: Can Language Models Generate Future Research Ideas?",
+      "version": "arXiv:2610.04976v1, submitted 4 October 2026",
+      "reading_status": "full-text",
+      "reviewed": "2026-12-31",
+      "coverage": "Read all 80 pages, Figures 1–12, Tables 1–5 and Appendices A–G, including the proofs, memorization screen, prompts, per-paper results, worked examples and research taxonomy. Inspected the public judge and scoring code.",
+      "methods": "A generator asks multiple-choice questions, assigning a probability to each answer. Fable 5 reads an Opus 5 summary of the hidden paper and chooses from the offered answers. Each choice costs the negative base-two logarithm of its probability. GPT-5.5 first checks research direction and plausibility, then whether the proposal captures the defining mechanism. Scoring accounts for retries, candidate weights, judge pass rates and the stage change. The authors used 40 development papers and 87 test papers from Hugging Face Daily Papers.",
+      "evaluation": "With per-paper budgets of $50 for generation and $15 each for guidance and judging, Opus 5 had the lowest median Directional cost at 47.4 bits. Under the stricter Essence criterion, Fable 5.1 scored 69.9 bits, Opus 5 scored 70.4 and GPT-6 Astra scored 71.6. An equal mixture of these three scored 55.8 bits. For the SkillNet example, a shared repository passed the first stage, and the proposal went on to specify how an ontology relates the skills.",
+      "limitations": "Theorem 2.2 bounds unguided acceptance in expectation over guided runs for a fixed target. The reported medians across papers do not estimate that probability. For Essence, Appendix A.5.4 bounds a modified procedure that replays the stage switch. The title-only recall screen cannot rule out prior exposure, and Table 2 lists Fable 5 where the main comparison uses Fable 5.1. Model judgments of agreement with a generated summary leave the idea’s experimental value untested.",
+      "reviewer_check": "Using the rounded entries in Tables 4–5 and counting failures as infinite costs, the 44th ordered cost across 87 papers reproduces all ten individual medians. For each target, averaging 2⁻ᴷ across Fable 5.1, Opus 5 and Astra, assigning zero to failed members, then taking the negative base-two logarithm reproduces the mixture medians of 43.2 and 55.8 bits. The three models had finite Essence costs on 71, 74 and 77 papers respectively, with 85 covered by at least one.",
+      "availability": "The author-linked repository includes the Idea Arena runtime, historical participant snapshots and documented tools for rebuilding the paper tables. Raw runtime scores omit the paper’s stage-switch charge. The export does not preserve every provider state or historical event trace. No research datasets or result archives were downloaded, and no benchmark code was run.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.04976",
+          "label": "arXiv record",
+          "locator": "Submission history and official code link"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2610.04976v1",
+          "label": "Versioned preprint",
+          "locator": "Sections 2–4, Figures 2 and 6 and Appendix A give the protocol, bounds and results. Table 2 covers recall. Appendix C gives the judging rules. Tables 4–5 give all 87 costs per model. Appendices E–G supply cases and the taxonomy"
+        },
+        {
+          "url": "https://whenwen.github.io/publications/",
+          "label": "Author publication list",
+          "locator": "Kaiyue Wen lists the paper as a 2026 preprint"
+        },
+        {
+          "url": "https://github.com/WhenWen/priced-guidance/commit/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf",
+          "label": "Inspected revision",
+          "locator": "Release commit dated 4 October 2026 UTC"
+        },
+        {
+          "url": "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/README.md",
+          "label": "Project guide",
+          "locator": "Local target packs, evaluator-only summaries, example and model requirements"
+        },
+        {
+          "url": "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/docs/RELEASE_SCOPE.md",
+          "label": "Release scope",
+          "locator": "Included cohorts, frozen participants and omitted transcripts"
+        },
+        {
+          "url": "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/paper/README.md",
+          "label": "Paper configurations",
+          "locator": "Historical participants, test-set denominators, quantiles and additional promotion charge"
+        },
+        {
+          "url": "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/src/tech_tree_arena/evaluation/research.py",
+          "label": "Judge implementation",
+          "locator": "ResearchJudge.evaluate applies a coarse screen before judge_directional or judge_essence"
+        },
+        {
+          "url": "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/tools/promotion_cost.py",
+          "label": "Stage change",
+          "locator": "promotion_bits accounts for stayed questions, repeated submission and fallback switches"
+        },
+        {
+          "url": "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/tools/rebuild_paper_results.py",
+          "label": "Table calculation",
+          "locator": "rebuild adds promotion costs, keeps failures, averages three probabilities and takes ordered costs 44 and 70"
         }
       ]
     }

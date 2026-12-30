@@ -2818,5 +2818,115 @@
     "checked": "2026-12-30",
     "added_on": "2026-12-30",
     "status": "Date follows the project’s v2.0 release announcement. The public launcher and scoring scripts support both tiers. The project packages the engines and test cases in a sealed archive. Access to the session records requires an acknowledgment. No archive was opened or evaluation run."
+  },
+  {
+    "id": "rsi4s-bench",
+    "name": "RSI4S-Bench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-23",
+    "url": "https://github.com/PKU-YuanGroup/RSI4S",
+    "paper_url": "https://arxiv.org/abs/2612.10785",
+    "summary": "Tests which changes to a research agent carry over to a new project. Researchers can freeze the supervisor, let it revise itself or transfer both agent programs and research notes. On 46 projects the agent starts with 10% of training labels and can request another 50% of the pool. The two simulators report the best completed episode on a repeated scenario and have no independent test set.",
+    "evidence": "project",
+    "tags": [
+      "research-evaluation",
+      "self-improvement",
+      "multidisciplinary",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/PKU-YuanGroup/RSI4S",
+      "https://github.com/PKU-YuanGroup/RSI4S/commit/8f188e47649a964e48041545dc395f7d20f5622e",
+      "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/README.md",
+      "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/rsi/harness.py",
+      "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/rsi/chain.py",
+      "https://github.com/PKU-YuanGroup/RSI4S/blob/8f188e47649a964e48041545dc395f7d20f5622e/rsi/providers.py",
+      "https://modelscope.cn/datasets/purshow/RSI4S-Bench",
+      "https://arxiv.org/abs/2612.10785",
+      "https://arxiv.org/pdf/2612.10785v3"
+    ],
+    "related": [
+      "rsi4s-bench-paper",
+      "airs-bench"
+    ],
+    "checked": "2026-12-31",
+    "added_on": "2026-12-31",
+    "status": "Date follows the inspected repository revision. The guide specifies eight GPUs and warns that the separate data bundle contains test labels. Keep it outside the agent workspace. Three evaluated models lack direct identifiers in this release. Static inspection only."
+  },
+  {
+    "id": "her-bench",
+    "name": "HER-Bench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "date": "2026-12-09",
+    "url": "https://github.com/kekekawaii2839/her-bench",
+    "paper_url": "https://arxiv.org/abs/2612.09903",
+    "summary": "Evaluates one program across literature review, hypothesis generation, CPU experiments and writing. Builders can inspect scores and traces from 98 development tasks. A separate set of 66 tasks comes from different papers. The platform combines file checks with model grading against private reference evidence. The final report assigns zero for missing or placeholder deliverables. The feedback used for revision omits that blanket penalty.",
+    "evidence": "project",
+    "tags": [
+      "research-evaluation",
+      "self-improvement",
+      "scientific-workflows",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/kekekawaii2839/her-bench",
+      "https://github.com/kekekawaii2839/her-bench/commit/e70c669350837a13a50714f6a825f81179afa4e6",
+      "https://github.com/kekekawaii2839/her-bench/commit/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb",
+      "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/README.md",
+      "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/evolution.py",
+      "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/evaluation.py",
+      "https://github.com/kekekawaii2839/her-bench/blob/5de585f523e3c4b3e68423d0f2bffcf5d1f35dcb/her_bench/scoring.py",
+      "https://drive.google.com/drive/folders/1PfjQLqKXCPBiIACka9BRq8yDv-thY-OM",
+      "https://arxiv.org/abs/2612.09903",
+      "https://arxiv.org/pdf/2612.09903v2"
+    ],
+    "related": [
+      "her-bench-paper",
+      "paperbench"
+    ],
+    "year": 2026,
+    "added_on": "2026-12-31",
+    "checked": "2026-12-31",
+    "status": "Date follows the initial code release. Running the benchmark requires Docker, external model access and separate task packages. The literature library requires a separate download from arXiv. Only the public directory listing and source code were inspected."
+  },
+  {
+    "id": "priced-guidance-benchmark",
+    "name": "Priced Guidance (Idea Arena)",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-10-04",
+    "url": "https://github.com/WhenWen/priced-guidance",
+    "paper_url": "https://arxiv.org/abs/2610.04976",
+    "summary": "Lets researchers compare how much guidance models need to recover a hidden paper’s research direction and then its defining mechanism. The local package includes 40 development cases, 87 test cases and evaluator answers. Keep those answers away from generators. For comparison with the paper, add the cost of switching stages once to each successful raw Essence score and retain failed targets at infinite cost.",
+    "evidence": "project",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "llm-judge",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/WhenWen/priced-guidance",
+      "https://github.com/WhenWen/priced-guidance/commit/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf",
+      "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/README.md",
+      "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/docs/RELEASE_SCOPE.md",
+      "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/paper/README.md",
+      "https://github.com/WhenWen/priced-guidance/tree/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/src/tech_tree_arena/data/target_packs",
+      "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/src/tech_tree_arena/evaluation/research.py",
+      "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/tools/promotion_cost.py",
+      "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/tools/rebuild_paper_results.py",
+      "https://arxiv.org/abs/2610.04976",
+      "https://arxiv.org/pdf/2610.04976v1"
+    ],
+    "related": [
+      "priced-guidance"
+    ],
+    "checked": "2026-12-31",
+    "added_on": "2026-12-31",
+    "status": "Date follows the inspected commit in UTC. The offline example requires no model calls. Full comparisons require provider access. The public export omits historical private transcripts and some earlier runtime versions."
   }
 ]

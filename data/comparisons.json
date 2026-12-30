@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-30",
+  "reviewed": "2026-12-31",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -2714,13 +2714,14 @@
           ]
         },
         "available_code": {
-          "text": "Ramulux v1.1 includes the question loop, the Ramulus engine and two Lean formalizations. Separate Python programs check the numerical hypotheses. Live agents require model access.",
+          "text": "Ramulux v1.2 includes the question loop, engine, campaign inputs and both original and revised proofs. The Lean formalizations take numerical bounds as inputs. Separate programs check those bounds. Live agents require model access.",
           "basis": "project-documentation",
           "sources": [
-            "https://github.com/MoGuanlin/ramulux/releases/tag/v1.1",
-            "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/CHANGELOG.md",
-            "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/README.md",
-            "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/README.md"
+            "https://github.com/MoGuanlin/ramulux/releases/tag/v1.2",
+            "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/CHANGELOG.md",
+            "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/README.md",
+            "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/README.md",
+            "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/problem_packs/README.md"
           ]
         },
         "evaluation_setting": {
@@ -2732,7 +2733,7 @@
         }
       },
       "limitations": "The short campaigns used more agent tasks. Model judgments and selected examples leave the value of the ranking procedure uncertain. The study did not follow a system-generated question through to closure. The Lean files take numerical claims as hypotheses. The authors document separate checks for these claims.",
-      "checked": "2026-12-29",
+      "checked": "2026-12-31",
       "sources": [
         {
           "url": "https://arxiv.org/pdf/2612.41435v1",
@@ -2798,6 +2799,31 @@
           "url": "https://github.com/MoGuanlin/ramulux/blob/14883fb056fa0293be241b67eb52ab370ef1a44d/delaunay-stretch-factor/direct/README.md",
           "label": "Direct proof",
           "locator": "The Lean theorem, its 67 numerical hypotheses and the omitted explicit bound in Theorem 1.2"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/releases/tag/v1.2",
+          "label": "Ramulux v1.2",
+          "locator": "GitHub publication time on 30 December 2026 UTC, revised proofs, problem packs and archive"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/CHANGELOG.md",
+          "label": "Version 1.2.0 changes",
+          "locator": "The entry dated 31 December lists the new proof lengths, engine directory and location of the original pair."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/README.md",
+          "label": "Version 1.2 project guide",
+          "locator": "Question loop, engine, model access and spending limits"
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/README.md",
+          "label": "Proof archive and verification",
+          "locator": "The folder table separates the two new proofs from the arXiv v1 pair. The Lean projects take numerical bounds as parameters."
+        },
+        {
+          "url": "https://github.com/MoGuanlin/ramulux/blob/98334a0aeb431cc9667b15dd4321c448f1eb2968/delaunay-stretch-factor/problem_packs/README.md",
+          "label": "Campaign inputs",
+          "locator": "Starting bounds and allowed proof methods for each campaign"
         }
       ]
     },
