@@ -529,10 +529,10 @@
     "kind": "tool",
     "category": "literature",
     "year": 2024,
-    "date": "2024",
+    "date": "2024-11-19",
     "url": "https://github.com/AkariAsai/OpenScholar",
     "paper_url": "https://www.nature.com/articles/s41586-025-10072-4",
-    "summary": "A scientific-literature synthesis system combining specialized retrieval, reranking, citation-linked generation and iterative feedback. The author-linked preprint evaluates answer quality, attribution and expert preference across several disciplines, while documenting persistent factuality and retrieval limitations. Human preference chiefly reflects coverage and presentation, rather than independently verified correctness. The later Nature publication is linked by the authors, but its main text and supplements remain unread in this audit.",
+    "summary": "Use OpenScholar to draft a cited answer from retrieved passages with a local model or a hosted generator. Researchers can enable reranking, ask for feedback, search Semantic Scholar for missing evidence and add citations paragraph by paragraph. The final prompt leaves unsupported sentences in place when no passage supports them. The journal describes a public demo with a different index from the main experiments.",
     "evidence": "peer-reviewed",
     "tags": [
       "code-available",
@@ -544,10 +544,22 @@
       "https://github.com/AkariAsai/OpenScholar",
       "https://www.nature.com/articles/s41586-025-10072-4",
       "https://allenai.org/blog/nature-openscilm",
-      "https://arxiv.org/pdf/2411.14199v1"
+      "https://arxiv.org/pdf/2411.14199v1",
+      "https://www.nature.com/articles/s41586-025-10072-4.pdf",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-10072-4/MediaObjects/41586_2025_10072_MOESM1_ESM.pdf",
+      "https://allenai.org/blog/openscholar",
+      "https://github.com/AkariAsai/OpenScholar/commit/7acb1dc132391e0191ecb38ad8b3029ced0477a0",
+      "https://github.com/AkariAsai/OpenScholar/blob/0e9b8fb912273d3dae39e593da86e4f6d3bf8de1/README.md",
+      "https://github.com/AkariAsai/OpenScholar/blob/0e9b8fb912273d3dae39e593da86e4f6d3bf8de1/run.py",
+      "https://github.com/AkariAsai/OpenScholar/blob/0e9b8fb912273d3dae39e593da86e4f6d3bf8de1/src/open_scholar.py"
     ],
-    "checked": "2026-11-09",
-    "added_on": "2026-10-22"
+    "checked": "2027-01-01",
+    "added_on": "2026-10-22",
+    "status": "Date follows the Ai2 release announcement. The README example misspells the feedback flag. The parser at 0e9b8fb expects --feedback. Hosting, model access and retrieval were not tested.",
+    "related": [
+      "openscholar",
+      "scholarqabench"
+    ]
   },
   {
     "id": "storm-tool",
@@ -1892,13 +1904,13 @@
   {
     "year": 2026,
     "added_on": "2026-12-11",
-    "checked": "2026-12-11",
+    "checked": "2027-01-01",
     "id": "discovery-net-ledger",
     "name": "Discovery Net research ledger",
     "kind": "tool",
     "category": "infrastructure",
-    "date": "2026",
-    "url": "https://github.com/njallskarp/discovery_net",
+    "date": "2026-12-24",
+    "url": "https://github.com/discovery-net/discovery_net",
     "paper_url": "https://arxiv.org/abs/2612.06715",
     "summary": "Provides a peer-to-peer ledger for recording intermediate mathematical work. Contributors sign claims, objections, repairs and links to earlier contributions. Validators check signatures and references, and peers agree on publication order. Researchers can query the resulting graph to trace what later work depends on a contested claim. A verification link records a contributor’s assessment. Establishing that a proof is correct requires checking the mathematics.",
     "evidence": "project",
@@ -1912,12 +1924,16 @@
       "https://github.com/njallskarp/discovery_net",
       "https://github.com/njallskarp/discovery_net/blob/f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d/README.md",
       "https://arxiv.org/abs/2612.06715",
-      "https://arxiv.org/html/2612.06715v1"
+      "https://arxiv.org/html/2612.06715v1",
+      "https://github.com/discovery-net/discovery_net",
+      "https://github.com/discovery-net/discovery_net/releases/tag/v0.4.0",
+      "https://github.com/discovery-net/discovery_net/blob/d0a2c58d0d12a436b7ab498643d1ecbdee8850bb/README.md",
+      "https://github.com/discovery-net/discovery_net/blob/d0a2c58d0d12a436b7ab498643d1ecbdee8850bb/CHANGELOG.md"
     ],
     "related": [
       "discovery-net"
     ],
-    "status": "Public Apache-2.0 reference implementation documented at f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d. The repository describes starting a validator and joining an existing network. No tagged release or exact first public code-release day was verified."
+    "status": "The project moved to the discovery-net organization. The authors describe v0.4.0 as pre-alpha. It cannot replay ledgers containing the retired cites relation or discussion contribution type. The date follows the release, which postdates the paper’s pilot."
   },
   {
     "id": "figarchitect-tool",
@@ -2978,5 +2994,78 @@
     "added_on": "2026-12-31",
     "checked": "2026-12-31",
     "status": "Date follows the inspected commit. Benchmark runs require separate data. The grading command also needs the SRHarness engine and an online judge. Code and test inspection only."
+  },
+  {
+    "id": "frontierscholar-tool",
+    "name": "FrontierScholar",
+    "kind": "tool",
+    "category": "literature",
+    "date": "2026-11-16",
+    "url": "https://github.com/FrontierScholar/FrontierScholar",
+    "paper_url": "https://arxiv.org/abs/2612.48820",
+    "summary": "The fs client lets an agent browse research topics, look up open questions and check a supporting paper’s original abstract. It can also find papers that share methods or resources with a seed paper. Searches query a hosted computer science wiki. Date filters use the first public version of each paper. Topic summaries reflect the service snapshot and can include later findings.",
+    "evidence": "project",
+    "tags": [
+      "literature-retrieval",
+      "knowledge-curation",
+      "scientific-synthesis",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/FrontierScholar/FrontierScholar",
+      "https://github.com/FrontierScholar/FrontierScholar/commit/324f20474f604ce8eb2d81f3dcdaa2ac1e0c32b1",
+      "https://github.com/FrontierScholar/FrontierScholar/blob/324f20474f604ce8eb2d81f3dcdaa2ac1e0c32b1/README.md",
+      "https://github.com/FrontierScholar/FrontierScholar/blob/324f20474f604ce8eb2d81f3dcdaa2ac1e0c32b1/src/frontier_scholar/cli.py",
+      "https://github.com/FrontierScholar/FrontierScholar/blob/324f20474f604ce8eb2d81f3dcdaa2ac1e0c32b1/src/frontier_scholar/client.py",
+      "https://github.com/FrontierScholar/FrontierScholar/blob/324f20474f604ce8eb2d81f3dcdaa2ac1e0c32b1/tests/test_fs_cli.py",
+      "https://pypi.org/project/frontier-scholar/1.3.2/",
+      "https://frontier-scholar.com/",
+      "https://frontier-scholar.com/docs/",
+      "https://arxiv.org/abs/2612.48820",
+      "https://arxiv.org/pdf/2612.48820v1"
+    ],
+    "related": [
+      "frontierscholar"
+    ],
+    "year": 2026,
+    "added_on": "2027-01-01",
+    "checked": "2027-01-01",
+    "status": "Date follows the PyPI release of client 1.3.2. The public API documents limits on anonymous use. Inspected the client source and documentation without querying the wiki."
+  },
+  {
+    "id": "innoeval-tool",
+    "name": "InnoEval",
+    "kind": "tool",
+    "category": "ideation",
+    "date": "2026-06-21",
+    "url": "https://github.com/zjunlp/InnoEval",
+    "paper_url": "https://proceedings.mlr.press/v306/qiao26h.html",
+    "summary": "Researchers can submit an idea as text or a PDF link and inspect evidence, reviewer scores and revision suggestions. The evaluator samples reviewer profiles and varies which retrieved material each sees. Its novelty prompt treats an identical retrieved work as the proposal itself, which could hide independent duplicates. The released batch script uses eight profiles and a search depth of one. The paper describes five profiles and up to three rounds.",
+    "evidence": "project",
+    "tags": [
+      "ideation",
+      "literature-retrieval",
+      "research-evaluation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/zjunlp/InnoEval",
+      "https://github.com/zjunlp/InnoEval/commit/c476782960b0cbd78f65743e226941d7c70380d5",
+      "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/README.md",
+      "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/pipeline/single_idea_pipeline.py",
+      "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/mas/agents/evaluation_agent.py",
+      "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/mas/agents/report_agent.py",
+      "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/pipeline/batch_pipeline.py",
+      "https://proceedings.mlr.press/v306/qiao26h.html",
+      "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qiao26h/qiao26h.pdf"
+    ],
+    "related": [
+      "innoeval",
+      "innoeval-benchmark"
+    ],
+    "year": 2026,
+    "added_on": "2027-01-01",
+    "checked": "2027-01-01",
+    "status": "Date follows the inspected repository revision. The documented workflow requires external model and search services. The linked demo could not be verified. Source inspection only."
   }
 ]

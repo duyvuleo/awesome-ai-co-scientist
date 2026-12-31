@@ -2928,5 +2928,190 @@
     "checked": "2026-12-31",
     "added_on": "2026-12-31",
     "status": "Date follows the inspected commit in UTC. The offline example requires no model calls. Full comparisons require provider access. The public export omits historical private transcripts and some earlier runtime versions."
+  },
+  {
+    "id": "chemscientistbench",
+    "name": "ChemScientistBench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "date": "2026-12-29",
+    "url": "https://github.com/lfy-123/ChemScientistBench",
+    "paper_url": "https://arxiv.org/abs/2612.48285",
+    "summary": "The benchmark pairs each question with a second version that supplies a research plan. Both versions share the same inputs, budget and grading criteria. Judges start with the report and consult supporting files when a claim is unclear or lacks evidence. The release covers 40 questions in the study and 47 additional questions outside its reported comparison.",
+    "evidence": "project",
+    "tags": [
+      "computational-chemistry",
+      "research-evaluation",
+      "rubric-evaluation",
+      "verification",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/lfy-123/ChemScientistBench",
+      "https://github.com/lfy-123/ChemScientistBench/releases/tag/v1.0.0",
+      "https://github.com/lfy-123/ChemScientistBench/blob/7171f1d0b0b1505a9d7e95e7d5afa80a3f5f8ebb/README.md",
+      "https://github.com/lfy-123/ChemScientistBench/blob/7171f1d0b0b1505a9d7e95e7d5afa80a3f5f8ebb/tasks/README.md",
+      "https://github.com/lfy-123/ChemScientistBench/blob/7171f1d0b0b1505a9d7e95e7d5afa80a3f5f8ebb/evaluation/scoring/README.md",
+      "https://github.com/lfy-123/ChemScientistBench/blob/7171f1d0b0b1505a9d7e95e7d5afa80a3f5f8ebb/evaluation/scoring/service.py",
+      "https://github.com/lfy-123/ChemScientistBench/blob/7171f1d0b0b1505a9d7e95e7d5afa80a3f5f8ebb/docs/submission.md",
+      "https://huggingface.co/datasets/lfy-hg/ChemScientistBench-results/tree/main",
+      "https://arxiv.org/abs/2612.48285",
+      "https://arxiv.org/pdf/2612.48285v1"
+    ],
+    "related": [
+      "chemscientistbench-paper"
+    ],
+    "year": 2026,
+    "added_on": "2027-01-01",
+    "checked": "2027-01-01",
+    "status": "Date follows the v1.0.0 release. Inspected commit 7171f1d. Live evaluation requires model access and locally installed scientific software, some under separate licenses. No benchmark runs or grading calls were made."
+  },
+  {
+    "id": "cookedbench",
+    "name": "CookedBench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "date": "2026-12-30",
+    "url": "https://github.com/xi-xiaoran/cookedbench",
+    "paper_url": "https://arxiv.org/abs/2612.49090",
+    "summary": "Pairs 220 altered examples with their original results tables and reserves 20 easy cases as controls. Models must identify every planted flaw and accept the original in a separate judgment. Researchers can compare prompts, score saved answers and check labels against rules tailored to the benchmark. The scorer can reuse earlier judgments for new answers with matching model filenames, item identifiers and prompt conditions.",
+    "evidence": "project",
+    "tags": [
+      "research-integrity",
+      "peer-review",
+      "verification",
+      "research-evaluation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/xi-xiaoran/cookedbench",
+      "https://github.com/xi-xiaoran/cookedbench/commit/a8f7a36fddeb3e4b0808d0dc8c36a9134f41c6e3",
+      "https://github.com/xi-xiaoran/cookedbench/commit/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff",
+      "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/README.md",
+      "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/code/run.py",
+      "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/code/score.py",
+      "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/code/check.py",
+      "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/code/verify.py",
+      "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/LICENSE",
+      "https://huggingface.co/datasets/xi-xiaoran/cookedbench/tree/b17599f6f1be597ea23ec43c583b93bf2a504981",
+      "https://arxiv.org/abs/2612.49090",
+      "https://arxiv.org/pdf/2612.49090v1"
+    ],
+    "related": [
+      "cookedbench-paper"
+    ],
+    "year": 2026,
+    "added_on": "2027-01-01",
+    "checked": "2027-01-01",
+    "status": "Date follows the initial release. New model calls need a compatible endpoint. The author requests evaluation use only. The MIT license covers code. Published tables and model outputs have separate terms. Only documentation, source and file listings were inspected."
+  },
+  {
+    "id": "sage-retrieval",
+    "name": "SAGE (Scientific Agentic Retrieval Evaluation)",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "year": 2026,
+    "date": "2026-12-30",
+    "url": "https://github.com/HughieHu/Sage",
+    "paper_url": "https://arxiv.org/abs/2602.05975",
+    "summary": "Researchers can compare web search with retrieval from four fixed collections. Half of the 1,200 questions ask for one article. The other half give double credit to two seed papers and single credit to selected references they share. The public scorer matches titles and gives no penalty for extra selections. Report precision or cap the number of answers when comparing agents.",
+    "evidence": "project",
+    "tags": [
+      "literature-search",
+      "retrieval",
+      "research-evaluation",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/HughieHu/Sage",
+      "https://github.com/HughieHu/Sage/releases/tag/v1.0.0",
+      "https://github.com/HughieHu/Sage/blob/36e0d62345d9ecc3ca52efeedfcc9b71e24f9152/README.md",
+      "https://github.com/HughieHu/Sage/blob/36e0d62345d9ecc3ca52efeedfcc9b71e24f9152/docs/retrieval.md",
+      "https://github.com/HughieHu/Sage/blob/36e0d62345d9ecc3ca52efeedfcc9b71e24f9152/sage_eval/metrics.py",
+      "https://huggingface.co/datasets/HughieHu/SAGE",
+      "https://arxiv.org/abs/2602.05975",
+      "https://arxiv.org/pdf/2602.05975v3"
+    ],
+    "related": [
+      "sage-retrieval-paper"
+    ],
+    "added_on": "2027-01-01",
+    "checked": "2027-01-01",
+    "status": "Date follows the v1.0.0 software release. The standard-library scorer runs offline. Corpus search requires separate indexes. The public dataset listing and scoring code were inspected without downloading the collections or running the benchmark."
+  },
+  {
+    "id": "innoeval-benchmark",
+    "name": "InnoEval idea evaluation datasets",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "date": "2026-02-14",
+    "url": "https://github.com/zjunlp/InnoEval/tree/main/dataset",
+    "paper_url": "https://proceedings.mlr.press/v306/qiao26h.html",
+    "summary": "Tests whether an evaluator can predict conference decisions for individual ideas, choose between two and rank four on related topics. The paper describes 217 individual cases, 372 pairs and 172 groups. The public group script presents ideas in the order of the conference decisions, with the best always first. This makes position a possible shortcut. The effect on the published results is unknown.",
+    "evidence": "project",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "ranking",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/zjunlp/InnoEval/tree/main/dataset",
+      "https://github.com/zjunlp/InnoEval",
+      "https://github.com/zjunlp/InnoEval/commit/7df6ad492f40789b832b2f3a228e120272299c66",
+      "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/README.md",
+      "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/pipeline/batch_pipeline.py",
+      "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/pipeline/pair_evaluation.py",
+      "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/pipeline/group_evaluation.py",
+      "https://proceedings.mlr.press/v306/qiao26h.html",
+      "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qiao26h/qiao26h.pdf"
+    ],
+    "related": [
+      "innoeval",
+      "innoeval-tool"
+    ],
+    "year": 2026,
+    "added_on": "2027-01-01",
+    "checked": "2027-01-01",
+    "status": "Date follows the repository merge containing the four dataset files. Checked file listings, change metadata and evaluator source. Counts come from the manuscript. No individual records or run logs were inspected."
+  },
+  {
+    "id": "scholarqabench",
+    "name": "ScholarQABench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "date": "2024-11-19",
+    "year": 2024,
+    "url": "https://github.com/AkariAsai/ScholarQABench",
+    "paper_url": "https://www.nature.com/articles/s41586-025-10072-4",
+    "summary": "Evaluates answers that require finding scientific papers. Three tasks draw on single papers and four require synthesis across papers. Computer science questions use expert rubrics. Scholar-Multi uses expert answers to assess coverage, relevance and organization. The biomedicine and neuroscience sets evaluate citation support without reference answers. The published reference material dates to 2024, so later searches can retrieve papers the annotators could not see.",
+    "evidence": "project",
+    "tags": [
+      "scientific-synthesis",
+      "research-evaluation",
+      "citations",
+      "retrieval",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/AkariAsai/ScholarQABench",
+      "https://allenai.org/blog/openscholar",
+      "https://github.com/AkariAsai/ScholarQABench/commit/d1db92ad88f13192ac82e4561115ab2096d37b5a",
+      "https://github.com/AkariAsai/ScholarQABench/commit/af8d0271ceeb2cb3f51bc4c4dd4b0195ee22f069",
+      "https://github.com/AkariAsai/ScholarQABench/blob/95e6fc52b0a8a0ce0a74956029991e3bb00c38b9/README.md",
+      "https://github.com/AkariAsai/ScholarQABench/blob/95e6fc52b0a8a0ce0a74956029991e3bb00c38b9/scripts/citation_correctness_eval.py",
+      "https://github.com/AkariAsai/ScholarQABench/blob/95e6fc52b0a8a0ce0a74956029991e3bb00c38b9/scripts/rubric_eval.py",
+      "https://github.com/AkariAsai/ScholarQABench/blob/95e6fc52b0a8a0ce0a74956029991e3bb00c38b9/scripts/prometheus_eval.py",
+      "https://www.nature.com/articles/s41586-025-10072-4",
+      "https://www.nature.com/articles/s41586-025-10072-4.pdf",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-10072-4/MediaObjects/41586_2025_10072_MOESM1_ESM.pdf"
+    ],
+    "related": [
+      "openscholar",
+      "openscholar-tool"
+    ],
+    "checked": "2027-01-01",
+    "added_on": "2027-01-01",
+    "status": "Date follows the initial code and data release. The repository added the single-paper datasets on 7 February 2025. The released --match option accepts substrings. For the documented list input, the default QASA command skips ROUGE-L. Static inspection only."
   }
 ]

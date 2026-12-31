@@ -66,13 +66,18 @@
     ],
     "sources": [
       "https://arxiv.org/abs/2609.19644",
-      "https://arxiv.org/html/2609.19644v1"
+      "https://arxiv.org/html/2609.19644v1",
+      "https://doi.org/10.70777/si.v3i3.18734",
+      "https://s-rsa.com/index.php/agi/article/view/18734",
+      "https://s-rsa.com/index.php/agi/article/download/18734/12426",
+      "https://s-rsa.com/index.php/agi/about/submissions"
     ],
-    "checked": "2026-11-09",
+    "checked": "2027-01-01",
     "related": [
       "scientisttwo-system"
     ],
-    "added_on": "2026-10-22"
+    "added_on": "2026-10-22",
+    "status": "A journal record lists this work on 25 September 2026. Its PDF identifies arXiv v1 as the first publication. The journal accepts submissions with or without peer review. The article record does not establish which process this paper followed."
   },
   {
     "id": "sciencebuddy",
@@ -3909,14 +3914,14 @@
   {
     "year": 2026,
     "added_on": "2026-12-11",
-    "checked": "2026-12-11",
+    "checked": "2027-01-01",
     "id": "discovery-net",
     "name": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
     "kind": "paper",
     "category": "infrastructure",
     "date": "2026-12-04",
     "url": "https://arxiv.org/abs/2612.06715",
-    "code_url": "https://github.com/njallskarp/discovery_net",
+    "code_url": "https://github.com/discovery-net/discovery_net",
     "summary": "Proposes a shared ledger where research agents publish signed mathematical claims, failed attempts and links to earlier work. In a pilot run by the authors, 41 worker keys recorded 1,745 contributions. Of the links labeled as reuse, 43.7% connected different keys, as did 88.0% of assessment links. The pilot establishes that agents could record and link intermediate work. It leaves open whether independent teams would share earlier or solve problems faster.",
     "evidence": "preprint",
     "tags": [
@@ -3930,7 +3935,10 @@
       "https://arxiv.org/html/2612.06715v1",
       "https://arxiv.org/pdf/2612.06715v1",
       "https://github.com/njallskarp/discovery_net",
-      "https://github.com/njallskarp/discovery_net/blob/f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d/README.md"
+      "https://github.com/njallskarp/discovery_net/blob/f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d/README.md",
+      "https://github.com/discovery-net/discovery_net",
+      "https://github.com/discovery-net/discovery_net/releases/tag/v0.4.0",
+      "https://github.com/discovery-net/discovery_net/blob/d0a2c58d0d12a436b7ab498643d1ecbdee8850bb/README.md"
     ],
     "related": [
       "discovery-net-ledger"
@@ -6964,5 +6972,250 @@
     "checked": "2026-12-31",
     "added_on": "2026-12-31",
     "status": "The first author lists this as a preprint. The paper’s code link identifies the repository despite the placeholder arXiv link in its README."
+  },
+  {
+    "id": "frontierscholar",
+    "name": "FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers",
+    "kind": "paper",
+    "category": "literature",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48820",
+    "code_url": "https://github.com/FrontierScholar/FrontierScholar",
+    "summary": "FrontierScholar organizes computer science papers by topic and links summaries of open questions to supporting papers. On 400 AutoResearchBench Wide Research questions, the same agent using this wiki recovered 44.56% of listed papers on average, versus 36.86% with web search. It returned about twice as many papers and had lower precision. It overtook web search on intersection over union only after the authors expanded the answer sets with papers accepted by a model panel.",
+    "evidence": "preprint",
+    "tags": [
+      "literature-retrieval",
+      "scientific-synthesis",
+      "ideation",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.48820",
+      "https://arxiv.org/pdf/2612.48820v1",
+      "https://github.com/FrontierScholar/FrontierScholar",
+      "https://frontier-scholar.com/docs/"
+    ],
+    "related": [
+      "frontierscholar-tool"
+    ],
+    "year": 2026,
+    "added_on": "2027-01-01",
+    "checked": "2027-01-01",
+    "status": "arXiv v1 submitted 30 December 2026. No journal or proceedings record was verified."
+  },
+  {
+    "id": "espirit",
+    "name": "Self-evolving AI agents acquire and transfer experimental know-how",
+    "kind": "paper",
+    "category": "domain-science",
+    "year": 2026,
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48797",
+    "summary": "eSPIRIT agents pass experimental procedures, lessons and measurements to later teams. A researcher helped revise the receiver workflow. With memory from a six-state optical receiver, three runs reached a retrospectively chosen error target within 37 minutes in an eight-state simulation. The fastest control took 99 minutes. On a second photonic chip, agents first failed five times with the original memory. After updating it, they produced a soliton in both subsequent runs.",
+    "evidence": "preprint",
+    "tags": [
+      "quantum-physics",
+      "laboratory-automation",
+      "multi-agent",
+      "memory",
+      "human-ai-collaboration"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.48797",
+      "https://arxiv.org/pdf/2612.48797v1"
+    ],
+    "checked": "2027-01-01",
+    "added_on": "2027-01-01",
+    "status": "arXiv v1 submitted 30 December 2026. Appendix A describes a planned release of workflow versions. No public implementation, data release or journal or proceedings record was verified."
+  },
+  {
+    "id": "chemscientistbench-paper",
+    "name": "ChemScientistBench: can AI agents work as computational chemists?",
+    "kind": "paper",
+    "category": "benchmark",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48285",
+    "code_url": "https://github.com/lfy-123/ChemScientistBench",
+    "summary": "ChemScientistBench asks agents to investigate 40 published chemistry questions without seeing the papers. Judges score how well each conclusion follows from the calculations. Across 560 reports from 14 agents choosing their own methods, job success correlated weakly with scientific score (Spearman ρ = 0.224). In the 38 reports where every job finished normally, scores ranged from 2.91 to 99.50 out of 100.",
+    "evidence": "preprint",
+    "tags": [
+      "computational-chemistry",
+      "research-evaluation",
+      "rubric-evaluation",
+      "verification"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.48285",
+      "https://arxiv.org/pdf/2612.48285v1",
+      "https://github.com/lfy-123/ChemScientistBench",
+      "https://github.com/lfy-123/ChemScientistBench/blob/7171f1d0b0b1505a9d7e95e7d5afa80a3f5f8ebb/README.md",
+      "https://github.com/lfy-123/ChemScientistBench/blob/7171f1d0b0b1505a9d7e95e7d5afa80a3f5f8ebb/evaluation/scoring/README.md"
+    ],
+    "related": [
+      "chemscientistbench"
+    ],
+    "year": 2026,
+    "added_on": "2027-01-01",
+    "checked": "2027-01-01",
+    "status": "First submitted 30 December 2026. No journal or proceedings record was verified."
+  },
+  {
+    "id": "paperglass",
+    "name": "PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction",
+    "kind": "paper",
+    "category": "infrastructure",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.48894",
+    "summary": "PaperGlass reconstructs scientific PDFs as HTML. An agent selects source passages, table cells, equations and citation targets. Software assembles the document and checks it in a browser. Across six articles with references, Qwen4-35B-A3B and Qwen3.8 Flash Next recovered 189 and 188 of 196 citation links, respectively, with no false links. These checks establish whether readers can navigate to the intended references. They leave open whether those references support the claims.",
+    "evidence": "preprint",
+    "tags": [
+      "document-parsing",
+      "pdf",
+      "research-ingestion",
+      "citations"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.48894",
+      "https://arxiv.org/pdf/2612.48894v1"
+    ],
+    "year": 2026,
+    "added_on": "2027-01-01",
+    "checked": "2027-01-01",
+    "status": "Submitted 30 December 2026. No journal or proceedings record was verified. The repository linked in the preprint returned HTTP 404 during this check."
+  },
+  {
+    "id": "cookedbench-paper",
+    "name": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
+    "kind": "paper",
+    "category": "benchmark",
+    "date": "2026-12-30",
+    "url": "https://arxiv.org/abs/2612.49090",
+    "code_url": "https://github.com/xi-xiaoran/cookedbench",
+    "summary": "CookedBench tests whether models can locate planted flaws in results tables while accepting the originals. Across 14 models without tools, a plain prompt solved 70.8% of pairs with arithmetic contradictions and 5.4% with suspicious patterns such as nearly identical gaps between columns. A checklist raised the pattern score to 25.4% and lowered the arithmetic score to 65.5%. False alarms on unaltered tables rose from 4.7% to 8.1% among usable verdicts.",
+    "evidence": "preprint",
+    "tags": [
+      "research-integrity",
+      "peer-review",
+      "verification",
+      "research-evaluation"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2612.49090",
+      "https://arxiv.org/pdf/2612.49090v1",
+      "https://github.com/xi-xiaoran/cookedbench",
+      "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/README.md",
+      "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/code/score.py",
+      "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/code/check.py"
+    ],
+    "related": [
+      "cookedbench"
+    ],
+    "year": 2026,
+    "added_on": "2027-01-01",
+    "checked": "2027-01-01",
+    "status": "arXiv v1 submitted 30 December 2026. No journal or proceedings record was verified."
+  },
+  {
+    "id": "sage-retrieval-paper",
+    "name": "SAGE: Benchmarking and Improving Scientific Literature Retrieval for Deep Research Agents",
+    "kind": "paper",
+    "category": "literature",
+    "year": 2026,
+    "date": "2026-02-05",
+    "url": "https://arxiv.org/abs/2602.05975",
+    "code_url": "https://github.com/HughieHu/Sage",
+    "summary": "SAGE tests whether agents can identify one paper from clues or find several papers relevant to a research question. With DR Tulu retrieving five papers per search, BM25 beat Qwen3 embeddings on single targets (44.1% versus 33.9% exact match). The order reversed for open questions (24.3% versus 31.4% weighted recall). Giving the agent both tools barely changed either score compared with the better single tool for each task.",
+    "evidence": "preprint",
+    "tags": [
+      "literature-search",
+      "retrieval",
+      "research-evaluation",
+      "multidisciplinary"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2602.05975",
+      "https://arxiv.org/pdf/2602.05975v3",
+      "https://github.com/HughieHu/Sage",
+      "https://canyu-zhang.github.io/projects/4_sage/",
+      "https://github.com/HughieHu/Sage/blob/36e0d62345d9ecc3ca52efeedfcc9b71e24f9152/README.md"
+    ],
+    "related": [
+      "sage-retrieval",
+      "openscholar-tool"
+    ],
+    "added_on": "2027-01-01",
+    "checked": "2027-01-01",
+    "status": "First submitted 5 February 2026. The appraisal covers the 30 December revision. The coauthor’s project page lists a preprint. No individual proceedings record was verified."
+  },
+  {
+    "id": "innoeval",
+    "name": "InnoEval: On Research Idea Evaluation as a Knowledge-Grounded, Multi-Perspective Reasoning Problem",
+    "kind": "paper",
+    "category": "ideation",
+    "date": "2026-02-16",
+    "url": "https://proceedings.mlr.press/v306/qiao26h.html",
+    "code_url": "https://github.com/zjunlp/InnoEval",
+    "summary": "InnoEval searches papers, web pages and code for evidence about a proposed idea. Five simulated reviewers score it from different perspectives. On 217 ideas extracted from ICLR and NeurIPS 2025 submissions, the authors report 74.56% macro F1 for predicting rejection, poster or highlight, versus 58.38% for ScholarEval with the same DeepSeek-V3.2 model. These labels reflect decisions on completed papers. A separate study compared scores with five experts on 60 ideas.",
+    "evidence": "peer-reviewed",
+    "tags": [
+      "ideation",
+      "research-evaluation",
+      "literature-retrieval",
+      "human-evaluation"
+    ],
+    "sources": [
+      "https://proceedings.mlr.press/v306/qiao26h.html",
+      "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qiao26h/qiao26h.pdf",
+      "https://arxiv.org/abs/2602.14367",
+      "https://arxiv.org/pdf/2602.14367v2",
+      "https://github.com/zjunlp/InnoEval",
+      "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/README.md",
+      "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/pipeline/group_evaluation.py",
+      "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/mas/agents/report_agent.py"
+    ],
+    "related": [
+      "innoeval-tool",
+      "innoeval-benchmark"
+    ],
+    "year": 2026,
+    "added_on": "2027-01-01",
+    "checked": "2027-01-01",
+    "status": "ICML 2026, PMLR 306, pages 101378–101428. The displayed date follows the first arXiv submission. The proceedings paper and arXiv v2 have matching extracted text apart from the arXiv stamp."
+  },
+  {
+    "id": "openscholar",
+    "name": "Synthesizing scientific literature with retrieval-augmented language models",
+    "kind": "paper",
+    "category": "literature",
+    "date": "2026-02-04",
+    "year": 2026,
+    "url": "https://www.nature.com/articles/s41586-025-10072-4",
+    "code_url": "https://github.com/AkariAsai/OpenScholar",
+    "summary": "OpenScholar searches for relevant passages, reranks them, revises a draft with further retrieval and adds citations. On 100 computer science questions, OpenScholar with GPT-4o scored 57.7 on the automated rubric, compared with 45.0 for GPT-4o alone. The smaller OpenScholar-8B scored 51.1 and had higher citation F1 than the GPT-4o version. In a separate study of 108 questions, expert preferences largely reflected coverage and writing. Detailed human verification of factual accuracy remains open.",
+    "evidence": "peer-reviewed",
+    "tags": [
+      "scientific-synthesis",
+      "retrieval",
+      "citations",
+      "human-evaluation",
+      "open-models"
+    ],
+    "sources": [
+      "https://www.nature.com/articles/s41586-025-10072-4",
+      "https://www.nature.com/articles/s41586-025-10072-4.pdf",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-10072-4/MediaObjects/41586_2025_10072_MOESM1_ESM.pdf",
+      "https://allenai.org/blog/nature-openscilm",
+      "https://arxiv.org/abs/2411.14199",
+      "https://arxiv.org/pdf/2411.14199v1",
+      "https://github.com/AkariAsai/OpenScholar",
+      "https://github.com/AkariAsai/ScholarQABench"
+    ],
+    "related": [
+      "openscholar-tool",
+      "scholarqabench"
+    ],
+    "checked": "2027-01-01",
+    "added_on": "2027-01-01",
+    "status": "Nature 650, 857–863. The online article appeared on 4 February 2026. The 11 March amendment added a funding acknowledgement. The 2024 preprint belongs to the same work."
   }
 ]

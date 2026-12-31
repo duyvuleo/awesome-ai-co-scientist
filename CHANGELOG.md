@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2027-01-01
+
+- Added eight papers, five benchmarks and two tools. New reviews cover FrontierScholar, SAGE, InnoEval, ChemScientistBench, eSPIRIT, PaperGlass and CookedBench. The OpenScholar appraisal now covers the Nature paper and its supplement.
+- Updated four existing records. OpenScholar’s tool entry links to the journal appraisal. Discovery Net moved repositories and released v0.4.0 with a change that affects replay of older records. ScientistTwo has a journal listing, but individual peer review remains unconfirmed.
+- Documented how expanding the set of relevant papers changed a search comparison and how the released InnoEval group script presents proposals in the order it scores as correct. The effect of that ordering on the published results is unknown.
+
 ## 2026-12-31
 
 - Added six papers, three benchmarks and the SR-Cert tool. Five new appraisals cover the full text. The mechanics study remains partial because the authors omitted the separate supplement from the preprint.

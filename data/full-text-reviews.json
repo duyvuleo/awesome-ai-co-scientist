@@ -633,7 +633,9 @@
       "id": "openscholar-tool",
       "primary_source": "https://www.nature.com/articles/s41586-025-10072-4",
       "record_ids": [
-        "openscholar-tool"
+        "openscholar",
+        "openscholar-tool",
+        "scholarqabench"
       ]
     },
     {
@@ -2124,6 +2126,61 @@
         "priced-guidance",
         "priced-guidance-benchmark"
       ]
+    },
+    {
+      "id": "frontierscholar",
+      "primary_source": "https://arxiv.org/abs/2612.48820",
+      "record_ids": [
+        "frontierscholar",
+        "frontierscholar-tool"
+      ]
+    },
+    {
+      "id": "espirit",
+      "primary_source": "https://arxiv.org/abs/2612.48797",
+      "record_ids": [
+        "espirit"
+      ]
+    },
+    {
+      "id": "chemscientistbench-paper",
+      "primary_source": "https://arxiv.org/abs/2612.48285",
+      "record_ids": [
+        "chemscientistbench-paper",
+        "chemscientistbench"
+      ]
+    },
+    {
+      "id": "paperglass",
+      "primary_source": "https://arxiv.org/abs/2612.48894",
+      "record_ids": [
+        "paperglass"
+      ]
+    },
+    {
+      "id": "cookedbench-paper",
+      "primary_source": "https://arxiv.org/abs/2612.49090",
+      "record_ids": [
+        "cookedbench-paper",
+        "cookedbench"
+      ]
+    },
+    {
+      "id": "sage-retrieval-paper",
+      "primary_source": "https://arxiv.org/abs/2602.05975",
+      "record_ids": [
+        "sage-retrieval-paper",
+        "sage-retrieval"
+      ]
+    },
+    {
+      "id": "innoeval",
+      "primary_source": "https://proceedings.mlr.press/v306/qiao26h.html",
+      "record_ids": [
+        "innoeval",
+        "innoeval-tool",
+        "innoeval-benchmark"
+      ]
     }
   ],
   "reviews": [
@@ -2185,6 +2242,21 @@
           "url": "https://arxiv.org/html/2609.19644v1",
           "label": "Inspected article",
           "locator": "Sections 3–4; Tables 2–10; Appendices A–B"
+        },
+        {
+          "url": "https://s-rsa.com/index.php/agi/article/view/18734",
+          "label": "Journal record",
+          "locator": "Article in volume 3, issue 3 with the same title, authors and DOI 10.70777/si.v3i3.18734"
+        },
+        {
+          "url": "https://s-rsa.com/index.php/agi/article/download/18734/12426",
+          "label": "Journal PDF",
+          "locator": "Page 1 credits the original 17 September arXiv v1"
+        },
+        {
+          "url": "https://s-rsa.com/index.php/agi/about/submissions",
+          "label": "Submission policy",
+          "locator": "The checklist distinguishes submissions made for peer review from those made without it"
         }
       ],
       "id": "scientist-two",
@@ -2785,13 +2857,48 @@
       "reviewed": "2026-11-09"
     },
     {
-      "reading_status": "partial",
-      "version": "arXiv:2411.14199v1 (21 November 2024); later Nature publication body unread",
-      "coverage": "Read the author-linked preprint main text, methodological appendices A–D, selected Appendix E examples and rendered method/result figures. Nature main text and supplements were inaccessible; biomedical worked-example pages 42 and 48–50 were outside this high-level appraisal.",
-      "methods": "OpenScholar retrieves scientific passages using domain-trained dense retrieval, external search and reranking, then generates citation-linked answers with iterative feedback and attribution repair. Synthetic outputs train an open eight-billion-parameter generator; ScholarQABench combines open-retrieval tasks and expert-authored evaluation materials.",
-      "evaluation": "The preprint evaluates single-paper and multi-paper tasks with distinct correctness, attribution and writing metrics, primarily using the older peS2o v2 datastore. Sixteen experts assess 108 questions; OpenScholar-GPT4o wins 70% of pairwise comparisons against expert-written answers, with length-controlled follow-up and component ablations reported.",
-      "limitations": "Expert preference emphasizes coverage and writing and does not establish factual or citation superiority; the paper explicitly leaves detailed human factuality validation open. Automated rubrics carry heuristic weights and weak aspect-level correlations. PaperQA2 receives a constrained retrieval setup, and cost estimates use differing bases. Preprint findings cannot establish changes or additional evidence in the unread Nature version.",
+      "id": "openscholar-tool",
+      "primary_source": "https://www.nature.com/articles/s41586-025-10072-4",
+      "record_ids": [
+        "openscholar",
+        "openscholar-tool",
+        "scholarqabench"
+      ],
+      "title": "Synthesizing scientific literature with retrieval-augmented language models",
+      "identity_aliases": [
+        "https://arxiv.org/abs/2411.14199",
+        "https://doi.org/10.1038/s41586-025-10072-4"
+      ],
+      "version": "Nature 650, 857–863, published 4 February 2026 and amended 11 March 2026, compared with arXiv:2411.14199v1 of 21 November 2024",
+      "reading_status": "full-text",
+      "reviewed": "2027-01-01",
+      "coverage": "Reviewed the 20-page journal article including Methods, Figure 1, Tables 1–4, Extended Data Figures 1–5 and Tables 1–2, and the 51-page supplement including Sections 1–9, Tables SI.1–36 and Figures SI.1–15. Biomedical examples were assessed only for question format, citation structure and evaluation. Compared selected preprint tables and Figure 4a. The earlier preprint review covered Sections 2–5, limitations, Appendices A–D and selected examples in E, excluding pages 42 and 48–50. Inspected public code at 0e9b8fb and 95e6fc5 without downloading datasets or running the software.",
+      "methods": "OpenScholar combines dense retrieval from peS2o with Semantic Scholar and web searches. A reranker selects passages. The generator drafts a cited answer and proposes up to three revisions, which can trigger more searches. The final prompt leaves unsupported sentences unchanged when no evidence is available. The authors trained the 8B model on filtered synthetic examples and instruction data. Main experiments used peS2o v2 through January 2023. The 45-million-paper collection is v3 through October 2024. The demo used a separate live index.",
+      "evaluation": "On 100 Scholar-CS questions, OpenScholar with GPT-4o scored 57.7 on the rubric and 39.5 on citation F1. OpenScholar-8B scored 51.1 and 47.9 respectively. Removing reranking reduced its citation F1 to 28.2. In 108 Scholar-Multi questions, 16 raters preferred OpenScholar with GPT-4o in 70.0% of comparisons with expert answers and the 8B version in 50.8%. Ties were separate. In the 50-question follow-up, shortened GPT-4o responses from OpenScholar won or tied 75% of comparisons.",
+      "limitations": "The Scholar-CS rubric gives 60% to expert content criteria and 40% to general features including length and citations. The attribution model skips sentences shorter than 50 characters. Twelve raters also wrote answers but did not judge their own questions. Preference emphasizes coverage and presentation, leaving detailed factual verification open. PaperQA2 searched a restricted collection of 2,747 PDFs and cost estimates used different bases. The published benchmark script checks for a substring where Methods specifies exact matching. Its ROUGE condition tests whether the list contains the string “answer” instead of checking the records for that field. The paper does not establish which code revision produced its scores.",
+      "reviewer_check": "The effect of removing feedback changes direction between versions. With feedback, both preprint Figure 4a and Extended Data Table 2 give OpenScholar-8B a citation F1 of 47.9. Without it, the preprint gives 50.2 and the journal gives 41.4. Supplementary Table SI.11 lists organization agreement of 77.9%, 77.9% and 83.8%. Their mean is 79.9%, below the printed 84.1%. Table SI.23 reports recall of 347.1 on a 0–100 scale. No corrected value was assumed.",
+      "availability": "The project separates inference, benchmark evaluation, the public demo and expert evaluation. The journal links to code, model resources and data. The pinned benchmark README lists tasks, answer requirements and reference dates. This review did not verify data completeness or current hosted services.",
       "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41586-025-10072-4",
+          "label": "Journal record",
+          "locator": "About this article, change history, peer review, data and code availability. The March update concerns the acknowledgements"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-025-10072-4.pdf",
+          "label": "Journal article",
+          "locator": "Figure 1 and Tables 1–4, pp. 858–862, give automatic scores and preferences. Limitations and Methods detail the corpus, raters, scoring and baselines. Extended Data Figures 1–5 and Tables 1–2 show the pipeline, task inventory, context length and ablations"
+        },
+        {
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-10072-4/MediaObjects/41586_2025_10072_MOESM1_ESM.pdf",
+          "label": "Supplementary information",
+          "locator": "Sections 1–9, especially 2.3, 4.1, 5.1, 6 and 7, detail scoring, comparison corpora, evaluation and the demo. Tables SI.1–17 give instructions and agreement, SI.18–27 give baselines, ablations and explanations, and SI.28–36 and Figures SI.1–15 cover examples, annotations and interfaces"
+        },
+        {
+          "url": "https://arxiv.org/abs/2411.14199",
+          "label": "Preprint history",
+          "locator": "Original title, authors and sole version submitted 21 November 2024"
+        },
         {
           "url": "https://arxiv.org/pdf/2411.14199v1",
           "label": "Author-linked primary preprint",
@@ -2806,15 +2913,58 @@
           "url": "https://github.com/AkariAsai/OpenScholar",
           "label": "Official project identity",
           "locator": "Overview and Paper link to arXiv:2411.14199"
+        },
+        {
+          "url": "https://allenai.org/blog/openscholar",
+          "label": "Original Ai2 release",
+          "locator": "Announcement of 19 November 2024 describes the release of OpenScholar code, models, index and ScholarQABench evaluation materials"
+        },
+        {
+          "url": "https://github.com/AkariAsai/OpenScholar/blob/0e9b8fb912273d3dae39e593da86e4f6d3bf8de1/README.md",
+          "label": "OpenScholar documentation",
+          "locator": "Repository organization, local and hosted inference, retrieval requirements and links to the preprint and benchmark"
+        },
+        {
+          "url": "https://github.com/AkariAsai/OpenScholar/blob/0e9b8fb912273d3dae39e593da86e4f6d3bf8de1/run.py",
+          "label": "Inference switches",
+          "locator": "main defines --feedback and --posthoc_at and passes them to the pipeline"
+        },
+        {
+          "url": "https://github.com/AkariAsai/OpenScholar/blob/0e9b8fb912273d3dae39e593da86e4f6d3bf8de1/src/open_scholar.py",
+          "label": "Generation code",
+          "locator": "Feedback loop, supplemental Semantic Scholar retrieval and insert_attributions_posthoc_paragraph_all"
+        },
+        {
+          "url": "https://github.com/AkariAsai/ScholarQABench/commit/d1db92ad88f13192ac82e4561115ab2096d37b5a",
+          "label": "Benchmark release",
+          "locator": "19 November 2024 commit adding code and data"
+        },
+        {
+          "url": "https://github.com/AkariAsai/ScholarQABench/commit/af8d0271ceeb2cb3f51bc4c4dd4b0195ee22f069",
+          "label": "Single-paper tasks",
+          "locator": "7 February 2025 commit adding the single-paper datasets"
+        },
+        {
+          "url": "https://github.com/AkariAsai/ScholarQABench/blob/95e6fc52b0a8a0ce0a74956029991e3bb00c38b9/README.md",
+          "label": "Benchmark documentation",
+          "locator": "Task and label matrix, expected list format, evaluation commands and time limits of the reference material"
+        },
+        {
+          "url": "https://github.com/AkariAsai/ScholarQABench/blob/95e6fc52b0a8a0ce0a74956029991e3bb00c38b9/scripts/citation_correctness_eval.py",
+          "label": "Citation and answer scoring",
+          "locator": "compute_autoais, compute_match and main implement the sentence cutoff, substring test and list-level ROUGE condition"
+        },
+        {
+          "url": "https://github.com/AkariAsai/ScholarQABench/blob/95e6fc52b0a8a0ce0a74956029991e3bb00c38b9/scripts/rubric_eval.py",
+          "label": "Rubric evaluation",
+          "locator": "LlmEval and main associate system answers with test cases and select rubrics and supporting excerpts"
+        },
+        {
+          "url": "https://github.com/AkariAsai/ScholarQABench/blob/95e6fc52b0a8a0ce0a74956029991e3bb00c38b9/scripts/prometheus_eval.py",
+          "label": "Writing evaluation",
+          "locator": "format_prompt and get_grading_dict prepare reference-based grading and extract aspect scores"
         }
-      ],
-      "id": "openscholar-tool",
-      "title": "OpenScholar: Synthesizing Scientific Literature with Retrieval-augmented LMs",
-      "record_ids": [
-        "openscholar-tool"
-      ],
-      "primary_source": "https://www.nature.com/articles/s41586-025-10072-4",
-      "reviewed": "2026-11-09"
+      ]
     },
     {
       "reading_status": "full-text",
@@ -8073,7 +8223,7 @@
       "methods": "Participants publish signed, content-addressed contributions and typed links. A correction enters the graph as a new signed contribution referring to the earlier record. Nodes validate record format, signatures and link endpoints. The consensus layer orders accepted records, while a local index supports read-only queries of dependencies and reviews. The authors propose that this publication record could reward early sharing of partial results and failed approaches. They evaluated feasibility through an internal mathematics pilot and counted links at two ledger heights.",
       "evaluation": "At block 3,440, the entire ledger held 1,745 contributions and 8,296 typed relations signed across 41 author-team worker keys. Of 3,339 declared reuse links, 1,458 connected distinct keys (43.7%). Of 1,023 assessment links, 900 did so (88.0%). The two categories overlap on 505 formalization or reproduction links. Of all relations, 8,295 were signed by the source contribution’s key and one by its target’s key. At the later height of 4,362, a filtered census found 1,443 distinct research contributions from 37 keys in 20 curated problem clusters. The later count uses different inclusion rules and cannot serve as a growth rate relative to the earlier full-ledger total.",
       "limitations": "The three equal-weight validators and all worker keys belonged to the author team. Some agents were assigned to review or reproduce earlier claims, so links across keys capture internal activity, not adoption by independent research groups. The three-validator deployment tolerated zero Byzantine faults under the stated protocol assumptions and was tested in benign operation. The authors did not independently audit the recorded proofs or whether a declared reuse link reflected substantive reuse. There was no comparison with isolated agents under matched compute. Incentive effects, productivity, originality and robustness under adversarial participation remain unmeasured.",
-      "availability": "The author-linked repository provides a reference node and documentation for setting up a local network or joining a peer. No research agents, network nodes or proof-verification tools were executed for this appraisal. The ledger establishes order inside the network and ties signed statements to keys. Identity verification and proof correctness require additional evidence.",
+      "availability": "The author-linked repository provides a reference node and documentation for setting up a local network or joining a peer. No research agents, network nodes or proof-verification tools were executed for this appraisal. The ledger establishes order inside the network and ties signed statements to keys. Identity verification and proof correctness require additional evidence. The 1 January 2027 software check confirmed that the original project redirects to discovery-net. The v0.4.0 compatibility notice applies to stored histories that contain the retired record types.",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.06715",
@@ -8094,6 +8244,21 @@
           "url": "https://github.com/njallskarp/discovery_net/blob/f9afaa788e9fef9bcdf1f1d660ad1f00cc0bc08d/README.md",
           "label": "Pinned reference-implementation README",
           "locator": "Starting a validator, joining a network and license"
+        },
+        {
+          "url": "https://github.com/discovery-net/discovery_net/releases/tag/v0.4.0",
+          "label": "Discovery Net v0.4.0",
+          "locator": "Release date, pre-alpha status and compatibility notice"
+        },
+        {
+          "url": "https://github.com/discovery-net/discovery_net/blob/d0a2c58d0d12a436b7ab498643d1ecbdee8850bb/README.md",
+          "label": "Current project guide",
+          "locator": "White paper and network upgrades"
+        },
+        {
+          "url": "https://github.com/discovery-net/discovery_net/blob/d0a2c58d0d12a436b7ab498643d1ecbdee8850bb/CHANGELOG.md",
+          "label": "Version history",
+          "locator": "Breaking changes in 0.4.0 and changes in 0.3.0"
         }
       ]
     },
@@ -12757,6 +12922,402 @@
           "url": "https://github.com/WhenWen/priced-guidance/blob/f84f08d7c1d2ded159a4b3ebdef01164cacddfcf/tools/rebuild_paper_results.py",
           "label": "Table calculation",
           "locator": "rebuild adds promotion costs, keeps failures, averages three probabilities and takes ordered costs 44 and 70"
+        }
+      ]
+    },
+    {
+      "id": "frontierscholar",
+      "primary_source": "https://arxiv.org/abs/2612.48820",
+      "record_ids": [
+        "frontierscholar",
+        "frontierscholar-tool"
+      ],
+      "title": "FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers",
+      "version": "arXiv:2612.48820v1, submitted 30 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2027-01-01",
+      "coverage": "Read all 19 pages, including Figures 1–5, the Methods section and Extended Data Tables 1–3. Checked the API documentation, PyPI release and client source and tests at commit 324f204. The review did not query the wiki, run project code or download research data.",
+      "methods": "The authors used GPT-5.6-Terra to summarize 1,010,103 computer science papers first released through 9 October 2026. Clustering and DeepSeek-V4.1-Flash organized them into 19,361 subtopics. Each paper has one primary placement and can appear in other branches. Subtopic pages trace progress and link open questions to evidence. The authors compared the same pi agent, DeepSeek-V4.1-Flash-1017 model and prompts using either the wiki client and accompanying instructions or web search and page fetching. They supplemented each search answer key with papers returned by any of five systems that at least two of three models judged relevant using selected full-text passages.",
+      "evaluation": "On 400 AutoResearchBench Wide Research questions the wiki agent returned 30.70 papers per question versus 15.22 with web search. Against the original lists, mean recall was 44.56% versus 36.86% and precision was 17.52% versus 26.30%. Mean intersection over union went from 13.71% versus 17.38% on those lists to 52.42% versus 35.88% on the expanded lists. The order also reversed on 50 RealScholarQuery questions. On 100 ScholarQABench computer science questions, citation recall scored 52.4 versus 48.2 out of 100 while report scores were nearly identical at 70.7 versus 70.6. On 240 IdeaScientist questions with the target paper filtered from tool outputs, average novelty scored 58.1 versus 56.0 out of 100.",
+      "limitations": "The model panel and 11 human annotators reached the same majority verdict on 58 of 60 calibration cases. The expanded lists depend on those models and what the five systems found. Even after expansion, wiki precision was lower than web precision on both searches. The comparison changes the retrieval interface, instructions and number of results together. Paper date filters leave topic summaries at the snapshot date, so later findings may inform retrospective tasks. The study measures proposed ideas without testing them experimentally.",
+      "availability": "The repository provides a command-line client and agent instructions. The authors document a rate-limited service for reading the wiki. The related-paper command defaults to methods and resources, whereas the paper’s expansion analysis also uses problems and mechanisms. The reviewed release did not establish access to the wiki construction pipeline, an archived evaluation snapshot or the authors’ relevance judgments.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.48820",
+          "label": "arXiv record",
+          "locator": "Submission history, version and author list"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.48820v1",
+          "label": "Full manuscript",
+          "locator": "Sections 2.1–2.3 and Figures 1–5 cover construction, agent comparisons and retrieval traces. Section 3 and page 11 identify scope, date limits and public links. Methods on pages 14–17 describe routing, voting and expansion. Extended Data Tables 1–3 on pages 18–19 report original scores, pooled scores and the effect of adding neighbors"
+        },
+        {
+          "url": "https://pypi.org/project/frontier-scholar/1.3.2/",
+          "label": "Python package release",
+          "locator": "Release history and file upload dates for version 1.3.2"
+        },
+        {
+          "url": "https://github.com/FrontierScholar/FrontierScholar/blob/324f20474f604ce8eb2d81f3dcdaa2ac1e0c32b1/README.md",
+          "label": "Project guide",
+          "locator": "Quick Start, Commands and Access & Limits describe the client, agent instructions, hosted service and access requirements"
+        },
+        {
+          "url": "https://frontier-scholar.com/docs/",
+          "label": "Service documentation",
+          "locator": "Concepts and Snapshots distinguish original abstracts from synthesis. Search, related, meta and Quota describe date filters, default page types and anonymous request limits"
+        },
+        {
+          "url": "https://github.com/FrontierScholar/FrontierScholar/blob/324f20474f604ce8eb2d81f3dcdaa2ac1e0c32b1/src/frontier_scholar/cli.py",
+          "label": "Command-line interface",
+          "locator": "cmd_search, cmd_read, _render_page, cmd_related and build_parser show query options, section reads, synthesis labels and related-paper settings"
+        },
+        {
+          "url": "https://github.com/FrontierScholar/FrontierScholar/blob/324f20474f604ce8eb2d81f3dcdaa2ac1e0c32b1/src/frontier_scholar/client.py",
+          "label": "HTTP client",
+          "locator": "Client.call sends the selected command to the configured service and handles retry limits"
+        },
+        {
+          "url": "https://github.com/FrontierScholar/FrontierScholar/blob/324f20474f604ce8eb2d81f3dcdaa2ac1e0c32b1/tests/test_fs_cli.py",
+          "label": "Client test definitions",
+          "locator": "Argument parsing checks and simulated HTTP errors cover command handling and retries"
+        }
+      ]
+    },
+    {
+      "id": "espirit",
+      "primary_source": "https://arxiv.org/abs/2612.48797",
+      "record_ids": [
+        "espirit"
+      ],
+      "title": "Self-evolving AI agents acquire and transfer experimental know-how",
+      "version": "arXiv:2612.48797v1, submitted 30 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2027-01-01",
+      "coverage": "Read all 23 pages, including Figures 1–8, Tables I–II and Appendices A–H. Appendix A promises the workflow versions in a future data release. No separate supplement or implementation was verified. No research data were downloaded or experiments run.",
+      "methods": "A supervisor coordinates an agent that simulates designs and one that operates instruments within researcher-defined limits. It records measurements, observations, tool sequences and a workflow with conditions for choosing the next step. Model weights stay fixed. Three one-hour sessions combined simulation and receiver tests to build the six-state memory. A researcher improved two tools and helped revise the workflow before the comparisons. On the photonic chip, the agents started with one human demonstration and refined the procedure for producing a soliton, a stable light pulse.",
+      "evaluation": "In the eight-state simulation, all three runs with six-state memory crossed below 9.35% symbol error in 25–37 minutes. Two controls crossed at 99 and 112 minutes and one missed the 150-minute limit. Both groups’ best runs ended at 9.26%. The simulation capped trees at 1,893 nodes. A separate hardware test used 9,841 nodes and measured 8.6% error for the optimized tree against 12.2% for conditional nulling. On the first chip, all four runs with memory and all four with calibration and resonance data alone reached a soliton. None of four runs without memory succeeded in 30 minutes.",
+      "limitations": "The authors chose both receiver speed thresholds after seeing the results. All three runs with only the workflow also crossed the six-state threshold. On the second chip, five preliminary attempts with the inherited memory failed. After incorporating those attempts, the agents succeeded in 19 and 33 minutes. Both 60-minute controls came later and one experienced five heater shutdowns. The design cannot isolate the contribution of the first chip’s memory from experience on the second. Researchers aligned the equipment and reviewed some memory entries.",
+      "availability": "The manuscript documents instrument checks, selected workflow steps and comparative runs. Appendix A describes a planned release of workflow versions. No public implementation or data release was verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.48797",
+          "label": "arXiv record",
+          "locator": "Title, author list, subject categories, page and figure counts and v1 submission history"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.48797v1",
+          "label": "Full paper",
+          "locator": "Section II and Figures 1–5 describe the agents, two platforms and transfer tests. Appendix A, pp. 14–15, details human revisions and the planned release. Appendices B–D and Figure 6 distinguish the receiver designs from the simulations. Appendices E–G, Table I and Figure 7 specify chip models and soliton criteria. Appendix H, Table II and Figure 8, pp. 19–21, give thresholds, time limits, controls, run order and the heater fault"
+        }
+      ]
+    },
+    {
+      "id": "chemscientistbench-paper",
+      "primary_source": "https://arxiv.org/abs/2612.48285",
+      "record_ids": [
+        "chemscientistbench-paper",
+        "chemscientistbench"
+      ],
+      "title": "ChemScientistBench: can AI agents work as computational chemists?",
+      "version": "arXiv:2612.48285v1, submitted 30 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2027-01-01",
+      "coverage": "Read all 84 pages, including Figures 1–7, Supplementary Information S1–S9, Figures S1–S14 and Tables S1–S7 with their lettered tables. Inspected the tagged release notes and grading code at commit 7171f1d. Checked only the public file listing for Supplementary Data 1 and the report archive. No research data were downloaded and no benchmark code was run.",
+      "methods": "The authors screened 12,514 papers and selected 40 of the 87 questions that passed computational checks and manual review. They repeated key calculations to define 280 criteria across eight topics. Agents received the question and inputs without the source paper, reference conclusions, scoring rules or access to literature search. The guided version added a plan drawn from the paper. Three judges each rated every report three times. The score gives equal weight to each judge’s mean and awards partial credit for supported conclusions. Judges could consult raw files without rerunning calculations.",
+      "evaluation": "In the main study, 14 agents averaged 13.54 to 64.67 out of 100 across the 40 autonomous tasks. For six selected agents, providing a plan raised the mean from 40.21 to 49.42. Scores rose in 161 of 240 paired comparisons and fell in 79. Of 15.71 points gained per task before losses, 14.12 came from criteria that already earned credit. Only 75 of 1,680 agent–criterion pairs started at zero, and 63 of those earned credit with guidance.",
+      "limitations": "The authors prioritized lower-scoring agents for guidance and excluded the top three. The main comparison used one run per agent, task and mode. Across three autonomous runs of Nex-N2.6, scores varied by at least 20 points on 19 of 40 tasks. The panel agreed with experts on 74 of 80 within-task rankings, but the same 40 reports informed judge selection. On task T36, two judges gave full credit on one criterion despite errors that the third identified. The revised construction prompts in S9.1 describe how to make new tasks and do not document the original runs.",
+      "availability": "The repository documents both task versions and the separate reference materials. The workspace summary averages available successful rounds for a matching submission and task snapshot. The leaderboard requires three valid rounds from each of three judges for every question. The linked file listing includes a workbook and a ZIP archive. Their contents and completeness were not verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.48285",
+          "label": "arXiv record",
+          "locator": "Submission history, title and author link to the benchmark"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.48285v1",
+          "label": "Manuscript and supplement",
+          "locator": "Results 1–5 and Figures 2–7 cover task selection, grading and guidance. Methods and S2–S3 specify selection, budgets and judge calibration. S5.2 and Figure S6d report job success. S6–S8 and Figures S7–S14 cover repeat runs, gains and errors. S9 distinguishes revised construction prompts from study records"
+        },
+        {
+          "url": "https://github.com/lfy-123/ChemScientistBench/releases/tag/v1.0.0",
+          "label": "Tagged benchmark release",
+          "locator": "Publication date of v1.0.0 and scope of the main and additional questions"
+        },
+        {
+          "url": "https://github.com/lfy-123/ChemScientistBench/blob/7171f1d0b0b1505a9d7e95e7d5afa80a3f5f8ebb/README.md",
+          "label": "Project overview",
+          "locator": "News, key findings, software requirements, downloads and citation"
+        },
+        {
+          "url": "https://github.com/lfy-123/ChemScientistBench/blob/7171f1d0b0b1505a9d7e95e7d5afa80a3f5f8ebb/tasks/README.md",
+          "label": "Task organization",
+          "locator": "Counts for both modes and separation of agent inputs from grading materials"
+        },
+        {
+          "url": "https://github.com/lfy-123/ChemScientistBench/blob/7171f1d0b0b1505a9d7e95e7d5afa80a3f5f8ebb/evaluation/scoring/README.md",
+          "label": "Grading rules",
+          "locator": "Scoring inputs, handling of unsuccessful grading and saved rounds"
+        },
+        {
+          "url": "https://github.com/lfy-123/ChemScientistBench/blob/7171f1d0b0b1505a9d7e95e7d5afa80a3f5f8ebb/evaluation/scoring/service.py",
+          "label": "Workspace score summary",
+          "locator": "The _publish function at lines 73–105 filters successful rounds by run, submission and task package before averaging by judge"
+        },
+        {
+          "url": "https://github.com/lfy-123/ChemScientistBench/blob/7171f1d0b0b1505a9d7e95e7d5afa80a3f5f8ebb/docs/submission.md",
+          "label": "Leaderboard requirements",
+          "locator": "Checks for all 40 tasks, the first three valid rounds per judge and treatment of missing scores"
+        },
+        {
+          "url": "https://huggingface.co/datasets/lfy-hg/ChemScientistBench-results/tree/main",
+          "label": "Supplementary file listing",
+          "locator": "Names of the score workbook and results archive only"
+        }
+      ]
+    },
+    {
+      "id": "paperglass",
+      "primary_source": "https://arxiv.org/abs/2612.48894",
+      "record_ids": [
+        "paperglass"
+      ],
+      "title": "PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction",
+      "version": "arXiv:2612.48894v1, submitted 30 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2027-01-01",
+      "coverage": "Read all eight pages, including Sections 1–6, Figures 1–2, Tables 1–2 and references. The manuscript has no appendix. The author’s repository link returned HTTP 404. Code and evaluation materials could not be inspected. No research data were downloaded and no conversion was run.",
+      "methods": "The agent selects passages, table grids and equations tied to the source page. It can patch cells and confirm citation targets, including each entry in a printed range. Software validates each edit and preserves the previous draft on rejection. An accepted edit invalidates earlier citation candidates and browser checks. Export requires fresh checks at two widths. The study separately tested 320 pixels. Each of two local Qwen models ran once per workflow on 12 inputs totaling 62 pages, split evenly between development and held-out inputs.",
+      "evaluation": "Both models delivered all eight complete articles. Their single-pass baselines delivered none, while MinerU and Docling also delivered all eight. Qwen4-35B-A3B recovered 189 of 196 links and Qwen3.8 Flash Next recovered 188, without false positives. Both recovered all 19 paragraph joins across pages. In a separate paired test on 34 formula renderings, compiling LaTeX reduced mean output tokens by 66.1% on Qwen3.8 Flash Next, but notation matches fell from 32 to 24. Qwen4-35B-A3B matched 29 in either format.",
+      "limitations": "The single-pass comparison also removes interactive repairs and review across pages. The full workflow used more tokens with both models, taking 143.3 minutes with Qwen4-35B-A3B and 181.6 with Qwen3.8 Flash Next across 12 inputs, excluding offline scoring. The study covers short PDFs created digitally, with one computer science paper using numeric citations and no repeated runs. Browser and compilation checks cannot establish mathematical equivalence, correct an erroneous source automatically or show that a cited paper supports a claim. The study did not test downstream evidence synthesis.",
+      "availability": "The preprint links to xiaoran007/PaperGlass. The public project page, repository metadata and main-branch README each returned HTTP 404 on the review date. Public availability remains unconfirmed.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.48894",
+          "label": "arXiv record",
+          "locator": "Title, submission history and repository link"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.48894v1",
+          "label": "Full manuscript",
+          "locator": "Sections 3–4, Figure 1 and Equations 1–4 cover source selection, edit checks and experimental controls. Figure 2 reports the formula test. Sections 5.2–5.3 and Tables 1–2 report citation recovery, browser checks and time. Section 6 discusses verification limits"
+        }
+      ]
+    },
+    {
+      "id": "cookedbench-paper",
+      "primary_source": "https://arxiv.org/abs/2612.49090",
+      "record_ids": [
+        "cookedbench-paper",
+        "cookedbench"
+      ],
+      "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
+      "version": "arXiv:2612.49090v1, submitted 30 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2027-01-01",
+      "coverage": "Read all 19 pages, including Figures 1–4, Tables 1–7 and Appendices A–F. Inspected the project documentation, runner, scoring and verification code at 6d58176 and checked public file listings on GitHub and Hugging Face. No research data, answers or adjudications were downloaded. No benchmark code was run.",
+      "methods": "The author took one table from each of 80 published papers and generated 40 more from classifier experiments. Fourteen models saw each of the 360 items once per prompt without tools. A pair counts when the model rejects the altered table, locates all planted flaws and accepts the unaltered version separately. The score covers 120 arithmetic, 80 pattern and 20 composite pairs. Twenty easy controls are excluded. Confidence intervals resample the 116 source tables behind the scored pairs.",
+      "evaluation": "The author reports an overall increase from 40.6% to 45.3% of pairs solved when the prompt listed the flaw types. For the 60 items with derived rows or columns, 442 of 564 checklist answers that accepted an altered table denied a relation of the relevant kind. Of those, 330 showed no comparison. The same denial appeared in 591 of 712 answers accepting the corresponding originals. Output limits ended 191 plain and 389 checklist responses. These count as errors in the paired scores.",
+      "limitations": "The checklist names the planted flaw types. The rule-based checker also knows those types. Its reported success on constructed items cannot establish the authenticity of published results. Pattern flags depend on assumptions about independent noise. The author planted every alteration. A flag gives no evidence of misconduct by the source authors. Claude assisted with ambiguous scoring decisions, and two Claude models coded the evidence shown in denials. The study has no human baseline or repeated model samples. The scorer keys saved decisions by prompt condition, model filename and item ID, so a fresh response can inherit an earlier judgment unless readings are disabled or replaced.",
+      "reviewer_check": "Adding the model rows in Tables 2 and 3 gives 61 and 285 pattern pairs solved out of 1,120 model–pair combinations, or 5.4% and 25.4%. False alarms sum to 76 of 1,601 and 125 of 1,542 usable verdicts on unaltered tables. This checks the published arithmetic only.",
+      "availability": "The directories list items, a source index, two sets of model answers and separate scoring decisions. The runner sends a selected prompt to a chat endpoint. The scorer can apply saved decisions or export ambiguous answers for review. The separate checker reads plain prompts and compares its findings with the supplied labels. The author assigns separate terms to code, annotations, source tables and model answers.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.49090",
+          "label": "arXiv record",
+          "locator": "Submission history, page and figure counts and author link to the repository"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.49090v1",
+          "label": "Full paper",
+          "locator": "Sections 3–5, Figures 1–3 and Tables 1–3 define the pairs, scores and denials. Section 6 covers intended use and limits. Appendices A–C and Tables 4–6 give prompts, sources, classes and verification. Appendices D–F, Figure 4 and Table 7 detail adjudication, uncertainty, individual models and worked examples"
+        },
+        {
+          "url": "https://github.com/xi-xiaoran/cookedbench/commit/a8f7a36fddeb3e4b0808d0dc8c36a9134f41c6e3",
+          "label": "First release",
+          "locator": "Release CookedBench commit dated 30 December 2026"
+        },
+        {
+          "url": "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/README.md",
+          "label": "Project guide",
+          "locator": "Files, Results, Test a model, Use and limits and Licence sections link the manuscript, scoring procedure, files and terms"
+        },
+        {
+          "url": "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/code/run.py",
+          "label": "Model runner",
+          "locator": "ask sends one prompt per request. The runner skips item IDs already present in the answer file"
+        },
+        {
+          "url": "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/code/score.py",
+          "label": "Pair scoring",
+          "locator": "located, clear and main implement matching, saved decisions, the --no-readings option, excluded controls and false alarm denominators"
+        },
+        {
+          "url": "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/code/check.py",
+          "label": "Rule-based checks",
+          "locator": "check_coincidence and check_digits test patterns. check parses prompts, and matches compares findings to known flaw classes and locations"
+        },
+        {
+          "url": "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/code/verify.py",
+          "label": "Label verification",
+          "locator": "The script compares results from plain prompts with planted flaws and counts additional findings and flags on unaltered items"
+        },
+        {
+          "url": "https://github.com/xi-xiaoran/cookedbench/blob/6d58176eaa015d5c68b6d89e41cdd2477f6e95ff/LICENSE",
+          "label": "Code license",
+          "locator": "The MIT license explicitly applies to the code directory"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xi-xiaoran/cookedbench/tree/b17599f6f1be597ea23ec43c583b93bf2a504981",
+          "label": "Hugging Face directory",
+          "locator": "Public revision b17599f lists answers, code, data and readings. The card identifies the test split and links the paper and GitHub repository"
+        }
+      ]
+    },
+    {
+      "id": "sage-retrieval-paper",
+      "primary_source": "https://arxiv.org/abs/2602.05975",
+      "record_ids": [
+        "sage-retrieval-paper",
+        "sage-retrieval"
+      ],
+      "title": "SAGE: Benchmarking and Improving Scientific Literature Retrieval for Deep Research Agents",
+      "version": "arXiv:2602.05975v3, revised 30 December 2026",
+      "reviewed": "2027-01-01",
+      "reading_status": "full-text",
+      "coverage": "Read all 25 pages, including Figures 1–22, Tables 1–13 and Appendix A.1–A.12 on question construction, audits, retrieval variants, training and prompts. Inspected the scoring code and release documentation.",
+      "methods": "The authors built 150 single-target and 150 open questions in each of four fields. Single targets combine clues from publication metadata, figures or tables and shared references. Open questions start from two related papers. The authors tested seven agents on the web and two on the fixed collections. In the latter setting each agent could make ten searches. The authors also rewrote keyword queries as sentences, enriched passages with nearby text and metadata and trained a retriever on 6,465 examples derived from WebShaper.",
+      "evaluation": "With five results per search, DR Tulu and Qwen3 embeddings reached 33.9% exact match. Enriching the passages raised that to 39.8%. Rewriting queries as well raised it to 44.4%, compared with 44.1% for plain BM25 and 47.4% for BM25 with both changes. The corresponding open-question scores were 31.4%, 32.1% and 32.6%. With both BM25 and Qwen3 available, Tongyi Deep Research scored 24.48% weighted recall against 29.77% with Qwen3 alone. It used both tools on only 14% of open questions.",
+      "limitations": "An author found no alternative matching all clues on 200 sampled single-target questions. For open questions, a model judged 5.5–8.2% of the results from two web agents relevant despite their absence from the answer lists. This audit cannot estimate how much relevant work both agents missed. The release scores normalized titles, and additional irrelevant titles leave the score unchanged. The headline advantage for keyword search concerns single targets. It does not extend to open questions.",
+      "availability": "The authors publish a scorer, retrieval code and a separate collection and adapter. The scorer implements raw weighted recall. Appendix A.5 reports extra credit from a separate rubric.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2602.05975",
+          "label": "Submission history",
+          "locator": "Original date and v3 revision"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2602.05975v3",
+          "label": "Revised preprint",
+          "locator": "Sections 3–5 and Tables 1–6 define the tasks, search budgets and augmentation. Appendix A.4 and Tables 8–12 cover missing labels, alternative scoring, return size and use of both tools. Figures 12–22 show construction prompts and examples"
+        },
+        {
+          "url": "https://canyu-zhang.github.io/projects/4_sage/",
+          "label": "Coauthor’s project page",
+          "locator": "Publication status"
+        },
+        {
+          "url": "https://github.com/HughieHu/Sage/releases/tag/v1.0.0",
+          "label": "Software release",
+          "locator": "30 December release and paired data version"
+        },
+        {
+          "url": "https://github.com/HughieHu/Sage/blob/36e0d62345d9ecc3ca52efeedfcc9b71e24f9152/README.md",
+          "label": "Evaluation guide",
+          "locator": "Task inventory, offline scoring, domain averages and raw weighted recall"
+        },
+        {
+          "url": "https://github.com/HughieHu/Sage/blob/36e0d62345d9ecc3ca52efeedfcc9b71e24f9152/sage_eval/metrics.py",
+          "label": "Scoring implementation",
+          "locator": "normalize, Question.score, questions and evaluate define title matching, weights, duplicate handling and missing predictions"
+        },
+        {
+          "url": "https://github.com/HughieHu/Sage/blob/36e0d62345d9ecc3ca52efeedfcc9b71e24f9152/docs/retrieval.md",
+          "label": "Retrieval guide",
+          "locator": "Index choices, dependencies and corpus augmentation"
+        },
+        {
+          "url": "https://huggingface.co/datasets/HughieHu/SAGE",
+          "label": "Public data card",
+          "locator": "Question formats, corpus, indexes and alignment across releases"
+        }
+      ]
+    },
+    {
+      "id": "innoeval",
+      "primary_source": "https://proceedings.mlr.press/v306/qiao26h.html",
+      "record_ids": [
+        "innoeval",
+        "innoeval-tool",
+        "innoeval-benchmark"
+      ],
+      "identity_aliases": [
+        "https://arxiv.org/abs/2602.14367"
+      ],
+      "title": "InnoEval: On Research Idea Evaluation as a Knowledge-Grounded, Multi-Perspective Reasoning Problem",
+      "version": "ICML 2026, PMLR 306, pages 101378–101428, compared with arXiv:2602.14367v2 of 11 June 2026",
+      "reading_status": "full-text",
+      "reviewed": "2027-01-01",
+      "coverage": "Read all 51 proceedings pages, including Figures 1–5, Tables 1–4, Appendices A–H, the Mamba case and all prompt templates. The arXiv v2 text matched after removing the arXiv stamp and normalizing whitespace. Inspected the public scripts at c476782 and the dataset directory listing. No research data were downloaded and no project code was run.",
+      "methods": "InnoEval separates a proposal into claims, searches papers, web pages and repositories, then uses a reranker and model scores to choose sources. It links evidence to individual claims. Five simulated reviewers see different subsets of that evidence and score clarity, novelty, validity, feasibility and significance. A final model combines their assessments. The design reserves later papers for revision advice. The authors extracted ideas from ICLR and NeurIPS 2025 submissions and manually checked them. They matched papers by topic across decision categories to form groups of four and sampled pairs from those groups.",
+      "evaluation": "With DeepSeek-V3.2, three-class macro F1 on 217 ideas was 74.56% for InnoEval and 58.38% for ScholarEval. The authors combined spotlight and oral as highlight. InnoEval chose the higher decision category in 80.81% of 172 easy pairs and 63.00% of 200 hard pairs. Across 172 groups it selected the oral paper in 65.12% and recovered the full order in 22.09%. On 60 sampled ideas, Pearson correlations with five experts’ mean ratings ranged from 0.55 for significance to 0.78 for clarity. A model inferred separate ratings from public review text. The authors used o4-mini to judge report quality.",
+      "limitations": "Decisions on completed papers are indirect measures of the value of early ideas. Appendix B lists 13 highlights among 217 cases, or 6.0%, but gives 9.4%. The released group evaluator sorts inputs by the reference decisions before both model calls. It passes summaries without the labels in that order, with no subsequent shuffle. Selecting the first item or repeating the input order therefore earns full credit for the respective task. An empty ranking that reaches the parser defaults to that order. Exceptions instead cause groups to be skipped. Whether the published runs used this ordering or these defaults is unknown.",
+      "availability": "The repository lists individual, group and two pair files. The pointwise batch script uses eight profiles and search depth one. Its accuracy calculation excludes failed or unrecognized decisions. Appendix H.5 allows the final reviewer to adjust the average. The active prompt ties decisions to the average but gives no category for means of 7.20 through 7.39. A model-call exception at this step returns rejection. These observations concern the inspected revision. The demo was unverified.",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v306/qiao26h.html",
+          "label": "ICML proceedings",
+          "locator": "Volume 306, page range, authors, paper and software links"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qiao26h/qiao26h.pdf",
+          "label": "Proceedings manuscript",
+          "locator": "Sections 2–5 and Tables 1–2 define the method, baselines and scores. Figure 2 and Appendix D distinguish human ratings from inferred review scores. Appendices A–E cover limitations, sampling, metrics and baselines. Appendices F–H give reviewer profiles, the case study and prompts, including decision bins on pages 46–48"
+        },
+        {
+          "url": "https://arxiv.org/abs/2602.14367",
+          "label": "arXiv history",
+          "locator": "First submission on 16 February, revision on 11 June and ICML 2026 comment"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2602.14367v2",
+          "label": "Revised preprint",
+          "locator": "All 51 pages compared with the proceedings text, including the appendices"
+        },
+        {
+          "url": "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/README.md",
+          "label": "Project guide",
+          "locator": "Installation, Quick Start, Architecture and Examples cover service requirements, inputs, cached comparisons and dataset file names"
+        },
+        {
+          "url": "https://github.com/zjunlp/InnoEval/tree/main/dataset",
+          "label": "Dataset listing",
+          "locator": "Four filenames for individual cases, groups, difficult pairs and easy pairs. Directory metadata only"
+        },
+        {
+          "url": "https://github.com/zjunlp/InnoEval/commit/7df6ad492f40789b832b2f3a228e120272299c66",
+          "label": "Repository merge",
+          "locator": "The 14 February revision includes all four files under dataset, checked via file change metadata"
+        },
+        {
+          "url": "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/pipeline/single_idea_pipeline.py",
+          "label": "Individual evaluation",
+          "locator": "load_personas and SingleIdeaPipeline.run sample profiles, cache results, separate optional future papers and assemble the final report"
+        },
+        {
+          "url": "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/mas/agents/evaluation_agent.py",
+          "label": "Reviewer inputs",
+          "locator": "Lines 504–529 and 616–747 sample evidence. Lines 1026–1031 give the novelty rule for matching papers and repositories"
+        },
+        {
+          "url": "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/mas/agents/report_agent.py",
+          "label": "Decision prompt",
+          "locator": "Lines 693–730 specify thresholds. Lines 851–875 select the active prompt and return rejection on exceptions"
+        },
+        {
+          "url": "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/pipeline/batch_pipeline.py",
+          "label": "Batch evaluation",
+          "locator": "Lines 59–106 load paper identifiers and construct OpenReview URLs. Lines 329–379 handle failed or unrecognized outputs. Lines 399–417 set reviewer count and search depth"
+        },
+        {
+          "url": "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/pipeline/pair_evaluation.py",
+          "label": "Pair evaluation",
+          "locator": "process_single_pair reads summaries from the group cache and passes ideas A and B to the comparison module. Lines 564–589 omit failed pairs from accuracy"
+        },
+        {
+          "url": "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/pipeline/group_evaluation.py",
+          "label": "Four-way ranking",
+          "locator": "Lines 981–1003 set the label order. Lines 769–891 sort by decision, pass the ordered summaries to both models and score the first place, exact ranking and normalized longest common subsequence. Lines 491–523 and 568–617 preserve the input order and define defaults. Lines 918–922 and 1016–1048 handle exceptions and exclude failed groups"
         }
       ]
     }
