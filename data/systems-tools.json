@@ -3067,5 +3067,45 @@
     "added_on": "2027-01-01",
     "checked": "2027-01-01",
     "status": "Date follows the inspected repository revision. The documented workflow requires external model and search services. The linked demo could not be verified. Source inspection only."
+  },
+  {
+    "id": "grove-system",
+    "name": "GROVE",
+    "kind": "system",
+    "category": "experimentation",
+    "date": "2026-12-30",
+    "url": "https://github.com/Misaka-N/GROVE",
+    "paper_url": "https://arxiv.org/abs/2612.50156",
+    "summary": "GROVE coordinates coding agents that test alternative solutions to a supplied benchmark task. It records which candidates advance, which need another attempt and what each scored. Finalists can share notes and inspect each other’s work. The TDC adapter requires an independently executed finalist before hidden testing. The NatureBench adapter can send a screening submission to the final model judge.",
+    "evidence": "project",
+    "tags": [
+      "machine-learning",
+      "multi-agent",
+      "experiment-planning",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/Misaka-N/GROVE",
+      "https://github.com/Misaka-N/GROVE/commit/164695ece4f9a5140081fe7b990eb68bae48b123",
+      "https://github.com/Misaka-N/GROVE/commit/e866b2670936718646497b28339242c490dfde29",
+      "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/README.md",
+      "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/run.py",
+      "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/explore.py",
+      "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/screen.py",
+      "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/collaborate.py",
+      "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/naturebench.py",
+      "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/tdc.py",
+      "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/db.py",
+      "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/review_evidence.py",
+      "https://arxiv.org/abs/2612.50156",
+      "https://arxiv.org/pdf/2612.50156v1"
+    ],
+    "related": [
+      "grove"
+    ],
+    "year": 2026,
+    "added_on": "2027-01-02",
+    "checked": "2027-01-02",
+    "status": "Date follows the initial source commit. Inspected revision e866b2670936718646497b28339242c490dfde29 without running it. The project supplies 22 TDC task specifications. Users provide the datasets, NatureBench packages, model access and container environments."
   }
 ]

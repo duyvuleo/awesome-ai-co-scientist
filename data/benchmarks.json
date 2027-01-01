@@ -2354,14 +2354,18 @@
       "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/README.md",
       "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md",
       "https://arxiv.org/abs/2612.40894",
-      "https://arxiv.org/pdf/2612.40894v1"
+      "https://arxiv.org/pdf/2612.40894v1",
+      "https://arxiv.org/pdf/2612.40894v2",
+      "https://arxiv.org/html/2612.40894v2",
+      "https://github.com/JianfengFD/Tycho/blob/834006bcba7875be9a9ab73a36bedf6e740b7c3d/README.md",
+      "https://github.com/JianfengFD/Tycho/blob/834006bcba7875be9a9ab73a36bedf6e740b7c3d/pilot/sky-diagnostics/README.md"
     ],
     "related": [
       "digital-tycho-paper"
     ],
-    "checked": "2026-12-25",
+    "checked": "2027-01-02",
     "added_on": "2026-12-25",
-    "status": "Date refers to the preprint. The public repository lists the entrant kit and documents the hosted evaluation. The assignments, answers and submitted work remain private. No service access was requested or tested."
+    "status": "Date follows the original preprint. Public pilot diagnostics start from reduced measurements. They omit orbit integration and refitting. Reproducing the randomized Newtonian control requires organizer access. No benchmark or verification code was run."
   },
   {
     "id": "svalbard-idea-vault",
@@ -3113,5 +3117,79 @@
     "checked": "2027-01-01",
     "added_on": "2027-01-01",
     "status": "Date follows the initial code and data release. The repository added the single-paper datasets on 7 February 2025. The released --match option accepts substrings. For the documented list input, the default QASA command skips ROUGE-L. Static inspection only."
+  },
+  {
+    "id": "maxwells-final-exam",
+    "name": "Maxwell’s Final Exam",
+    "kind": "benchmark",
+    "date": "2026-12-30",
+    "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam",
+    "paper_url": "https://arxiv.org/abs/2612.50918",
+    "summary": "Provides 40 optics tasks with separate environments for solving and grading. Researchers can test a script or agent, inspect individual physical criteria and regrade saved submissions. Seventeen tasks require records of tool calls captured by the host during the trial. Evaluators must keep tests and reference values out of the solver environment and enforce the study’s token limit separately.",
+    "evidence": "project",
+    "tags": [
+      "optics",
+      "physics",
+      "simulation",
+      "verification",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/wenhaoli051/Maxwells-Final-Exam",
+      "https://github.com/wenhaoli051/Maxwells-Final-Exam/releases/tag/v5.4",
+      "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/README.md",
+      "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Optics40/PROTOCOL.md",
+      "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Optics40/SCORING.md",
+      "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/REPLAY.md",
+      "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/run.py",
+      "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/grade.py",
+      "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Original/tasks/22/tests/grade.py",
+      "https://github.com/wenhaoli051/Maxwells-Final-Exam/releases/tag/case-data-v1",
+      "https://arxiv.org/abs/2612.50918",
+      "https://arxiv.org/pdf/2612.50918v1"
+    ],
+    "related": [
+      "maxwells-final-exam-paper"
+    ],
+    "category": "benchmark",
+    "year": 2026,
+    "added_on": "2027-01-02",
+    "checked": "2027-01-02",
+    "status": "Date follows release v5.4. The scientific runtime is distributed separately from the source archives. The authors report no project-wide license at 11ae107. Only documentation, file listings and selected source code were inspected."
+  },
+  {
+    "id": "autoresearchbench",
+    "name": "AutoResearchBench",
+    "kind": "benchmark",
+    "category": "benchmark",
+    "date": "2026-04-23",
+    "url": "https://github.com/CherYou/AutoResearchBench",
+    "paper_url": "https://arxiv.org/abs/2604.25256",
+    "summary": "The released benchmark covers 600 Deep and 400 Wide literature searches in computer science. Deep requires an exact match, including 60 cases with no matching paper. Wide compares sets of arXiv identifiers. The project documents separate scoring scripts and a correction for mismatched titles in earlier Wide releases. Record the bundle and evaluator revisions when comparing results. Two identifiers can share a title.",
+    "evidence": "project",
+    "tags": [
+      "literature-retrieval",
+      "research-evaluation",
+      "computer-science",
+      "code-available"
+    ],
+    "sources": [
+      "https://github.com/CherYou/AutoResearchBench",
+      "https://github.com/CherYou/AutoResearchBench/blob/683c8aa8a6170f67df6cde96f0157716be85eebe/README.md",
+      "https://github.com/CherYou/AutoResearchBench/tree/683c8aa8a6170f67df6cde96f0157716be85eebe/evaluate",
+      "https://huggingface.co/datasets/AutoResearchBench/AutoResearchBench/tree/dbb4b19d3e1487d14b31a020c2265b6995e07b5e",
+      "https://huggingface.co/datasets/AutoResearchBench/AutoResearchBench/tree/d9681f9290254e4cb8d0e0119c2fc19ae479e95e",
+      "https://huggingface.co/datasets/AutoResearchBench/AutoResearchBench/blob/d9681f9290254e4cb8d0e0119c2fc19ae479e95e/README.md",
+      "https://cheryou.github.io/autoresearchbench.github.io/",
+      "https://arxiv.org/abs/2604.25256",
+      "https://arxiv.org/pdf/2604.25256v2"
+    ],
+    "related": [
+      "autoresearchbench-paper"
+    ],
+    "year": 2026,
+    "added_on": "2027-01-02",
+    "checked": "2027-01-02",
+    "status": "Date follows the addition of the named bundle on Hugging Face. The authors request that users keep questions and answers off the public web. The dataset card lists Apache 2.0 and the project page lists CC BY 4.0. Dataset terms remain unclear. Only documentation and file listings were checked."
   }
 ]

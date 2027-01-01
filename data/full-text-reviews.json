@@ -2181,6 +2181,58 @@
         "innoeval-tool",
         "innoeval-benchmark"
       ]
+    },
+    {
+      "id": "which-ideas-get-tested",
+      "primary_source": "https://arxiv.org/abs/2612.50722",
+      "record_ids": [
+        "which-ideas-get-tested"
+      ]
+    },
+    {
+      "id": "flemingbench",
+      "primary_source": "https://arxiv.org/abs/2612.50532",
+      "record_ids": [
+        "flemingbench"
+      ]
+    },
+    {
+      "id": "rethink",
+      "primary_source": "https://arxiv.org/abs/2612.50127",
+      "record_ids": [
+        "rethink"
+      ]
+    },
+    {
+      "id": "grove",
+      "primary_source": "https://arxiv.org/abs/2612.50156",
+      "record_ids": [
+        "grove",
+        "grove-system"
+      ]
+    },
+    {
+      "id": "maxwells-final-exam-paper",
+      "primary_source": "https://arxiv.org/abs/2612.50918",
+      "record_ids": [
+        "maxwells-final-exam-paper",
+        "maxwells-final-exam"
+      ]
+    },
+    {
+      "id": "brapo",
+      "primary_source": "https://arxiv.org/abs/2611.39790",
+      "record_ids": [
+        "brapo"
+      ]
+    },
+    {
+      "id": "autoresearchbench-paper",
+      "primary_source": "https://arxiv.org/abs/2604.25256",
+      "record_ids": [
+        "autoresearchbench-paper",
+        "autoresearchbench"
+      ]
     }
   ],
   "reviews": [
@@ -9463,14 +9515,14 @@
         "agentic-space-mission-design"
       ],
       "title": "Automated Space Mission Design via Agentic Loops",
-      "version": "arXiv:2612.25639v1, submitted 15 December 2026",
+      "version": "arXiv:2612.25639v2, revised 31 December 2026",
       "reading_status": "full-text",
-      "reviewed": "2026-12-21",
-      "coverage": "Read the complete 21-page AAS 27-589 preprint, including Figures 1–5, Tables 1–7, the three case studies and the policy comparisons. This version has no appendix.",
-      "methods": "Claude Code with Opus 5.5 logged a proposed cause, predicted effect and observed result for each revision. A separate evaluator protected the requirements while the agent could change the planner within case-specific limits. Rendezvous and Earth–Moon transfer each allowed 20 evaluations on 500 fixed Monte Carlo samples, followed by confirmation on 2,000 withheld samples. For eight Europa flybys, the authors allowed ten evaluations and five hours, then rechecked trajectory feasibility, fuel and seven science requirements deterministically.",
-      "evaluation": "The authors report five confirmed submissions in five full-access runs per case. Rendezvous also succeeded in all five runs of preview-guided search. For Earth–Moon transfer, none of five design-only runs passed with the original planner. After the authors supplied the missing Earth oblateness term, one of five search runs and the single rule-based run passed. On Europa, the agent restricted to supplied tools passed all five runs in a mean 1.35 hours, compared with 2.23 hours for full access.",
-      "limitations": "Local analyses did not count against the verification budget. Five runs per agent configuration support descriptive comparisons, and access restrictions differed by case. The Europa simulation kept the remaining tour fixed and omitted impact screening and navigation analysis. Its deterministic recheck provides no evidence of flight robustness. The authors did not test the causal explanations independently.",
-      "availability": "The paper specifies the workspace, evaluator interface and edit permissions and links the reference trajectory. A public release of the complete planner, evaluator and session logs was unverified.",
+      "reviewed": "2027-01-02",
+      "coverage": "Read all 20 pages of the revised AAS 27-589 preprint, including Figures 1–5, Tables 1–6 and all three case studies. There is no appendix. Compared the text and results table with v1. The revision drops the workspace table, describes the setup in prose and clarifies which runs changed the solver.",
+      "methods": "Claude Code with Opus 5.5 logged a proposed cause, predicted effect and observed result for each revision. The evaluator protected the requirements while the agent could alter the planner within case-specific limits. For rendezvous and Earth–Moon transfer, a fixed correction rule still used the current planning model. Each case allowed 20 evaluations on 500 fixed Monte Carlo samples, with confirmation on 2,000 withheld samples. For eight Europa flybys, agents had ten evaluations and five hours. The authors rechecked feasibility, fuel and seven science requirements deterministically.",
+      "evaluation": "The authors report five confirmed submissions in five full-access runs per case. Preview-guided search also succeeded in all five rendezvous runs. For Earth–Moon transfer, none of five design-only runs passed with the original planner. After the authors supplied the missing Earth oblateness term, one of five search runs and the single rule-based run passed. On Europa, three full-access runs modified or replaced the solver and two changed its starting point. The agent using only the supplied tools passed all five runs in a mean 1.35 hours, compared with 2.23 hours for full access.",
+      "limitations": "The Earth–Moon planner deliberately omitted a force term. The design-only runs stopped after two to four evaluations, and local previews did not count against the verification budget. Five runs per agent configuration support descriptive comparisons. The Europa simulation kept the remaining tour fixed and omitted impact screening and navigation analysis. Its deterministic recheck provides no evidence of flight robustness. The authors did not test the causal explanations independently.",
+      "availability": "The manuscript describes the workspace and links the reference trajectory. The author’s public repository list and the paper did not establish a release of the complete planner, evaluator and session logs.",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.25639",
@@ -9496,8 +9548,34 @@
           "url": "https://www.space-flight.org/docs/2027_winter/2027_winter.html",
           "label": "AAS Space Flight Mechanics Committee",
           "locator": "37th meeting, New Orleans, 17–21 January 2027"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.25639v2",
+          "label": "Revised manuscript",
+          "locator": "Page 1 identifies AAS 27-589 as a preprint. Pages 2–11, Figure 1 and Tables 1–4 describe edit permissions, dynamics and verification. Pages 12–19, Figures 2–5 and Tables 5–6 cover the trials, solver changes, policy comparisons and limits"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.25639v2",
+          "label": "Revised HTML",
+          "locator": "Case Study 3 links the reference trajectory and identifies omitted checks. Experimental Setup describes the workspace. Table 6 reports policy outcomes and timings"
+        },
+        {
+          "url": "https://yujitakubo.com/publication.html",
+          "label": "First author’s publication list",
+          "locator": "Conference Papers links the title to arXiv and the 37th meeting. Journal Articles lists the same title under review at Acta Astronautica"
+        },
+        {
+          "url": "https://yujitakubo.com/",
+          "label": "First author’s website",
+          "locator": "Profile links to the author’s GitHub account"
+        },
+        {
+          "url": "https://github.com/UzTak?tab=repositories",
+          "label": "Author repository listing",
+          "locator": "Public project names and descriptions checked for a release of the three-case workflow"
         }
-      ]
+      ],
+      "reviewer_check": "The outcome rows in v1 Table 7 and v2 Table 6 match. The 20 successful rendezvous runs and seven successful Earth–Moon runs account for all 27 submissions confirmed on withheld Monte Carlo samples. The ten successful Europa submissions had a separate deterministic check."
     },
     {
       "id": "paperanchor",
@@ -10652,14 +10730,14 @@
         "digital-tycho"
       ],
       "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
-      "version": "arXiv:2612.40894v1, submitted 22 December 2026",
+      "version": "arXiv:2612.40894v2, revised 31 December 2026",
       "reading_status": "partial",
-      "reviewed": "2026-12-25",
-      "coverage": "Reviewed all eight pages of the main paper, including Figures 1–5 and Table 1, and the project and validation guides. The paper cites supplementary sections S1–S4 that were absent from the manuscript. The evaluation archive is restricted.",
-      "methods": "From a rotating planet, agents choose observation times, sites, directions and magnification. In one example, a change in sampling time separates four orbital periods that daily observations could confuse. A human-guided Codex agent revised five submissions on ten fixed systems using aggregate score feedback. In a separate evaluation each team received three draws from a pool of 150 systems. Each draw combined six blind systems with four that supplied either the masses or the law along with the inventory. Blind and partially specified groups each contributed half the score.",
-      "evaluation": "The fixed study rose from 79 to 97 points, with seven of eight hidden force families recovered. In the randomized evaluation, three-draw means ranged from 17.84 to 87.45 out of 100 across 19 configurations. The authors reconstructed 32 passes on 456 assignments requiring a force law. In a separate pool-wide check, the Newtonian rule without images earned 24.15 of 27.92 possible numerical force points. Fifteen of 16 configurations with no family credit earned between 22.02 and 25.49 points for numerical agreement.",
-      "limitations": "The Newtonian reference averages over the full pool. It cannot provide a paired comparison with individual agents. Configurations differ in their draws, software, instructions and computational resources. Small score gaps cannot establish a model ranking. The family test has finite precision, and changes in force and mass can compensate for one another. The one-year calibration does not establish accuracy over the full 1,000-year simulations.",
-      "availability": "The repository lists a participant archive with client software, offline practice systems and scoring documentation. Its validation directory documents the separate Earth and Moon calibration. The public demonstration differs from both offline practice and scored draws. The authors retain the scored systems and evaluation archive. No code was executed and no data were downloaded.",
+      "reviewed": "2027-01-02",
+      "coverage": "Read the 17-page revision, including Figures 1–5, Table 1 and the data statement. Inspected the public pilot and participant guides at 834006b. Supplementary Sections S1–S6 remain unavailable. The randomized evaluation archive is restricted.",
+      "methods": "Agents choose where and when to point a simulated telescope and combine the pointing with the resulting image. In the fixed pilot, four orbital periods fit daily observations. Two visits at fractional days distinguished them. A human-guided agent made five submissions on the same ten systems, using score feedback to revise its answers. In the randomized comparison, each configuration drew ten systems three times without intermediate grades. Blind and partially specified groups each counted for half the grade.",
+      "evaluation": "The fixed pilot score rose from 79 to 97. Seven of eight hidden force families matched in the final submission. Across 19 configurations, three-draw means ranged from 17.84 to 87.45. The authors inferred 32 family matches in 456 assignments requiring a law. Fifteen of the 16 configurations without a family match earned 22.02 to 25.49 of 27.92 numerical force points. A Newtonian rule using no images averaged 24.15 points on that component across the pool.",
+      "limitations": "In two pilot systems a change in the absolute gravitational scale could offset a change in the law at every observable position. Additional images cannot resolve that ambiguity without an independent constraint. In another comparison the authors held parameters fixed, leaving open whether the difference survives refitting. The Newtonian control averages over the pool, while each agent received a different sample. The grade measures final answers and cannot establish whether agents selected the most informative observations.",
+      "availability": "The authors link a public archive of reduced diagnostics for the retired pilot. Its guide says verification starts from existing fits and measurements. The scored systems and individual assignments remain restricted. No data were downloaded and no code was run.",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.40894",
@@ -10685,6 +10763,26 @@
           "url": "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md",
           "label": "Orbital calibration documentation",
           "locator": "One-year forward comparison with JPL DE440s, interpretation of position residuals and scope"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.40894v2",
+          "label": "Revised paper",
+          "locator": "Sections 3.2–3.6 and Figures 3–4 distinguish sampling, shared parameters and observational equivalence. Sections 4–6 and Table 1 report scores, the Newtonian control and the limits of the observations. Page 15 describes access."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.40894v2",
+          "label": "Revised text",
+          "locator": "Equations 6–8 and the data statement linking reference 25 to the retired pilot."
+        },
+        {
+          "url": "https://github.com/JianfengFD/Tycho/blob/834006bcba7875be9a9ab73a36bedf6e740b7c3d/README.md",
+          "label": "Participant guide",
+          "locator": "Offline practice, three scored draws and the leaderboard at the revision cited in the paper."
+        },
+        {
+          "url": "https://github.com/JianfengFD/Tycho/blob/834006bcba7875be9a9ab73a36bedf6e740b7c3d/pilot/sky-diagnostics/README.md",
+          "label": "Retired pilot diagnostics",
+          "locator": "Scope of the verification script and the comparison of four candidate orbital periods in sky K."
         }
       ]
     },
@@ -13318,6 +13416,385 @@
           "url": "https://github.com/zjunlp/InnoEval/blob/c476782960b0cbd78f65743e226941d7c70380d5/innoeval/pipeline/group_evaluation.py",
           "label": "Four-way ranking",
           "locator": "Lines 981–1003 set the label order. Lines 769–891 sort by decision, pass the ordered summaries to both models and score the first place, exact ranking and normalized longest common subsequence. Lines 491–523 and 568–617 preserve the input order and define defaults. Lines 918–922 and 1016–1048 handle exceptions and exclude failed groups"
+        }
+      ]
+    },
+    {
+      "id": "which-ideas-get-tested",
+      "primary_source": "https://arxiv.org/abs/2612.50722",
+      "record_ids": [
+        "which-ideas-get-tested"
+      ],
+      "title": "Which Research Ideas Get Tested? Evidence from 98 NLP Proposals and 43 Project Reports",
+      "version": "arXiv:2612.50722v1, submitted 31 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2027-01-02",
+      "coverage": "Read all 11 pages, including both figures, Tables 1–8 and Appendices A–C on document matching, exact calculations, alternative coding and the plan register. Checked the original study descriptions without downloading its research archive.",
+      "methods": "The authors linked 43 project reports to an original pool of 49 human proposals and 49 model-ranked AI proposals. They assigned each plan one intervention and one target outcome. A direct test must implement the intervention, include the intended comparison and measure the target, regardless of the sign of the result. Two AI-assisted coding passes used different information and different thresholds. For a reference distribution, the authors sampled without replacement within each source using exact counts.",
+      "evaluation": "Of 43 reports, 35 tested the intended comparison, six used a proxy and two changed the question. The 35 direct tests covered 31 distinct comparisons. For example, one report used a model to assess whether two programs behaved alike and another checked compilation and runtime. Neither tested whether the programs returned the intended outputs. The two reports therefore left the same question unanswered. Counting only interventions instead of intervention and outcome together raised coverage from 31 of 71 to 19 of 24.",
+      "limitations": "With one focal comparison per report, even 43 distinct tests would leave 28 comparisons uncovered. Varying disputed labels across both coding passes gave coverage from 34.7% to 48.5%. This range excludes errors shared by both passes. The sampling comparison omits preferences, assignment constraints and noncompletion. Missing reports cannot establish rejection, and repeated tests may be useful replications.",
+      "availability": "The manuscript identifies the source archive and the snapshot date. Table 8 lists each assignment and outcome code. The study does not release a new agent or independent experiment.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50722",
+          "label": "Submission history",
+          "locator": "Title, submission and revision dates and author comments"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.50722v1",
+          "label": "Versioned manuscript",
+          "locator": "Sections 3–5, Figures 1–2 and Tables 1–3 define coverage and fixed-count sampling. Appendices A–C and Tables 4–8 give linkage checks, disputed assignments and report-level evidence. Table 6 identifies the two code-generation proxies."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.50722v1",
+          "label": "Article text",
+          "locator": "Sections 5.3–5.4 and Appendix B distinguish sensitivity to coding from bounds on favorable outcomes."
+        },
+        {
+          "url": "https://github.com/NoviScl/AI-Researcher",
+          "label": "Original study archive",
+          "locator": "README sections on the ideation and execution studies describe the two linked releases."
+        },
+        {
+          "url": "https://iclr.cc/virtual/2026/poster/10010564",
+          "label": "Original follow-up study",
+          "locator": "ICLR 2026 record for the study of human implementation of AI and human ideas."
+        }
+      ],
+      "reviewer_check": "Counting the 98 plan identifiers in Table 8 gives 37 comparisons with reports and 31 with a direct test. For each comparison, multiplying the two source-specific probabilities of missing it and subtracting from one gives its inclusion probability. Summing those probabilities gives 36.68 for 24 AI and 19 human reports and 30.70 for 20 AI and 15 human direct tests. This checks the authors’ arithmetic while taking their coding as given."
+    },
+    {
+      "id": "flemingbench",
+      "primary_source": "https://arxiv.org/abs/2612.50532",
+      "record_ids": [
+        "flemingbench"
+      ],
+      "title": "FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?",
+      "version": "arXiv:2612.50532v1, submitted 31 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2027-01-02",
+      "coverage": "Read all 21 pages, including Figures 1–6, Tables 1–8 with both parts of Table 2, and Appendices A–E. Checked the arXiv history and links in the PDF and HTML. No benchmark data were downloaded or agents run.",
+      "methods": "The authors vary four hidden mechanisms and a control in each of seven simulation families. Eight agents run the 28 mechanism variants under four levels of guidance. Replay with each mechanism disabled checks whether it changed any observation. After each run, a copy of the agent explains the record without tools. GPT-6 Sol scores the explanation at zero, half or full credit. Separately, seven agents assess observations at 140 simulation handoffs and six resume the 56 cases with hidden mechanisms without seeing those assessments.",
+      "evaluation": "With task instructions alone, GPT-6.3 Astra completed the assigned task in all 84 runs and earned 32.1% of the explanation credit. In a separate comparison under Standard instructions, the authors gave both Astra agents identical records and remaining budgets. Across 56 handoffs GPT-6.3 Astra earned 66.1% and GPT-6 Astra earned 33.0%. On the 21 cases where separate copies selected the same annotated anomalies, the scores were 69.0% and 33.3%. Two humans checked 98 final explanations sampled from Task-only and Standard. The default judge agreed with them on 99.0% and 96.9%, respectively.",
+      "limitations": "The miss rate is one minus mean explanation credit. It cannot estimate the share of real scientific discoveries lost. A changed observation need not be a recognizable clue, and the final question explicitly asks about a possible mechanism. Four agents had three runs per configuration and four had one. Three task families changed instructions beyond the reminder in Standard. The most detailed guidance suggests experiments. The comparison at shared handoffs leaves experiment choice and interpretation entangled.",
+      "reviewer_check": "Averaging the eight displayed agent scores in Figure 3 with equal weight gives 13.99% for Task-only and 57.89% for General + Procedure. The same calculation for task completion gives 79.2% and 72.9%. These are checks of the published aggregates only.",
+      "availability": "Appendices A–D describe tasks, prompts, sample rubrics and handoff labels. The authors cite source environments. Neither the arXiv record nor the manuscript identifies a public FlemingBench task collection or scorer.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50532",
+          "label": "arXiv record",
+          "locator": "Title, author list, submission history and comments confirming 21 pages and six figures"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.50532v1",
+          "label": "Full paper",
+          "locator": "Sections 3–4 and Figures 1–4 define the simulations, replay and full runs. Tables 1, 2A, 2B and 3 distinguish scoring, handoffs and judge agreement. Section 5 discusses transfer. Appendices A–D and Tables 4–6 cover solvability, rubrics, sampling, costs, prompts and case selection. Appendix E, Tables 7–8 and Figures 5–6 separate virtual interviews and TrainCheck from the main simulations"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.50532v1",
+          "label": "Author citations",
+          "locator": "Sections 3.2 and A.1 identify source environments. The starter kit linked for train dispatch supplies one task family"
+        }
+      ]
+    },
+    {
+      "id": "rethink",
+      "primary_source": "https://arxiv.org/abs/2612.50127",
+      "record_ids": [
+        "rethink"
+      ],
+      "title": "ReThink: Hierarchical Recurrent Thinking for Autonomous Research",
+      "version": "arXiv:2612.50127v1, submitted 31 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2027-01-02",
+      "coverage": "Read all 20 pages, including Figures 1–8, Tables 1–4, the disclosures, references and Appendices A–G. Checked the arXiv record and the manuscript’s software links. No experiments were run.",
+      "methods": "The agent keeps separate memories for the direction, question, hypothesis, mechanism and technique. It tests a proposal and combines the development score change, a model judge’s assessment of what the experiment taught and a penalty for elapsed time. Every decision on the path receives that reward. Mean reward across completed paths guides which decisions to reuse. A separate diagnosis works back from the implementation, picks an unresolved issue and rebuilds that part of the plan and everything downstream.",
+      "evaluation": "On ten AI4AI-Bench tasks, each worker had one H200, three hours to explore and up to 12 hours for final training. The test evaluator scored only the final submission. With DeepSeek-V4.1-Flash-1017, ReThink averaged 0.173 versus 0.153 for Arbor and 0.100 for the initial algorithms. It also led Arbor and Codex on average with Kimi-K3.1-Pro and GPT-6.2 Sol. On three selected MLS-Bench-Lite tasks, starting with memories from AI4AI-Bench improved the mean score by 7.66 points on a 100-point scale over empty memory.",
+      "limitations": "Sharing a reward across decisions leaves their individual effects unresolved. In the preference optimization case, the agent reframed the question after examining a discarded branch. The revised run also trained longer, so its higher best-checkpoint accuracy cannot isolate the effect of the new method. The 20-round ablations track development performance. A round can test several branches, and equal round counts can entail different numbers of executions and tokens. The authors give no uncertainty intervals for the main comparison.",
+      "availability": "The manuscript describes the controller, reward and settings. Its GitHub links identify baselines. I could not verify a public implementation of ReThink.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50127",
+          "label": "arXiv record",
+          "locator": "Title, authors, comments and sole submission dated 31 December 2026 at 09:33:11 UTC"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.50127v1",
+          "label": "Full manuscript",
+          "locator": "Page 1 gives the footer date. Figures 1–2, Section 3 and Equations 6–7 distinguish diagnosis from shared rewards. Section 4, Tables 1–4 and Figures 3–5 distinguish final scores, development curves and memory transfer. Pages 10–12 list the cited software. Appendices A–D specify the procedure, budgets and metrics. Appendices E–G and Figures 6–8 cover the case studies, restarts and limitations"
+        }
+      ]
+    },
+    {
+      "id": "grove",
+      "primary_source": "https://arxiv.org/abs/2612.50156",
+      "record_ids": [
+        "grove",
+        "grove-system"
+      ],
+      "title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+      "version": "arXiv:2612.50156v1, submitted 31 December 2026",
+      "reading_status": "full-text",
+      "reviewed": "2027-01-02",
+      "coverage": "Read all 19 pages, including Figures 1–12, Tables 1–7, references and Appendices A–E. Checked the initial source commit, then inspected the guide, controller, three stages, database and benchmark selection logic at e866b26. The review did not run project code or retrieve benchmark data.",
+      "methods": "An agent separates design choices such as input representation and model architecture. For each choice it proposes alternatives while excluding earlier mechanisms, then combines compatible choices into groups. After each round, a selector uses scores and execution histories to pause, retry or discard candidates. It can add alternatives suggested by observed failures. Screening first compares methods within groups and then across groups. Four finalists share notes and read each other’s work while retaining their original approaches.",
+      "evaluation": "The authors ran each configuration three times per task with one RTX A6000 and a four-hour research budget per run. GROVE led on 14 of 22 TDC-ADMET tasks across all configurations. Selection used mean validation scores over five splits before a final test with held-out labels. Across 66 runs, candidates without a first-step score supplied 16.67% of winners. On ten NatureBench Lite tasks, the authors took the median relative gain over published references within each run and then averaged those medians. GROVE scored 0.1789 versus 0.1222 for CORAL. Both used DeepSeek-V4-Flash-0731. GROVE had the highest mean gain on two of those ten tasks.",
+      "limitations": "NatureBench Lite allowed repeated feedback from the evaluator. DeepSeek-V4-Flash-0731 judged the highest-scoring submission for validity. Invalid or unscored results received −1, so the aggregate reflects both completion and score quality. The time budget allowed different token counts, and the NatureBench adapter pauses the research clock during official scoring. In the inspected TDC code, only independently executed collaboration submissions qualify for hidden testing. The NatureBench adapter considers successful attempts from any stage, so even a screening submission can reach review.",
+      "reviewer_check": "At the precision shown in Table 1, GROVE leads the other DeepSeek-V4-Flash-0731 agents outright on 17 tasks and ties PI-Autoresearch on solubility at 0.735 mean absolute error. The displayed means support 18 first or joint first places. The 46.4% comparison in Table 2 comes from dividing the two reported median gains, 0.1789 and 0.1222, then subtracting one.",
+      "availability": "The authors link Misaka-N/GROVE. The repository provides the controller, prompts, adapters and TDC task descriptions. Running GROVE requires separate data, a container runtime and model access. NatureBench runs also require upstream task packages.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50156",
+          "label": "arXiv record",
+          "locator": "Title, authors, repository link and v1 submission on 31 December 2026 at 09:57:09 UTC"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.50156v1",
+          "label": "GROVE v1",
+          "locator": "Sections 3–4 and Figure 3 describe the search. Sections 5.1–5.6, Figures 4–8, Tables 1–2 and the limitations on page 9 cover results and costs. Appendix A explains Figures 1–2. Appendices B–C, Equations 13–15 and Tables 3–7 specify tasks, selection, scoring and averaging. Appendices D–E and Figures 9–12 cover collaboration, recovery, diversity, example runs and model use"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/commit/164695ece4f9a5140081fe7b990eb68bae48b123",
+          "label": "Initial source commit",
+          "locator": "Commit date and additions of the controller and screening code"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/README.md",
+          "label": "Project guide at e866b26",
+          "locator": "Requirements, Benchmark Data Preparation, Configuration, Submission & Evaluation Protocol and Outputs"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/run.py",
+          "label": "Controller",
+          "locator": "run and main handle configuration, resumption, stage deadlines and finalization"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/explore.py",
+          "label": "Exploration",
+          "locator": "validate_dimensions, run and sample check the audit, carry proposals into later steps and group candidates"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/screen.py",
+          "label": "Screening",
+          "locator": "validate_decision, execute_batch, select, replenish, scope_loop and run govern retries, additions and advancement"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/collaborate.py",
+          "label": "Collaboration",
+          "locator": "run and worker promote selected attempts, exchange notes and check for independently executed submissions"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/naturebench.py",
+          "label": "NatureBench adapter",
+          "locator": "prepare_task, evaluate and finalize require upstream tasks, pause the research clock for scoring and send the highest score to review"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/tdc.py",
+          "label": "TDC adapter",
+          "locator": "prompt_protocol, best_collaboration and finalize limit hidden testing to independently executed collaboration submissions"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/db.py",
+          "label": "Run database",
+          "locator": "SCHEMA and DB.best store branch histories and select from successful scored attempts across stages"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/review_evidence.py",
+          "label": "Review evidence",
+          "locator": "peer_reads, build_trace and excerpt describe the scope of recorded branch history, observed peer reads and omissions"
+        }
+      ]
+    },
+    {
+      "id": "maxwells-final-exam-paper",
+      "primary_source": "https://arxiv.org/abs/2612.50918",
+      "record_ids": [
+        "maxwells-final-exam-paper",
+        "maxwells-final-exam"
+      ],
+      "title": "Capabilities and limits of AI agents in optical research",
+      "version": "arXiv:2612.50918v1, submitted 31 December 2026",
+      "reading_status": "partial",
+      "reviewed": "2027-01-02",
+      "coverage": "Read all 32 pages, including Methods and Figures 1–5. The PDF has no attached tables or appendices. Supplementary Note 2 and the cited supplementary tables were unavailable through arXiv and the public project. Inspected the v5.4 release description, project guides, three case studies and selected runner and grader code at 11ae107. No trial data, runtime or case archives were downloaded. No code was run.",
+      "methods": "Experts selected 40 problems from published studies across eight areas of optics. Agents had a nominal three hours and 45 million combined tokens on eight CPU cores with 16 GiB of memory. Eight systems used Codex and two used Claude Code. Graders checked the frozen files separately. The authors counted one final binary decision per system and task and compared continuous measures of quality on ten tasks with comparable scores.",
+      "evaluation": "The authors report that GPT-6.2 Astra passed 24 of 40 tasks and that all ten systems failed 11 tasks. Across systems, 45.0% of attempts passed on four system optimization tasks and 15.7% on seven physical modelling tasks. For the edge detector in Task 14, the grader’s calculation for Astra’s design came within 5.5% of the ideal image. Astra submitted a field from a coarse simulation that differed from the recalculation by 38.1%, exceeding the 10% limit.",
+      "limitations": "Pilot results influenced task selection. The experiment compares deployed systems with different tools and reasoning settings, with no estimate of variation across repeated attempts. For Task 15 the nominal and tolerance tests use different field and pupil sampling, so the change in lens rankings cannot be attributed solely to manufacturing errors. The reported 9.2-fold difference for the Task 22 fibre concerns simulated decay over time at a fixed wavevector. It does not measure loss per unit length in a fabricated fibre. Cost estimates omit earlier superseded attempts and infrastructure. Eight trials have usage flags.",
+      "reviewer_check": "The ten counts in Figure 3a sum to 87 passes. Figure 4b assigns 36 failures to physical consistency, 27 to unverified simulations and 17 to convergence or robustness. The resulting 80 failures among 167 attempts meeting their main target give 47.9%. Counting reversals in the Task 15 case study’s eight paired rankings gives 15 of 28 pairs. These checks use the published figures and case table only.",
+      "availability": "The project lists specifications and graders for all 40 tasks, trial summaries, review notes and scripts for recomputing aggregate scores. Four selected submissions are listed separately for Tasks 14, 15 and 22. The summaries alone cannot replay the original trials. Task 10 can require expert review of the simulation method.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50918",
+          "label": "arXiv record",
+          "locator": "Submission history and Comments link to the authors’ benchmark"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.50918v1",
+          "label": "Full paper",
+          "locator": "Pages 4–11 and Figures 1–3 cover tasks, grading and results. Pages 12–18 and Figures 4–5 cover failures, design rankings and costs. Methods on pages 19–28 describe selection, fibre simulations, scoring, paired comparisons and resource accounting. Page 28 links the code"
+        },
+        {
+          "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam/releases/tag/v5.4",
+          "label": "Benchmark release",
+          "locator": "The 30 December 2026 release aligns task numbers with the paper and describes the separate scientific runtime"
+        },
+        {
+          "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/README.md",
+          "label": "Project guide",
+          "locator": "Evaluation Protocol, Getting Started, Reproducibility and Citation & License cover the harnesses, solver isolation, token limits, missing archives and terms"
+        },
+        {
+          "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Optics40/PROTOCOL.md",
+          "label": "Evaluation protocol",
+          "locator": "Scoring and Submission status distinguish effective decisions from missing files and replacement runs. Resources and usage identifies four resumed trials and eight usage flags. Data index defines the published summaries"
+        },
+        {
+          "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Optics40/SCORING.md",
+          "label": "Scoring guide",
+          "locator": "Rows 1–40 give selected physical criteria. Verifying reported scores describes reviews for Tasks 9, 12 and 21"
+        },
+        {
+          "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/REPLAY.md",
+          "label": "Independent grading",
+          "locator": "Sections 2–4 distinguish program replay, files and host evidence, and identify when grading must remain unresolved"
+        },
+        {
+          "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/run.py",
+          "label": "Trial runner",
+          "locator": "Trial.verify stops the solver, captures files, attaches required evidence and calls the grader. Trial.run compares its result with the Harbor reward"
+        },
+        {
+          "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/grade.py",
+          "label": "Grading entry point",
+          "locator": "main checks required files and evidence. grade selects the replay procedure"
+        },
+        {
+          "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Original/tasks/22/tests/grade.py",
+          "label": "Fibre verifier",
+          "locator": "numeric checks localization, convergence and the control without winding. evaluate combines the physical, solver and theoretical checks"
+        },
+        {
+          "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/case-studies/task14.md",
+          "label": "Edge detection",
+          "locator": "The Astra submission compares image and complex field errors and explains which simulation output the agent submitted"
+        },
+        {
+          "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/case-studies/task15.md",
+          "label": "Lens tolerances",
+          "locator": "Reading the plates lists the eight paired ranks. Why the two rankings differ specifies the sampling grids and the missing optical trace"
+        },
+        {
+          "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/case-studies/task22.md",
+          "label": "Fibre comparisons",
+          "locator": "Three measurements on the submitted design separates fixed-wavevector temporal decay from the single-time energy comparison"
+        },
+        {
+          "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam/releases/tag/case-data-v1",
+          "label": "Case archive listing",
+          "locator": "The release lists four selected submissions across three tasks, distributed separately"
+        }
+      ]
+    },
+    {
+      "id": "brapo",
+      "primary_source": "https://arxiv.org/abs/2611.39790",
+      "record_ids": [
+        "brapo"
+      ],
+      "title": "BRAPO: Alternating Belief Refinement and Program Optimization for Autonomous Research Agents",
+      "version": "arXiv:2611.39790v2, revised 31 December 2026",
+      "reading_status": "partial",
+      "reviewed": "2027-01-02",
+      "coverage": "Read the complete available 11-page v2 PDF, including Algorithm 1, Figures 1–4, Tables 1–3 and the limitations. The arXiv comment describes 20 pages including appendices. No appendices appeared in the PDF or HTML, and the ancillary listing was unavailable.",
+      "methods": "Three agents using GLM-5.3-Flash predict outcomes before seeing results. Each round reserves one pilot for a diagnostic that separates competing predictions and three for potential improvements, including a novel alternative. After the pilots, the agents revise their explanations and predict full results. The system selects one program by expected improvement. Ten full evaluations include the initial program. The comparison uses route planning, MaxSAT, locomotion control and language modeling.",
+      "evaluation": "The authors report that pilot and full changes agreed in direction 69% of the time. With ten full evaluations on MaxSAT, BRAPO averaged 0.837 across three runs against 0.817 for direct screening with the same pilot budget. On the enwik8 language task, where lower is better, the respective scores were 1.484 and 1.574. The comparison matching evaluation compute gave methods without pilots 13 to 18 full evaluations, depending on the task.",
+      "limitations": "Matching the compute used for experiments leaves differences in language model inference. All three agents use the same model. The authors tested individual components only on route planning and MaxSAT. Better forecasts for selected programs cannot establish that an explanation is causally correct. Three runs per task leave small differences uncertain.",
+      "availability": "Algorithm 1 describes the search policy. The paper identifies an external novelty classifier. No official implementation or comprehensive run archive was verified.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.39790",
+          "label": "Submission history",
+          "locator": "Title, submission and revision dates and author comments"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.39790v2",
+          "label": "Versioned manuscript",
+          "locator": "Sections 3–4, Algorithm 1 and Table 1 specify the four pilots and choice rule. Table 2 separates equal counts from equal evaluation compute. Figure 4 and Table 3 cover forecast quality and ablations. Page 9 describes inference overhead."
+        },
+        {
+          "url": "https://arxiv.org/html/2611.39790v2",
+          "label": "Versioned article text",
+          "locator": "Section 4.3 compares explicit hypotheses and screening. Limitations and references follow the conclusion."
+        }
+      ]
+    },
+    {
+      "id": "autoresearchbench-paper",
+      "primary_source": "https://arxiv.org/abs/2604.25256",
+      "record_ids": [
+        "autoresearchbench-paper",
+        "autoresearchbench"
+      ],
+      "title": "AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery",
+      "version": "arXiv:2604.25256v2, revised 22 December 2026 after the 28 April submission",
+      "reading_status": "full-text",
+      "reviewed": "2027-01-02",
+      "coverage": "Read all 30 pages of arXiv v2 including Figures 1–15, Tables 1–14 and Appendices A–G. Checked the NeurIPS poster listing, project documentation, GitHub and Hugging Face file lists and the specific FrontierScholar evaluation that cites this paper. The conference manuscript was inaccessible. No benchmark data were downloaded or code run.",
+      "methods": "Annotators combine full-text and citation clues for Deep questions. They screen out simple searches, cases solved by either of two test agents and cases a human can solve in ten minutes. For Wide, the authors extract shared criteria from papers, expand the candidate pool, require two of three model votes and have experts audit about half the accepted pairs. The main comparison gives 13 models a ReAct loop with up to 30 turns. DeepXiv returns papers and a helper model summarizes excerpts. Deep scores exact matches and Wide averages the intersection divided by the union of the predicted and reference sets for each question.",
+      "evaluation": "The main Deep evaluation used 618 questions, with 617 completed runs for Qwen3.5-397B-A17B. Three separate end-to-end systems were tested on samples of 50 questions. The main Wide evaluation used 3,692 reference answers across 400 questions. The authors expanded the total to 4,189 for the public release. In a separate three-trial study with the updated references, Gemini 3.1 Pro averaged 9.51% intersection over union, GPT-5.4 averaged 6.52% and Claude Opus 4.6 averaged 4.32%.",
+      "limitations": "The authors deliberately selected difficult computer science searches. The web comparison drops timeouts and the reasoning comparison changes the Deep question pool. Wide references can still omit valid answers. Appendix E.3 reports that 96% of sampled extra predictions violated a constraint but gives no audit sample size. FrontierScholar later tested only the 400 Wide questions from this benchmark. Its authors added papers returned by five systems after a separate model vote. That changed their agent’s mean intersection over union from 13.71% to 52.42% for the same predictions. The pooled labels differ from the benchmark authors’ update.",
+      "reviewer_check": "The 58 exact matches in Appendix E.2 give 9.39% on 618 queries. The final Deep release has 60 questions with no answer out of 600, so returning an empty set throughout would earn 10% under Equation 1. The two percentages use different question pools. This arithmetic cannot rank the model against that strategy on the released questions.",
+      "availability": "The authors link a repository with inference and evaluation scripts. Its dataset link resolves to the AutoResearchBench organization on Hugging Face. The 23 December revision lists an obfuscated bundle. The guide describes title alignment for the April and October versions. The dataset card asks users to avoid reposting plaintext and labels the data Apache 2.0, while the project page says CC BY 4.0.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2604.25256",
+          "label": "arXiv record",
+          "locator": "Submission history, author list and link to the official code"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2604.25256v2",
+          "label": "Full paper",
+          "locator": "Sections 2–3, Figures 1–4, Equations 1–2 and Tables 1–4 define construction, scores and comparisons. Appendices A–D, Figures 5–9 and Tables 5–7 cover scope, release changes and audits. Appendix E and Tables 8–13 give agent settings, denominators and uncertainty. Appendices F–G, Table 14 and Figures 10–15 cover errors, prompts, a search example and model use"
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/poster/139663",
+          "label": "NeurIPS 2026 poster listing",
+          "locator": "SciResearchBench title, authors, abstract reporting the same two scores and Project Page link to CherYou/AutoResearchBench"
+        },
+        {
+          "url": "https://github.com/CherYou/AutoResearchBench/blob/683c8aa8a6170f67df6cde96f0157716be85eebe/README.md",
+          "label": "Repository guide",
+          "locator": "Repository Map, Quick Start, Benchmark Data and License at 683c8aa describe retrieval, evaluation and repairs to earlier Wide releases"
+        },
+        {
+          "url": "https://github.com/CherYou/AutoResearchBench/tree/683c8aa8a6170f67df6cde96f0157716be85eebe/evaluate",
+          "label": "Evaluation directory",
+          "locator": "Revision 683c8aa lists separate Deep and Wide scripts and an evaluation launcher"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AutoResearchBench/AutoResearchBench/tree/dbb4b19d3e1487d14b31a020c2265b6995e07b5e",
+          "label": "April bundle listing",
+          "locator": "Revision dbb4b19 on 23 April 2026 adds the bundle under the AutoResearchBench name"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AutoResearchBench/AutoResearchBench/tree/d9681f9290254e4cb8d0e0119c2fc19ae479e95e",
+          "label": "December bundle listing",
+          "locator": "Revision d9681f9 on 23 December 2026 records a correction to the alignment of identifiers and titles"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AutoResearchBench/AutoResearchBench/blob/d9681f9290254e4cb8d0e0119c2fc19ae479e95e/README.md",
+          "label": "Dataset card",
+          "locator": "License field, redistribution request, repository links and paper citation at d9681f9"
+        },
+        {
+          "url": "https://cheryou.github.io/autoresearchbench.github.io/",
+          "label": "Author project page",
+          "locator": "Dataset & Code describes the two test sets and labels the dataset CC BY 4.0"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.48820v1",
+          "label": "FrontierScholar evaluation",
+          "locator": "Section 2.2.1, Figure 4, the methods for relevance re-evaluation and Extended Data Table 2 document the 400 Wide questions, additional judgments and original versus pooled scores. The bibliography identifies arXiv:2604.25256"
         }
       ]
     }

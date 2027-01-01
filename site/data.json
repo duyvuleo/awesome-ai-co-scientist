@@ -1,14 +1,159 @@
 {
   "schema_version": 1,
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "repository": "https://github.com/duyvuleo/awesome-ai-co-scientist",
   "counts": {
-    "paper": 247,
-    "system": 37,
+    "paper": 254,
+    "system": 38,
     "tool": 60,
-    "benchmark": 101
+    "benchmark": 103
   },
   "works": [
+    {
+      "id": "maxwells-final-exam-paper",
+      "name": "Capabilities and limits of AI agents in optical research",
+      "date": "2026-12-31",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "Maxwell’s Final Exam tests ten agent systems on 40 computational optics problems. Separate grading programs replay programs, reanalyse simulations or rebuild devices from submitted designs. Of 167 attempts that met the main optical target, 80 failed further checks for physical consistency, simulation evidence or numerical reliability. Only 87 of 400 attempts passed every requirement. The authors retained one result per system and task.",
+      "entry_ids": [
+        "maxwells-final-exam-paper",
+        "maxwells-final-exam"
+      ],
+      "themes": [
+        "optics",
+        "physics",
+        "simulation",
+        "verification"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2027-01-02"
+    },
+    {
+      "id": "flemingbench",
+      "name": "FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?",
+      "date": "2026-12-31",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "FlemingBench tests whether agents can explain a hidden effect while working on another question. Across eight agents and 28 mechanisms in seven simulation families, agents earned 14.0% of the available explanation credit with the assigned task alone. With general guidance and suggested experiments, they earned 57.9%, while completion of the assigned task fell from 79.2% to 72.9%. The score allows partial credit for explaining effects built into the simulations.",
+      "entry_ids": [
+        "flemingbench"
+      ],
+      "themes": [
+        "counterfactual-evaluation",
+        "experimental-design",
+        "llm-judge",
+        "research-evaluation",
+        "scientific-discovery"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": false,
+      "added_on": "2027-01-02"
+    },
+    {
+      "id": "grove",
+      "name": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+      "date": "2026-12-31",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "GROVE proposes alternatives for each part of a machine learning method, combines them into candidates and screens them in rounds. Agents can retry a promising candidate that initially failed to score. Such candidates supplied 16.67% of winners across 66 TDC-ADMET runs with DeepSeek-V4-Flash-0731. GROVE led on 14 of 22 tasks across all tested agent configurations. The comparison capped research time and allowed token use to vary.",
+      "entry_ids": [
+        "grove",
+        "grove-system"
+      ],
+      "themes": [
+        "experiment-planning",
+        "experimental-feedback",
+        "machine-learning",
+        "multi-agent"
+      ],
+      "kinds": [
+        "paper",
+        "system"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": true,
+      "added_on": "2027-01-02"
+    },
+    {
+      "id": "rethink",
+      "name": "ReThink: Hierarchical Recurrent Thinking for Autonomous Research",
+      "date": "2026-12-31",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "ReThink breaks a machine learning experiment into five decisions, from research direction to implementation. After a run, it can revise the research question while preserving the direction. With DeepSeek-V4.1-Flash-1017, three hours of search and up to 12 hours of final training, ReThink averaged 0.173 on ten normalized AI4AI-Bench tasks versus 0.153 for Arbor. Each decision receives the same reward for a run, so the score alone cannot identify which change helped.",
+      "entry_ids": [
+        "rethink"
+      ],
+      "themes": [
+        "agent-memory",
+        "experiment-design",
+        "machine-learning",
+        "research-agents"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2027-01-02"
+    },
+    {
+      "id": "which-ideas-get-tested",
+      "name": "Which Research Ideas Get Tested? Evidence from 98 NLP Proposals and 43 Project Reports",
+      "date": "2026-12-31",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "How many different ideas do completed projects actually test? The authors grouped 98 human and AI proposals by the change each proposed and the outcome it targeted. The 43 follow-up reports covered 37 of 71 distinct comparisons and directly tested 31. Sampling plans uniformly with the same counts of direct tests from each source would cover 30.70 distinct comparisons on average. These counts leave the value of untested ideas unknown.",
+      "entry_ids": [
+        "which-ideas-get-tested"
+      ],
+      "themes": [
+        "experimental-design",
+        "human-evaluation",
+        "ideation",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "ideation"
+      ],
+      "has_code": true,
+      "added_on": "2027-01-02"
+    },
     {
       "id": "chemscientistbench-paper",
       "name": "ChemScientistBench: can AI agents work as computational chemists?",
@@ -1360,7 +1505,7 @@
       "date": "2026-12-15",
       "year": 2026,
       "kind": "paper",
-      "summary": "A coding agent diagnoses failed trajectory checks, predicts what a revision will change and tests it against fixed mission requirements. In Earth–Moon simulations, all five runs with permission to edit the planner passed. All five restricted to design parameters failed. For a Europa Clipper segment, agents using only the supplied tools also passed every run and finished faster on average. That case omitted navigation and impact risk analysis.",
+      "summary": "A coding agent diagnoses failed trajectory checks, predicts the effect of a revision and tests it against fixed requirements. The Earth–Moon simulation deliberately omitted Earth’s oblateness from the initial planner. All five runs with permission to edit the planner passed. All five restricted to design parameters failed. For eight Europa Clipper flybys, both agent configurations passed all five runs and the one using only supplied tools finished faster on average. That simulation omitted navigation and impact risk analysis.",
       "entry_ids": [
         "agentic-space-mission-design"
       ],
@@ -2637,6 +2782,34 @@
       ],
       "has_code": true,
       "added_on": "2026-12-02"
+    },
+    {
+      "id": "brapo",
+      "name": "BRAPO: Alternating Belief Refinement and Program Optimization for Autonomous Research Agents",
+      "date": "2026-11-29",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "BRAPO asks three agents to predict how program changes will perform in small pilots and full evaluations. It uses pilots to test competing explanations, then lets the agents revise their predictions before choosing a program. On four optimization tasks the agents overruled the best pilot score in 60% of decisions. The authors report better mean performance than direct screening under the same pilot budget. The comparisons cover three runs per task.",
+      "entry_ids": [
+        "brapo"
+      ],
+      "themes": [
+        "experimental-design",
+        "hypothesis-testing",
+        "multi-agent",
+        "program-search"
+      ],
+      "kinds": [
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "experimentation"
+      ],
+      "has_code": false,
+      "added_on": "2027-01-02"
     },
     {
       "id": "paperanchor",
@@ -6595,6 +6768,36 @@
       "added_on": "2026-11-09"
     },
     {
+      "id": "autoresearchbench-paper",
+      "name": "AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery",
+      "date": "2026-04-28",
+      "year": 2026,
+      "kind": "paper",
+      "summary": "AutoResearchBench asks agents to identify one paper from clues, report that none fits or collect every paper meeting several conditions. Among 13 models using ReAct and DeepXiv, Claude Opus 4.6 led on exact matches with 58 of 618 Deep questions. Gemini 3.1 Pro Preview led on the 400 Wide questions with 9.31% mean intersection over union. The authors later removed 18 Deep questions and expanded the Wide answer sets.",
+      "entry_ids": [
+        "autoresearchbench-paper",
+        "autoresearchbench"
+      ],
+      "themes": [
+        "computer-science",
+        "information-retrieval",
+        "literature-retrieval",
+        "research-evaluation"
+      ],
+      "kinds": [
+        "benchmark",
+        "paper"
+      ],
+      "years": [
+        2026
+      ],
+      "categories": [
+        "benchmark"
+      ],
+      "has_code": true,
+      "added_on": "2027-01-02"
+    },
+    {
       "id": "paperorchestra",
       "name": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
       "date": "2026-04-06",
@@ -8735,6 +8938,176 @@
   ],
   "records": [
     {
+      "id": "maxwells-final-exam-paper",
+      "name": "Capabilities and limits of AI agents in optical research",
+      "kind": "paper",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50918",
+      "code_url": "https://github.com/wenhaoli051/Maxwells-Final-Exam",
+      "summary": "Maxwell’s Final Exam tests ten agent systems on 40 computational optics problems. Separate grading programs replay programs, reanalyse simulations or rebuild devices from submitted designs. Of 167 attempts that met the main optical target, 80 failed further checks for physical consistency, simulation evidence or numerical reliability. Only 87 of 400 attempts passed every requirement. The authors retained one result per system and task.",
+      "evidence": "preprint",
+      "tags": [
+        "optics",
+        "physics",
+        "simulation",
+        "verification"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.50918",
+        "https://arxiv.org/pdf/2612.50918v1",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Optics40/PROTOCOL.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/case-studies/task14.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/case-studies/task15.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/case-studies/task22.md"
+      ],
+      "related": [
+        "maxwells-final-exam"
+      ],
+      "category": "benchmark",
+      "year": 2026,
+      "added_on": "2027-01-02",
+      "checked": "2027-01-02",
+      "status": "arXiv v1 submitted 31 December 2026. No journal or proceedings record was verified. The separate supplementary notes and tables were unavailable.",
+      "work_id": "maxwells-final-exam-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#maxwells-final-exam-paper",
+      "code_links": [
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Optics40/PROTOCOL.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/case-studies/task14.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/case-studies/task15.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/case-studies/task22.md"
+      ]
+    },
+    {
+      "id": "flemingbench",
+      "name": "FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?",
+      "kind": "paper",
+      "category": "benchmark",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50532",
+      "summary": "FlemingBench tests whether agents can explain a hidden effect while working on another question. Across eight agents and 28 mechanisms in seven simulation families, agents earned 14.0% of the available explanation credit with the assigned task alone. With general guidance and suggested experiments, they earned 57.9%, while completion of the assigned task fell from 79.2% to 72.9%. The score allows partial credit for explaining effects built into the simulations.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "experimental-design",
+        "scientific-discovery",
+        "counterfactual-evaluation",
+        "llm-judge"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.50532",
+        "https://arxiv.org/pdf/2612.50532v1",
+        "https://arxiv.org/html/2612.50532v1"
+      ],
+      "related": [],
+      "year": 2026,
+      "added_on": "2027-01-02",
+      "checked": "2027-01-02",
+      "status": "arXiv v1 submitted 31 December 2026. An archival publication and a public release of the benchmark remain unverified.",
+      "work_id": "flemingbench",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#flemingbench",
+      "code_links": []
+    },
+    {
+      "id": "grove",
+      "name": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+      "kind": "paper",
+      "category": "experimentation",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50156",
+      "code_url": "https://github.com/Misaka-N/GROVE",
+      "summary": "GROVE proposes alternatives for each part of a machine learning method, combines them into candidates and screens them in rounds. Agents can retry a promising candidate that initially failed to score. Such candidates supplied 16.67% of winners across 66 TDC-ADMET runs with DeepSeek-V4-Flash-0731. GROVE led on 14 of 22 tasks across all tested agent configurations. The comparison capped research time and allowed token use to vary.",
+      "evidence": "preprint",
+      "tags": [
+        "machine-learning",
+        "multi-agent",
+        "experiment-planning",
+        "experimental-feedback"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.50156",
+        "https://arxiv.org/pdf/2612.50156v1",
+        "https://github.com/Misaka-N/GROVE"
+      ],
+      "related": [
+        "grove-system"
+      ],
+      "year": 2026,
+      "added_on": "2027-01-02",
+      "checked": "2027-01-02",
+      "status": "arXiv v1 submitted 31 December 2026. No journal or proceedings record was verified.",
+      "work_id": "grove",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#grove",
+      "code_links": [
+        "https://github.com/Misaka-N/GROVE"
+      ]
+    },
+    {
+      "id": "rethink",
+      "name": "ReThink: Hierarchical Recurrent Thinking for Autonomous Research",
+      "kind": "paper",
+      "category": "experimentation",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50127",
+      "summary": "ReThink breaks a machine learning experiment into five decisions, from research direction to implementation. After a run, it can revise the research question while preserving the direction. With DeepSeek-V4.1-Flash-1017, three hours of search and up to 12 hours of final training, ReThink averaged 0.173 on ten normalized AI4AI-Bench tasks versus 0.153 for Arbor. Each decision receives the same reward for a run, so the score alone cannot identify which change helped.",
+      "evidence": "preprint",
+      "tags": [
+        "machine-learning",
+        "research-agents",
+        "agent-memory",
+        "experiment-design"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.50127",
+        "https://arxiv.org/pdf/2612.50127v1"
+      ],
+      "year": 2026,
+      "added_on": "2027-01-02",
+      "checked": "2027-01-02",
+      "status": "arXiv records the v1 submission on 31 December 2026. The PDF footer reads 1 January 2027. No journal record, proceedings entry or author-linked implementation was verified.",
+      "work_id": "rethink",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#rethink",
+      "code_links": []
+    },
+    {
+      "id": "which-ideas-get-tested",
+      "name": "Which Research Ideas Get Tested? Evidence from 98 NLP Proposals and 43 Project Reports",
+      "kind": "paper",
+      "category": "ideation",
+      "year": 2026,
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50722",
+      "summary": "How many different ideas do completed projects actually test? The authors grouped 98 human and AI proposals by the change each proposed and the outcome it targeted. The 43 follow-up reports covered 37 of 71 distinct comparisons and directly tested 31. Sampling plans uniformly with the same counts of direct tests from each source would cover 30.70 distinct comparisons on average. These counts leave the value of untested ideas unknown.",
+      "evidence": "preprint",
+      "tags": [
+        "ideation",
+        "research-evaluation",
+        "human-evaluation",
+        "experimental-design"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.50722",
+        "https://arxiv.org/pdf/2612.50722v1",
+        "https://arxiv.org/html/2612.50722v1",
+        "https://github.com/NoviScl/AI-Researcher",
+        "https://iclr.cc/virtual/2026/poster/10010564"
+      ],
+      "related": [
+        "novel-research-ideas-human-study",
+        "ideation-execution-gap",
+        "implementation-lottery"
+      ],
+      "checked": "2027-01-02",
+      "added_on": "2027-01-02",
+      "status": "Secondary analysis of one English-language NLP study. No journal or proceedings record was verified.",
+      "work_id": "which-ideas-get-tested",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#which-ideas-get-tested",
+      "code_links": [
+        "https://github.com/NoviScl/AI-Researcher"
+      ]
+    },
+    {
       "id": "chemscientistbench-paper",
       "name": "ChemScientistBench: can AI agents work as computational chemists?",
       "kind": "paper",
@@ -8897,6 +9270,115 @@
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#frontierscholar",
       "code_links": [
         "https://github.com/FrontierScholar/FrontierScholar"
+      ]
+    },
+    {
+      "id": "grove-system",
+      "name": "GROVE",
+      "kind": "system",
+      "category": "experimentation",
+      "date": "2026-12-30",
+      "url": "https://github.com/Misaka-N/GROVE",
+      "paper_url": "https://arxiv.org/abs/2612.50156",
+      "summary": "GROVE coordinates coding agents that test alternative solutions to a supplied benchmark task. It records which candidates advance, which need another attempt and what each scored. Finalists can share notes and inspect each other’s work. The TDC adapter requires an independently executed finalist before hidden testing. The NatureBench adapter can send a screening submission to the final model judge.",
+      "evidence": "project",
+      "tags": [
+        "machine-learning",
+        "multi-agent",
+        "experiment-planning",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/Misaka-N/GROVE",
+        "https://github.com/Misaka-N/GROVE/commit/164695ece4f9a5140081fe7b990eb68bae48b123",
+        "https://github.com/Misaka-N/GROVE/commit/e866b2670936718646497b28339242c490dfde29",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/README.md",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/run.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/explore.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/screen.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/collaborate.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/naturebench.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/tdc.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/db.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/review_evidence.py",
+        "https://arxiv.org/abs/2612.50156",
+        "https://arxiv.org/pdf/2612.50156v1"
+      ],
+      "related": [
+        "grove"
+      ],
+      "year": 2026,
+      "added_on": "2027-01-02",
+      "checked": "2027-01-02",
+      "status": "Date follows the initial source commit. Inspected revision e866b2670936718646497b28339242c490dfde29 without running it. The project supplies 22 TDC task specifications. Users provide the datasets, NatureBench packages, model access and container environments.",
+      "work_id": "grove",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/systems.md#grove-system",
+      "code_links": [
+        "https://github.com/Misaka-N/GROVE",
+        "https://github.com/Misaka-N/GROVE/commit/164695ece4f9a5140081fe7b990eb68bae48b123",
+        "https://github.com/Misaka-N/GROVE/commit/e866b2670936718646497b28339242c490dfde29",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/README.md",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/run.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/explore.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/screen.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/collaborate.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/naturebench.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/tdc.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/db.py",
+        "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/review_evidence.py"
+      ]
+    },
+    {
+      "id": "maxwells-final-exam",
+      "name": "Maxwell’s Final Exam",
+      "kind": "benchmark",
+      "date": "2026-12-30",
+      "url": "https://github.com/wenhaoli051/Maxwells-Final-Exam",
+      "paper_url": "https://arxiv.org/abs/2612.50918",
+      "summary": "Provides 40 optics tasks with separate environments for solving and grading. Researchers can test a script or agent, inspect individual physical criteria and regrade saved submissions. Seventeen tasks require records of tool calls captured by the host during the trial. Evaluators must keep tests and reference values out of the solver environment and enforce the study’s token limit separately.",
+      "evidence": "project",
+      "tags": [
+        "optics",
+        "physics",
+        "simulation",
+        "verification",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/releases/tag/v5.4",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/README.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Optics40/PROTOCOL.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Optics40/SCORING.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/REPLAY.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/run.py",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/grade.py",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Original/tasks/22/tests/grade.py",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/releases/tag/case-data-v1",
+        "https://arxiv.org/abs/2612.50918",
+        "https://arxiv.org/pdf/2612.50918v1"
+      ],
+      "related": [
+        "maxwells-final-exam-paper"
+      ],
+      "category": "benchmark",
+      "year": 2026,
+      "added_on": "2027-01-02",
+      "checked": "2027-01-02",
+      "status": "Date follows release v5.4. The scientific runtime is distributed separately from the source archives. The authors report no project-wide license at 11ae107. Only documentation, file listings and selected source code were inspected.",
+      "work_id": "maxwells-final-exam-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#maxwells-final-exam",
+      "code_links": [
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/releases/tag/v5.4",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/README.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Optics40/PROTOCOL.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Optics40/SCORING.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/REPLAY.md",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/run.py",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/grade.py",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/blob/11ae1070b81bf558441de22867dddd1c9936e80e/Original/tasks/22/tests/grade.py",
+        "https://github.com/wenhaoli051/Maxwells-Final-Exam/releases/tag/case-data-v1"
       ]
     },
     {
@@ -10271,20 +10753,26 @@
         "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/README.md",
         "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md",
         "https://arxiv.org/abs/2612.40894",
-        "https://arxiv.org/pdf/2612.40894v1"
+        "https://arxiv.org/pdf/2612.40894v1",
+        "https://arxiv.org/pdf/2612.40894v2",
+        "https://arxiv.org/html/2612.40894v2",
+        "https://github.com/JianfengFD/Tycho/blob/834006bcba7875be9a9ab73a36bedf6e740b7c3d/README.md",
+        "https://github.com/JianfengFD/Tycho/blob/834006bcba7875be9a9ab73a36bedf6e740b7c3d/pilot/sky-diagnostics/README.md"
       ],
       "related": [
         "digital-tycho-paper"
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-02",
       "added_on": "2026-12-25",
-      "status": "Date refers to the preprint. The public repository lists the entrant kit and documents the hosted evaluation. The assignments, answers and submitted work remain private. No service access was requested or tested.",
+      "status": "Date follows the original preprint. Public pilot diagnostics start from reduced measurements. They omit orbit integration and refitting. Reproducing the randomized Newtonian control requires organizer access. No benchmark or verification code was run.",
       "work_id": "digital-tycho-paper",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#digital-tycho",
       "code_links": [
         "https://github.com/JianfengFD/Tycho",
         "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/README.md",
-        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md"
+        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md",
+        "https://github.com/JianfengFD/Tycho/blob/834006bcba7875be9a9ab73a36bedf6e740b7c3d/README.md",
+        "https://github.com/JianfengFD/Tycho/blob/834006bcba7875be9a9ab73a36bedf6e740b7c3d/pilot/sky-diagnostics/README.md"
       ]
     },
     {
@@ -10311,20 +10799,26 @@
         "https://arxiv.org/html/2612.40894v1",
         "https://github.com/JianfengFD/Tycho",
         "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/README.md",
-        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md"
+        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md",
+        "https://arxiv.org/pdf/2612.40894v2",
+        "https://arxiv.org/html/2612.40894v2",
+        "https://github.com/JianfengFD/Tycho/blob/834006bcba7875be9a9ab73a36bedf6e740b7c3d/README.md",
+        "https://github.com/JianfengFD/Tycho/blob/834006bcba7875be9a9ab73a36bedf6e740b7c3d/pilot/sky-diagnostics/README.md"
       ],
       "related": [
         "digital-tycho"
       ],
-      "checked": "2026-12-25",
+      "checked": "2027-01-02",
       "added_on": "2026-12-25",
-      "status": "arXiv v1, submitted 22 December 2026. The separate supplement cited in the paper and an archival publication were unverified. The authors restrict access to the evaluation archive.",
+      "status": "Version 2 links public diagnostics for the retired pilot. Supplementary Sections S1–S6 were unavailable. The authors restrict access to the separate randomized evaluation archive.",
       "work_id": "digital-tycho-paper",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#digital-tycho-paper",
       "code_links": [
         "https://github.com/JianfengFD/Tycho",
         "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/README.md",
-        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md"
+        "https://github.com/JianfengFD/Tycho/blob/a2f1eb5fe5039e91f6316eb2936777aea84213af/validation/README.md",
+        "https://github.com/JianfengFD/Tycho/blob/834006bcba7875be9a9ab73a36bedf6e740b7c3d/README.md",
+        "https://github.com/JianfengFD/Tycho/blob/834006bcba7875be9a9ab73a36bedf6e740b7c3d/pilot/sky-diagnostics/README.md"
       ]
     },
     {
@@ -11120,7 +11614,7 @@
       "year": 2026,
       "date": "2026-12-15",
       "url": "https://arxiv.org/abs/2612.25639",
-      "summary": "A coding agent diagnoses failed trajectory checks, predicts what a revision will change and tests it against fixed mission requirements. In Earth–Moon simulations, all five runs with permission to edit the planner passed. All five restricted to design parameters failed. For a Europa Clipper segment, agents using only the supplied tools also passed every run and finished faster on average. That case omitted navigation and impact risk analysis.",
+      "summary": "A coding agent diagnoses failed trajectory checks, predicts the effect of a revision and tests it against fixed requirements. The Earth–Moon simulation deliberately omitted Earth’s oblateness from the initial planner. All five runs with permission to edit the planner passed. All five restricted to design parameters failed. For eight Europa Clipper flybys, both agent configurations passed all five runs and the one using only supplied tools finished faster on average. That simulation omitted navigation and impact risk analysis.",
       "evidence": "preprint",
       "tags": [
         "aerospace",
@@ -11133,11 +11627,16 @@
         "https://arxiv.org/pdf/2612.25639v1",
         "https://arxiv.org/html/2612.25639v1",
         "https://slab.stanford.edu/publications",
-        "https://www.space-flight.org/docs/2027_winter/2027_winter.html"
+        "https://www.space-flight.org/docs/2027_winter/2027_winter.html",
+        "https://arxiv.org/pdf/2612.25639v2",
+        "https://arxiv.org/html/2612.25639v2",
+        "https://yujitakubo.com/publication.html",
+        "https://yujitakubo.com/",
+        "https://github.com/UzTak?tab=repositories"
       ],
-      "checked": "2026-12-21",
+      "checked": "2027-01-02",
       "added_on": "2026-12-21",
-      "status": "AAS 27-589 preprint. Stanford lists the paper for the January 2027 AAS/AIAA Space Flight Mechanics Meeting. An archival publication and public release of the agent workflow remain unverified.",
+      "status": "AAS 27-589 preprint. The authors report acceptance at the January 2027 AAS/AIAA Space Flight Mechanics Meeting. Takubo lists a same-title submission under review at Acta Astronautica. No archival publication or public release of the complete workflow was verified.",
       "work_id": "agentic-space-mission-design",
       "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#agentic-space-mission-design",
       "code_links": []
@@ -12977,6 +13476,39 @@
         "https://github.com/acorn-checklist/acorn-checklist.github.io",
         "https://github.com/acorn-checklist/acorn-checklist.github.io/releases/tag/v0.1.0"
       ]
+    },
+    {
+      "id": "brapo",
+      "name": "BRAPO: Alternating Belief Refinement and Program Optimization for Autonomous Research Agents",
+      "kind": "paper",
+      "category": "experimentation",
+      "year": 2026,
+      "date": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39790",
+      "summary": "BRAPO asks three agents to predict how program changes will perform in small pilots and full evaluations. It uses pilots to test competing explanations, then lets the agents revise their predictions before choosing a program. On four optimization tasks the agents overruled the best pilot score in 60% of decisions. The authors report better mean performance than direct screening under the same pilot budget. The comparisons cover three runs per task.",
+      "evidence": "preprint",
+      "tags": [
+        "experimental-design",
+        "program-search",
+        "hypothesis-testing",
+        "multi-agent"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.39790",
+        "https://arxiv.org/pdf/2611.39790v2",
+        "https://arxiv.org/html/2611.39790v2"
+      ],
+      "related": [
+        "boxinggym",
+        "openevolve-tool",
+        "shinkaevolve-tool"
+      ],
+      "checked": "2027-01-02",
+      "added_on": "2027-01-02",
+      "status": "First submitted 29 November 2026. The v2 metadata describes 20 pages, but the PDF ends on page 11. The stated appendices, an archival record and an official implementation remain unverified.",
+      "work_id": "brapo",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#brapo",
+      "code_links": []
     },
     {
       "id": "paperanchor",
@@ -19767,6 +20299,86 @@
       ]
     },
     {
+      "id": "autoresearchbench-paper",
+      "name": "AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery",
+      "kind": "paper",
+      "category": "benchmark",
+      "date": "2026-04-28",
+      "url": "https://arxiv.org/abs/2604.25256",
+      "code_url": "https://github.com/CherYou/AutoResearchBench",
+      "summary": "AutoResearchBench asks agents to identify one paper from clues, report that none fits or collect every paper meeting several conditions. Among 13 models using ReAct and DeepXiv, Claude Opus 4.6 led on exact matches with 58 of 618 Deep questions. Gemini 3.1 Pro Preview led on the 400 Wide questions with 9.31% mean intersection over union. The authors later removed 18 Deep questions and expanded the Wide answer sets.",
+      "evidence": "preprint",
+      "tags": [
+        "research-evaluation",
+        "literature-retrieval",
+        "information-retrieval",
+        "computer-science"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2604.25256",
+        "https://arxiv.org/pdf/2604.25256v2",
+        "https://neurips.cc/virtual/2026/poster/139663",
+        "https://github.com/CherYou/AutoResearchBench",
+        "https://github.com/CherYou/AutoResearchBench/blob/683c8aa8a6170f67df6cde96f0157716be85eebe/README.md",
+        "https://arxiv.org/pdf/2612.48820v1"
+      ],
+      "related": [
+        "autoresearchbench"
+      ],
+      "year": 2026,
+      "added_on": "2027-01-02",
+      "checked": "2027-01-02",
+      "status": "First submitted 28 April 2026. Reviewed arXiv v2 dated 22 December. The NeurIPS 2026 poster lists SciResearchBench with a different author list and links the same repository. An individual proceedings article was unverified.",
+      "work_id": "autoresearchbench-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/papers.md#autoresearchbench-paper",
+      "code_links": [
+        "https://github.com/CherYou/AutoResearchBench",
+        "https://github.com/CherYou/AutoResearchBench/blob/683c8aa8a6170f67df6cde96f0157716be85eebe/README.md"
+      ]
+    },
+    {
+      "id": "autoresearchbench",
+      "name": "AutoResearchBench",
+      "kind": "benchmark",
+      "category": "benchmark",
+      "date": "2026-04-23",
+      "url": "https://github.com/CherYou/AutoResearchBench",
+      "paper_url": "https://arxiv.org/abs/2604.25256",
+      "summary": "The released benchmark covers 600 Deep and 400 Wide literature searches in computer science. Deep requires an exact match, including 60 cases with no matching paper. Wide compares sets of arXiv identifiers. The project documents separate scoring scripts and a correction for mismatched titles in earlier Wide releases. Record the bundle and evaluator revisions when comparing results. Two identifiers can share a title.",
+      "evidence": "project",
+      "tags": [
+        "literature-retrieval",
+        "research-evaluation",
+        "computer-science",
+        "code-available"
+      ],
+      "sources": [
+        "https://github.com/CherYou/AutoResearchBench",
+        "https://github.com/CherYou/AutoResearchBench/blob/683c8aa8a6170f67df6cde96f0157716be85eebe/README.md",
+        "https://github.com/CherYou/AutoResearchBench/tree/683c8aa8a6170f67df6cde96f0157716be85eebe/evaluate",
+        "https://huggingface.co/datasets/AutoResearchBench/AutoResearchBench/tree/dbb4b19d3e1487d14b31a020c2265b6995e07b5e",
+        "https://huggingface.co/datasets/AutoResearchBench/AutoResearchBench/tree/d9681f9290254e4cb8d0e0119c2fc19ae479e95e",
+        "https://huggingface.co/datasets/AutoResearchBench/AutoResearchBench/blob/d9681f9290254e4cb8d0e0119c2fc19ae479e95e/README.md",
+        "https://cheryou.github.io/autoresearchbench.github.io/",
+        "https://arxiv.org/abs/2604.25256",
+        "https://arxiv.org/pdf/2604.25256v2"
+      ],
+      "related": [
+        "autoresearchbench-paper"
+      ],
+      "year": 2026,
+      "added_on": "2027-01-02",
+      "checked": "2027-01-02",
+      "status": "Date follows the addition of the named bundle on Hugging Face. The authors request that users keep questions and answers off the public web. The dataset card lists Apache 2.0 and the project page lists CC BY 4.0. Dataset terms remain unclear. Only documentation and file listings were checked.",
+      "work_id": "autoresearchbench-paper",
+      "catalog_url": "https://github.com/duyvuleo/awesome-ai-co-scientist/blob/main/docs/benchmarks.md#autoresearchbench",
+      "code_links": [
+        "https://github.com/CherYou/AutoResearchBench",
+        "https://github.com/CherYou/AutoResearchBench/blob/683c8aa8a6170f67df6cde96f0157716be85eebe/README.md",
+        "https://github.com/CherYou/AutoResearchBench/tree/683c8aa8a6170f67df6cde96f0157716be85eebe/evaluate"
+      ]
+    },
+    {
       "id": "paperorchestra-tool",
       "name": "PaperOrchestra",
       "kind": "tool",
@@ -24663,17 +25275,17 @@
     {
       "id": "research-evaluation",
       "label": "Research evaluation",
-      "count": 107
+      "count": 110
     },
     {
       "id": "verification",
       "label": "Verification",
-      "count": 56
+      "count": 57
     },
     {
       "id": "machine-learning",
       "label": "Machine learning",
-      "count": 41
+      "count": 43
     },
     {
       "id": "human-ai-collaboration",
@@ -24683,12 +25295,12 @@
     {
       "id": "ideation",
       "label": "Ideation",
-      "count": 35
+      "count": 36
     },
     {
       "id": "multi-agent",
       "label": "Multi-agent systems",
-      "count": 30
+      "count": 32
     },
     {
       "id": "hypothesis-generation",
@@ -24703,12 +25315,17 @@
     {
       "id": "human-evaluation",
       "label": "Human evaluation",
-      "count": 19
+      "count": 20
     },
     {
       "id": "physics",
       "label": "Physics",
-      "count": 19
+      "count": 20
+    },
+    {
+      "id": "llm-judge",
+      "label": "LLM evaluation",
+      "count": 16
     },
     {
       "id": "multidisciplinary",
@@ -24721,9 +25338,9 @@
       "count": 16
     },
     {
-      "id": "llm-judge",
-      "label": "LLM evaluation",
-      "count": 15
+      "id": "experimental-design",
+      "label": "Experimental design",
+      "count": 14
     },
     {
       "id": "research-memory",
@@ -24768,11 +25385,6 @@
     {
       "id": "evaluation",
       "label": "Evaluation",
-      "count": 11
-    },
-    {
-      "id": "experimental-design",
-      "label": "Experimental design",
       "count": 11
     },
     {
@@ -24821,6 +25433,11 @@
       "count": 9
     },
     {
+      "id": "simulation",
+      "label": "Simulation",
+      "count": 9
+    },
+    {
       "id": "chemistry",
       "label": "Chemistry",
       "count": 8
@@ -24831,18 +25448,23 @@
       "count": 8
     },
     {
-      "id": "simulation",
-      "label": "Simulation",
-      "count": 8
-    },
-    {
       "id": "code-execution",
       "label": "Code execution",
       "count": 7
     },
     {
+      "id": "experiment-design",
+      "label": "Experiment design",
+      "count": 7
+    },
+    {
       "id": "held-out-evaluation",
       "label": "Held out evaluation",
+      "count": 7
+    },
+    {
+      "id": "literature-retrieval",
+      "label": "Literature retrieval",
       "count": 7
     },
     {
@@ -24858,16 +25480,6 @@
     {
       "id": "evolutionary-search",
       "label": "Evolutionary search",
-      "count": 6
-    },
-    {
-      "id": "experiment-design",
-      "label": "Experiment design",
-      "count": 6
-    },
-    {
-      "id": "literature-retrieval",
-      "label": "Literature retrieval",
       "count": 6
     },
     {
@@ -24911,6 +25523,11 @@
       "count": 5
     },
     {
+      "id": "research-agents",
+      "label": "Research agents",
+      "count": 5
+    },
+    {
       "id": "scientific-workflows",
       "label": "Scientific workflows",
       "count": 5
@@ -24928,6 +25545,11 @@
     {
       "id": "compute-budget",
       "label": "Compute budget",
+      "count": 4
+    },
+    {
+      "id": "counterfactual-evaluation",
+      "label": "Counterfactual evaluation",
       "count": 4
     },
     {
@@ -24961,11 +25583,6 @@
       "count": 4
     },
     {
-      "id": "research-agents",
-      "label": "Research agents",
-      "count": 4
-    },
-    {
       "id": "research-design",
       "label": "Research design",
       "count": 4
@@ -24973,6 +25590,11 @@
     {
       "id": "rubric-evaluation",
       "label": "Rubric evaluation",
+      "count": 4
+    },
+    {
+      "id": "scientific-discovery",
+      "label": "Scientific discovery",
       "count": 4
     },
     {
@@ -25003,11 +25625,6 @@
     {
       "id": "computational-science",
       "label": "Computational science",
-      "count": 3
-    },
-    {
-      "id": "counterfactual-evaluation",
-      "label": "Counterfactual evaluation",
       "count": 3
     },
     {
@@ -25106,11 +25723,6 @@
       "count": 3
     },
     {
-      "id": "scientific-discovery",
-      "label": "Scientific discovery",
-      "count": 3
-    },
-    {
       "id": "symbolic-regression",
       "label": "Symbolic regression",
       "count": 3
@@ -25133,6 +25745,11 @@
     {
       "id": "active-learning",
       "label": "Active learning",
+      "count": 2
+    },
+    {
+      "id": "agent-memory",
+      "label": "Agent memory",
       "count": 2
     },
     {
@@ -25206,6 +25823,11 @@
       "count": 2
     },
     {
+      "id": "computer-science",
+      "label": "Computer science",
+      "count": 2
+    },
+    {
       "id": "computer-use",
       "label": "Computer use",
       "count": 2
@@ -25241,8 +25863,18 @@
       "count": 2
     },
     {
+      "id": "experiment-planning",
+      "label": "Experiment planning",
+      "count": 2
+    },
+    {
       "id": "experiment-selection",
       "label": "Experiment selection",
+      "count": 2
+    },
+    {
+      "id": "experimental-feedback",
+      "label": "Experimental feedback",
       "count": 2
     },
     {
@@ -25286,6 +25918,16 @@
       "count": 2
     },
     {
+      "id": "hypothesis-testing",
+      "label": "Hypothesis testing",
+      "count": 2
+    },
+    {
+      "id": "information-retrieval",
+      "label": "Information retrieval",
+      "count": 2
+    },
+    {
       "id": "integrity-audit",
       "label": "Integrity audit",
       "count": 2
@@ -25326,6 +25968,11 @@
       "count": 2
     },
     {
+      "id": "optics",
+      "label": "Optics",
+      "count": 2
+    },
+    {
       "id": "orchestration",
       "label": "Orchestration",
       "count": 2
@@ -25333,6 +25980,11 @@
     {
       "id": "pdf",
       "label": "PDF",
+      "count": 2
+    },
+    {
+      "id": "program-search",
+      "label": "Program search",
       "count": 2
     },
     {
@@ -25486,11 +26138,6 @@
       "count": 1
     },
     {
-      "id": "agent-memory",
-      "label": "Agent memory",
-      "count": 1
-    },
-    {
       "id": "agentic-rag",
       "label": "Agentic rag",
       "count": 1
@@ -25621,11 +26268,6 @@
       "count": 1
     },
     {
-      "id": "computer-science",
-      "label": "Computer science",
-      "count": 1
-    },
-    {
       "id": "contamination-controls",
       "label": "Contamination controls",
       "count": 1
@@ -25746,18 +26388,8 @@
       "count": 1
     },
     {
-      "id": "experiment-planning",
-      "label": "Experiment planning",
-      "count": 1
-    },
-    {
       "id": "experiment-verification",
       "label": "Experiment verification",
-      "count": 1
-    },
-    {
-      "id": "experimental-feedback",
-      "label": "Experimental feedback",
       "count": 1
     },
     {
@@ -25871,11 +26503,6 @@
       "count": 1
     },
     {
-      "id": "hypothesis-testing",
-      "label": "Hypothesis testing",
-      "count": 1
-    },
-    {
       "id": "idea-factors",
       "label": "Idea factors",
       "count": 1
@@ -25883,11 +26510,6 @@
     {
       "id": "idea-selection",
       "label": "Idea selection",
-      "count": 1
-    },
-    {
-      "id": "information-retrieval",
-      "label": "Information retrieval",
       "count": 1
     },
     {
@@ -26096,11 +26718,6 @@
       "count": 1
     },
     {
-      "id": "optics",
-      "label": "Optics",
-      "count": 1
-    },
-    {
       "id": "outcome-prediction",
       "label": "Outcome prediction",
       "count": 1
@@ -26158,11 +26775,6 @@
     {
       "id": "preregistration",
       "label": "Preregistration",
-      "count": 1
-    },
-    {
-      "id": "program-search",
-      "label": "Program search",
       "count": 1
     },
     {
@@ -27183,6 +27795,17 @@
     },
     {
       "source": "boxinggym",
+      "target": "brapo",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "boxinggym",
+          "brapo"
+        ]
+      ]
+    },
+    {
+      "source": "boxinggym",
       "target": "lab-games-paper",
       "kind": "catalog-related",
       "entry_pairs": [
@@ -27193,6 +27816,28 @@
         [
           "boxinggym-benchmark",
           "lab-games"
+        ]
+      ]
+    },
+    {
+      "source": "brapo",
+      "target": "openevolve-tool",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "brapo",
+          "openevolve-tool"
+        ]
+      ]
+    },
+    {
+      "source": "brapo",
+      "target": "shinkaevolve-tool",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "brapo",
+          "shinkaevolve-tool"
         ]
       ]
     },
@@ -27763,6 +28408,28 @@
       ]
     },
     {
+      "source": "ideation-execution-gap",
+      "target": "which-ideas-get-tested",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "ideation-execution-gap",
+          "which-ideas-get-tested"
+        ]
+      ]
+    },
+    {
+      "source": "implementation-lottery",
+      "target": "which-ideas-get-tested",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "implementation-lottery",
+          "which-ideas-get-tested"
+        ]
+      ]
+    },
+    {
       "source": "individual-scientific-taste",
       "target": "institutional-traces",
       "kind": "catalog-related",
@@ -27968,6 +28635,17 @@
         [
           "novel-research-ideas-human-study",
           "tastegap"
+        ]
+      ]
+    },
+    {
+      "source": "novel-research-ideas-human-study",
+      "target": "which-ideas-get-tested",
+      "kind": "catalog-related",
+      "entry_pairs": [
+        [
+          "novel-research-ideas-human-study",
+          "which-ideas-get-tested"
         ]
       ]
     },
@@ -31170,6 +31848,126 @@
           "locator": "is_solid, unmet_criteria, is_eligible and best_candidate check completeness and rank eligible proposals."
         }
       ]
+    },
+    {
+      "system_id": "grove-system",
+      "short_name": "GROVE",
+      "dimensions": {
+        "human_involvement": {
+          "text": "A user provides the task, evaluation environment, model access, worker limits and time budgets. The controller then manages search and selection.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/README.md"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "Agents propose alternative components of a predictive method, exclude earlier mechanisms and group compatible combinations. Execution feedback can prompt new candidates.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.50156v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "The controller schedules bounded implementation attempts, compares candidates within and across groups and starts parallel refinement from the selected attempts.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/run.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/explore.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/screen.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/collaborate.py"
+          ]
+        },
+        "memory": {
+          "text": "SQLite records branch histories, scores, selection decisions and deferred work. Finalists can share notes while retaining their own workspaces.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/db.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/collaborate.py"
+          ]
+        },
+        "verification": {
+          "text": "TDC requires independently executed collaboration results before hidden testing. NatureBench sends the highest-scoring submission from any stage to a model judge with source, outputs and selected trace evidence.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/tdc.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/naturebench.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/db.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/review_evidence.py"
+          ]
+        },
+        "available_code": {
+          "text": "Public code includes the stage controller, benchmark adapters and run database. Benchmark data and the upstream NatureBench environment are separate.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/run.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/db.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/tdc.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/naturebench.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The authors ran 22 TDC-ADMET tasks and ten NatureBench Lite tasks three times per configuration. Each run had one RTX A6000 and a four-hour research budget.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.50156v1"
+          ]
+        }
+      },
+      "limitations": "NatureBench Lite allows repeated evaluator feedback and uses a model for validity review. Equal research time does not imply equal token use or elapsed time. The implementation was inspected without execution.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.50156v1",
+          "label": "GROVE v1",
+          "locator": "Sections 3–4 and Figure 3 describe the search. Sections 5.1–5.6, Figures 4–8, Tables 1–2 and the limitations on page 9 cover results and costs. Appendix A explains Figures 1–2. Appendices B–C, Equations 13–15 and Tables 3–7 specify tasks, selection, scoring and averaging. Appendices D–E and Figures 9–12 cover collaboration, recovery, diversity, example runs and model use"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/README.md",
+          "label": "Project guide at e866b26",
+          "locator": "Requirements, Benchmark Data Preparation, Configuration, Submission & Evaluation Protocol and Outputs"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/run.py",
+          "label": "Controller",
+          "locator": "run and main handle configuration, resumption, stage deadlines and finalization"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/explore.py",
+          "label": "Exploration",
+          "locator": "validate_dimensions, run and sample check the audit, carry proposals into later steps and group candidates"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/screen.py",
+          "label": "Screening",
+          "locator": "validate_decision, execute_batch, select, replenish, scope_loop and run govern retries, additions and advancement"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/collaborate.py",
+          "label": "Collaboration",
+          "locator": "run and worker promote selected attempts, exchange notes and check for independently executed submissions"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/naturebench.py",
+          "label": "NatureBench adapter",
+          "locator": "prepare_task, evaluate and finalize require upstream tasks, pause the research clock for scoring and send the highest score to review"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/tdc.py",
+          "label": "TDC adapter",
+          "locator": "prompt_protocol, best_collaboration and finalize limit hidden testing to independently executed collaboration submissions"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/db.py",
+          "label": "Run database",
+          "locator": "SCHEMA and DB.best store branch histories and select from successful scored attempts across stages"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/review_evidence.py",
+          "label": "Review evidence",
+          "locator": "peer_reads, build_trace and excerpt describe the scope of recorded branch history, observed peer reads and omissions"
+        }
+      ],
+      "checked": "2027-01-02"
     }
   ]
 }

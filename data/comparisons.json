@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-12-31",
+  "reviewed": "2027-01-02",
   "scope": "Source-based comparison of the cataloged systems. Cells describe inspected public documentation or author-reported methods and evaluation, not independent execution or reproduction. Memory means explicit research state, not knowledge encoded in model weights. Not established means the examined source does not establish the capability; it does not prove absence.",
   "systems": [
     {
@@ -2998,6 +2998,126 @@
           "locator": "is_solid, unmet_criteria, is_eligible and best_candidate check completeness and rank eligible proposals."
         }
       ]
+    },
+    {
+      "system_id": "grove-system",
+      "short_name": "GROVE",
+      "dimensions": {
+        "human_involvement": {
+          "text": "A user provides the task, evaluation environment, model access, worker limits and time budgets. The controller then manages search and selection.",
+          "basis": "project-documentation",
+          "sources": [
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/README.md"
+          ]
+        },
+        "hypothesis_generation": {
+          "text": "Agents propose alternative components of a predictive method, exclude earlier mechanisms and group compatible combinations. Execution feedback can prompt new candidates.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.50156v1"
+          ]
+        },
+        "experiment_execution": {
+          "text": "The controller schedules bounded implementation attempts, compares candidates within and across groups and starts parallel refinement from the selected attempts.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/run.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/explore.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/screen.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/collaborate.py"
+          ]
+        },
+        "memory": {
+          "text": "SQLite records branch histories, scores, selection decisions and deferred work. Finalists can share notes while retaining their own workspaces.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/db.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/collaborate.py"
+          ]
+        },
+        "verification": {
+          "text": "TDC requires independently executed collaboration results before hidden testing. NatureBench sends the highest-scoring submission from any stage to a model judge with source, outputs and selected trace evidence.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/tdc.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/naturebench.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/db.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/review_evidence.py"
+          ]
+        },
+        "available_code": {
+          "text": "Public code includes the stage controller, benchmark adapters and run database. Benchmark data and the upstream NatureBench environment are separate.",
+          "basis": "code-inspection",
+          "sources": [
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/run.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/db.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/tdc.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/naturebench.py",
+            "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/README.md"
+          ]
+        },
+        "evaluation_setting": {
+          "text": "The authors ran 22 TDC-ADMET tasks and ten NatureBench Lite tasks three times per configuration. Each run had one RTX A6000 and a four-hour research budget.",
+          "basis": "paper-report",
+          "sources": [
+            "https://arxiv.org/pdf/2612.50156v1"
+          ]
+        }
+      },
+      "limitations": "NatureBench Lite allows repeated evaluator feedback and uses a model for validity review. Equal research time does not imply equal token use or elapsed time. The implementation was inspected without execution.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.50156v1",
+          "label": "GROVE v1",
+          "locator": "Sections 3–4 and Figure 3 describe the search. Sections 5.1–5.6, Figures 4–8, Tables 1–2 and the limitations on page 9 cover results and costs. Appendix A explains Figures 1–2. Appendices B–C, Equations 13–15 and Tables 3–7 specify tasks, selection, scoring and averaging. Appendices D–E and Figures 9–12 cover collaboration, recovery, diversity, example runs and model use"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/README.md",
+          "label": "Project guide at e866b26",
+          "locator": "Requirements, Benchmark Data Preparation, Configuration, Submission & Evaluation Protocol and Outputs"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/run.py",
+          "label": "Controller",
+          "locator": "run and main handle configuration, resumption, stage deadlines and finalization"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/explore.py",
+          "label": "Exploration",
+          "locator": "validate_dimensions, run and sample check the audit, carry proposals into later steps and group candidates"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/screen.py",
+          "label": "Screening",
+          "locator": "validate_decision, execute_batch, select, replenish, scope_loop and run govern retries, additions and advancement"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/stages/collaborate.py",
+          "label": "Collaboration",
+          "locator": "run and worker promote selected attempts, exchange notes and check for independently executed submissions"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/naturebench.py",
+          "label": "NatureBench adapter",
+          "locator": "prepare_task, evaluate and finalize require upstream tasks, pause the research clock for scoring and send the highest score to review"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/tdc.py",
+          "label": "TDC adapter",
+          "locator": "prompt_protocol, best_collaboration and finalize limit hidden testing to independently executed collaboration submissions"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/db.py",
+          "label": "Run database",
+          "locator": "SCHEMA and DB.best store branch histories and select from successful scored attempts across stages"
+        },
+        {
+          "url": "https://github.com/Misaka-N/GROVE/blob/e866b2670936718646497b28339242c490dfde29/src/grove/benchmarks/review_evidence.py",
+          "label": "Review evidence",
+          "locator": "peer_reads, build_trace and excerpt describe the scope of recorded branch history, observed peer reads and omissions"
+        }
+      ],
+      "checked": "2027-01-02"
     }
   ]
 }

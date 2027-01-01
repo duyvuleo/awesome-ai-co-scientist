@@ -2,6 +2,12 @@
 
 Record substantive curation changes here. Source-check dates live with individual entries; routine no-change searches do not create public timestamp-only updates.
 
+## 2027-01-02
+
+- Added seven papers, the GROVE system and two benchmarks, Maxwell’s Final Exam and AutoResearchBench. The new studies cover which ideas receive a direct test, how agents pursue unexpected findings and how they choose experiments.
+- Updated the Digital Tycho paper and benchmark with the new pilot archive and revised the space mission design appraisal. Digital Tycho’s scored assignments remain restricted. Separate supplements for Digital Tycho and Maxwell’s Final Exam and the appendices listed for BRAPO were unavailable.
+- Added GROVE to the capability matrix. The synthesis now distinguishes project counts from the number of questions tested, and task completion from credit for unexpected findings.
+
 ## 2027-01-01
 
 - Added eight papers, five benchmarks and two tools. New reviews cover FrontierScholar, SAGE, InnoEval, ChemScientistBench, eSPIRIT, PaperGlass and CookedBench. The OpenScholar appraisal now covers the Nature paper and its supplement.
